@@ -1,5 +1,5 @@
 {
- "total": 133,
+ "total": 134,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -6668,6 +6668,53 @@
     {
      "n": 23,
      "u": "?ch=23",
+     "d": "2026-12-14"
+    }
+   ],
+   "upd": "2026-12-14"
+  },
+  {
+   "slug": "hatsukoi-maze",
+   "title": "Hatsukoi Maze",
+   "folder": "komik",
+   "komikup_slug": "hatsukoi-maze",
+   "mangaupdates": {
+    "series_id": 7101110370,
+    "title": "Hatsukoi Maze",
+    "matched_title": "Hatsukoi Maze",
+    "url": "https://www.mangaupdates.com/series/39ftftu/hatsukoi-maze",
+    "type": "Manga",
+    "year": "2020"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/06/13/20260613224509_e9a3f7f24936e230_02be3a11.jpg",
+   "alt_title": "Labirin Cinta Pertama",
+   "genres": [
+    "Romance",
+    "School life",
+    "Shoujo"
+   ],
+   "synopsis": "Masuk SMA, Nao bertekad fokus ke nilai dan masa depan, bukan drama cinta. Rencana itu goyah saat ia bertemu Yuu, siswa pendiam yang gemar membuat peta labirin mini di sudut sekolah. Lewat rute-rute yang mereka pecahkan bareng, Nao mulai paham kalau rasa suka sering hadir seperti teka-teki: perlu dibaca pelan, dinikmati prosesnya, dan berani mengambil langkah tanpa kepastian.\nSaat konsep labirin mereka diangkat untuk festival budaya, muncul salah paham, rumor, dan kemunculan seseorang dari masa lalu Nao. Yuu menyimpan alasan pribadi di balik obsesinya pada labirin, dan Nao harus memilih antara jalur aman atau jalan baru yang belum terpetakan. Di tengah kegaduhan, keduanya belajar kalau tersesat sebentar tidak apa-apa, selama berani jujur pada arah yang ingin dituju.",
+   "total_chapters": 9,
+   "missing_chapters": [],
+   "latest": {
+    "n": 9,
+    "u": "?ch=9",
+    "d": "2026-12-14"
+   },
+   "last3": [
+    {
+     "n": 7,
+     "u": "?ch=7",
+     "d": "2026-12-14"
+    },
+    {
+     "n": 8,
+     "u": "?ch=8",
+     "d": "2026-12-14"
+    },
+    {
+     "n": 9,
+     "u": "?ch=9",
      "d": "2026-12-14"
     }
    ],
