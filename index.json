@@ -1,5 +1,5 @@
 {
- "total": 77,
+ "total": 78,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -3973,6 +3973,51 @@
     {
      "n": 29,
      "u": "?ch=29",
+     "d": "2026-12-14"
+    }
+   ],
+   "upd": "2026-12-14"
+  },
+  {
+   "slug": "martial-genius-who-remembers",
+   "title": "The Martial Genius Who Remembers Everything",
+   "folder": "komik",
+   "komikup_slug": "the-martial-genius-who-remembers-everything",
+   "mangaupdates": {
+    "series_id": 45003202390,
+    "title": "The Martial Genius Who Remembers Everything",
+    "matched_title": "The Martial Genius Who Remembers Everything",
+    "url": "https://www.mangaupdates.com/series/ko9qt7a/the-martial-genius-who-remembers-everything",
+    "type": "Manhwa",
+    "year": "2026"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/04/26/20260426214621_5ae6393e0f3fdfaf_e2b70dff.jpg",
+   "alt_title": "Jenius Bela Diri yang Mengingat Segalanya",
+   "genres": [
+    "Action"
+   ],
+   "synopsis": "Di dunia murim yang keras, seorang penjaga arsip rendahan tiba-tiba selamat dari insiden maut dan bangkit dengan kemampuan mengingat mutlak. Setiap gulungan teknik yang pernah ia baca dan setiap gerakan yang ia lihat bisa ia rekam utuh, dari alur napas sampai jalur meridian. Dengan modal otak jenius, ia mencoba menyalin jurus legendaris yang selama ini cuma jadi tontonan. Namun segera ia sadar, hafal belum tentu paham. Tanpa fondasi tubuh dan niat yang benar, memori bisa berbalik jadi bumerang.\nSaat namanya mulai diperhitungkan, politik sekte, tantangan antar-kubu, dan infiltrasi aliran sesat mengekspose sisi gelap murim. Ia meracik metode latihan yang memadukan hafalan presisi dengan pengalaman tempur nyata, lalu membangun aliansi dengan pendekar yang berbeda gaya. Dari duel di arena hingga misi yang menentukan nyawa banyak orang, ia dituntut untuk upgrade diri, bukan sekadar copy-paste. Pada akhirnya, ia harus memilih, apakah akan jadi legenda yang memahami esensi jurus atau sekadar mesin fotokopi jurus yang cepat habis tenaganya.",
+   "total_chapters": 40,
+   "missing_chapters": [],
+   "latest": {
+    "n": 39,
+    "u": "?ch=39",
+    "d": "2026-12-14"
+   },
+   "last3": [
+    {
+     "n": 37,
+     "u": "?ch=37",
+     "d": "2026-12-14"
+    },
+    {
+     "n": 38,
+     "u": "?ch=38",
+     "d": "2026-12-14"
+    },
+    {
+     "n": 39,
+     "u": "?ch=39",
      "d": "2026-12-14"
     }
    ],
