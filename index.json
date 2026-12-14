@@ -1,5 +1,5 @@
 {
- "total": 74,
+ "total": 75,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -3827,6 +3827,56 @@
     {
      "n": 55,
      "u": "?ch=55",
+     "d": "2026-12-14"
+    }
+   ],
+   "upd": "2026-12-14"
+  },
+  {
+   "slug": "regressor-fallen-family",
+   "title": "Regressor Of The Fallen Family",
+   "folder": "komik",
+   "komikup_slug": "regressor-of-the-fallen-family",
+   "mangaupdates": {
+    "series_id": 30716877474,
+    "title": "A Flame Reborn",
+    "matched_title": "Regressor of the Fallen Family",
+    "url": "https://www.mangaupdates.com/series/e401aci/a-flame-reborn",
+    "type": "Manhwa",
+    "year": "2024"
+   },
+   "cover": "https://thumbnail.komiku.org/uploads/manga/regressor-of-the-fallen-family/manga_thumbnail-Head-Regressor-Of-The-Fallen-Family.jpg",
+   "alt_title": "Pengembara Keluarga yang Gugur",
+   "genres": [
+    "Action",
+    "Drama",
+    "Fantasy",
+    "Seinen"
+   ],
+   "synopsis": "Kisah ini mengikuti perjalanan hidup seorang pria yang kembali ke masa lalu setelah tragedi besar menimpa keluarganya. Dengan pengetahuan masa depan yang ia miliki, ia bertekad untuk melindungi orang-orang yang dicintainya dan mengubah nasib kelam yang sebelumnya tak terhindarkan. Perjalanan ini bukan hanya soal kekuatan, tapi juga tentang pengorbanan dan ikatan keluarga yang tak tergantikan.\n\nDalam upayanya untuk memperbaiki masa lalu, ia menghadapi berbagai rintangan dan konflik yang menguji tekadnya. Setiap langkah membawa konsekuensi yang semakin kompleks, membuatnya harus pintar memilih strategi agar tujuannya tercapai tanpa mengorbankan nilai-nilai yang diyakininya. Cerita ini menyajikan perpaduan antara aksi, misteri, dan drama keluarga yang kuat untuk menginspirasi pembaca muda dengan pesan mendalam tentang harapan dan perubahan.",
+   "total_chapters": 163,
+   "missing_chapters": [
+    18
+   ],
+   "latest": {
+    "n": 164,
+    "u": "?ch=164",
+    "d": "2026-12-14"
+   },
+   "last3": [
+    {
+     "n": 162,
+     "u": "?ch=162",
+     "d": "2026-12-14"
+    },
+    {
+     "n": 163,
+     "u": "?ch=163",
+     "d": "2026-12-14"
+    },
+    {
+     "n": 164,
+     "u": "?ch=164",
      "d": "2026-12-14"
     }
    ],
