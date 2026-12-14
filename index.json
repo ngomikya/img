@@ -1,5 +1,5 @@
 {
- "total": 54,
+ "total": 59,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -2853,6 +2853,244 @@
     {
      "n": 19,
      "u": "?ch=19",
+     "d": "2026-12-14"
+    }
+   ],
+   "upd": "2026-12-14"
+  },
+  {
+   "slug": "superstar-age",
+   "title": "Superstar From Age 0",
+   "folder": "komik",
+   "komikup_slug": "superstar-from-age-0",
+   "mangaupdates": {
+    "series_id": 52510869545,
+    "title": "A Superstar From Birth",
+    "matched_title": "Superstar From Age 0",
+    "url": "https://www.mangaupdates.com/series/o4fm695/a-superstar-from-birth",
+    "type": "Manhwa",
+    "year": "2023"
+   },
+   "cover": "https://thumbnail.komiku.org/uploads/manga/superstar-from-age-0/manga_thumbnail-Head-Superstar-From-Age-0.jpg",
+   "alt_title": "Superstar Sejak Usia Nol",
+   "genres": [
+    "Action",
+    "Comedy",
+    "Fantasy",
+    "School life",
+    "Slice of Life"
+   ],
+   "synopsis": "Superstar From Age 0 menceritakan kisah seorang anak yang sudah menunjukkan bakat luar biasa sejak lahir. Dengan kemampuan unik dan karisma yang memikat, ia tumbuh menjadi sosok yang selalu menjadi pusat perhatian di sekitar lingkungan dan sekolahnya. Kisah ini mengisahkan perjuangan dan berbagai tantangan yang dihadapi sang anak dalam menyeimbangkan popularitas dan kehidupan sehari-harinya.\n\nSelain menghadapi tekanan dari lingkungan sosial, ia juga harus belajar memahami arti persahabatan dan keluarga yang sesungguhnya. Lewat berbagai pengalaman yang menginspirasi, komik ini menggambarkan bagaimana seorang anak muda berusaha mempertahankan jati dirinya sambil menggapai impian besar di dunia yang penuh kompetisi.",
+   "total_chapters": 114,
+   "missing_chapters": [],
+   "latest": {
+    "n": 114,
+    "u": "?ch=114",
+    "d": "2026-12-14"
+   },
+   "last3": [
+    {
+     "n": 112,
+     "u": "?ch=112",
+     "d": "2026-12-14"
+    },
+    {
+     "n": 113,
+     "u": "?ch=113",
+     "d": "2026-12-14"
+    },
+    {
+     "n": 114,
+     "u": "?ch=114",
+     "d": "2026-12-14"
+    }
+   ],
+   "upd": "2026-12-14"
+  },
+  {
+   "slug": "return-legend",
+   "title": "Return of the Legend",
+   "folder": "komik",
+   "komikup_slug": "return-of-the-legend",
+   "mangaupdates": {
+    "series_id": 65867024995,
+    "title": "The Legendary Return",
+    "matched_title": "Return of the Legend",
+    "url": "https://www.mangaupdates.com/series/u9bixr7/the-legendary-return",
+    "type": "Manhwa",
+    "year": "2021"
+   },
+   "cover": "https://thumbnail.komiku.org/uploads/manga/return-of-the-legend/manga_thumbnail-Head-Return-of-the-Legend.jpg",
+   "alt_title": "Kembalinya Sang Legenda",
+   "genres": [
+    "Drama",
+    "Fantasy",
+    "Reincarnation"
+   ],
+   "synopsis": "Return of the Legend mengikuti kisah seorang pria muda yang terlahir kembali dengan kekuatan luar biasa dari kehidupan sebelumnya. Dia bertekad untuk mengubah takdirnya dan melindungi orang-orang yang dicintainya dengan menghadapi berbagai tantangan dan musuh yang kuat dalam perjalanan penuh bahaya. Dalam usahanya, ia mengumpulkan sekutu dan mengungkap rahasia dari masa lalunya yang kelam.\n\nSepanjang cerita, tokoh utama bertransformasi dari seorang yang biasa menjadi pahlawan legendaris, belajar tentang arti kekuatan sejati dan tanggung jawab. Konflik yang terjadi tidak hanya melibatkan pertarungan fisik, tetapi juga pergulatan batin yang mendalam untuk menentukan jalan hidupnya dan masa depan dunia yang will ia jaga.",
+   "total_chapters": 192,
+   "missing_chapters": [],
+   "latest": {
+    "n": 194,
+    "u": "?ch=194",
+    "d": "2026-12-14"
+   },
+   "last3": [
+    {
+     "n": 192,
+     "u": "?ch=192",
+     "d": "2026-12-14"
+    },
+    {
+     "n": 193,
+     "u": "?ch=193",
+     "d": "2026-12-14"
+    },
+    {
+     "n": 194,
+     "u": "?ch=194",
+     "d": "2026-12-14"
+    }
+   ],
+   "upd": "2026-12-14"
+  },
+  {
+   "slug": "yuuri-chan-no-chuuken",
+   "title": "Yuuri-chan no Chuuken-kun",
+   "folder": "komik",
+   "komikup_slug": "yuuri-chan-no-chuuken-kun",
+   "mangaupdates": {
+    "series_id": 27982319208,
+    "title": "Yuuri-chan no Chuuken-kun",
+    "matched_title": "Yuuri-chan no Chuuken-kun",
+    "url": "https://www.mangaupdates.com/series/cury7oo/yuuri-chan-no-chuuken-kun",
+    "type": "Manga",
+    "year": "2026"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/10/14/20261014080013_64de00b4a785ffb2_cf87dfd2.webp",
+   "alt_title": "Yuuri-chan dan Chuuken-kun",
+   "genres": [
+    "Comedy",
+    "Romance",
+    "School life",
+    "Shoujo"
+   ],
+   "synopsis": "Belum ada isi.\n\nBelum ada isi.",
+   "total_chapters": 3,
+   "missing_chapters": [],
+   "latest": {
+    "n": 3,
+    "u": "?ch=3",
+    "d": "2026-12-14"
+   },
+   "last3": [
+    {
+     "n": 1,
+     "u": "?ch=1",
+     "d": "2026-12-14"
+    },
+    {
+     "n": 2,
+     "u": "?ch=2",
+     "d": "2026-12-14"
+    },
+    {
+     "n": 3,
+     "u": "?ch=3",
+     "d": "2026-12-14"
+    }
+   ],
+   "upd": "2026-12-14"
+  },
+  {
+   "slug": "watashi-no-otto-wa",
+   "title": "Watashi no Otto wa Reitouko ni Nemutte Iru",
+   "folder": "komik",
+   "komikup_slug": "watashi-no-otto-wa-reitouko-ni-nemutte-iru",
+   "mangaupdates": {
+    "series_id": 18928803357,
+    "title": "Watashi no Otto wa Reitouko ni Nemutte Iru",
+    "matched_title": "Watashi no Otto wa Reitouko ni Nemutte Iru",
+    "url": "https://www.mangaupdates.com/series/8p1py59/watashi-no-otto-wa-reitouko-ni-nemutte-iru",
+    "type": "Manga",
+    "year": "2020"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/10/16/20261016224514_be76850d660c397b_6f4503bf.jpg",
+   "alt_title": "Suamiku Tertidur di Dalam Freezer",
+   "genres": [
+    "Drama",
+    "Josei",
+    "Mystery",
+    "Psychological",
+    "Romance"
+   ],
+   "synopsis": "Nana hidup dalam pernikahan yang penuh tekanan bersama suaminya, Ryoichi, seorang pria yang kasar dan manipulatif. Setelah mengalami perlakuan yang semakin tidak tertahankan, Nana mengambil keputusan ekstrem untuk membunuhnya. Ia kemudian menyimpan jasad Ryoichi di dalam freezer, berharap semua penderitaan itu akhirnya berakhir.\n\nNamun, keesokan harinya Ryoichi muncul kembali seolah tidak pernah terjadi apa-apa. Nana pun mulai meragukan kenyataan, sementara rahasia tentang identitas, hubungan, dan masa lalu mereka perlahan terbongkar. Dalam suasana yang mencekam, ia harus mencari tahu siapa sosok yang kembali ke rumahnya dan apakah dirinya benar-benar terbebas dari sang suami.",
+   "total_chapters": 9,
+   "missing_chapters": [],
+   "latest": {
+    "n": 9,
+    "u": "?ch=9",
+    "d": "2026-12-14"
+   },
+   "last3": [
+    {
+     "n": 7,
+     "u": "?ch=7",
+     "d": "2026-12-14"
+    },
+    {
+     "n": 8,
+     "u": "?ch=8",
+     "d": "2026-12-14"
+    },
+    {
+     "n": 9,
+     "u": "?ch=9",
+     "d": "2026-12-14"
+    }
+   ],
+   "upd": "2026-12-14"
+  },
+  {
+   "slug": "trauma-center-surgeon-baek",
+   "title": "Trauma Center: Surgeon Baek Kang-Hyeok",
+   "folder": "komik",
+   "komikup_slug": "trauma-center-surgeon-baek-kang-hyeok",
+   "mangaupdates": {
+    "series_id": 63136970845,
+    "title": "Trauma Center: Dr. Baek",
+    "matched_title": "Trauma Center: Surgeon Baek Kang-Hyeok",
+    "url": "https://www.mangaupdates.com/series/t064ehp/trauma-center-dr-baek",
+    "type": "Manhwa",
+    "year": "2025"
+   },
+   "cover": "https://thumbnail.komiku.org/img/upload/trauma_center__surgeon_baek_kang-hyeok/img_6836ba5d068179.97708969.jpg",
+   "alt_title": "Pusat Trauma: Dokter Bedah Baek Kang-Hyeok",
+   "genres": [
+    "Drama"
+   ],
+   "synopsis": "Baek Kang-Hyeok adalah seorang ahli bedah yang dikenal karena keahliannya yang luar biasa dalam menangani kasus-kasus medis paling sulit. Namun, di balik keahlian dan reputasinya yang gemilang, ia menyimpan luka batin akibat pengalaman traumatis masa lalu yang terus membayanginya. Komik ini mengikuti perjalanan Kang-Hyeok yang berjuang menghadapi tantangan medis sambil berusaha menyembuhkan dirinya sendiri.\n\nKetika pasien-pasien dengan kondisi kritis terus berdatangan, Kang-Hyeok harus mengatasi tekanan emosional dan fisik yang besar. Konflik internal dan dinamika di lingkungan rumah sakit menguji ketangguhan mental dan kemampuannya sebagai dokter. Trauma Center menyajikan kisah penuh ketegangan dan haru yang menggambarkan perjuangan seorang dokter dalam menghadapi trauma sekaligus menyelamatkan nyawa.",
+   "total_chapters": 64,
+   "missing_chapters": [],
+   "latest": {
+    "n": 64,
+    "u": "?ch=64",
+    "d": "2026-12-14"
+   },
+   "last3": [
+    {
+     "n": 62,
+     "u": "?ch=62",
+     "d": "2026-12-14"
+    },
+    {
+     "n": 63,
+     "u": "?ch=63",
+     "d": "2026-12-14"
+    },
+    {
+     "n": 64,
+     "u": "?ch=64",
      "d": "2026-12-14"
     }
    ],
