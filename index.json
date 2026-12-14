@@ -1,5 +1,5 @@
 {
- "total": 69,
+ "total": 70,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -3578,6 +3578,54 @@
     {
      "n": 42,
      "u": "?ch=42",
+     "d": "2026-12-14"
+    }
+   ],
+   "upd": "2026-12-14"
+  },
+  {
+   "slug": "global-game-can-amplify",
+   "title": "Global Game: I Can Amplify Everything by a Hundred Times",
+   "folder": "komik",
+   "komikup_slug": "global-game-i-can-amplify-everything-by-a-hundred-times",
+   "mangaupdates": {
+    "series_id": 41765851863,
+    "title": "Global Game: I Can Amplify Everything by a Hundred Times",
+    "matched_title": "Global Game: I Can Amplify Everything by a Hundred Times",
+    "url": "https://www.mangaupdates.com/series/j6qb5jr/global-game-i-can-amplify-everything-by-a-hundred-times",
+    "type": "Manhua",
+    "year": "2026"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/08/24/20260824234508_732b24d121a5024b_1c33b8e4.jpg",
+   "alt_title": "Game Global: Aku Bisa Menggandakan Segalanya Seratus Kali Lipat",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy",
+    "Shounen"
+   ],
+   "synopsis": "Ketika dunia tiba-tiba berubah menjadi arena game berskala planet, setiap orang dipaksa mengikuti quest, menaklukkan dungeon, dan memanjat papan peringkat negara. Di tengah kekacauan itu, sang tokoh utama mendapatkan bakat langka yang dapat menggandakan efek apa pun seratus kali, dari drop item, buff skill, hingga hadiah misi. Dengan kepala dingin, ia memutar strategi, menimbun sumber daya, dan mengakali aturan sistem yang terus berevolusi.\n\nNamun kekuatan besar selalu memancing perhatian. Guild raksasa, negara pesaing, dan entitas misterius mulai membidiknya. Untuk tetap hidup, ia harus menyeimbangkan progres pribadi, aliansi taktis, dan rahasia yang tersembunyi di balik algoritma Game Global. Setiap langkahnya bukan sekadar grinding, tetapi taruhan besar yang bisa mengguncang ekologi kekuatan seluruh dunia.",
+   "total_chapters": 21,
+   "missing_chapters": [],
+   "latest": {
+    "n": 21,
+    "u": "?ch=21",
+    "d": "2026-12-14"
+   },
+   "last3": [
+    {
+     "n": 19,
+     "u": "?ch=19",
+     "d": "2026-12-14"
+    },
+    {
+     "n": 20,
+     "u": "?ch=20",
+     "d": "2026-12-14"
+    },
+    {
+     "n": 21,
+     "u": "?ch=21",
      "d": "2026-12-14"
     }
    ],
