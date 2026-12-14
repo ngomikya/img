@@ -1,5 +1,5 @@
 {
- "total": 140,
+ "total": 141,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -7006,6 +7006,56 @@
     {
      "n": 11.1,
      "u": "?ch=11.1",
+     "d": "2026-12-14"
+    }
+   ],
+   "upd": "2026-12-14"
+  },
+  {
+   "slug": "regenerate-top-players",
+   "title": "Regenerate Top Players",
+   "folder": "komik",
+   "komikup_slug": "regenerate-top-players",
+   "mangaupdates": {
+    "series_id": 17652532433,
+    "title": "Regenerate Top Players",
+    "matched_title": "Regenerate Top Players",
+    "url": "https://www.mangaupdates.com/series/83xv175/regenerate-top-players",
+    "type": "Manhua",
+    "year": "2024"
+   },
+   "cover": "https://thumbnail.komiku.org/uploads/manga/regenerate-top-players/manga_thumbnail-Head-Regenerate-Top-Players.jpg",
+   "alt_title": "Pemain Terbaik yang Menjadi Kembali",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy",
+    "Martial Arts",
+    "Mystery",
+    "Shounen"
+   ],
+   "synopsis": "Komik ini mengisahkan seorang pemain top dalam dunia kompetitif yang mengalami kemunduran karier hingga akhirnya mendapatkan kesempatan kedua untuk kembali ke puncak. Dengan tekad kuat dan bantuan dari rekan-rekan barunya, dia berusaha mengubah nasib dan membuktikan kemampuannya lagi.\n\nPerjalanan sang protagonis menampilkan berbagai rintangan dan tantangan yang harus dihadapi, baik dari lawan maupun tekanan mental. Namun, dengan strategi baru dan semangat pantang menyerah, ia perlahan meraih kembali posisi tertinggi dalam dunia yang keras ini.",
+   "total_chapters": 26,
+   "missing_chapters": [],
+   "latest": {
+    "n": 26,
+    "u": "?ch=26",
+    "d": "2026-12-14"
+   },
+   "last3": [
+    {
+     "n": 24,
+     "u": "?ch=24",
+     "d": "2026-12-14"
+    },
+    {
+     "n": 25,
+     "u": "?ch=25",
+     "d": "2026-12-14"
+    },
+    {
+     "n": 26,
+     "u": "?ch=26",
      "d": "2026-12-14"
     }
    ],
