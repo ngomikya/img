@@ -1,5 +1,5 @@
 {
- "total": 88,
+ "total": 89,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -4500,6 +4500,53 @@
     {
      "n": 139,
      "u": "?ch=139",
+     "d": "2026-12-14"
+    }
+   ],
+   "upd": "2026-12-14"
+  },
+  {
+   "slug": "dirt-cheap",
+   "title": "Dirt Cheap",
+   "folder": "komik",
+   "komikup_slug": "dirt-cheap",
+   "mangaupdates": {
+    "series_id": 26483556325,
+    "title": "Dirt Cheap",
+    "matched_title": "Dirt Cheap",
+    "url": "https://www.mangaupdates.com/series/c5zmiud/dirt-cheap",
+    "type": "Manhwa",
+    "year": "2026"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/11/01/20261101203011_9448173955814f3a_d34794fd.webp",
+   "alt_title": "Murah Banget",
+   "genres": [
+    "Drama",
+    "Josei",
+    "Romance"
+   ],
+   "synopsis": "Di sebuah kota yang hidup dari transaksi cepat dan barang bekas, seorang anak muda berusaha bertahan dengan menjual berbagai benda yang dianggap tidak berharga. Namun, setiap barang murah yang ia temukan ternyata menyimpan kisah, rahasia, dan konsekuensi yang jauh lebih besar daripada harganya.\n\nPerjalanan tersebut perlahan mengubah cara pandangnya terhadap uang, kesuksesan, dan nilai seseorang. Di tengah tekanan ekonomi, hubungan yang rumit, serta pilihan-pilihan sulit, ia harus menentukan apakah semua hal memang bisa dibeli dengan harga murah.",
+   "total_chapters": 10,
+   "missing_chapters": [],
+   "latest": {
+    "n": 10,
+    "u": "?ch=10",
+    "d": "2026-12-14"
+   },
+   "last3": [
+    {
+     "n": 8,
+     "u": "?ch=8",
+     "d": "2026-12-14"
+    },
+    {
+     "n": 9,
+     "u": "?ch=9",
+     "d": "2026-12-14"
+    },
+    {
+     "n": 10,
+     "u": "?ch=10",
      "d": "2026-12-14"
     }
    ],
