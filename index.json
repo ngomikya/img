@@ -1,5 +1,5 @@
 {
- "total": 116,
+ "total": 117,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -5845,6 +5845,56 @@
     {
      "n": 133,
      "u": "?ch=133",
+     "d": "2026-12-14"
+    }
+   ],
+   "upd": "2026-12-14"
+  },
+  {
+   "slug": "hated-black-mage-returns",
+   "title": "The Hated Black Mage Returns",
+   "folder": "komik",
+   "komikup_slug": "the-hated-black-mage-returns",
+   "mangaupdates": {
+    "series_id": 60709334344,
+    "title": "Kiraware <Kokuma Jutsushi> no Yarinaoshi ~Yuusha ni Uragirare, Ryou Omoidatta Seijo to Inochi o Ubawareta Ore, Kako ni Modotte Subete o Torimodosu~",
+    "matched_title": "The Hated Black Mage Returns",
+    "url": "https://www.mangaupdates.com/series/rw0rq6g/kiraware-kokuma-jutsushi-no-yarinaoshi-yuusha-ni-uragirare-ryou-omoidatta-seijo-to-inochi-o-ubawareta-ore-kako-ni-modotte-subete-o-torimodosu",
+    "type": "Manga",
+    "year": "2024"
+   },
+   "cover": "https://thumbnail.komiku.org/uploads/manga/the-hated-black-mage-returns/manga_thumbnail-A2-The-Hated-Black-Mage-Returns.jpg",
+   "alt_title": "Kembalinya Penyihir Hitam yang Dibenci",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy",
+    "Isekai",
+    "Magic",
+    "Reincarnation"
+   ],
+   "synopsis": "Cerita ini mengikuti perjalanan seorang penyihir hitam yang pernah dijauhi dan dicap sebagai musuh oleh banyak orang. Setelah mengalami pengkhianatan dan kesulitan, ia berusaha membalikkan nasibnya dengan kembali ke dunia yang sama tempat ia pernah dianggap sebagai ancaman. Dalam usahanya, ia tidak hanya berhadapan dengan musuh lama tetapi juga harus membuktikan dirinya lebih dari sekadar julukan yang melekat pada namanya.\n\nSepanjang cerita, penyihir ini menunjukkan pertumbuhan karakter dan strategi yang cerdas untuk menghadapi tantangan yang menguji kekuatan dan moralnya. Kisah ini juga menyoroti pentingnya pengampunan dan perubahan, dimana tokoh utama memperjuangkan keadilan dan mencoba membangun kembali hubungan dengan mereka yang pernah membencinya.",
+   "total_chapters": 37,
+   "missing_chapters": [],
+   "latest": {
+    "n": 37,
+    "u": "?ch=37",
+    "d": "2026-12-14"
+   },
+   "last3": [
+    {
+     "n": 35,
+     "u": "?ch=35",
+     "d": "2026-12-14"
+    },
+    {
+     "n": 36,
+     "u": "?ch=36",
+     "d": "2026-12-14"
+    },
+    {
+     "n": 37,
+     "u": "?ch=37",
      "d": "2026-12-14"
     }
    ],
