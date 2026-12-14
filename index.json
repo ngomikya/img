@@ -1,5 +1,5 @@
 {
- "total": 75,
+ "total": 76,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -3877,6 +3877,54 @@
     {
      "n": 164,
      "u": "?ch=164",
+     "d": "2026-12-14"
+    }
+   ],
+   "upd": "2026-12-14"
+  },
+  {
+   "slug": "noble-lady-reformation-guide",
+   "title": "Noble Lady Reformation Guide",
+   "folder": "komik",
+   "komikup_slug": "noble-lady-reformation-guide-2",
+   "mangaupdates": {
+    "series_id": 34662931010,
+    "title": "There's No Such Thing as a Bad Lady",
+    "matched_title": "Noble Lady Reformation Guide",
+    "url": "https://www.mangaupdates.com/series/fx9ewqq/there-s-no-such-thing-as-a-bad-lady",
+    "type": "Manhwa",
+    "year": "2026"
+   },
+   "cover": "https://thumbnail.komiku.org/img/upload/noble_lady_reformation_guide/img_6977337689f4b9.43884536.webp",
+   "alt_title": "Panduan Reformasi Wanita Bangsawan",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Comedy",
+    "Fantasy"
+   ],
+   "synopsis": "Cerita ini berkisah tentang seorang wanita bangsawan yang mengalami perubahan besar dalam hidupnya setelah kehilangan status dan kekuasaan yang dimilikinya. Dengan tekad kuat dan hati yang teguh, ia berusaha membangun kembali kehidupannya sambil menghadapi berbagai rintangan dan konflik dalam dunia aristokrasi yang penuh intrik. \n\nDalam perjalanannya, ia menemukan arti sejati dari kekuatan dan harga diri. Tidak hanya berjuang untuk membuktikan dirinya, tetapi juga mengubah pandangan dan hubungan dengan orang-orang di sekitarnya demi mencapai kedamaian dan kebahagiaan yang sesungguhnya.",
+   "total_chapters": 55,
+   "missing_chapters": [],
+   "latest": {
+    "n": 55,
+    "u": "?ch=55",
+    "d": "2026-12-14"
+   },
+   "last3": [
+    {
+     "n": 53,
+     "u": "?ch=53",
+     "d": "2026-12-14"
+    },
+    {
+     "n": 54,
+     "u": "?ch=54",
+     "d": "2026-12-14"
+    },
+    {
+     "n": 55,
+     "u": "?ch=55",
      "d": "2026-12-14"
     }
    ],
