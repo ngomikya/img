@@ -1,5 +1,5 @@
 {
- "total": 119,
+ "total": 120,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -5992,6 +5992,56 @@
     {
      "n": 31,
      "u": "?ch=31",
+     "d": "2026-12-14"
+    }
+   ],
+   "upd": "2026-12-14"
+  },
+  {
+   "slug": "furoufushi-shoujo-no-naedoko",
+   "title": "Furoufushi Shoujo no Naedoko Ryokouki",
+   "folder": "komik",
+   "komikup_slug": "furoufushi-shoujo-no-naedoko-ryokouki",
+   "mangaupdates": {
+    "series_id": 61147822917,
+    "title": "Furoufushi Shoujo no Naedoko Ryokouki",
+    "matched_title": "Furoufushi Shoujo no Naedoko Ryokouki",
+    "url": "https://www.mangaupdates.com/series/s39u24l/furoufushi-shoujo-no-naedoko-ryokouki",
+    "type": "Manga",
+    "year": "2023"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/08/20/20260820181507_3e52f93cd7a69873_e8a534b0.webp",
+   "alt_title": "Catatan Perjalanan Gadis Abadi",
+   "genres": [
+    "Adult",
+    "Adventure",
+    "Ecchi",
+    "Fantasy",
+    "Romance",
+    "Seinen"
+   ],
+   "synopsis": "Seorang gadis yang tidak menua dan tidak pernah mati memilih hidup nomaden, menjelajah negeri demi negeri sambil merawat persemaian kecil yang ia bawa. Di setiap persinggahan, ia menanam benih, memulihkan lahan, dan meninggalkan jejak kecil yang menumbuhkan harapan bagi orang-orang yang ditemuinya.\nPerjalanannya bukan soal kehebatan, melainkan momen-momen sunyi yang menyentuh. Dari kota yang sibuk hingga desa yang nyaris terlupa, ia belajar tentang rapuhnya hidup, arti menunggu, dan kekuatan tumbuh perlahan, sekaligus menghadapi pertanyaan klasik seorang yang abadi: ke mana sebenarnya akar pulang harus tertanam?",
+   "total_chapters": 29,
+   "missing_chapters": [],
+   "latest": {
+    "n": 25.2,
+    "u": "?ch=25.2",
+    "d": "2026-12-14"
+   },
+   "last3": [
+    {
+     "n": 24.2,
+     "u": "?ch=24.2",
+     "d": "2026-12-14"
+    },
+    {
+     "n": 25.1,
+     "u": "?ch=25.1",
+     "d": "2026-12-14"
+    },
+    {
+     "n": 25.2,
+     "u": "?ch=25.2",
      "d": "2026-12-14"
     }
    ],
