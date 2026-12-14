@@ -1,5 +1,5 @@
 {
- "total": 100,
+ "total": 101,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -5065,6 +5065,55 @@
     {
      "n": 42,
      "u": "?ch=42",
+     "d": "2026-12-14"
+    }
+   ],
+   "upd": "2026-12-14"
+  },
+  {
+   "slug": "reincarnated-assassin-genius",
+   "title": "The Reincarnated Assassin is a Genius Swordsman",
+   "folder": "komik",
+   "komikup_slug": "the-reincarnated-assassin-is-a-genius-swordsman",
+   "mangaupdates": {
+    "series_id": 60225852049,
+    "title": "The Reincarnated Assassin Is a Swordmaster",
+    "matched_title": "The Reincarnated Assassin Is a Genius Swordsman",
+    "url": "https://www.mangaupdates.com/series/ro0x0up/the-reincarnated-assassin-is-a-swordmaster",
+    "type": "Manhwa",
+    "year": "2023"
+   },
+   "cover": "https://thumbnail.komiku.org/uploads/manga/the-reincarnated-assassin-is-a-genius-swordsman/manga_thumbnail-Head-The-Reincarnated-Assassin-is-a-Genius-Swordsman.jpeg",
+   "alt_title": "Pembunuh Bayaran Reinkarnasi adalah Ahli Pedang Jenius",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy",
+    "Martial Arts",
+    "Supernatural"
+   ],
+   "synopsis": "Cerita ini mengikuti seorang pembunuh bayaran legendaris yang mengalami kematian dan terlahir kembali dalam dunia yang berbeda dengan kemampuan pedangnya yang luar biasa. Di kehidupan barunya, dia berusaha menemukan tujuan hidup sambil menghadapi berbagai tantangan dan musuh yang kuat. \n\nMeski memiliki ingatan dan keahlian dari kehidupan sebelumnya, ia harus beradaptasi dengan lingkungan baru dan membangun kembali reputasinya sebagai ahli pedang terhebat. Perjalanan ini bukan hanya tentang bertarung, melainkan juga tentang pencarian jati diri dan keadilan dalam dunia yang keras.",
+   "total_chapters": 104,
+   "missing_chapters": [],
+   "latest": {
+    "n": 170,
+    "u": "?ch=170",
+    "d": "2026-12-14"
+   },
+   "last3": [
+    {
+     "n": 103,
+     "u": "?ch=103",
+     "d": "2026-12-14"
+    },
+    {
+     "n": 104,
+     "u": "?ch=104",
+     "d": "2026-12-14"
+    },
+    {
+     "n": 170,
+     "u": "?ch=170",
      "d": "2026-12-14"
     }
    ],
