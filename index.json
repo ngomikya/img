@@ -1,5 +1,5 @@
 {
- "total": 99,
+ "total": 100,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -5015,6 +5015,56 @@
     {
      "n": 44,
      "u": "?ch=44",
+     "d": "2026-12-14"
+    }
+   ],
+   "upd": "2026-12-14"
+  },
+  {
+   "slug": "ochikobore-datta-ani-ga",
+   "title": "Ochikobore Datta Ani Ga Jitsuha Saikyou: Shijou Saikyou No Yuusha Wa Tensei-shi, Gakuen De Mujikaku Ni Musou Suru",
+   "folder": "komik",
+   "komikup_slug": "ochikobore-datta-ani-ga-jitsuha-saikyou-shijou-saikyou-no-yuusha-wa-tensei-shi-gakuen-de-mujikaku-ni-musou-suru",
+   "mangaupdates": {
+    "series_id": 43708254589,
+    "title": "Ochikobore Datta Ani ga Jitsu wa Saikyou - Shijou Saikyou no Yuusha wa Tenseishi, Gakuen de Mujikaku ni Musou suru",
+    "matched_title": "Ochikobore Datta Ani ga Jitsuha Saikyou: Shijou Saikyou no Yuusha wa Tensei-shi, Gakuen de Mujikaku ni Musou suru",
+    "url": "https://www.mangaupdates.com/series/k2url31/ochikobore-datta-ani-ga-jitsu-wa-saikyou-shijou-saikyou-no-yuusha-wa-tenseishi-gakuen-de-mujikaku-ni-musou-suru",
+    "type": "Manga",
+    "year": "2021"
+   },
+   "cover": "https://thumbnail.komiku.org/uploads/manga/ochikobore-datta-ani-ga-jitsuha-saikyou-shijou-saikyou-no-yuusha-wa-tensei-shi-gakuen-de-mujikaku-ni-musou-suru/manga_thumbnail-Ochikobore-Cover.png",
+   "alt_title": "Si Anak Gagal Ternyata Terkuat: Sang Pahlawan Terhebat yang Berreinkarnasi dan Berkuasa Bebas di Akademi",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy",
+    "Harem",
+    "Reincarnation",
+    "Shounen"
+   ],
+   "synopsis": "Cerita ini mengikuti kehidupan seorang pahlawan terkuat yang telah bereinkarnasi ke dunia baru setelah mengalahkan kegelapan. Di dunia barunya, dia masuk ke sebuah akademi sihir di mana dia menjelajahi kemampuan luar biasanya tanpa batas dan menghadapi berbagai tantangan di lingkungan sekolah. Meski tampak santai dan cuek, kekuatan serta pengalaman masa lalunya membuatnya sangat disegani.\n\nDalam perjalanan di akademi, dia mulai membuka rahasia di balik dunia baru ini sekaligus membuktikan bahwa meski dianggap 'anak gagal' oleh banyak orang, dirinya sebenarnya memiliki kekuatan dan potensi luar biasa yang tak terbantahkan. Dengan kemampuan yang semakin berkembang, dia mampu menguasai berbagai ilmu dan teknik tanpa tanding, menciptakan kisah petualangan yang memikat dan penuh aksi.",
+   "total_chapters": 44,
+   "missing_chapters": [],
+   "latest": {
+    "n": 42,
+    "u": "?ch=42",
+    "d": "2026-12-14"
+   },
+   "last3": [
+    {
+     "n": 40,
+     "u": "?ch=40",
+     "d": "2026-12-14"
+    },
+    {
+     "n": 41,
+     "u": "?ch=41",
+     "d": "2026-12-14"
+    },
+    {
+     "n": 42,
+     "u": "?ch=42",
      "d": "2026-12-14"
     }
    ],
