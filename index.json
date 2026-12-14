@@ -1,5 +1,5 @@
 {
- "total": 65,
+ "total": 66,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -3382,6 +3382,55 @@
     {
      "n": 1269,
      "u": "?ch=1269",
+     "d": "2026-12-14"
+    }
+   ],
+   "upd": "2026-12-14"
+  },
+  {
+   "slug": "mato-seihei-no-slave",
+   "title": "Mato Seihei no Slave",
+   "folder": "komik",
+   "komikup_slug": "mato-seihei-no-slave",
+   "mangaupdates": {
+    "series_id": 24893347544,
+    "title": "Mato Seihei no Slave",
+    "matched_title": "Mato Seihei no Slave",
+    "url": "https://www.mangaupdates.com/series/bfoutw8/mato-seihei-no-slave",
+    "type": "Manga",
+    "year": "2019"
+   },
+   "cover": "https://thumbnail.komiku.org/uploads/manga/mato-seihei-no-slave/manga_thumbnail-Komik-Mato-Seihei-no-Slave.jpg",
+   "alt_title": "Mato Seihei no Budak",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Drama",
+    "Ecchi",
+    "Romance"
+   ],
+   "synopsis": "Mato Seihei no Slave berkisah tentang dunia di mana manusia hidup berdampingan dengan makhluk misterius bernama Raidou yang muncul dari dimensi paralel. Untuk melindungi umat manusia dari ancaman Raidou, muncul organisasi yang melatih para pejuang muda yang disebut Slave. Para Slave bertugas menggunakan kekuatan khusus mereka dan dijadikan senjata terakhir dalam perang melawan Raidou.\n\nCerita mengikuti perjalanan seorang Slave muda yang harus melewati berbagai ujian dan pertempuran sengit demi melindungi dunia dan orang-orang terdekatnya. Namun, di balik perjuangan heroik itu, terdapat kompleksitas hubungan antar karakter dan dilema moral yang membuat konflik menjadi semakin dalam dan menarik untuk diikuti.",
+   "total_chapters": 194,
+   "missing_chapters": [],
+   "latest": {
+    "n": 189,
+    "u": "?ch=189",
+    "d": "2026-12-14"
+   },
+   "last3": [
+    {
+     "n": 187,
+     "u": "?ch=187",
+     "d": "2026-12-14"
+    },
+    {
+     "n": 188,
+     "u": "?ch=188",
+     "d": "2026-12-14"
+    },
+    {
+     "n": 189,
+     "u": "?ch=189",
      "d": "2026-12-14"
     }
    ],
