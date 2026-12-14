@@ -1,5 +1,5 @@
 {
- "total": 137,
+ "total": 138,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -6863,6 +6863,54 @@
     {
      "n": 47,
      "u": "?ch=47",
+     "d": "2026-12-14"
+    }
+   ],
+   "upd": "2026-12-14"
+  },
+  {
+   "slug": "turns-out-third-generation",
+   "title": "Turns Out to Be a Third-Generation Chaebol",
+   "folder": "komik",
+   "komikup_slug": "turns-out-to-be-a-third-generation-chaebol",
+   "mangaupdates": {
+    "series_id": 53919369982,
+    "title": "Turns Out I'm a Billionaire's Heir",
+    "matched_title": "Turns Out to Be a Third-Generation Chaebol",
+    "url": "https://www.mangaupdates.com/series/orq785a/turns-out-i-m-a-billionaire-s-heir",
+    "type": "Manhwa",
+    "year": "2026"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/08/05/20260805070007_dae19df8d79dd68c_474723aa.webp",
+   "alt_title": "Ternyata Aku Cucu Chaebol",
+   "genres": [
+    "Drama",
+    "Fantasy",
+    "Seinen",
+    "Webtoons"
+   ],
+   "synopsis": "Seorang karyawan biasa yang lelah digilas sistem tiba-tiba terbangun dalam tubuh cucu generasi ketiga keluarga konglomerat. Dengan memori hidupnya yang realistis dan insting bertahan hidup ala kelas pekerja, ia harus berpindah jalur dari deadline kantor ke rapat direksi. Di tengah sorotan media, perebutan warisan, dan proyek bernilai triliunan, ia mulai memetakan peta kekuasaan keluarga sekaligus memanfaatkan celah pasar yang diabaikan para pewaris manja. Targetnya sederhana tapi berisiko tinggi: merebut kembali kendali nasibnya, sambil meng-upgrade kerajaan bisnis tanpa mengulang dosa generasi sebelumnya.\nSaat intrik makin panas, ia merancang strategi investasi yang berani di teknologi, hiburan, dan energi bersih, sembari memasang jebakan hukum untuk paman-paman oportunis. Setiap langkah dibayar dengan ancaman, pengkhianatan, bahkan kampanye hitam. Namun berbekal network yang dibangun dari nol, data yang tajam, serta kepekaan pada isu sosial, ia menata ulang budaya perusahaan agar lebih meritokratik. Di ujung jalan, ia harus memilih: menjadi penguasa yang menakutkan, atau pewaris yang menuliskan standar baru tentang kekayaan, tanggung jawab, dan keluarga.",
+   "total_chapters": 30,
+   "missing_chapters": [],
+   "latest": {
+    "n": 30,
+    "u": "?ch=30",
+    "d": "2026-12-14"
+   },
+   "last3": [
+    {
+     "n": 28,
+     "u": "?ch=28",
+     "d": "2026-12-14"
+    },
+    {
+     "n": 29,
+     "u": "?ch=29",
+     "d": "2026-12-14"
+    },
+    {
+     "n": 30,
+     "u": "?ch=30",
      "d": "2026-12-14"
     }
    ],
