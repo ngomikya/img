@@ -1,0 +1,54 @@
+{
+ "total": 1,
+ "series": [
+  {
+   "slug": "sword-devouring-swordmaster",
+   "title": "Sword Devouring Swordmaster",
+   "folder": "komik",
+   "komikup_slug": "sword-devouring-swordmaster",
+   "mangaupdates": {
+    "series_id": 22096434083,
+    "title": "The Sword-Eating Swordmaster",
+    "matched_title": "Sword-Devouring Swordmaster",
+    "url": "https://www.mangaupdates.com/series/a5fn9nn/the-sword-eating-swordmaster",
+    "type": "Manhwa",
+    "year": "2025"
+   },
+   "cover": "https://thumbnail.komiku.org/img/upload/sword_devouring_swordmaster/img_69489c76c51499.94599048.jpg",
+   "alt_title": "Pendekar Pedang yang Memakan Pedang",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Comedy",
+    "Fantasy",
+    "Mystery",
+    "Tragedy"
+   ],
+   "synopsis": "Di dunia yang dikuasai oleh para pendekar pedang, seorang pemuda yang kehilangan keluarganya akibat konflik antar klan berambisi menjadi pendekar terkuat. Dengan menguasai teknik rahasia yang memungkinkan dia memanfaatkan pedang lawan sebagai kekuatan dirinya, dia berkelana mencari keadilan dan kebenaran di balik kematian keluarganya.\n\nPerjalanan sang pendekar membawa dia untuk bertemu dengan sekutu yang kuat sekaligus musuh berbahaya. Di tengah berbagai pertempuran dan intrik, ia belajar memahami bahwa kekuatan sejati bukan hanya berasal dari pedang, melainkan dari keberanian dan keteguhan hati untuk melindungi yang lemah.",
+   "total_chapters": 59,
+   "latest": {
+    "n": 59,
+    "u": "?ch=59",
+    "d": "2026-12-14"
+   },
+   "last3": [
+    {
+     "n": 57,
+     "u": "?ch=57",
+     "d": "2026-12-14"
+    },
+    {
+     "n": 58,
+     "u": "?ch=58",
+     "d": "2026-12-14"
+    },
+    {
+     "n": 59,
+     "u": "?ch=59",
+     "d": "2026-12-14"
+    }
+   ],
+   "upd": "2026-12-14"
+  }
+ ]
+}
