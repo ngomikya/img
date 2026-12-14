@@ -1,5 +1,5 @@
 {
- "total": 111,
+ "total": 112,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -5582,6 +5582,54 @@
    ],
    "synopsis": "Cerita ini mengikuti petualangan seorang pemuda yang tiba-tiba terlibat dalam dunia yang dipenuhi dengan makhluk dan kekuatan magis. Ia mendapatkan kemampuan unik untuk mengendalikan berbagai senjata sihir bernama Maken yang membuatnya menjadi pusat perhatian di antara para pengguna Maken lainnya.\n\nSeiring waktu, ia membangun hubungan khusus dengan beberapa gadis yang juga ahli dalam menggunakan Maken. Bersama mereka, ia menjalani kehidupan yang penuh perjuangan, persahabatan, dan cinta dalam menghadapi ancaman yang mengintai dunia mereka.",
    "total_chapters": 54,
+   "missing_chapters": [],
+   "latest": {
+    "n": 40,
+    "u": "?ch=40",
+    "d": "2026-12-14"
+   },
+   "last3": [
+    {
+     "n": 38,
+     "u": "?ch=38",
+     "d": "2026-12-14"
+    },
+    {
+     "n": 39,
+     "u": "?ch=39",
+     "d": "2026-12-14"
+    },
+    {
+     "n": 40,
+     "u": "?ch=40",
+     "d": "2026-12-14"
+    }
+   ],
+   "upd": "2026-12-14"
+  },
+  {
+   "slug": "purely-delinquent",
+   "title": "Purely Delinquent",
+   "folder": "komik",
+   "komikup_slug": "purely-delinquent",
+   "mangaupdates": {
+    "series_id": 62643363407,
+    "title": "Purely Delinquent",
+    "matched_title": "Purely Delinquent",
+    "url": "https://www.mangaupdates.com/series/ss08ojz/purely-delinquent",
+    "type": "Manhwa",
+    "year": "2026"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/04/30/20260430144555_0a9984ecbbf4c817_8a3f2dda.webp",
+   "alt_title": "Berandalan Sejati",
+   "genres": [
+    "Comedy",
+    "Drama",
+    "Josei",
+    "Romance"
+   ],
+   "synopsis": "Raka, siswa pindahan dengan tatapan tajam dan reputasi kelam, masuk ke sekolah baru yang penuh geng pelajar dan pungli. Di balik auranya yang bikin gentar, ia memegang kode berandalan murni: tidak membully, tidak memeras, hanya bertarung untuk melindungi. Saat aturan jalanan bentrok dengan peraturan sekolah, Raka bertemu Naya, ketua OSIS yang idealis, dan tanpa sengaja mereka jadi duo yang menata ulang hierarki kekerasan di koridor kelas.\nKetika cuplikan pertarungan Raka viral, perhatian geng-geng lain memanas dan konflik melebar ke luar pagar sekolah. Raka dipaksa memilih antara damai yang rapuh atau duel puncak yang bisa menuntaskan stigma masa lalunya. Di tengah tekanan, ia mengumpulkan sekutu lintas kubu, membuka rahasia yang menodai namanya, dan menaruh masa depan mereka pada satu prinsip sederhana: keberanian itu murni saat tidak dipakai untuk menindas.",
+   "total_chapters": 40,
    "missing_chapters": [],
    "latest": {
     "n": 40,
