@@ -1,5 +1,5 @@
 {
- "total": 96,
+ "total": 97,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -4884,6 +4884,43 @@
     {
      "n": 10,
      "u": "?ch=10",
+     "d": "2026-12-14"
+    }
+   ],
+   "upd": "2026-12-14"
+  },
+  {
+   "slug": "hebizuka-san-wa-senpai",
+   "title": "Hebizuka-san wa Senpai o Tabetai",
+   "folder": "komik",
+   "komikup_slug": "hebizuka-san-wa-senpai-o-tabetai",
+   "mangaupdates": {
+    "series_id": 34894917263,
+    "title": "Hebizuka-san wa Senpai o Tabetai",
+    "matched_title": "Hebizuka-san wa Senpai o Tabetai",
+    "url": "https://www.mangaupdates.com/series/g13j6hb/hebizuka-san-wa-senpai-o-tabetai",
+    "type": "Manga",
+    "year": null
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/12/12/20261212234521_909c84768a8122a1_2e4436c7.webp",
+   "alt_title": "Hebizuka Ingin Memakan Senpai",
+   "genres": [
+    "Comedy",
+    "Ecchi",
+    "Romance"
+   ],
+   "synopsis": "Hebizuka adalah siswi kouhai dengan sikap tenang, tatapan tajam, dan ketertarikan yang sangat intens kepada senpai-nya. Ia sering mengatakan ingin memakan sang senpai, tetapi ucapan tersebut berada di antara candaan absurd, ungkapan rasa suka, dan dorongan naluriah yang sulit ia sembunyikan. Sikap Hebizuka yang terus terang membuat hubungan mereka terasa unik sekaligus menggemaskan.\n\nDi sisi lain, sang senpai harus menghadapi perhatian Hebizuka yang semakin berani dalam keseharian mereka. Interaksi canggung, humor gelap, serta momen manis perlahan memperlihatkan bahwa di balik keinginan untuk memakan, ada perasaan sayang dan ketertarikan yang tulus. Kisah ini menyajikan romansa sekolah dengan dinamika predator dan mangsa yang dibuat ringan, jenaka, serta penuh kejutan.",
+   "total_chapters": 1,
+   "missing_chapters": [],
+   "latest": {
+    "n": 1,
+    "u": "?ch=1",
+    "d": "2026-12-14"
+   },
+   "last3": [
+    {
+     "n": 1,
+     "u": "?ch=1",
      "d": "2026-12-14"
     }
    ],
