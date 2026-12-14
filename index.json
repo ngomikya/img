@@ -1,5 +1,5 @@
 {
- "total": 118,
+ "total": 119,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -5945,6 +5945,53 @@
     {
      "n": 86,
      "u": "?ch=86",
+     "d": "2026-12-14"
+    }
+   ],
+   "upd": "2026-12-14"
+  },
+  {
+   "slug": "accidentally-resurrected-dead",
+   "title": "I Accidentally Resurrected My Dead Husband",
+   "folder": "komik",
+   "komikup_slug": "i-accidentally-resurrected-my-dead-husband",
+   "mangaupdates": {
+    "series_id": 32761786998,
+    "title": "I Accidentally Resurrected My Dead Husband",
+    "matched_title": "I Accidentally Resurrected My Dead Husband",
+    "url": "https://www.mangaupdates.com/series/f1tismu/i-accidentally-resurrected-my-dead-husband",
+    "type": "Manhwa",
+    "year": "2026"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/12/12/20261212201509_e1b3c48013582eda_6d2721f8.webp",
+   "alt_title": "Aku Tak Sengaja Menghidupkan Kembali Suamiku yang Telah Tiada",
+   "genres": [
+    "Drama",
+    "Fantasy",
+    "Romance"
+   ],
+   "synopsis": "Setelah kehilangan suaminya, seorang perempuan berusaha menjalani hidup sambil menyimpan duka dan berbagai pertanyaan yang belum terjawab. Namun, sebuah kejadian tak terduga membuatnya terlibat dalam ritual misterius yang seharusnya tidak pernah dilakukan. Tanpa sengaja, ia berhasil membangkitkan kembali suaminya dari kematian.\n\nKembalinya sang suami tidak serta-merta mengembalikan kehidupan mereka seperti dahulu. Di antara kebahagiaan, rasa bersalah, dan rahasia tentang kematiannya, keduanya harus menghadapi konsekuensi dari tindakan tersebut. Saat hubungan lama mulai tumbuh kembali, mereka juga perlu mencari tahu apakah kesempatan kedua ini benar-benar berkah atau justru awal dari bencana baru.",
+   "total_chapters": 31,
+   "missing_chapters": [],
+   "latest": {
+    "n": 31,
+    "u": "?ch=31",
+    "d": "2026-12-14"
+   },
+   "last3": [
+    {
+     "n": 29,
+     "u": "?ch=29",
+     "d": "2026-12-14"
+    },
+    {
+     "n": 30,
+     "u": "?ch=30",
+     "d": "2026-12-14"
+    },
+    {
+     "n": 31,
+     "u": "?ch=31",
      "d": "2026-12-14"
     }
    ],
