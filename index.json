@@ -1,5 +1,5 @@
 {
- "total": 149,
+ "total": 150,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -7446,6 +7446,59 @@
     {
      "n": 1076,
      "u": "?ch=1076",
+     "d": "2026-12-14"
+    }
+   ],
+   "upd": "2026-12-14"
+  },
+  {
+   "slug": "superhuman-era",
+   "title": "Superhuman Era",
+   "folder": "komik",
+   "komikup_slug": "superhuman-era",
+   "mangaupdates": {
+    "series_id": 18965750918,
+    "title": "The Superhuman Era",
+    "matched_title": "Superhuman Era",
+    "url": "https://www.mangaupdates.com/series/8pnpv2e/the-superhuman-era",
+    "type": "Manhwa",
+    "year": "2019"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/08/16/20260816173015_43575c666e95b792_8e6bfe45.jpg",
+   "alt_title": "Era Manusia Super",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy",
+    "Fight",
+    "Genius",
+    "Shounen",
+    "Super Power",
+    "Supernatural",
+    "Webtoons"
+   ],
+   "synopsis": "Ketika fenomena misterius membuat sebagian orang tiba-tiba terbangun dengan kemampuan di luar nalar, peta sosial dan ekonomi berubah total. Pemerintah membatasi pergerakan, korporasi memburu talenta, dan angka popularitas di dunia maya ikut menentukan siapa yang disebut pahlawan. Di tengah euforia itu, seorang pelajar yang selalu dianggap biasa mendadak memiliki kekuatan yang sulit dikendalikan. Ia harus belajar dari nol di jalanan kota yang kini jadi panggung duel, kontrak, dan tontonan live streaming.\nSeiring kekuatannya berkembang, ia paham bahwa menjadi manusia super bukan sekadar pamer aksi. Ada harga yang harus dibayar, dari privasi yang lenyap sampai intrik antar agensi dan kelompok bawah tanah. Bersama teman-teman dengan kemampuan berbeda, ia berusaha menjaga nurani sambil membongkar misteri asal-usul fenomena ini. Pilihannya akan menentukan apakah era manusia super jadi harapan baru, atau justru membuka babak kekacauan berikutnya.",
+   "total_chapters": 263,
+   "missing_chapters": [],
+   "latest": {
+    "n": 263,
+    "u": "?ch=263",
+    "d": "2026-12-14"
+   },
+   "last3": [
+    {
+     "n": 261,
+     "u": "?ch=261",
+     "d": "2026-12-14"
+    },
+    {
+     "n": 262,
+     "u": "?ch=262",
+     "d": "2026-12-14"
+    },
+    {
+     "n": 263,
+     "u": "?ch=263",
      "d": "2026-12-14"
     }
    ],
