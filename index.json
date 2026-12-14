@@ -1,5 +1,5 @@
 {
- "total": 106,
+ "total": 107,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -5354,6 +5354,55 @@
     {
      "n": 342,
      "u": "?ch=342",
+     "d": "2026-12-14"
+    }
+   ],
+   "upd": "2026-12-14"
+  },
+  {
+   "slug": "damn-reincarnation",
+   "title": "Damn Reincarnation 2",
+   "folder": "komik",
+   "komikup_slug": "damn-reincarnation-2",
+   "mangaupdates": {
+    "series_id": 72229235728,
+    "title": "My Blasted Reincarnated Life 2",
+    "matched_title": "Damn Reincarnation 2",
+    "url": "https://www.mangaupdates.com/series/x6jf6z4/my-blasted-reincarnated-life-2",
+    "type": "Manhwa",
+    "year": "2026"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/11/17/20261117000017_8ac3ed3ef7fc69aa_9a240f5b.jpg",
+   "alt_title": "Reinkarnasi Sial 2",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Comedy",
+    "Fantasy",
+    "Magic"
+   ],
+   "synopsis": "Hamel, seorang prajurit legendaris yang gugur saat menantang para iblis, terlahir kembali tiga ratus tahun kemudian sebagai Eugene Lionhart. Ia masih menyimpan ingatan tentang kehidupan sebelumnya, termasuk rasa kesal karena selalu dibandingkan dengan Vermouth, rekan seperjuangannya yang dianggap lebih hebat. Dengan tubuh baru dan kesempatan kedua, Eugene bertekad menyelesaikan perjalanan yang dulu terhenti sekaligus mengungkap kebenaran di balik kematiannya.\n\nMemasuki babak kedua, Eugene harus menghadapi warisan keluarga Lionhart, kekuatan misterius, serta ancaman iblis yang belum benar-benar lenyap. Latihan keras, konflik antarkeluarga, dan hubungan dengan para tokoh dari masa lalu membuat perjalanannya semakin rumit. Di balik sikapnya yang tajam dan ambisius, Eugene perlahan belajar bahwa kehidupan barunya bukan sekadar kesempatan untuk membalas dendam, tetapi juga jalan untuk mengubah takdir dunia.",
+   "total_chapters": 23,
+   "missing_chapters": [],
+   "latest": {
+    "n": 23,
+    "u": "?ch=23",
+    "d": "2026-12-14"
+   },
+   "last3": [
+    {
+     "n": 21,
+     "u": "?ch=21",
+     "d": "2026-12-14"
+    },
+    {
+     "n": 22,
+     "u": "?ch=22",
+     "d": "2026-12-14"
+    },
+    {
+     "n": 23,
+     "u": "?ch=23",
      "d": "2026-12-14"
     }
    ],
