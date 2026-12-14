@@ -1,5 +1,5 @@
 {
- "total": 124,
+ "total": 125,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -6231,6 +6231,53 @@
     {
      "n": 31,
      "u": "?ch=31",
+     "d": "2026-12-14"
+    }
+   ],
+   "upd": "2026-12-14"
+  },
+  {
+   "slug": "lazy-prince-becomes-genius",
+   "title": "Lazy Prince Becomes a Genius",
+   "folder": "komik",
+   "komikup_slug": "lazy-prince-becomes-a-genius",
+   "mangaupdates": {
+    "series_id": 43476221806,
+    "title": "The Lazy Lord Masters the Sword",
+    "matched_title": "The Lazy Prince Becomes a Genius",
+    "url": "https://www.mangaupdates.com/series/jz0mbfy/the-lazy-lord-masters-the-sword",
+    "type": "Manhwa",
+    "year": "2021"
+   },
+   "cover": "https://thumbnail.komiku.org/uploads/manga/lazy-prince-becomes-a-genius/manga_thumbnail-Manhwa-Lazy-Prince-Becomes-a-Genius.jpg",
+   "alt_title": "Pangeran Malas Jadi Jenius",
+   "genres": [
+    "Action",
+    "Fantasy",
+    "Shounen"
+   ],
+   "synopsis": "Cerita ini mengisahkan tentang seorang pangeran yang terkenal malas dan suka menghindari tanggung jawab istana. Namun, di balik sikapnya yang santai, ia memiliki potensi besar yang belum pernah ia gali secara maksimal. Suatu hari, sebuah insiden mempertemukannya dengan seorang guru yang mengubah pandangannya tentang belajar dan kehidupan, memotivasi pangeran untuk menemukan bakat tersembunyinya.\n\nSeiring waktu, pangeran yang dulu dianggap tidak berguna mulai menunjukkan kecerdasan luar biasa dan kemampuan strategis yang mengagumkan. Perjalanannya menjadi seorang jenius tidak hanya mengubah nasibnya tetapi juga membawa perubahan besar bagi kerajaannya. Komik ini mengangkat tema tentang ketekunan, pembelajaran, dan transformasi diri yang inspiratif.",
+   "total_chapters": 176,
+   "missing_chapters": [],
+   "latest": {
+    "n": 172,
+    "u": "?ch=172",
+    "d": "2026-12-14"
+   },
+   "last3": [
+    {
+     "n": 170,
+     "u": "?ch=170",
+     "d": "2026-12-14"
+    },
+    {
+     "n": 171,
+     "u": "?ch=171",
+     "d": "2026-12-14"
+    },
+    {
+     "n": 172,
+     "u": "?ch=172",
      "d": "2026-12-14"
     }
    ],
