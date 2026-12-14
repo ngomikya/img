@@ -1,5 +1,5 @@
 {
- "total": 134,
+ "total": 135,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -6715,6 +6715,55 @@
     {
      "n": 9,
      "u": "?ch=9",
+     "d": "2026-12-14"
+    }
+   ],
+   "upd": "2026-12-14"
+  },
+  {
+   "slug": "chronicle-runes",
+   "title": "Chronicle of Runes",
+   "folder": "komik",
+   "komikup_slug": "chronicle-of-runes",
+   "mangaupdates": {
+    "series_id": 50485291766,
+    "title": "Emblem Wars",
+    "matched_title": "Chronicle of Runes",
+    "url": "https://www.mangaupdates.com/series/n6xn0fq/emblem-wars",
+    "type": "Manhwa",
+    "year": "2025"
+   },
+   "cover": "https://thumbnail.komiku.org/img/upload/chronicle_of_runes/img_68a82a8638f562.87511026.jpg",
+   "alt_title": "Kronik Runa",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Drama",
+    "Fantasy",
+    "Thriller"
+   ],
+   "synopsis": "Dalam dunia yang penuh dengan misteri dan sihir kuno, seorang pemuda bernama Arin berusaha memahami kekuatan yang diwariskan leluhurnya. Bersama teman-temannya, ia menelusuri jejak runa yang bisa mengubah nasib dunia, menghadapi berbagai tantangan dan musuh yang ingin menguasai kekuatan tersebut. Mereka harus mengenali arti sejati kekuatan itu dan menjaga keseimbangan dunia dari kehancuran. \n\nPerjalanan Arin membawa mereka pada petualangan yang menguji persahabatan dan keberanian. Di tengah konflik dan intrik, mereka menemukan bahwa kekuatan runa bukan hanya soal kekuatan fisik, tapi juga tentang pemahaman dan pengorbanan untuk masa depan yang lebih baik. Kronik ini mengajarkan bahwa keberanian dan hati yang tulus mampu menghadapi segala ujian hidup.",
+   "total_chapters": 74,
+   "missing_chapters": [],
+   "latest": {
+    "n": 73,
+    "u": "?ch=73",
+    "d": "2026-12-14"
+   },
+   "last3": [
+    {
+     "n": 71,
+     "u": "?ch=71",
+     "d": "2026-12-14"
+    },
+    {
+     "n": 72,
+     "u": "?ch=72",
+     "d": "2026-12-14"
+    },
+    {
+     "n": 73,
+     "u": "?ch=73",
      "d": "2026-12-14"
     }
    ],
