@@ -1,5 +1,5 @@
 {
- "total": 110,
+ "total": 111,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -5549,6 +5549,59 @@
     {
      "n": 132,
      "u": "?ch=132",
+     "d": "2026-12-14"
+    }
+   ],
+   "upd": "2026-12-14"
+  },
+  {
+   "slug": "makenshi-no-maken-niyoru",
+   "title": "Makenshi no Maken Niyoru Maken no Tame no Harem Life",
+   "folder": "komik",
+   "komikup_slug": "makenshi-no-maken-niyoru-maken-no-tame-no-harem-life",
+   "mangaupdates": {
+    "series_id": 75398484973,
+    "title": "Makenshi no Maken Niyoru Maken no Tame no Harem Life",
+    "matched_title": "Makenshi no Maken Niyoru Maken no Tame no Harem Life",
+    "url": "https://www.mangaupdates.com/series/ymyb7cd/makenshi-no-maken-niyoru-maken-no-tame-no-harem-life",
+    "type": "Manga",
+    "year": "2019"
+   },
+   "cover": "https://thumbnail.komiku.org/uploads/manga/makenshi-no-maken-niyoru-maken-no-tame-no-harem-life/manga_thumbnail-Manga-Makenshi-no-Maken-Niyoru-Maken-no-Tame-no-Harem-Lif.jpg",
+   "alt_title": "Kehidupan Harem untuk Maken dengan Pedang Sihir",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Ecchi",
+    "Fantasy",
+    "Harem",
+    "Isekai",
+    "Romance",
+    "Seinen",
+    "Slice of Life"
+   ],
+   "synopsis": "Cerita ini mengikuti petualangan seorang pemuda yang tiba-tiba terlibat dalam dunia yang dipenuhi dengan makhluk dan kekuatan magis. Ia mendapatkan kemampuan unik untuk mengendalikan berbagai senjata sihir bernama Maken yang membuatnya menjadi pusat perhatian di antara para pengguna Maken lainnya.\n\nSeiring waktu, ia membangun hubungan khusus dengan beberapa gadis yang juga ahli dalam menggunakan Maken. Bersama mereka, ia menjalani kehidupan yang penuh perjuangan, persahabatan, dan cinta dalam menghadapi ancaman yang mengintai dunia mereka.",
+   "total_chapters": 54,
+   "missing_chapters": [],
+   "latest": {
+    "n": 40,
+    "u": "?ch=40",
+    "d": "2026-12-14"
+   },
+   "last3": [
+    {
+     "n": 38,
+     "u": "?ch=38",
+     "d": "2026-12-14"
+    },
+    {
+     "n": 39,
+     "u": "?ch=39",
+     "d": "2026-12-14"
+    },
+    {
+     "n": 40,
+     "u": "?ch=40",
      "d": "2026-12-14"
     }
    ],
