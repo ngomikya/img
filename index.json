@@ -1,5 +1,5 @@
 {
- "total": 64,
+ "total": 65,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -3332,6 +3332,56 @@
     {
      "n": 57,
      "u": "?ch=57",
+     "d": "2026-12-14"
+    }
+   ],
+   "upd": "2026-12-14"
+  },
+  {
+   "slug": "god-martial-arts",
+   "title": "God of Martial Arts",
+   "folder": "komik",
+   "komikup_slug": "god-of-martial-arts",
+   "mangaupdates": {
+    "series_id": 50638270498,
+    "title": "God of Martial Arts",
+    "matched_title": "God of Martial Arts",
+    "url": "https://www.mangaupdates.com/series/n9gpvky/god-of-martial-arts",
+    "type": "Manhua",
+    "year": "2016"
+   },
+   "cover": "https://thumbnail.komiku.org/uploads/manga/god-of-martial-arts/manga_thumbnail-Komik-God-of-Martial-Arts.jpg",
+   "alt_title": "Dewa Seni Bela Diri",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy",
+    "Isekai",
+    "Martial Arts",
+    "Seinen"
+   ],
+   "synopsis": "God of Martial Arts mengisahkan perjalanan seorang pemuda berbakat yang berjuang menguasai seni bela diri tertinggi di dunia yang dipenuhi tantangan dan rival. Dalam usahanya, dia tidak hanya menghadapi musuh kuat, tetapi juga menggali potensi diri serta mempelajari makna sejati kekuatan dan kehormatan.\n\nCerita ini menyoroti pertumbuhan karakter utama dari seorang pemula hingga menjadi legenda di dunia seni bela diri. Disertai dengan berbagai konflik, persahabatan, dan latar dunia yang kaya, komik ini mengajak pembaca untuk menyelami perjalanan penuh inspirasi dan aksi yang mendebarkan.",
+   "total_chapters": 1712,
+   "missing_chapters": [],
+   "latest": {
+    "n": 1269,
+    "u": "?ch=1269",
+    "d": "2026-12-14"
+   },
+   "last3": [
+    {
+     "n": 1267,
+     "u": "?ch=1267",
+     "d": "2026-12-14"
+    },
+    {
+     "n": 1268,
+     "u": "?ch=1268",
+     "d": "2026-12-14"
+    },
+    {
+     "n": 1269,
+     "u": "?ch=1269",
      "d": "2026-12-14"
     }
    ],
