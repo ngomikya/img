@@ -1,5 +1,5 @@
 {
- "total": 123,
+ "total": 124,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -6182,6 +6182,55 @@
     {
      "n": 12,
      "u": "?ch=12",
+     "d": "2026-12-14"
+    }
+   ],
+   "upd": "2026-12-14"
+  },
+  {
+   "slug": "genius-professor-wants-easy",
+   "title": "The Genius Professor Wants an Easy Life",
+   "folder": "komik",
+   "komikup_slug": "the-genius-professor-wants-an-easy-life",
+   "mangaupdates": {
+    "series_id": 26782597332,
+    "title": "The Genius Professor Wants an Easy Life",
+    "matched_title": "The Genius Professor Wants an Easy Life",
+    "url": "https://www.mangaupdates.com/series/caxo0d0/the-genius-professor-wants-an-easy-life",
+    "type": "Manhwa",
+    "year": "2026"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/09/12/20260912131524_0881b4fcdbdb7eff_e6388912.webp",
+   "alt_title": "Profesor Jenius Ingin Hidup Santai",
+   "genres": [
+    "Comedy",
+    "Drama",
+    "Fantasy",
+    "School",
+    "Slice of Life"
+   ],
+   "synopsis": "Seorang profesor jenius yang memiliki kemampuan luar biasa justru tidak mendambakan ketenaran, kekuasaan, atau petualangan besar. Ia hanya ingin menjalani hidup yang tenang, mengajar seperlunya, dan menikmati hari-hari tanpa masalah. Namun, reputasi serta kecerdasannya membuat banyak orang terus datang membawa persoalan rumit.\n\nKeinginan hidup santainya perlahan berubah menjadi misi yang tidak pernah selesai. Di tengah intrik akademi, konflik para bangsawan, dan berbagai kejadian tak terduga, sang profesor harus menggunakan kejeniusannya untuk menyelesaikan masalah. Setiap kali ia mencoba menghindari pusat perhatian, kemampuannya justru membuatnya semakin terlibat dalam peristiwa besar.",
+   "total_chapters": 31,
+   "missing_chapters": [],
+   "latest": {
+    "n": 31,
+    "u": "?ch=31",
+    "d": "2026-12-14"
+   },
+   "last3": [
+    {
+     "n": 29,
+     "u": "?ch=29",
+     "d": "2026-12-14"
+    },
+    {
+     "n": 30,
+     "u": "?ch=30",
+     "d": "2026-12-14"
+    },
+    {
+     "n": 31,
+     "u": "?ch=31",
      "d": "2026-12-14"
     }
    ],
