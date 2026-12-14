@@ -1,5 +1,5 @@
 {
- "total": 78,
+ "total": 79,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -4018,6 +4018,53 @@
     {
      "n": 39,
      "u": "?ch=39",
+     "d": "2026-12-14"
+    }
+   ],
+   "upd": "2026-12-14"
+  },
+  {
+   "slug": "genius-knight-fallen-race",
+   "title": "The Genius Knight Of A Fallen Race",
+   "folder": "komik",
+   "komikup_slug": "the-genius-knight-of-a-fallen-race",
+   "mangaupdates": {
+    "series_id": 77563477288,
+    "title": "The Genius Knight of the Fallen People",
+    "matched_title": "The Genius Knight of a Fallen Race",
+    "url": "https://www.mangaupdates.com/series/zmrai3s/the-genius-knight-of-the-fallen-people",
+    "type": "Manhwa",
+    "year": "2026"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/10/26/20261026223046_dd5f593dc18d40a6_21af572f.jpg",
+   "alt_title": "Ksatria Jenius dari Ras yang Runtuh",
+   "genres": [
+    "Action",
+    "Demon",
+    "Fantasy"
+   ],
+   "synopsis": "Di sebuah dunia yang dikuasai konflik antarras, seorang ksatria berbakat terlahir dari ras yang pernah berjaya, tetapi kini dianggap lemah dan nyaris punah. Berbekal kecerdasan taktis, kemampuan bertarung yang luar biasa, serta tekad untuk membuktikan harga diri kaumnya, ia menghadapi penghinaan dari bangsawan dan ancaman dari musuh yang ingin menghapus rasnya dari sejarah.\n\nPerjalanan sang ksatria bukan hanya tentang memenangkan pertempuran, tetapi juga membongkar rahasia di balik kejatuhan rasnya. Saat berbagai kekuatan politik dan makhluk berbahaya mulai bergerak, ia harus memilih antara membalas dendam, menyelamatkan orang-orangnya, atau membangun masa depan baru di tengah dunia yang tidak pernah memberi mereka kesempatan.",
+   "total_chapters": 13,
+   "missing_chapters": [],
+   "latest": {
+    "n": 13,
+    "u": "?ch=13",
+    "d": "2026-12-14"
+   },
+   "last3": [
+    {
+     "n": 11,
+     "u": "?ch=11",
+     "d": "2026-12-14"
+    },
+    {
+     "n": 12,
+     "u": "?ch=12",
+     "d": "2026-12-14"
+    },
+    {
+     "n": 13,
+     "u": "?ch=13",
      "d": "2026-12-14"
     }
    ],
