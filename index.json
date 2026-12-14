@@ -1,5 +1,5 @@
 {
- "total": 135,
+ "total": 136,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -6764,6 +6764,56 @@
     {
      "n": 73,
      "u": "?ch=73",
+     "d": "2026-12-14"
+    }
+   ],
+   "upd": "2026-12-14"
+  },
+  {
+   "slug": "skills-have-no-cooldown",
+   "title": "Skills have no cooldown, I turned into a natural disaster of undead",
+   "folder": "komik",
+   "komikup_slug": "skills-have-no-cooldown-i-turned-into-a-natural-disaster-of-undead",
+   "mangaupdates": {
+    "series_id": 57523129287,
+    "title": "I Incarnate the Undead Scourge",
+    "matched_title": "Skills Have No Cooldown, I Turned Into a Natural Disaster of Undead",
+    "url": "https://www.mangaupdates.com/series/qfbsamf/i-incarnate-the-undead-scourge",
+    "type": "Manhua",
+    "year": "2026"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/08/19/20260819150025_b9fe578261d2b1a9_b473c3f0.webp",
+   "alt_title": "Skill Tanpa Cooldown, Aku Menjadi Bencana Alam Undead",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy",
+    "Fight",
+    "Long Strip",
+    "Supernatural"
+   ],
+   "synopsis": "Raka cuma ingin naik level dengan tenang, sampai satu bug mengubah hidupnya: semua skill-nya jadi tanpa cooldown. Di tengah dunia yang runtuh akibat invasi dungeon, kemampuan necromancy miliknya bisa dipakai terus-menerus, menjadikan setiap pertempuran sebagai peluang merekrut pasukan baru dari sisa-sisa medan perang. Dari jalanan kota yang porak-poranda sampai ruang bawah tanah berlapis, Raka tumbuh sebagai ancaman kelas bencana yang bahkan monster pun enggan mendekat.\nNamun kekuatan tanpa jeda datang dengan harga. Guild, pemerintah, dan pemain lain mencoba menggaet atau menumbangkannya, sementara Raka harus menyeimbangkan rasionalitasnya dengan bisikan dingin dari legiun undead yang ia pimpin. Di balik layar, sebuah “sistem” misterius terus memantau, seolah menunggu keputusan Raka: jadi penyelamat yang tidak konvensional, atau raja kegelapan yang menulis ulang aturan permainan dunia ini.",
+   "total_chapters": 22,
+   "missing_chapters": [],
+   "latest": {
+    "n": 22,
+    "u": "?ch=22",
+    "d": "2026-12-14"
+   },
+   "last3": [
+    {
+     "n": 20,
+     "u": "?ch=20",
+     "d": "2026-12-14"
+    },
+    {
+     "n": 21,
+     "u": "?ch=21",
+     "d": "2026-12-14"
+    },
+    {
+     "n": 22,
+     "u": "?ch=22",
      "d": "2026-12-14"
     }
    ],
