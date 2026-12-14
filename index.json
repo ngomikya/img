@@ -1,5 +1,5 @@
 {
- "total": 143,
+ "total": 144,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -7156,6 +7156,55 @@
     {
      "n": 49,
      "u": "?ch=49",
+     "d": "2026-12-14"
+    }
+   ],
+   "upd": "2026-12-14"
+  },
+  {
+   "slug": "god-blackfield",
+   "title": "God of Blackfield",
+   "folder": "komik",
+   "komikup_slug": "god-of-blackfield",
+   "mangaupdates": {
+    "series_id": 70945433017,
+    "title": "God of Blackfield",
+    "matched_title": "God of Blackfield",
+    "url": "https://www.mangaupdates.com/series/wlb2ugp/god-of-blackfield",
+    "type": "Manhwa",
+    "year": "2020"
+   },
+   "cover": "https://thumbnail.komiku.org/img/upload/god_of_blackfield/img_690c4bd7be0472.02262862.jpg",
+   "alt_title": "Dewa Medan Hitam",
+   "genres": [
+    "Action",
+    "Drama",
+    "School life",
+    "Shounen",
+    "Supernatural"
+   ],
+   "synopsis": "Cerita ini mengikuti seorang prajurit legendaris yang terbangun kembali di masa kini setelah menghilang selama bertahun-tahun dalam medan perang yang brutal. Dengan kemampuan bertarung yang luar biasa, ia berusaha menyesuaikan diri dengan dunia baru sambil menghadapi ancaman yang terus muncul dari masa lalu dan musuh yang mencoba menguasai kekuatannya. \n\nDalam perjalanannya, sang protagonis harus melindungi orang yang penting bagi dirinya dan mempertahankan kehormatannya sebagai pejuang. Konflik yang intens dan intrik politik semakin memacu ketegangan dalam cerita ini, menampilkan aksi yang penuh strategi dan kejutan yang mendebarkan hingga akhir kisah.",
+   "total_chapters": 347,
+   "missing_chapters": [],
+   "latest": {
+    "n": 347,
+    "u": "?ch=347",
+    "d": "2026-12-14"
+   },
+   "last3": [
+    {
+     "n": 345,
+     "u": "?ch=345",
+     "d": "2026-12-14"
+    },
+    {
+     "n": 346,
+     "u": "?ch=346",
+     "d": "2026-12-14"
+    },
+    {
+     "n": 347,
+     "u": "?ch=347",
      "d": "2026-12-14"
     }
    ],
