@@ -1,5 +1,5 @@
 {
- "total": 120,
+ "total": 121,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -6042,6 +6042,53 @@
     {
      "n": 25.2,
      "u": "?ch=25.2",
+     "d": "2026-12-14"
+    }
+   ],
+   "upd": "2026-12-14"
+  },
+  {
+   "slug": "otherworld-invasion-busy",
+   "title": "Otherworld Invasion: I'm Busy Collecting Monsters",
+   "folder": "komik",
+   "komikup_slug": "otherworld-invasion-im-busy-collecting-monsters",
+   "mangaupdates": {
+    "series_id": 67524612469,
+    "title": "Otherworld Invasion: I'm Busy Collecting Monsters",
+    "matched_title": "Otherworld Invasion: I'm Busy Collecting Monsters",
+    "url": "https://www.mangaupdates.com/series/v0qesfp/otherworld-invasion-i-m-busy-collecting-monsters",
+    "type": "Manhua",
+    "year": "2026"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/11/03/20261103180012_5b9d84443b88a4b2_118d598a.webp",
+   "alt_title": "Invasi Dunia Lain: Aku Sibuk Mengumpulkan Monster",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy"
+   ],
+   "synopsis": "Sebuah invasi dari dunia lain mengubah kehidupan manusia dan menghadirkan berbagai monster dengan kemampuan unik. Di tengah kekacauan tersebut, tokoh utama justru menemukan cara untuk bertahan hidup dengan mengumpulkan, menjinakkan, dan memanfaatkan monster-monster itu sebagai kekuatan baru.\n\nSaat ancaman dari dunia lain terus berkembang, perjalanan mengumpulkan monster berubah menjadi petualangan penuh risiko. Tokoh utama harus menghadapi makhluk berbahaya, memahami aturan dunia yang asing, serta mencari peluang untuk menjadi lebih kuat sebelum invasi tersebut menghancurkan segalanya.",
+   "total_chapters": 9,
+   "missing_chapters": [],
+   "latest": {
+    "n": 9,
+    "u": "?ch=9",
+    "d": "2026-12-14"
+   },
+   "last3": [
+    {
+     "n": 7,
+     "u": "?ch=7",
+     "d": "2026-12-14"
+    },
+    {
+     "n": 8,
+     "u": "?ch=8",
+     "d": "2026-12-14"
+    },
+    {
+     "n": 9,
+     "u": "?ch=9",
      "d": "2026-12-14"
     }
    ],
