@@ -1,5 +1,5 @@
 {
- "total": 117,
+ "total": 118,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -5895,6 +5895,56 @@
     {
      "n": 37,
      "u": "?ch=37",
+     "d": "2026-12-14"
+    }
+   ],
+   "upd": "2026-12-14"
+  },
+  {
+   "slug": "kage-no-jitsuryokusha-ni",
+   "title": "Kage no Jitsuryokusha ni Naritakute",
+   "folder": "komik",
+   "komikup_slug": "kage-no-jitsuryokusha-ni-naritakute",
+   "mangaupdates": {
+    "series_id": 66280584264,
+    "title": "Kage no Jitsuryokusha ni Naritakute",
+    "matched_title": "Kage no Jitsuryokusha ni Naritakute",
+    "url": "https://www.mangaupdates.com/series/ug5qy4o/kage-no-jitsuryokusha-ni-naritakute",
+    "type": "Manga",
+    "year": "2018"
+   },
+   "cover": "https://thumbnail.komiku.org/uploads/manga/kage-no-jitsuryokusha-ni-naritakute/manga_thumbnail-Komik-Kage-no-Jitsuryokusha-ni-Naritakute.jpg",
+   "alt_title": "Ingin Menjadi Orang Terkuat di Bayangan",
+   "genres": [
+    "Action",
+    "Comedy",
+    "Fantasy",
+    "Harem",
+    "Isekai",
+    "Seinen"
+   ],
+   "synopsis": "Komik ini mengikuti kisah seorang pria yang sangat ingin menjadi sosok terkuat yang beroperasi dari balik bayangan. Dalam dunia yang penuh dengan pertarungan dan politik kekuasaan, ia memulai perjalanannya dengan tekad kuat untuk tidak hanya bertahan tetapi juga menguasai berbagai ancaman yang ada. Sepanjang perjalanan, dia belajar tentang arti kekuatan sejati serta konsekuensi yang datang bersamanya.\n\nDengan berbagai tantangan yang menguji kemampuan fisik dan mentalnya, sang protagonis berusaha membangun jaringan pengaruh yang solid. Ia bertemu dengan berbagai karakter yang memberinya dukungan sekaligus menghadirkan konflik yang kompleks. Melalui strategi cerdik dan pertarungan sengit, dia perlahan mengukir namanya sebagai kekuatan yang tak bisa diremehkan dari balik bayangan.",
+   "total_chapters": 95,
+   "missing_chapters": [],
+   "latest": {
+    "n": 86,
+    "u": "?ch=86",
+    "d": "2026-12-14"
+   },
+   "last3": [
+    {
+     "n": 84,
+     "u": "?ch=84",
+     "d": "2026-12-14"
+    },
+    {
+     "n": 85,
+     "u": "?ch=85",
+     "d": "2026-12-14"
+    },
+    {
+     "n": 86,
+     "u": "?ch=86",
      "d": "2026-12-14"
     }
    ],
