@@ -1,5 +1,5 @@
 {
- "total": 89,
+ "total": 90,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -4547,6 +4547,54 @@
     {
      "n": 10,
      "u": "?ch=10",
+     "d": "2026-12-14"
+    }
+   ],
+   "upd": "2026-12-14"
+  },
+  {
+   "slug": "isshiki-san-wa-koi",
+   "title": "Isshiki-san wa Koi wo Shiritai",
+   "folder": "komik",
+   "komikup_slug": "isshiki-san-wa-koi-wo-shiritai",
+   "mangaupdates": {
+    "series_id": 17946839728,
+    "title": "Isshiki-san wa Koi o Shiritai.",
+    "matched_title": "Isshiki-san wa Koi wo Shiritai.",
+    "url": "https://www.mangaupdates.com/series/88t325s/isshiki-san-wa-koi-o-shiritai",
+    "type": "Manga",
+    "year": "2020"
+   },
+   "cover": "https://thumbnail.komiku.org/uploads/manga/isshiki-san-wa-koi-wo-shiritai/manga_thumbnail-Isshiki-san-wa-Koi-wo-Shiritai-1.jpg",
+   "alt_title": "Isshiki-san Ingin Mengenal Cinta",
+   "genres": [
+    "Comedy",
+    "Ecchi",
+    "Romance",
+    "Shounen"
+   ],
+   "synopsis": "Isshiki-san adalah seorang gadis yang penasaran dan antusias ingin memahami arti cinta lebih dalam. Dalam perjalanannya, dia mencoba berbagai pengalaman dan interaksi dengan teman-temannya untuk mengungkapkan perasaan yang sering membingungkan itu. Cerita ini mengajak pembaca menyelami perjalanan emosional Isshiki-san dengan sentuhan ringan dan menyenangkan.\n\nMelalui pertemuan-pertemuan unik dan momen-momen lucu, Isshiki-san belajar tentang berbagai bentuk cinta dan bagaimana memahami hati sendiri. Setiap babak membawa pelajaran baru yang membuatnya semakin dewasa dalam memandang hubungan dan perasaan manusia.",
+   "total_chapters": 71,
+   "missing_chapters": [],
+   "latest": {
+    "n": 59.5,
+    "u": "?ch=59.5",
+    "d": "2026-12-14"
+   },
+   "last3": [
+    {
+     "n": 58.1,
+     "u": "?ch=58.1",
+     "d": "2026-12-14"
+    },
+    {
+     "n": 59,
+     "u": "?ch=59",
+     "d": "2026-12-14"
+    },
+    {
+     "n": 59.5,
+     "u": "?ch=59.5",
      "d": "2026-12-14"
     }
    ],
