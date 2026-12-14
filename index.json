@@ -1,5 +1,5 @@
 {
- "total": 98,
+ "total": 99,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -4968,6 +4968,53 @@
     {
      "n": 15.5,
      "u": "?ch=15.5",
+     "d": "2026-12-14"
+    }
+   ],
+   "upd": "2026-12-14"
+  },
+  {
+   "slug": "youngest-member-filming",
+   "title": "The Youngest Member Filming a Parenting Show Is Adorable",
+   "folder": "komik",
+   "komikup_slug": "the-youngest-member-filming-a-parenting-show-is-adorable",
+   "mangaupdates": {
+    "series_id": 23198790574,
+    "title": "The Youngest Member Filming a Parenting Show Is Adorable",
+    "matched_title": "The Youngest Member Filming a Parenting Show Is Adorable",
+    "url": "https://www.mangaupdates.com/series/annylda/the-youngest-member-filming-a-parenting-show-is-adorable",
+    "type": "Manhwa",
+    "year": "2026"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/12/12/20261212233008_b3f3d07d5c1ab07c_e244f228.jpg",
+   "alt_title": "Si Bungsu di Acara Parenting Itu Menggemaskan",
+   "genres": [
+    "Fantasy",
+    "Romance",
+    "Shoujo"
+   ],
+   "synopsis": "Seorang anggota termuda tiba-tiba menjadi pusat perhatian ketika harus mengikuti syuting acara parenting. Di tengah kamera, jadwal padat, dan perhatian para orang dewasa, tingkahnya yang polos membuat suasana selalu terasa hangat sekaligus menghibur. Meski masih kecil, ia perlahan menunjukkan kecerdasan, keberanian, dan pesona yang sulit diabaikan.\n\nKehadiran si bungsu juga mengubah hubungan antara para pengasuh dan orang-orang di sekitarnya. Mereka belajar memahami kebutuhan, emosi, serta cara terbaik untuk mendampinginya, sementara sang anak mulai merasa nyaman berada di lingkungan baru. Dari momen-momen sederhana hingga kejadian tak terduga selama syuting, kisah ini menghadirkan keseharian penuh kehangatan, humor, dan ikatan keluarga yang berkembang secara perlahan.",
+   "total_chapters": 44,
+   "missing_chapters": [],
+   "latest": {
+    "n": 44,
+    "u": "?ch=44",
+    "d": "2026-12-14"
+   },
+   "last3": [
+    {
+     "n": 42,
+     "u": "?ch=42",
+     "d": "2026-12-14"
+    },
+    {
+     "n": 43,
+     "u": "?ch=43",
+     "d": "2026-12-14"
+    },
+    {
+     "n": 44,
+     "u": "?ch=44",
      "d": "2026-12-14"
     }
    ],
