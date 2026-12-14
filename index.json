@@ -1,5 +1,5 @@
 {
- "total": 104,
+ "total": 105,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -5256,6 +5256,54 @@
     {
      "n": 11,
      "u": "?ch=11",
+     "d": "2026-12-14"
+    }
+   ],
+   "upd": "2026-12-14"
+  },
+  {
+   "slug": "helmut-forsaken-child",
+   "title": "Helmut: The Forsaken Child",
+   "folder": "komik",
+   "komikup_slug": "helmut-the-forsaken-child",
+   "mangaupdates": {
+    "series_id": 44736819997,
+    "title": "Helmut (Kim Nan Sae)",
+    "matched_title": "Helmut: The Forsaken Child",
+    "url": "https://www.mangaupdates.com/series/kjv5b8d/helmut-kim-nan-sae",
+    "type": "Manhwa",
+    "year": "2022"
+   },
+   "cover": "https://thumbnail.komiku.org/uploads/manga/helmut-the-forsaken-child/manga_thumbnail-Helmut-Anak-yang-Ditinggalkan-Cover.png",
+   "alt_title": "Helmut Anak Terlantar",
+   "genres": [
+    "Action",
+    "Drama",
+    "Fantasy",
+    "Josei"
+   ],
+   "synopsis": "Helmut adalah seorang anak yang hidup dalam bayang-bayang masa lalu yang kelam. Terasing dari keluarga dan masyarakat, ia berjuang untuk menemukan tempatnya di dunia sambil menghadapi kegelapan yang membayangi setiap langkahnya. Dalam perjalanan ini, Helmut bertemu dengan berbagai karakter yang menguji keberanian dan tekadnya.\n\nSeiring waktu, Helmut mulai memahami arti keluarga dan menerima masa lalunya yang penuh luka. Namun, bukan hanya pertarungan batin yang harus ia hadapi, melainkan juga ancaman eksternal yang mengancam keberadaannya. Cerita ini menggambarkan bagaimana Helmut menemukan harapan dan kekuatan dalam diri sendiri meski dalam keadaan terkucilkan.",
+   "total_chapters": 143,
+   "missing_chapters": [],
+   "latest": {
+    "n": 144,
+    "u": "?ch=144",
+    "d": "2026-12-14"
+   },
+   "last3": [
+    {
+     "n": 142,
+     "u": "?ch=142",
+     "d": "2026-12-14"
+    },
+    {
+     "n": 143,
+     "u": "?ch=143",
+     "d": "2026-12-14"
+    },
+    {
+     "n": 144,
+     "u": "?ch=144",
      "d": "2026-12-14"
     }
    ],
