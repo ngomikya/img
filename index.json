@@ -1,5 +1,5 @@
 {
- "total": 113,
+ "total": 114,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -5704,6 +5704,53 @@
     {
      "n": 290,
      "u": "?ch=290",
+     "d": "2026-12-14"
+    }
+   ],
+   "upd": "2026-12-14"
+  },
+  {
+   "slug": "great-heavenly-demon-sovereign",
+   "title": "The Great Heavenly Demon Sovereign",
+   "folder": "komik",
+   "komikup_slug": "the-great-heavenly-demon-sovereign",
+   "mangaupdates": {
+    "series_id": 64757166629,
+    "title": "The Legend of Enxue",
+    "matched_title": "The Great Heavenly Demon Sovereign",
+    "url": "https://www.mangaupdates.com/series/tqyqtk5/the-legend-of-enxue",
+    "type": "Manhwa",
+    "year": "2025"
+   },
+   "cover": "https://thumbnail.komiku.org/img/upload/the_great_heavenly_demon_sovereign/img_68d82ce678bc55.85092220.png",
+   "alt_title": "Penguasa Setan Surgawi Agung",
+   "genres": [
+    "Action",
+    "Fantasy",
+    "Martial Arts"
+   ],
+   "synopsis": "Dalam dunia yang dipenuhi oleh kekuatan mistis dan pertarungan sengit, seorang pemuda bernama Yeon Woo Bang terlahir kembali dengan memori hidupnya yang lama. Dengan tekad kuat untuk mengubah nasibnya, ia menggunakan pengetahuan dari kehidupan sebelumnya untuk menaklukkan berbagai musuh dan membangun kekuatan yang tiada tara. Perjalanannya membawa dia melewati berbagai rintangan, dari persekutuan berbahaya hingga pengkhianatan yang tak terduga.\n\nSeiring waktu berjalan, Yeon Woo Bang tidak hanya berupaya menjadi yang terkuat, tetapi juga mempelajari arti sejati dari kekuasaan dan keadilan. Dengan bantuan teman-teman setia dan kemampuan luar biasa yang terus berkembang, ia berusaha melindungi mereka yang lemah dan membuka tabir misteri dunia yang penuh intrik ini, menjadikannya legenda hidup di antara para dewa dan iblis.",
+   "total_chapters": 77,
+   "missing_chapters": [],
+   "latest": {
+    "n": 77,
+    "u": "?ch=77",
+    "d": "2026-12-14"
+   },
+   "last3": [
+    {
+     "n": 75,
+     "u": "?ch=75",
+     "d": "2026-12-14"
+    },
+    {
+     "n": 76,
+     "u": "?ch=76",
+     "d": "2026-12-14"
+    },
+    {
+     "n": 77,
+     "u": "?ch=77",
      "d": "2026-12-14"
     }
    ],
