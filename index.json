@@ -1,5 +1,5 @@
 {
- "total": 71,
+ "total": 72,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -3673,6 +3673,57 @@
     {
      "n": 14,
      "u": "?ch=14",
+     "d": "2026-12-14"
+    }
+   ],
+   "upd": "2026-12-14"
+  },
+  {
+   "slug": "player-hides-past",
+   "title": "The Player Hides His Past",
+   "folder": "komik",
+   "komikup_slug": "the-player-hides-his-past",
+   "mangaupdates": {
+    "series_id": 20034156153,
+    "title": "The Player Hides His Past",
+    "matched_title": "The Player Hides His Past",
+    "url": "https://www.mangaupdates.com/series/97bthtl/the-player-hides-his-past",
+    "type": "Manhwa",
+    "year": "2023"
+   },
+   "cover": "https://thumbnail.komiku.org/uploads/manga/the-player-hides-his-past/manga_thumbnail-Head-The-Player-Hides-His-Past.jpg",
+   "alt_title": "Pemain yang Menyembunyikan Masa Lalunya",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Comedy",
+    "Fantasy"
+   ],
+   "synopsis": "Cerita ini mengikuti perjalanan seorang pria yang tajir dan misterius yang mencoba melupakan masa lalunya yang kelam. Dengan identitas baru dan kehidupan yang penuh kemewahan, ia berusaha menata kembali hidupnya tanpa diketahui oleh orang-orang di sekitarnya.\n\nNamun masa lalunya yang rumit mulai mengejarnya ketika rahasia yang ia sembunyikan perlahan terbuka. Ia harus menghadapi konflik internal dan eksternal yang menguji kekuatannya untuk mempertahankan kehidupan baru sekaligus menghadapi konsekuensi dari masa lalu yang tak bisa ia hindari.",
+   "total_chapters": 148,
+   "missing_chapters": [
+    109,
+    143
+   ],
+   "latest": {
+    "n": 150,
+    "u": "?ch=150",
+    "d": "2026-12-14"
+   },
+   "last3": [
+    {
+     "n": 148,
+     "u": "?ch=148",
+     "d": "2026-12-14"
+    },
+    {
+     "n": 149,
+     "u": "?ch=149",
+     "d": "2026-12-14"
+    },
+    {
+     "n": 150,
+     "u": "?ch=150",
      "d": "2026-12-14"
     }
    ],
