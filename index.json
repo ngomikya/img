@@ -1,5 +1,5 @@
 {
- "total": 138,
+ "total": 139,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -6911,6 +6911,53 @@
     {
      "n": 30,
      "u": "?ch=30",
+     "d": "2026-12-14"
+    }
+   ],
+   "upd": "2026-12-14"
+  },
+  {
+   "slug": "mitame-urahara",
+   "title": "Mitame to Urahara",
+   "folder": "komik",
+   "komikup_slug": "mitame-to-urahara",
+   "mangaupdates": {
+    "series_id": 34460938874,
+    "title": "Mitame to Urahara",
+    "matched_title": "Mitame to Urahara",
+    "url": "https://www.mangaupdates.com/series/ftx5im2/mitame-to-urahara",
+    "type": "Manga",
+    "year": "2026"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/10/02/20261002211519_945448c33f00e6af_ba857d00.webp",
+   "alt_title": "Penampilan dan Sisi Sebaliknya",
+   "genres": [
+    "Comedy",
+    "School life",
+    "Slice of Life"
+   ],
+   "synopsis": "Belum ada isi.\n\nBelum ada isi.",
+   "total_chapters": 22,
+   "missing_chapters": [],
+   "latest": {
+    "n": 21,
+    "u": "?ch=21",
+    "d": "2026-12-14"
+   },
+   "last3": [
+    {
+     "n": 19,
+     "u": "?ch=19",
+     "d": "2026-12-14"
+    },
+    {
+     "n": 20,
+     "u": "?ch=20",
+     "d": "2026-12-14"
+    },
+    {
+     "n": 21,
+     "u": "?ch=21",
      "d": "2026-12-14"
     }
    ],
