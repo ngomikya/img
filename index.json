@@ -1,5 +1,5 @@
 {
- "total": 84,
+ "total": 85,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -4308,6 +4308,55 @@
     {
      "n": 3,
      "u": "?ch=3",
+     "d": "2026-12-14"
+    }
+   ],
+   "upd": "2026-12-14"
+  },
+  {
+   "slug": "rank-adventurer-mocked-eternal",
+   "title": "The E-Rank Adventurer Mocked as the Eternal Herb Picker Is Actually the Strongest Plant Mage",
+   "folder": "komik",
+   "komikup_slug": "the-e-rank-adventurer-mocked-as-the-eternal-herb-picker-is-actually-the-strongest-plant-mage",
+   "mangaupdates": {
+    "series_id": 73574084552,
+    "title": "Mannen Kusamushiri to Sagesumareteiru E-Rank Boukensha, Jitsuwa Sekai Saikyou no \"Shokubutsu Majutsu\" de Musou Suru",
+    "matched_title": "The E-Rank Adventurer Mocked as the Eternal Herb Picker Is Actually the Strongest Plant Mage",
+    "url": "https://www.mangaupdates.com/series/xss3yyw/mannen-kusamushiri-to-sagesumareteiru-e-rank-boukensha-jitsuwa-sekai-saikyou-no-shokubutsu-majutsu-de-musou-suru",
+    "type": "Manga",
+    "year": "2026"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/11/17/20261117193042_a0cc325bf7133770_214a8a73.webp",
+   "alt_title": "Petualang Peringkat E yang Diejek sebagai Pemetik Herbal Abadi Ternyata adalah Penyihir Tumbuhan Terkuat",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Comedy",
+    "Fantasy",
+    "Shounen"
+   ],
+   "synopsis": "Seorang petualang peringkat E terus diremehkan karena hanya ditugaskan memetik herbal. Bagi orang lain, pekerjaannya terlihat membosankan dan tidak menjanjikan, apalagi ia seolah tidak pernah naik tingkat. Namun, di balik rutinitas tersebut, ia menyimpan kemampuan unik untuk berkomunikasi dengan tumbuhan, mempercepat pertumbuhannya, serta memanfaatkan kekuatan alaminya dalam pertempuran.\n\nKetika berbagai ancaman mulai muncul dan para petualang kuat kewalahan menghadapinya, kemampuan sang pemetik herbal perlahan terbongkar. Dengan memadukan sihir tumbuhan, kecerdikan, dan pengetahuannya tentang alam, ia membuktikan bahwa peringkat bukanlah ukuran kekuatan yang sebenarnya. Dari sosok yang selalu dipandang sebelah mata, ia mulai dikenal sebagai penyihir tumbuhan terkuat.",
+   "total_chapters": 13,
+   "missing_chapters": [],
+   "latest": {
+    "n": 13,
+    "u": "?ch=13",
+    "d": "2026-12-14"
+   },
+   "last3": [
+    {
+     "n": 11,
+     "u": "?ch=11",
+     "d": "2026-12-14"
+    },
+    {
+     "n": 12,
+     "u": "?ch=12",
+     "d": "2026-12-14"
+    },
+    {
+     "n": 13,
+     "u": "?ch=13",
      "d": "2026-12-14"
     }
    ],
