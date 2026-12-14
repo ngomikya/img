@@ -1,5 +1,5 @@
 {
- "total": 70,
+ "total": 71,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -3626,6 +3626,53 @@
     {
      "n": 21,
      "u": "?ch=21",
+     "d": "2026-12-14"
+    }
+   ],
+   "upd": "2026-12-14"
+  },
+  {
+   "slug": "cyberpunk-swordsman",
+   "title": "Cyberpunk Swordsman",
+   "folder": "komik",
+   "komikup_slug": "cyberpunk-swordsman",
+   "mangaupdates": {
+    "series_id": 10136356871,
+    "title": "Cyberpunk Swordsman",
+    "matched_title": "Cyberpunk Swordsman",
+    "url": "https://www.mangaupdates.com/series/4nmxb0n/cyberpunk-swordsman",
+    "type": "Manhwa",
+    "year": "2026"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/11/05/20261105234516_6e3092f6ffb20856_8e3c8adc.jpg",
+   "alt_title": "Pendekar Pedang Cyberpunk",
+   "genres": [
+    "Action",
+    "Martial Arts",
+    "Murim"
+   ],
+   "synopsis": "Di kota futuristis yang dikuasai korporasi, teknologi implan dan kecerdasan buatan menentukan status setiap manusia. Seorang pendekar misterius bernama Kairo hidup sebagai pemburu bayaran, mengandalkan pedang berenergi dan tubuh yang telah diperkuat secara ilegal. Rutinitasnya berubah setelah ia menerima misi untuk mengawal seorang peretas muda yang membawa data rahasia tentang proyek pengendalian pikiran.\n\nDalam pelariannya dari pasukan korporasi, Kairo mulai mempertanyakan masa lalunya dan alasan tubuhnya terus mengalami kerusakan. Bersama sang peretas, ia menyusuri distrik kumuh, pasar gelap, dan menara elite untuk mengungkap konspirasi yang dapat mengubah tatanan kota. Di tengah bentrokan antara manusia, mesin, dan kelompok pemberontak, Kairo harus memilih antara menjadi senjata yang sempurna atau merebut kembali kehendak bebasnya.",
+   "total_chapters": 14,
+   "missing_chapters": [],
+   "latest": {
+    "n": 14,
+    "u": "?ch=14",
+    "d": "2026-12-14"
+   },
+   "last3": [
+    {
+     "n": 12,
+     "u": "?ch=12",
+     "d": "2026-12-14"
+    },
+    {
+     "n": 13,
+     "u": "?ch=13",
+     "d": "2026-12-14"
+    },
+    {
+     "n": 14,
+     "u": "?ch=14",
      "d": "2026-12-14"
     }
    ],
