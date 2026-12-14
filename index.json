@@ -1,5 +1,5 @@
 {
- "total": 72,
+ "total": 73,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -3724,6 +3724,58 @@
     {
      "n": 150,
      "u": "?ch=150",
+     "d": "2026-12-14"
+    }
+   ],
+   "upd": "2026-12-14"
+  },
+  {
+   "slug": "yuusha-sama-sakuya-mo",
+   "title": "Yuusha-sama, Sakuya mo Otanoshimi deshita ne",
+   "folder": "komik",
+   "komikup_slug": "yuusha-sama-sakuya-mo-otanoshimi-deshita-ne",
+   "mangaupdates": {
+    "series_id": 18698333669,
+    "title": "Yuusha-sama, Sakuya mo Otanoshimi deshita ne.",
+    "matched_title": "Yuusha-sama, Sakuya mo Otanoshimi deshita ne.",
+    "url": "https://www.mangaupdates.com/series/8l8i6lh/yuusha-sama-sakuya-mo-otanoshimi-deshita-ne",
+    "type": "Manga",
+    "year": "2023"
+   },
+   "cover": "https://thumbnail.komiku.org/uploads/manga/yuusha-sama-sakuya-mo-otanoshimi-deshita-ne/manga_thumbnail-A2-Yuusha-sama-Sakuya-mo-Otanoshimi-deshita-ne.jpg",
+   "alt_title": "Pahlawan dan Sakuya, Kamu Juga Menikmati Ya",
+   "genres": [
+    "Action",
+    "Adult",
+    "Comedy",
+    "Ecchi",
+    "Fantasy",
+    "Harem",
+    "Romance",
+    "Seinen"
+   ],
+   "synopsis": "Cerita ini mengikuti petualangan Sakuya, seorang pahlawan muda yang baru saja menyelesaikan misi penyelamatan dunia. Setelah perjuangan panjang, Sakuya menemukan bahwa kebahagiaan sejati tidak hanya dari kemenangan, tapi juga dari kebersamaan dan kesenangan yang ia rasakan bersama orang-orang terdekatnya. \n\nDalam perjalanan berikutnya, Sakuya bersama teman-temannya menghadapi tantangan baru yang menguji kekuatan dan jiwa mereka. Meski penuh tantangan, mereka belajar untuk menikmati setiap saat yang mereka habiskan bersama tanpa melupakan tujuan utama mereka, membuat kisah ini penuh dengan cinta, persahabatan, dan semangat tak pernah menyerah.",
+   "total_chapters": 65,
+   "missing_chapters": [],
+   "latest": {
+    "n": 60.5,
+    "u": "?ch=60.5",
+    "d": "2026-12-14"
+   },
+   "last3": [
+    {
+     "n": 59,
+     "u": "?ch=59",
+     "d": "2026-12-14"
+    },
+    {
+     "n": 60,
+     "u": "?ch=60",
+     "d": "2026-12-14"
+    },
+    {
+     "n": 60.5,
+     "u": "?ch=60.5",
      "d": "2026-12-14"
     }
    ],
