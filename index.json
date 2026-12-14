@@ -1,5 +1,5 @@
 {
- "total": 80,
+ "total": 81,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -4113,6 +4113,53 @@
     {
      "n": 65,
      "u": "?ch=65",
+     "d": "2026-12-14"
+    }
+   ],
+   "upd": "2026-12-14"
+  },
+  {
+   "slug": "became-master-weakest-demon",
+   "title": "I Became The Master Of The Weakest Demon King",
+   "folder": "komik",
+   "komikup_slug": "i-became-the-master-of-the-weakest-demon-king",
+   "mangaupdates": {
+    "series_id": 17371513917,
+    "title": "I Became the Mentor of the Weakest Demon King",
+    "matched_title": "I Became the Master of the Weakest Demon King",
+    "url": "https://www.mangaupdates.com/series/7zajtx9/i-became-the-mentor-of-the-weakest-demon-king",
+    "type": "Manhwa",
+    "year": "2026"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/05/19/20260519181512_9e48af062dc92ee7_c5820d05.jpg",
+   "alt_title": "Aku Menjadi Master Raja Iblis Terlemah",
+   "genres": [
+    "Action",
+    "Demon",
+    "Fantasy"
+   ],
+   "synopsis": "Seorang pemuda biasa terlempar ke dunia fantasi dan tanpa sengaja meneken kontrak yang menjadikannya master dari raja iblis paling lemah di hierarki neraka. Alih-alih kabur, ia memilih outplay: menyusun build taktis, memaksimalkan celah sistem, dan melatih skill yang selama ini diremehkan. Duo underdog ini memulai perjalanan naik level yang mengubah cibiran jadi rasa waswas dari musuh-musuhnya.\nDi balik grinding dan duel, keduanya terseret ke pusaran politik antara gereja, guild pemburu, dan bangsawan iblis yang ingin menjaga status quo. Misteri asal kontrak mereka mengarah pada dalang besar yang bermain di kedua sisi. Saat kepercayaan tumbuh dan kemampuan melejit, mereka belajar bahwa kekuatan paling OP bukan sekadar angka, melainkan strategi, pilihan etis, dan keberanian menanggung konsekuensi.",
+   "total_chapters": 48,
+   "missing_chapters": [],
+   "latest": {
+    "n": 48,
+    "u": "?ch=48",
+    "d": "2026-12-14"
+   },
+   "last3": [
+    {
+     "n": 46,
+     "u": "?ch=46",
+     "d": "2026-12-14"
+    },
+    {
+     "n": 47,
+     "u": "?ch=47",
+     "d": "2026-12-14"
+    },
+    {
+     "n": 48,
+     "u": "?ch=48",
      "d": "2026-12-14"
     }
    ],
