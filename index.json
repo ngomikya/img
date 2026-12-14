@@ -1,5 +1,5 @@
 {
- "total": 18,
+ "total": 22,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -1071,6 +1071,208 @@
     {
      "n": 21,
      "u": "?ch=21",
+     "d": "2026-12-14"
+    }
+   ],
+   "upd": "2026-12-14"
+  },
+  {
+   "slug": "wizard-notes",
+   "title": "The Wizard's Notes",
+   "folder": "komik",
+   "komikup_slug": "the-wizards-notes",
+   "mangaupdates": {
+    "series_id": 63925667389,
+    "title": "The Wizard's Notebook",
+    "matched_title": "The Wizard's Notes",
+    "url": "https://www.mangaupdates.com/series/td7own1/the-wizard-s-notebook",
+    "type": "Manhwa",
+    "year": "2026"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/11/08/20261108194533_df45cc39113d49f8_f81af481.webp",
+   "alt_title": "Catatan Sang Penyihir",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy",
+    "Shounen"
+   ],
+   "synopsis": "Belum ada isi mengenai jalan cerita komik The Wizard’s Notes.\n\nInformasi terverifikasi tentang karakter, konflik, dan perkembangan alurnya belum tersedia.",
+   "total_chapters": 10,
+   "missing_chapters": [],
+   "latest": {
+    "n": 10,
+    "u": "?ch=10",
+    "d": "2026-12-14"
+   },
+   "last3": [
+    {
+     "n": 8,
+     "u": "?ch=8",
+     "d": "2026-12-14"
+    },
+    {
+     "n": 9,
+     "u": "?ch=9",
+     "d": "2026-12-14"
+    },
+    {
+     "n": 10,
+     "u": "?ch=10",
+     "d": "2026-12-14"
+    }
+   ],
+   "upd": "2026-12-14"
+  },
+  {
+   "slug": "even-space-marine-gets",
+   "title": "Even a Space Marine Gets a Status Window",
+   "folder": "komik",
+   "komikup_slug": "even-a-space-marine-gets-a-status-window",
+   "mangaupdates": {
+    "series_id": 74699785023,
+    "title": "Space Marines Now Have a Status Window",
+    "matched_title": "Even a Space Marine Gets a Status Window",
+    "url": "https://www.mangaupdates.com/series/ybebn0f/space-marines-now-have-a-status-window",
+    "type": "Manhwa",
+    "year": "2026"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/11/03/20261103134534_c79993abb139f6a8_69105191.webp",
+   "alt_title": "Bahkan Marinir Antariksa Mendapat Jendela Status",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Drama",
+    "Fantasy",
+    "Sci-fi",
+    "Seinen"
+   ],
+   "synopsis": "Seorang marinir antariksa menjalani hidup sebagai prajurit elit yang terbiasa menghadapi perang, alien, dan misi mustahil. Namun, di tengah tugasnya, ia tiba-tiba memperoleh jendela status misterius yang menampilkan kemampuan, statistik, serta peluang peningkatan kekuatan seperti dalam sebuah gim. Bagi prajurit yang hanya mengandalkan disiplin dan pengalaman tempur, sistem ini menjadi anomali yang sulit dipercaya sekaligus senjata baru yang sangat berbahaya.\n\nDengan bantuan jendela status tersebut, ia mulai mengembangkan kemampuan di luar batas manusia biasa. Setiap pertempuran membawa tantangan baru, sementara kekuatan yang terus meningkat membuatnya harus memilih antara mengikuti perintah, melindungi rekan-rekannya, atau mengungkap asal-usul sistem yang mengubah hidupnya. Di tengah konflik antarbintang yang semakin kacau, sang marinir harus membuktikan bahwa strategi dan keberanian tetap lebih penting daripada sekadar angka di layar.",
+   "total_chapters": 21,
+   "missing_chapters": [
+    14
+   ],
+   "latest": {
+    "n": 22,
+    "u": "?ch=22",
+    "d": "2026-12-14"
+   },
+   "last3": [
+    {
+     "n": 20,
+     "u": "?ch=20",
+     "d": "2026-12-14"
+    },
+    {
+     "n": 21,
+     "u": "?ch=21",
+     "d": "2026-12-14"
+    },
+    {
+     "n": 22,
+     "u": "?ch=22",
+     "d": "2026-12-14"
+    }
+   ],
+   "upd": "2026-12-14"
+  },
+  {
+   "slug": "debut-die",
+   "title": "Debut or Die",
+   "folder": "komik",
+   "komikup_slug": "debut-or-die",
+   "mangaupdates": {
+    "series_id": 21007718835,
+    "title": "Debut or Die!",
+    "matched_title": "Debut or Die",
+    "url": "https://www.mangaupdates.com/series/9nfgblf/debut-or-die",
+    "type": "Manhwa",
+    "year": "2022"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/05/13/20260513171536_a252f36caeb0c0f7_519660fb.webp",
+   "alt_title": "Debut atau Mati",
+   "genres": [
+    "Drama",
+    "Fantasy",
+    "Sci-fi",
+    "Shoujo"
+   ],
+   "synopsis": "Seorang pemuda biasa tiba-tiba menerima sistem misterius yang memberi ultimatum sederhana tapi mengerikan: debut sebagai idol atau kehilangan nyawa. Tanpa pengalaman berarti, ia terjun menjadi trainee dengan serangkaian misi, batas waktu, dan penalti yang memaksa. Setiap tantangan membuka skill baru, dari vokal, tari, hingga stage control, namun juga menguak kerasnya persaingan, politik agensi, dan tatapan publik yang tak kenal ampun.\nSaat peluang emas datang lewat program survival, ia harus meramu strategi, membangun chemistry dengan rekan setim, dan menahan tekanan mental yang bisa meruntuhkan siapa pun. Di tengah rumor, sabotase, serta risiko cedera, ia belajar memilih diri sendiri, memimpin dengan empati, dan menjadikan panggung sebagai bukti bahwa hidupnya tidak ditentukan oleh ketakutan, melainkan oleh keberanian untuk debut.",
+   "total_chapters": 109,
+   "missing_chapters": [
+    65.5
+   ],
+   "latest": {
+    "n": 109,
+    "u": "?ch=109",
+    "d": "2026-12-14"
+   },
+   "last3": [
+    {
+     "n": 107,
+     "u": "?ch=107",
+     "d": "2026-12-14"
+    },
+    {
+     "n": 108,
+     "u": "?ch=108",
+     "d": "2026-12-14"
+    },
+    {
+     "n": 109,
+     "u": "?ch=109",
+     "d": "2026-12-14"
+    }
+   ],
+   "upd": "2026-12-14"
+  },
+  {
+   "slug": "fortune-telling-lady",
+   "title": "Fortune-Telling Lady",
+   "folder": "komik",
+   "komikup_slug": "fortune-telling-lady",
+   "mangaupdates": {
+    "series_id": 14134832016,
+    "title": "Fortune-Telling Lady",
+    "matched_title": "Fortune-Telling Lady",
+    "url": "https://www.mangaupdates.com/series/6hrii6o/fortune-telling-lady",
+    "type": "Manhwa",
+    "year": "2023"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/10/27/20261027214559_5a490cb8ff203999_36d43013.webp",
+   "alt_title": "Nona Peramal Nasib",
+   "genres": [
+    "Comedy",
+    "Drama",
+    "Fantasy",
+    "Isekai",
+    "Romance",
+    "Shoujo"
+   ],
+   "synopsis": "Seorang gadis bangsawan memiliki kemampuan membaca pertanda dan melihat kemungkinan masa depan. Di tengah lingkungan aristokrat yang dipenuhi rahasia, intrik, serta perebutan pengaruh, ia berusaha memahami kekuatannya sambil mencari cara untuk mengubah nasib buruk yang perlahan mendekat.\n\nDengan kecerdikan dan keberanian, sang nona memanfaatkan kemampuan meramalnya untuk melindungi orang-orang penting dalam hidupnya. Namun, setiap keputusan dapat mengubah alur kejadian, sehingga ia harus berhati-hati menghadapi para bangsawan, konspirasi keluarga, dan perasaan yang tidak pernah bisa diprediksi sepenuhnya.",
+   "total_chapters": 180,
+   "missing_chapters": [
+    92
+   ],
+   "latest": {
+    "n": 182,
+    "u": "?ch=182",
+    "d": "2026-12-14"
+   },
+   "last3": [
+    {
+     "n": 180,
+     "u": "?ch=180",
+     "d": "2026-12-14"
+    },
+    {
+     "n": 181,
+     "u": "?ch=181",
+     "d": "2026-12-14"
+    },
+    {
+     "n": 182,
+     "u": "?ch=182",
      "d": "2026-12-14"
     }
    ],
