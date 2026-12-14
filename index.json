@@ -1,5 +1,5 @@
 {
- "total": 30,
+ "total": 34,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -1670,6 +1670,203 @@
     {
      "n": 256,
      "u": "?ch=256",
+     "d": "2026-12-14"
+    }
+   ],
+   "upd": "2026-12-14"
+  },
+  {
+   "slug": "ruri-dragon",
+   "title": "Ruri Dragon",
+   "folder": "komik",
+   "komikup_slug": "ruri-dragon",
+   "mangaupdates": {
+    "series_id": 60867454335,
+    "title": "RuriDragon",
+    "matched_title": "Ruri Dragon",
+    "url": "https://www.mangaupdates.com/series/rymwscf/ruridragon",
+    "type": "Manga",
+    "year": "2022"
+   },
+   "cover": "https://thumbnail.komiku.org/uploads/manga/ruri-dragon/manga_thumbnail-Manga-Ruri-Dragon.jpg",
+   "alt_title": "Ruri Naga",
+   "genres": [
+    "Comedy",
+    "Fantasy",
+    "Shounen",
+    "Slice of Life"
+   ],
+   "synopsis": "Ruri adalah seorang gadis remaja yang menemukan bahwa ia memiliki kekuatan yang tidak biasa ketika seekor naga misterius muncul dalam hidupnya. Perjalanan Ruri dimulai saat ia belajar mengendalikan kekuatannya dan mencari tahu asal usul naga tersebut yang ternyata memiliki kaitan erat dengan dunia manusia dan makhluk magis. Ia harus menghadapi berbagai tantangan baik dari manusia maupun makhluk lain yang mengancam kedamaian dunia tempatnya tinggal.\n\nSeiring berjalannya waktu, Ruri bertemu dengan teman-teman baru yang membantu dalam perjalanan petualangannya sekaligus mengungkap rahasia keluarga dan takdirnya. Dalam proses ini, ia belajar tentang keberanian, persahabatan, serta tanggung jawab dari kekuatan besar yang dimilikinya, yang akhirnya memimpin pada sebuah pertempuran menentukan demi melindungi dunia dari ancaman kegelapan yang menghampiri.",
+   "total_chapters": 57,
+   "missing_chapters": [],
+   "latest": {
+    "n": 54,
+    "u": "?ch=54",
+    "d": "2026-12-14"
+   },
+   "last3": [
+    {
+     "n": 52,
+     "u": "?ch=52",
+     "d": "2026-12-14"
+    },
+    {
+     "n": 53,
+     "u": "?ch=53",
+     "d": "2026-12-14"
+    },
+    {
+     "n": 54,
+     "u": "?ch=54",
+     "d": "2026-12-14"
+    }
+   ],
+   "upd": "2026-12-14"
+  },
+  {
+   "slug": "home-plate-villain",
+   "title": "Home Plate Villain",
+   "folder": "komik",
+   "komikup_slug": "home-plate-villain",
+   "mangaupdates": {
+    "series_id": 5151896714,
+    "title": "Home Plate's Villain",
+    "matched_title": "Home Plate Villain",
+    "url": "https://www.mangaupdates.com/series/2d7b0y2/home-plate-s-villain",
+    "type": "Manhwa",
+    "year": "2022"
+   },
+   "cover": "https://thumbnail.komiku.org/uploads/manga/home-plate-villain/manga_thumbnail-1-Home-Plate-Villain.jpeg",
+   "alt_title": "Penjahat Home Plate",
+   "genres": [
+    "Action",
+    "Drama",
+    "Fantasy",
+    "Shounen",
+    "Sports"
+   ],
+   "synopsis": "Home Plate Villain menceritakan kisah seorang pelempar baseball muda yang berjuang melawan stigma dan tekanan dalam dunia olahraga profesional. Di tengah perjuangannya, dia harus menghadapi musuh-musuh yang ingin menghalangi jalan karirnya, sekaligus menemukan jati dirinya yang sesungguhnya.\n\nDalam perjalanan itu, ia bertemu dengan berbagai karakter yang membantu dan menguji semangatnya. Cerita ini tidak hanya mengangkat konflik di lapangan, tetapi juga dinamika emosional dan persahabatan yang tumbuh di antara mereka, membawa pembaca pada pengalaman yang penuh inspirasi dan motivasi.",
+   "total_chapters": 138,
+   "missing_chapters": [],
+   "latest": {
+    "n": 141,
+    "u": "?ch=141",
+    "d": "2026-12-14"
+   },
+   "last3": [
+    {
+     "n": 139,
+     "u": "?ch=139",
+     "d": "2026-12-14"
+    },
+    {
+     "n": 140,
+     "u": "?ch=140",
+     "d": "2026-12-14"
+    },
+    {
+     "n": 141,
+     "u": "?ch=141",
+     "d": "2026-12-14"
+    }
+   ],
+   "upd": "2026-12-14"
+  },
+  {
+   "slug": "isekai-ojisan",
+   "title": "Isekai Ojisan",
+   "folder": "komik",
+   "komikup_slug": "isekai-ojisan",
+   "mangaupdates": {
+    "series_id": 47923162793,
+    "title": "Isekai Ojisan",
+    "matched_title": "Isekai Ojisan",
+    "url": "https://www.mangaupdates.com/series/m0k7p2h/isekai-ojisan",
+    "type": "Manga",
+    "year": "2018"
+   },
+   "cover": "https://thumbnail.komiku.org/uploads/manga/isekai-ojisan/manga_thumbnail-Manga-Isekai-Ojisan.jpg",
+   "alt_title": "Paman Dunia Lain",
+   "genres": [
+    "Ecchi",
+    "Fantasy",
+    "Harem",
+    "Isekai",
+    "Romance",
+    "Seinen",
+    "Slice of Life",
+    "Tragedy"
+   ],
+   "synopsis": "Cerita bermula ketika seorang pemuda menemukan pamannya yang selama ini menghilang ternyata hidup di dunia lain selama tujuh tahun. Paman tersebut kembali dengan kemampuan sihir dan pengetahuan tentang dunia paralel yang begitu berbeda dengan kehidupan sehari-hari. Namun, ia harus menyesuaikan diri lagi dengan dunia nyata yang penuh tantangan dan teknologi modern saat ini.\n\nDalam perjalanan menyesuaikan diri, paman dan keponakannya saling berbagi cerita, pengalaman, dan pandangan hidup yang unik. Mereka menghadapi berbagai keanehan dunia sekarang sambil menguak misteri dunia isekai tempat paman tersebut berasal, menciptakan momen lucu sekaligus menyentuh tentang adaptasi dan kekeluargaan lintas dunia dan waktu.",
+   "total_chapters": 117,
+   "missing_chapters": [],
+   "latest": {
+    "n": 82,
+    "u": "?ch=82",
+    "d": "2026-12-14"
+   },
+   "last3": [
+    {
+     "n": 80.6,
+     "u": "?ch=80.6",
+     "d": "2026-12-14"
+    },
+    {
+     "n": 81,
+     "u": "?ch=81",
+     "d": "2026-12-14"
+    },
+    {
+     "n": 82,
+     "u": "?ch=82",
+     "d": "2026-12-14"
+    }
+   ],
+   "upd": "2026-12-14"
+  },
+  {
+   "slug": "genius-who-sees-through",
+   "title": "The Genius Who Sees Through the World",
+   "folder": "komik",
+   "komikup_slug": "the-genius-who-sees-through-the-world",
+   "mangaupdates": {
+    "series_id": 29448387113,
+    "title": "The Genius Who Sees Through the World",
+    "matched_title": "The Genius Who Sees Through the World",
+    "url": "https://www.mangaupdates.com/series/dj0t4x5/the-genius-who-sees-through-the-world",
+    "type": "Manhwa",
+    "year": "2025"
+   },
+   "cover": "https://thumbnail.komiku.org/img/upload/the_genius_who_sees_through_the_world/img_683588331bf3b9.40833122.jpg",
+   "alt_title": "Genius yang Melihat Menerobos Dunia",
+   "genres": [
+    "Adventure",
+    "Drama",
+    "Shounen",
+    "Supernatural"
+   ],
+   "synopsis": "Cerita ini mengikuti seorang pemuda jenius yang memiliki kemampuan unik untuk membaca dan memahami pikiran orang di sekitarnya. Dengan kecerdasannya, ia mampu memecahkan berbagai misteri dan mengatasi tantangan yang dihadapi dalam dunia yang penuh tipu daya dan intrik. Namun, keahliannya ini membuatnya menjadi pusat perhatian dan kadang kala menjadi sasaran pihak-pihak yang ingin memanfaatkannya.\n\nDi tengah perjuangannya untuk mempertahankan integritas dan mengungkap kebenaran, tokoh utama ini juga harus menghadapi konflik batin serta memilih antara menggunakan kemampuannya untuk keuntungan pribadi atau demi keadilan. Kisah ini menggambarkan perjalanan pribadinya yang penuh lika-liku dalam memahami dunia dan dirinya sendiri.",
+   "total_chapters": 71,
+   "missing_chapters": [],
+   "latest": {
+    "n": 71,
+    "u": "?ch=71",
+    "d": "2026-12-14"
+   },
+   "last3": [
+    {
+     "n": 69,
+     "u": "?ch=69",
+     "d": "2026-12-14"
+    },
+    {
+     "n": 70,
+     "u": "?ch=70",
+     "d": "2026-12-14"
+    },
+    {
+     "n": 71,
+     "u": "?ch=71",
      "d": "2026-12-14"
     }
    ],
