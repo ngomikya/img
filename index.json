@@ -1,5 +1,5 @@
 {
- "total": 126,
+ "total": 127,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -6328,6 +6328,54 @@
     {
      "n": 64,
      "u": "?ch=64",
+     "d": "2026-12-14"
+    }
+   ],
+   "upd": "2026-12-14"
+  },
+  {
+   "slug": "ikiru-no-hetana-tako",
+   "title": "Ikiru no Hetana Tako no Joshi",
+   "folder": "komik",
+   "komikup_slug": "ikiru-no-hetana-tako-no-joshi",
+   "mangaupdates": {
+    "series_id": 13848346269,
+    "title": "Ikiru no Hetana Tako no Joshi",
+    "matched_title": "Ikiru no Hetana Tako no Joshi",
+    "url": "https://www.mangaupdates.com/series/6d0y4d9/ikiru-no-hetana-tako-no-joshi",
+    "type": "Manga",
+    "year": "2026"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/08/22/20260822203018_62ab021f3ead9ebf_a9e5a010.webp",
+   "alt_title": "Gadis Gurita yang Canggung Menjalani Hidup",
+   "genres": [
+    "Comedy",
+    "Romance",
+    "School life",
+    "Slice of Life"
+   ],
+   "synopsis": "Di kota pesisir yang ramai dan penuh ritme cepat, seorang gadis gurita yang pemalu berusaha menjalani hari-harinya seperti manusia kebanyakan. Dengan tentakel yang bisa multitugas tapi hati yang mudah panik, ia berganti-ganti kerja paruh waktu, mencoba kuliah malam, dan menambal kekacauan kecil yang ditinggalkan oleh tinta emosinya sendiri. Setiap interaksi sederhana berubah jadi momen kocak sekaligus hangat, dari mengantar pesanan di tengah badai sampai salah paham saat interview karena aksesori hisapnya menempel di meja.\nSaat ia makin lelah mengejar ekspektasi orang lain, hadir lingkaran teman yang menerima keunikannya. Mereka mendorongnya ikut proyek mural bertema laut untuk festival kota, yang pelan-pelan mengajarkannya bernapas di ritme sendiri. Di persimpangan antara hustle culture dan kebutuhan untuk berhenti sejenak, sang gadis belajar bahwa canggung bukan berarti gagal. Hidup mungkin berantakan, tapi ia bisa menenun jalannya sendiri, setetes tinta demi setetes tinta.",
+   "total_chapters": 9,
+   "missing_chapters": [],
+   "latest": {
+    "n": 9,
+    "u": "?ch=9",
+    "d": "2026-12-14"
+   },
+   "last3": [
+    {
+     "n": 7,
+     "u": "?ch=7",
+     "d": "2026-12-14"
+    },
+    {
+     "n": 8,
+     "u": "?ch=8",
+     "d": "2026-12-14"
+    },
+    {
+     "n": 9,
+     "u": "?ch=9",
      "d": "2026-12-14"
     }
    ],
