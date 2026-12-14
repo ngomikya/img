@@ -1,5 +1,5 @@
 {
- "total": 81,
+ "total": 82,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -4160,6 +4160,54 @@
     {
      "n": 48,
      "u": "?ch=48",
+     "d": "2026-12-14"
+    }
+   ],
+   "upd": "2026-12-14"
+  },
+  {
+   "slug": "deliheal-yondara-moto-doukyuusei",
+   "title": "Deliheal Yondara Moto Doukyuusei ga Kita",
+   "folder": "komik",
+   "komikup_slug": "deliheal-yondara-moto-doukyuusei-ga-kita",
+   "mangaupdates": {
+    "series_id": 53929078814,
+    "title": "Deriheru Yondara Moto Doukyuusei ga Kita",
+    "matched_title": "Deliheal Yondara Moto Doukyuusei ga Kita",
+    "url": "https://www.mangaupdates.com/series/orvzbj2/deriheru-yondara-moto-doukyuusei-ga-kita",
+    "type": "Manga",
+    "year": "2026"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/06/22/20260622224551_b0e3406958a117a9_c8f783c8.webp",
+   "alt_title": "Aku Memanggil Deliheal, yang Datang Ternyata Mantan Teman Sekelas",
+   "genres": [
+    "Comedy",
+    "Ecchi",
+    "Romance",
+    "Slice of Life"
+   ],
+   "synopsis": "Seorang pegawai kantoran yang kesepian memesan layanan deliheal demi mengusir penat. Saat pintu terbuka, ia terkejut karena yang datang adalah mantan teman sekelas yang dulu sempat ia kagumi. Kejutannya berubah jadi kecanggungan manis. Alih-alih langsung terjebak masa lalu, keduanya memilih bicara sebagai orang dewasa, menata batas, dan pelan-pelan membuka cerita masing-masing tentang jalan hidup yang berbeda.\nPertemuan itu berlanjut menjadi rangkaian interaksi yang makin hangat di luar “pekerjaan”. Mereka ngopi, saling curhat, dan mencoba jujur soal rasa serta realitas: stigma, kebutuhan finansial, dan ekspektasi lingkungan. Di persimpangan antara profesionalisme dan perasaan, keduanya harus memutuskan apakah mereka siap memberi kesempatan kedua pada cinta, atau tetap berjalan di jalur terpisah demi menjaga diri masing-masing.",
+   "total_chapters": 13,
+   "missing_chapters": [],
+   "latest": {
+    "n": 12,
+    "u": "?ch=12",
+    "d": "2026-12-14"
+   },
+   "last3": [
+    {
+     "n": 10,
+     "u": "?ch=10",
+     "d": "2026-12-14"
+    },
+    {
+     "n": 11,
+     "u": "?ch=11",
+     "d": "2026-12-14"
+    },
+    {
+     "n": 12,
+     "u": "?ch=12",
      "d": "2026-12-14"
     }
    ],
