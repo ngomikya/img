@@ -1,5 +1,5 @@
 {
- "total": 86,
+ "total": 87,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -4404,6 +4404,53 @@
     {
      "n": 118,
      "u": "?ch=118",
+     "d": "2026-12-14"
+    }
+   ],
+   "upd": "2026-12-14"
+  },
+  {
+   "slug": "dark-swordsman-returns",
+   "title": "The Dark Swordsman Returns",
+   "folder": "komik",
+   "komikup_slug": "the-dark-swordsman-returns",
+   "mangaupdates": {
+    "series_id": 9599500091,
+    "title": "The Dark Swordsman Returns",
+    "matched_title": "The Dark Swordsman Returns",
+    "url": "https://www.mangaupdates.com/series/4eralob/the-dark-swordsman-returns",
+    "type": "Manga",
+    "year": "2025"
+   },
+   "cover": "https://thumbnail.komiku.org/img/upload/the_dark_swordsman_returns/img_685f836b8d20d9.23735616.jpg",
+   "alt_title": "Kembalinya Pendekar Gelap",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy"
+   ],
+   "synopsis": "The Dark Swordsman Returns mengisahkan seorang pendekar bertopeng yang bangkit dari masa lalu untuk melawan kegelapan yang kembali mengancam kerajaannya. Dengan kemampuan bertarung yang luar biasa dan strategi yang ciamik, ia bertekad menumpas para penjahat yang menyebarkan teror di negeri tersebut. Dalam perjalanan ini, ia harus menghadapi berbagai musuh berbahaya dan menghadapi luka lama yang belum sepenuhnya ia sembuhkan.\n\nCerita ini tidak hanya tentang pertarungan fisik, tetapi juga perjuangan batin sang pendekar dalam mencari jati diri dan arti sejati dari kekuatan. Melalui kisahnya, pembaca dibawa dalam petualangan penuh ketegangan, konflik emosional, serta pengorbanan demi menjaga kedamaian yang rapuh di dunia yang penuh dengan bahaya dan intrik.",
+   "total_chapters": 78,
+   "missing_chapters": [],
+   "latest": {
+    "n": 78,
+    "u": "?ch=78",
+    "d": "2026-12-14"
+   },
+   "last3": [
+    {
+     "n": 76,
+     "u": "?ch=76",
+     "d": "2026-12-14"
+    },
+    {
+     "n": 77,
+     "u": "?ch=77",
+     "d": "2026-12-14"
+    },
+    {
+     "n": 78,
+     "u": "?ch=78",
      "d": "2026-12-14"
     }
    ],
