@@ -1,5 +1,5 @@
 {
- "total": 147,
+ "total": 148,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -7349,6 +7349,53 @@
     {
      "n": 26,
      "u": "?ch=26",
+     "d": "2026-12-14"
+    }
+   ],
+   "upd": "2026-12-14"
+  },
+  {
+   "slug": "surviving-pd-idol",
+   "title": "Surviving as a PD Idol",
+   "folder": "komik",
+   "komikup_slug": "surviving-as-a-pd-idol",
+   "mangaupdates": {
+    "series_id": 76451859693,
+    "title": "The Rogue Producer Survives as an Idol",
+    "matched_title": "Surviving as a PD Idol",
+    "url": "https://www.mangaupdates.com/series/z4dgoh9/the-rogue-producer-survives-as-an-idol",
+    "type": "Manhwa",
+    "year": "2025"
+   },
+   "cover": "https://thumbnail.komiku.org/img/upload/surviving_as_a_pd_idol/img_682d593a4e68e2.35264426.jpg",
+   "alt_title": "Bertahan Hidup sebagai Idol Pembuat Konten",
+   "genres": [
+    "Drama",
+    "Fantasy",
+    "Shounen"
+   ],
+   "synopsis": "Cerita ini mengikuti perjalanan seorang idol yang juga berperan sebagai Kepala Produksi sebuah agensi hiburan. Ia harus menghadapi berbagai tantangan yang tidak hanya datang dari dunia hiburan yang keras, tetapi juga dari tuntutan pembuatan konten kreatif yang terus berkembang. Meski sulit, ia berusaha menemukan keseimbangan antara peran sebagai idol dan sebagai pembuat konten yang bertanggung jawab.\n\nDalam perjalanannya, dia tidak hanya belajar mengelola tekanan dan ekspektasi, tetapi juga membangun hubungan yang kuat dengan anggota grup dan staf produksi. Semua pengalaman tersebut membantunya untuk semakin matang dan sukses dalam dunia hiburan yang kompetitif, sekaligus menginspirasi banyak orang untuk berani mengambil risiko dan berjuang demi impian mereka.",
+   "total_chapters": 71,
+   "missing_chapters": [],
+   "latest": {
+    "n": 71,
+    "u": "?ch=71",
+    "d": "2026-12-14"
+   },
+   "last3": [
+    {
+     "n": 69,
+     "u": "?ch=69",
+     "d": "2026-12-14"
+    },
+    {
+     "n": 70,
+     "u": "?ch=70",
+     "d": "2026-12-14"
+    },
+    {
+     "n": 71,
+     "u": "?ch=71",
      "d": "2026-12-14"
     }
    ],
