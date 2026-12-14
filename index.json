@@ -1,5 +1,5 @@
 {
- "total": 152,
+ "total": 153,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -7597,6 +7597,56 @@
     {
      "n": 54,
      "u": "?ch=54",
+     "d": "2026-12-14"
+    }
+   ],
+   "upd": "2026-12-14"
+  },
+  {
+   "slug": "will-become-ex-wife",
+   "title": "I Will Become the Ex-Wife of the Beast",
+   "folder": "komik",
+   "komikup_slug": "i-will-become-the-ex-wife-of-the-beast",
+   "mangaupdates": {
+    "series_id": 75436764665,
+    "title": "I Will Become the Ex-Wife of the Beast",
+    "matched_title": "I Will Become the Ex-Wife of the Beast",
+    "url": "https://www.mangaupdates.com/series/ynl3o55/i-will-become-the-ex-wife-of-the-beast",
+    "type": "Manhwa",
+    "year": "2026"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/10/26/20261026223031_e174a443c7582b16_6e0e43d6.jpg",
+   "alt_title": "Aku Akan Menjadi Mantan Istri Sang Buas",
+   "genres": [
+    "Comedy",
+    "Drama",
+    "Fantasy",
+    "Josei",
+    "Romance",
+    "Shoujo"
+   ],
+   "synopsis": "Setelah terbangun dalam tubuh seorang perempuan yang ditakdirkan menikah dengan sosok mengerikan, ia menyadari bahwa hidupnya mengikuti alur novel tragis. Sang suami dikenal sebagai monster berkuasa yang ditakuti seluruh kerajaan, sementara pernikahan mereka konon akan berakhir dengan kematian dan kehancuran. Tidak ingin menerima nasib begitu saja, ia menyusun rencana untuk bertahan hidup dan menjadi mantan istrinya secepat mungkin.\n\nNamun, rencana perceraian itu tidak berjalan mulus. Di balik reputasi kejamnya, sang beast ternyata menyimpan luka, rahasia, dan sisi lembut yang tidak pernah terlihat oleh siapa pun. Semakin dekat mereka, semakin sulit baginya membedakan antara strategi bertahan hidup dan perasaan yang mulai tumbuh. Kini, ia harus memilih antara melarikan diri dari takdir atau mengubah akhir cerita yang sudah ditentukan.",
+   "total_chapters": 27,
+   "missing_chapters": [],
+   "latest": {
+    "n": 27,
+    "u": "?ch=27",
+    "d": "2026-12-14"
+   },
+   "last3": [
+    {
+     "n": 25,
+     "u": "?ch=25",
+     "d": "2026-12-14"
+    },
+    {
+     "n": 26,
+     "u": "?ch=26",
+     "d": "2026-12-14"
+    },
+    {
+     "n": 27,
+     "u": "?ch=27",
      "d": "2026-12-14"
     }
    ],
