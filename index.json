@@ -1,5 +1,5 @@
 {
- "total": 130,
+ "total": 131,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -6520,6 +6520,58 @@
     {
      "n": 172,
      "u": "?ch=172",
+     "d": "2026-12-14"
+    }
+   ],
+   "upd": "2026-12-14"
+  },
+  {
+   "slug": "teinen-go-wa-isekai",
+   "title": "Teinen-go wa Isekai de Taneuma Seikatsu",
+   "folder": "komik",
+   "komikup_slug": "teinen-go-wa-isekai-de-taneuma-seikatsu",
+   "mangaupdates": {
+    "series_id": 62942269229,
+    "title": "Teinen-go wa Isekai de Taneuma Seikatsu",
+    "matched_title": "Teinen-go wa Isekai de Taneuma Seikatsu",
+    "url": "https://www.mangaupdates.com/series/swy79rh/teinen-go-wa-isekai-de-taneuma-seikatsu",
+    "type": "Manga",
+    "year": "2026"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/11/30/20261130150019_6be7d3c718327206_ac7c487d.png",
+   "alt_title": "Setelah Pensiun, Aku Menjalani Hidup sebagai Pejantan di Dunia Lain",
+   "genres": [
+    "Ecchi",
+    "Fantasy",
+    "Harem",
+    "Isekai",
+    "Magic",
+    "Reincarnation",
+    "Romance",
+    "Slice of Life"
+   ],
+   "synopsis": "Setelah menjalani kehidupan panjang hingga masa pensiun, seorang pria tiba-tiba bereinkarnasi ke dunia lain. Namun, ia tidak terlahir sebagai pahlawan, bangsawan, atau penyihir hebat. Ia justru menjadi seekor kuda jantan yang memiliki kemampuan khusus dan dibutuhkan oleh para pemilik peternakan di dunia tersebut.\n\nDengan pengalaman hidup dari dunia sebelumnya, ia berusaha beradaptasi dengan tubuh serta peran barunya. Di tengah kehidupan sebagai pejantan unggulan, ia berhadapan dengan pemilik, hewan-hewan lain, dan berbagai situasi unik yang tidak pernah ia bayangkan. Kisah ini memadukan unsur isekai, komedi, dan kehidupan sehari-hari dengan sudut pandang yang tidak biasa.",
+   "total_chapters": 4,
+   "missing_chapters": [],
+   "latest": {
+    "n": 4,
+    "u": "?ch=4",
+    "d": "2026-12-14"
+   },
+   "last3": [
+    {
+     "n": 2,
+     "u": "?ch=2",
+     "d": "2026-12-14"
+    },
+    {
+     "n": 3,
+     "u": "?ch=3",
+     "d": "2026-12-14"
+    },
+    {
+     "n": 4,
+     "u": "?ch=4",
      "d": "2026-12-14"
     }
    ],
