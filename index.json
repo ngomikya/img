@@ -1,5 +1,5 @@
 {
- "total": 131,
+ "total": 132,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -6572,6 +6572,56 @@
     {
      "n": 4,
      "u": "?ch=4",
+     "d": "2026-12-14"
+    }
+   ],
+   "upd": "2026-12-14"
+  },
+  {
+   "slug": "dearest-nemesis",
+   "title": "My Dearest Nemesis",
+   "folder": "komik",
+   "komikup_slug": "my-dearest-nemesis",
+   "mangaupdates": {
+    "series_id": 6913829127,
+    "title": "Qin'ai De Siduitou",
+    "matched_title": "My Dearest Nemesis",
+    "url": "https://www.mangaupdates.com/series/36cbcp3/qin-ai-de-siduitou",
+    "type": "Manhua",
+    "year": "2023"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/12/05/20261205093026_73c65c79562892d0_d645f52d.jpg",
+   "alt_title": "Musuh Bebuyutanku Tersayang",
+   "genres": [
+    "Comedy",
+    "Drama",
+    "Romance",
+    "Shoujo Ai",
+    "Slice of Life",
+    "Yuri"
+   ],
+   "synopsis": "Baek Su-jeong dikenal sebagai karyawan berprestasi yang tegas dan sulit dikalahkan di dunia kerja. Hidupnya mulai berubah ketika Ban Ju-yeon bergabung sebagai atasannya. Ju-yeon tampak sempurna, tetapi sikapnya yang menyebalkan membuat Su-jeong langsung menganggapnya sebagai musuh bebuyutan. Hubungan mereka semakin rumit saat Su-jeong menyadari bahwa Ju-yeon adalah sosok misterius yang pernah dekat dengannya melalui permainan daring pada masa lalu.\n\nDi balik persaingan, pertengkaran, dan perbedaan kepribadian, perlahan muncul perasaan yang tidak bisa mereka abaikan. Su-jeong harus menghadapi kenangan lama, rahasia identitas Ju-yeon, serta dilema antara mempertahankan jarak atau membuka hati. Ketika batas antara rivalitas dan ketertarikan mulai menghilang, keduanya dipaksa memahami bahwa musuh terdekat bisa saja menjadi orang yang paling berarti.",
+   "total_chapters": 7,
+   "missing_chapters": [],
+   "latest": {
+    "n": 7,
+    "u": "?ch=7",
+    "d": "2026-12-14"
+   },
+   "last3": [
+    {
+     "n": 5,
+     "u": "?ch=5",
+     "d": "2026-12-14"
+    },
+    {
+     "n": 6,
+     "u": "?ch=6",
+     "d": "2026-12-14"
+    },
+    {
+     "n": 7,
+     "u": "?ch=7",
      "d": "2026-12-14"
     }
    ],
