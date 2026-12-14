@@ -1,5 +1,5 @@
 {
- "total": 92,
+ "total": 93,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -4690,6 +4690,53 @@
     {
      "n": 193,
      "u": "?ch=193",
+     "d": "2026-12-14"
+    }
+   ],
+   "upd": "2026-12-14"
+  },
+  {
+   "slug": "chronicles-lazy-sovereign",
+   "title": "Chronicles Of The Lazy Sovereign",
+   "folder": "komik",
+   "komikup_slug": "chronicles-of-the-lazy-sovereign",
+   "mangaupdates": {
+    "series_id": 20339859531,
+    "title": "Chronicles of the Lazy Sovereign",
+    "matched_title": "Chronicles of the Lazy Sovereign",
+    "url": "https://www.mangaupdates.com/series/9cdts23/chronicles-of-the-lazy-sovereign",
+    "type": "Manhwa",
+    "year": "2025"
+   },
+   "cover": "https://thumbnail.komiku.org/img/upload/chronicles_of_the_lazy_sovereign/img_6874b13d061816.77732278.jpg",
+   "alt_title": "Catatan Sang Penguasa Pemalas",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Martial Arts"
+   ],
+   "synopsis": "Cerita ini mengikuti perjalanan seorang penguasa yang memiliki sifat malas namun memiliki kecerdasan luar biasa dalam mengatur kerajaannya tanpa harus terlibat langsung dalam urusan sehari-hari. Dalam upayanya mempertahankan kedamaian dan keamanan negeri, ia memanfaatkan strategi yang unik dan tidak biasa, yang membuatnya berbeda dari pemimpin pada umumnya. \n\nSeiring waktu, penguasa ini menghadapi berbagai tantangan yang menguji kesabaran, kebijaksanaan, dan kemampuan adaptasinya. Ia dibantu oleh sekutu terdekat yang setia yang selalu siap membantu dalam menghadapi konspirasi dan ancaman dari luar. Komik ini menyuguhkan perjalanan penuh warna tentang bagaimana kekuatan otak dapat mengalahkan kekuatan fisik dalam kepemimpinan.",
+   "total_chapters": 75,
+   "missing_chapters": [],
+   "latest": {
+    "n": 75,
+    "u": "?ch=75",
+    "d": "2026-12-14"
+   },
+   "last3": [
+    {
+     "n": 73,
+     "u": "?ch=73",
+     "d": "2026-12-14"
+    },
+    {
+     "n": 74,
+     "u": "?ch=74",
+     "d": "2026-12-14"
+    },
+    {
+     "n": 75,
+     "u": "?ch=75",
      "d": "2026-12-14"
     }
    ],
