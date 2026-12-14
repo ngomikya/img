@@ -1,5 +1,5 @@
 {
- "total": 26,
+ "total": 30,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -1474,6 +1474,202 @@
     {
      "n": 37,
      "u": "?ch=37",
+     "d": "2026-12-14"
+    }
+   ],
+   "upd": "2026-12-14"
+  },
+  {
+   "slug": "chairman-who-just-wants",
+   "title": "The Chairman Who Just Wants to Slack Off",
+   "folder": "komik",
+   "komikup_slug": "the-chairman-who-just-wants-to-slack-off",
+   "mangaupdates": {
+    "series_id": 8464846361,
+    "title": "The Chairman Who Just Wants to Slack Off",
+    "matched_title": "The Chairman Who Just Wants to Slack Off",
+    "url": "https://www.mangaupdates.com/series/3vzr195/the-chairman-who-just-wants-to-slack-off",
+    "type": "Manhwa",
+    "year": "2026"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/06/29/20260629194532_38bcd5a0586f67d6_1d284584.webp",
+   "alt_title": "Ketua Direksi yang Cuma Ingin Santai",
+   "genres": [
+    "Comedy",
+    "Drama",
+    "Seinen",
+    "Slice of Life"
+   ],
+   "synopsis": "Di usia muda, seorang pewaris tak terduga tiba-tiba duduk di kursi ketua direksi. Alih-alih mengejar rapat maraton dan lembur tiada akhir, ia punya satu visi sederhana: hidup santai tanpa menjatuhkan perusahaan. Dengan intuisi bisnis yang tajam namun gaya kerja low effort high impact, ia merancang sistem delegasi, otomasi, dan strategi diam-diam yang bikin dewan bingung sekaligus kagum.\n\nSayangnya, dunia korporat tidak pernah benar-benar damai. Kompetitor menunggu celah, media haus sensasi, dan internal perusahaan penuh dinamika. Bersama sekretaris cerdas yang jadi tandem andalan, sang ketua harus menjaga citra, menangkis intrik, dan tetap chill. Dalam prosesnya, ia belajar bahwa bersantai itu seni, dan seni itu butuh strategi yang lebih rapi dari kelihatannya.",
+   "total_chapters": 41,
+   "missing_chapters": [],
+   "latest": {
+    "n": 41,
+    "u": "?ch=41",
+    "d": "2026-12-14"
+   },
+   "last3": [
+    {
+     "n": 39,
+     "u": "?ch=39",
+     "d": "2026-12-14"
+    },
+    {
+     "n": 40,
+     "u": "?ch=40",
+     "d": "2026-12-14"
+    },
+    {
+     "n": 41,
+     "u": "?ch=41",
+     "d": "2026-12-14"
+    }
+   ],
+   "upd": "2026-12-14"
+  },
+  {
+   "slug": "great-mage-returns-after",
+   "title": "The Great Mage Returns After 4000 Years",
+   "folder": "komik",
+   "komikup_slug": "the-great-mage-returns-after-4000-years",
+   "mangaupdates": {
+    "series_id": 17066552636,
+    "title": "The Archmage Returns After 4000 Years",
+    "matched_title": "The Great Mage Returns After 4000 Years",
+    "url": "https://www.mangaupdates.com/series/7u8zgak/the-archmage-returns-after-4000-years",
+    "type": "Manhwa",
+    "year": "2020"
+   },
+   "cover": "https://thumbnail.komiku.org/img/upload/the_great_mage_returns_after_4000_years/img_685cfc47030a27.02417458.jpg",
+   "alt_title": "Nekatnya Penyihir Hebat Kembali Setelah Empat Ribu Tahun",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy"
+   ],
+   "synopsis": "Setelah tidur selama empat ribu tahun, seorang penyihir legendaris terbangun dan menemukan dunia yang telah berubah jauh dari masa kejayaannya. Dengan kekuatan luar biasa yang masih dimilikinya, ia memutuskan untuk kembali menaklukkan dunia sihir yang penuh konflik dan intrik.\n\nDalam perjalanannya, sang penyihir menghadapi banyak tantangan mulai dari musuh berbahaya hingga aliansi yang rumit. Dia bertekad untuk mengembalikan kejayaan masa lalu sekaligus melindungi orang-orang yang dianggapnya penting dalam hidup barunya yang penuh perjuangan.",
+   "total_chapters": 287,
+   "missing_chapters": [],
+   "latest": {
+    "n": 287,
+    "u": "?ch=287",
+    "d": "2026-12-14"
+   },
+   "last3": [
+    {
+     "n": 285,
+     "u": "?ch=285",
+     "d": "2026-12-14"
+    },
+    {
+     "n": 286,
+     "u": "?ch=286",
+     "d": "2026-12-14"
+    },
+    {
+     "n": 287,
+     "u": "?ch=287",
+     "d": "2026-12-14"
+    }
+   ],
+   "upd": "2026-12-14"
+  },
+  {
+   "slug": "how-survive-horror-novel",
+   "title": "How to Survive in the Horror Novel I Wrote",
+   "folder": "komik",
+   "komikup_slug": "how-to-survive-in-the-horror-novel-i-wrote",
+   "mangaupdates": {
+    "series_id": 60248578567,
+    "title": "Conquering My Own Horror Novel",
+    "matched_title": "How to Survive in the Horror Novel I Wrote",
+    "url": "https://www.mangaupdates.com/series/roeg4qv/conquering-my-own-horror-novel",
+    "type": "Manhwa",
+    "year": "2026"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/09/20/20260920013009_7afaac99279b34b7_cfc6d47f.webp",
+   "alt_title": "Cara Bertahan Hidup di Novel Horor yang Kutulis",
+   "genres": [
+    "Comedy",
+    "Horror",
+    "Josei",
+    "Romance",
+    "Webtoons"
+   ],
+   "synopsis": "Seorang penulis terbangun di dalam novel horor yang ia ciptakan sendiri. Masalahnya, ia tidak menjadi tokoh utama atau pahlawan, melainkan salah satu karakter yang memiliki peluang hidup sangat kecil. Setiap sudut dunia tersebut dipenuhi kutukan, pembunuhan, dan kejadian mengerikan yang dulu hanya ia anggap sebagai bagian dari cerita.\n\nDengan berbekal pengetahuan tentang alur, karakter, dan akhir cerita, ia berusaha mengubah nasibnya sebelum semua tragedi terjadi. Namun, dunia novel mulai menyimpang dari naskah asli, membuat informasi yang ia andalkan semakin tidak dapat dipercaya. Untuk bertahan hidup, ia harus memecahkan misteri di balik horor tersebut sekaligus menghadapi konsekuensi dari cerita yang pernah ia tulis.",
+   "total_chapters": 19,
+   "missing_chapters": [],
+   "latest": {
+    "n": 19,
+    "u": "?ch=19",
+    "d": "2026-12-14"
+   },
+   "last3": [
+    {
+     "n": 17,
+     "u": "?ch=17",
+     "d": "2026-12-14"
+    },
+    {
+     "n": 18,
+     "u": "?ch=18",
+     "d": "2026-12-14"
+    },
+    {
+     "n": 19,
+     "u": "?ch=19",
+     "d": "2026-12-14"
+    }
+   ],
+   "upd": "2026-12-14"
+  },
+  {
+   "slug": "true-education",
+   "title": "True Education",
+   "folder": "komik",
+   "komikup_slug": "true-education",
+   "mangaupdates": {
+    "series_id": 36759065953,
+    "title": "Get Schooled",
+    "matched_title": "True Education",
+    "url": "https://www.mangaupdates.com/series/gvxectd/get-schooled",
+    "type": "Manhwa",
+    "year": "2020"
+   },
+   "cover": "https://thumbnail.komiku.org/uploads/manga/true-education/manga_thumbnail-Manhwa-True-Education.png",
+   "alt_title": "Pendidikan Sejati",
+   "genres": [
+    "Action",
+    "Drama",
+    "School life",
+    "Seinen"
+   ],
+   "synopsis": "True Education mengisahkan perjalanan seorang guru muda yang penuh semangat dalam menginspirasi murid-muridnya di sebuah sekolah yang penuh tantangan. Dalam perjalanannya, ia tidak hanya mengajarkan ilmu pengetahuan tetapi juga nilai-nilai kehidupan yang penting untuk membentuk karakter para siswa.\n\nCerita ini juga menyoroti konflik dan dinamika sosial di lingkungan sekolah, di mana guru dan murid berusaha mengatasi berbagai kesulitan bersama. Melalui kerja keras dan ketulusan, mereka belajar bahwa pendidikan sejati bukan hanya soal buku tetapi juga tentang mengembangkan potensi dan kebijaksanaan hidup.",
+   "total_chapters": 252,
+   "missing_chapters": [
+    142.2,
+    143.5,
+    156.1
+   ],
+   "latest": {
+    "n": 256,
+    "u": "?ch=256",
+    "d": "2026-12-14"
+   },
+   "last3": [
+    {
+     "n": 251,
+     "u": "?ch=251",
+     "d": "2026-12-14"
+    },
+    {
+     "n": 252,
+     "u": "?ch=252",
+     "d": "2026-12-14"
+    },
+    {
+     "n": 256,
+     "u": "?ch=256",
      "d": "2026-12-14"
     }
    ],
