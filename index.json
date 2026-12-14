@@ -1,5 +1,5 @@
 {
- "total": 139,
+ "total": 140,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -6958,6 +6958,54 @@
     {
      "n": 21,
      "u": "?ch=21",
+     "d": "2026-12-14"
+    }
+   ],
+   "upd": "2026-12-14"
+  },
+  {
+   "slug": "kuroneko-nyango-no-bouken",
+   "title": "Kuroneko Nyango no Bouken Reboot",
+   "folder": "komik",
+   "komikup_slug": "kuroneko-nyango-no-bouken-reboot",
+   "mangaupdates": {
+    "series_id": 67612423929,
+    "title": "Kuroneko Nyango no Bouken Reboot",
+    "matched_title": "Kuroneko Nyango no Bouken Reboot",
+    "url": "https://www.mangaupdates.com/series/v26ow6x/kuroneko-nyango-no-bouken-reboot",
+    "type": "Manga",
+    "year": "2025"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/12/09/20261209144511_815a9867f186e3c0_c5676fae.jpg",
+   "alt_title": "Petualangan Nyango si Kucing Hitam: Reboot",
+   "genres": [
+    "Adventure",
+    "Fantasy",
+    "Isekai",
+    "Magic"
+   ],
+   "synopsis": "Nyango adalah seekor kucing hitam yang menjalani petualangan penuh kejutan di dunia yang luas dan tidak selalu ramah. Dengan rasa ingin tahu yang besar, ia menjelajahi berbagai tempat, bertemu makhluk-makhluk unik, serta menghadapi situasi kocak yang menguji keberanian dan kecerdasannya.\n\nDalam versi Reboot, kisah Nyango hadir kembali dengan nuansa baru, menyoroti perjalanan, pertemanan, dan tantangan yang harus ia lewati. Setiap petualangan membawa pengalaman berbeda, sekaligus memperlihatkan bagaimana seekor kucing kecil dapat menemukan arti keberanian di tengah dunia yang penuh misteri.",
+   "total_chapters": 19,
+   "missing_chapters": [],
+   "latest": {
+    "n": 11.1,
+    "u": "?ch=11.1",
+    "d": "2026-12-14"
+   },
+   "last3": [
+    {
+     "n": 10.1,
+     "u": "?ch=10.1",
+     "d": "2026-12-14"
+    },
+    {
+     "n": 10.2,
+     "u": "?ch=10.2",
+     "d": "2026-12-14"
+    },
+    {
+     "n": 11.1,
+     "u": "?ch=11.1",
      "d": "2026-12-14"
     }
    ],
