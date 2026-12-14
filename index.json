@@ -1,5 +1,5 @@
 {
- "total": 93,
+ "total": 94,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -4737,6 +4737,53 @@
     {
      "n": 75,
      "u": "?ch=75",
+     "d": "2026-12-14"
+    }
+   ],
+   "upd": "2026-12-14"
+  },
+  {
+   "slug": "inaka-no-home-center",
+   "title": "Inaka no Home Center Otoko no Jiyuu na Isekai Seikatsu",
+   "folder": "komik",
+   "komikup_slug": "inaka-no-home-center-otoko-no-jiyuu-na-isekai-seikatsu",
+   "mangaupdates": {
+    "series_id": 34980700200,
+    "title": "Inaka no Home Center Otoko no Jiyuu na Isekai Seikatsu",
+    "matched_title": "Inaka no Home Center Otoko no Jiyuu na Isekai Seikatsu",
+    "url": "https://www.mangaupdates.com/series/g2ilt0o/inaka-no-home-center-otoko-no-jiyuu-na-isekai-seikatsu",
+    "type": "Manga",
+    "year": "2018"
+   },
+   "cover": "https://thumbnail.komiku.org/uploads/manga/inaka-no-home-center-otoko-no-jiyuu-na-isekai-seikatsu/manga_thumbnail-Manga-Inaka-no-Home-Center-Otoko-no-Jiyuu-na-Isekai-Seikatsu.jpg",
+   "alt_title": "Pria Pusat Perlengkapan Rumah Desa dan Kehidupan Bebasnya di Dunia Lain",
+   "genres": [
+    "Fantasy",
+    "Shounen",
+    "Slice of Life"
+   ],
+   "synopsis": "Seorang pria biasa yang bekerja di pusat perlengkapan rumah di pedesaan tiba-tiba terlempar ke dunia lain yang penuh dengan petualangan dan tantangan unik. Dengan keahliannya di bidang peralatan rumah tangga dan pengalaman sehari-hari, ia memulai kehidupan baru yang penuh kebebasan dan eksplorasi tanpa batas. \n\nDi dunia baru ini, ia menggunakan pengetahuannya untuk membantu penduduk sekitar sekaligus membangun tempat tinggal yang nyaman dan fungsional. Komik ini mengeksplorasi bagaimana keseharian sederhana dan kepraktisan dapat menjadi kunci keberhasilan di dunia fantasi yang rumit.",
+   "total_chapters": 96,
+   "missing_chapters": [],
+   "latest": {
+    "n": 85,
+    "u": "?ch=85",
+    "d": "2026-12-14"
+   },
+   "last3": [
+    {
+     "n": 83.2,
+     "u": "?ch=83.2",
+     "d": "2026-12-14"
+    },
+    {
+     "n": 84,
+     "u": "?ch=84",
+     "d": "2026-12-14"
+    },
+    {
+     "n": 85,
+     "u": "?ch=85",
      "d": "2026-12-14"
     }
    ],
