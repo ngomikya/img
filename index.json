@@ -1,5 +1,5 @@
 {
- "total": 146,
+ "total": 147,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -7301,6 +7301,54 @@
     {
      "n": 6,
      "u": "?ch=6",
+     "d": "2026-12-14"
+    }
+   ],
+   "upd": "2026-12-14"
+  },
+  {
+   "slug": "mechanic-slayer",
+   "title": "Mechanic: Slayer",
+   "folder": "komik",
+   "komikup_slug": "mechanic-slayer",
+   "mangaupdates": {
+    "series_id": 36590646514,
+    "title": "Mechanic: Slayer",
+    "matched_title": "Mechanic: Slayer",
+    "url": "https://www.mangaupdates.com/series/gt54jjm/mechanic-slayer",
+    "type": "Manhwa",
+    "year": "2026"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/11/04/20261104001535_383e9ecec1e62fdd_e712a3c6.webp",
+   "alt_title": "Mekanik: Pembantai",
+   "genres": [
+    "Action",
+    "Fantasy",
+    "Sci-fi",
+    "Shounen"
+   ],
+   "synopsis": "Belum ada isi.\n\nBelum ada isi.",
+   "total_chapters": 26,
+   "missing_chapters": [],
+   "latest": {
+    "n": 26,
+    "u": "?ch=26",
+    "d": "2026-12-14"
+   },
+   "last3": [
+    {
+     "n": 24,
+     "u": "?ch=24",
+     "d": "2026-12-14"
+    },
+    {
+     "n": 25,
+     "u": "?ch=25",
+     "d": "2026-12-14"
+    },
+    {
+     "n": 26,
+     "u": "?ch=26",
      "d": "2026-12-14"
     }
    ],
