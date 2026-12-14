@@ -1,5 +1,5 @@
 {
- "total": 115,
+ "total": 116,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -5798,6 +5798,53 @@
     {
      "n": 117,
      "u": "?ch=117",
+     "d": "2026-12-14"
+    }
+   ],
+   "upd": "2026-12-14"
+  },
+  {
+   "slug": "genius-grandson-loan-shark",
+   "title": "Genius Grandson of the Loan Shark King",
+   "folder": "komik",
+   "komikup_slug": "genius-grandson-of-the-loan-shark-king",
+   "mangaupdates": {
+    "series_id": 32119428592,
+    "title": "Genius Grandson of the Loan Shark King",
+    "matched_title": "Genius Grandson of the Loan Shark King",
+    "url": "https://www.mangaupdates.com/series/er72tps/genius-grandson-of-the-loan-shark-king",
+    "type": "Manhwa",
+    "year": "2024"
+   },
+   "cover": "https://thumbnail.komiku.org/uploads/manga/genius-grandson-of-the-loan-shark-king/manga_thumbnail-A2-Genius-Grandson-of-the-Loan-Shark-King.jpg",
+   "alt_title": "Cucu Jenius Raja Rentenir",
+   "genres": [
+    "Action",
+    "Drama",
+    "Seinen"
+   ],
+   "synopsis": "Cerita ini mengikuti kisah seorang pemuda jenius yang secara tak terduga menjadi pewaris bisnis rentenir keluarganya. Dengan kecerdasan dan kecakapan strategis, dia berusaha membangun kerajaan finansial, menghadapi berbagai tantangan dan intrik yang datang dari dalam maupun luar keluarga. Di tengah dunia yang keras dan penuh tipu daya, ia belajar merangkul kekuatan serta kelemahan dirinya untuk mempertahankan warisan ayahnya.\n\nSelain perjuangan menghadapi kompetitor dan musuh bisnis, sang protagonis juga berhadapan dengan konflik pribadi dan hubungan yang rumit bersama orang-orang terdekatnya. Cerita ini mengeksplorasi bagaimana kecerdasan dan rasa keadilan dapat berpadu untuk menciptakan perubahan di dunia yang penuh dengan ketidakpastian dan bahaya, sekaligus menggambarkan dinamika kekuasaan dalam bisnis keluarga yang unik dan menegangkan.",
+   "total_chapters": 133,
+   "missing_chapters": [],
+   "latest": {
+    "n": 133,
+    "u": "?ch=133",
+    "d": "2026-12-14"
+   },
+   "last3": [
+    {
+     "n": 131,
+     "u": "?ch=131",
+     "d": "2026-12-14"
+    },
+    {
+     "n": 132,
+     "u": "?ch=132",
+     "d": "2026-12-14"
+    },
+    {
+     "n": 133,
+     "u": "?ch=133",
      "d": "2026-12-14"
     }
    ],
