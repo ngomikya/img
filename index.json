@@ -1,5 +1,5 @@
 {
- "total": 105,
+ "total": 106,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -5304,6 +5304,56 @@
     {
      "n": 144,
      "u": "?ch=144",
+     "d": "2026-12-14"
+    }
+   ],
+   "upd": "2026-12-14"
+  },
+  {
+   "slug": "hitoribocchi-no-isekai-kouryaku",
+   "title": "Hitoribocchi no Isekai Kouryaku",
+   "folder": "komik",
+   "komikup_slug": "hitoribocchi-no-isekai-kouryaku",
+   "mangaupdates": {
+    "series_id": 43846934554,
+    "title": "Hitoribocchi no Isekai Kouryaku",
+    "matched_title": "Hitoribocchi no Isekai Kouryaku",
+    "url": "https://www.mangaupdates.com/series/k55bz8a/hitoribocchi-no-isekai-kouryaku",
+    "type": "Manga",
+    "year": "2019"
+   },
+   "cover": "https://thumbnail.komiku.org/uploads/manga/hitoribocchi-no-isekai-kouryaku/manga_thumbnail-A2-Hitoribocchi-no-Isekai-Kouryaku.jpg",
+   "alt_title": "Strategi Bertahan Hidup Bocchi di Dunia Lain",
+   "genres": [
+    "Adventure",
+    "Comedy",
+    "Fantasy",
+    "Harem",
+    "Isekai",
+    "Romance"
+   ],
+   "synopsis": "Cerita ini mengikuti bocchi, seorang gadis pemalu dan pendiam yang tiba-tiba terlempar ke dunia fantasi. Di sana, dia berusaha memahami lingkungan barunya sembari beradaptasi dengan berbagai situasi sulit yang menguji keberanian dan kecerdasannya. Bocchi berharap bisa menemukan tempatnya di dunia baru ini dan mengatasi rasa kesendiriannya.\n\nSeiring berjalannya waktu, bocchi bertemu dengan berbagai makhluk dan karakter unik yang membantunya tumbuh. Bersama mereka, dia belajar arti persahabatan dan kekuatan menghadapi rintangan yang tidak pernah dia bayangkan sebelumnya, menjadikan perjalanan ini sebagai petualangan yang penuh pelajaran berharga.",
+   "total_chapters": 341,
+   "missing_chapters": [],
+   "latest": {
+    "n": 342,
+    "u": "?ch=342",
+    "d": "2026-12-14"
+   },
+   "last3": [
+    {
+     "n": 340,
+     "u": "?ch=340",
+     "d": "2026-12-14"
+    },
+    {
+     "n": 341,
+     "u": "?ch=341",
+     "d": "2026-12-14"
+    },
+    {
+     "n": 342,
+     "u": "?ch=342",
      "d": "2026-12-14"
     }
    ],
