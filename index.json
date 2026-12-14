@@ -1,5 +1,5 @@
 {
- "total": 83,
+ "total": 84,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -4257,6 +4257,57 @@
     {
      "n": 92,
      "u": "?ch=92",
+     "d": "2026-12-14"
+    }
+   ],
+   "upd": "2026-12-14"
+  },
+  {
+   "slug": "dwarf-no-saikyou-kenshi",
+   "title": "Dwarf no Saikyou Kenshi, Elf no Youjo ni Tensei shite Mitame mo Saikyou ni Naru!",
+   "folder": "komik",
+   "komikup_slug": "dwarf-no-saikyou-kenshi-elf-no-youjo-ni-tensei-shite-mitame-mo-saikyou-ni-naru",
+   "mangaupdates": {
+    "series_id": 57351651867,
+    "title": "Dwarf no Saikyou Kenshi, Elf no Youjo ni Tensei Shite Mitame mo Saikyou ni Naru!",
+    "matched_title": "Dwarf no Saikyou Kenshi, Elf no Youjo ni Tensei Shite Mitame mo Saikyou ni Naru!",
+    "url": "https://www.mangaupdates.com/series/qchoxsr/dwarf-no-saikyou-kenshi-elf-no-youjo-ni-tensei-shite-mitame-mo-saikyou-ni-naru",
+    "type": "Manga",
+    "year": "2026"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/11/24/20261124194534_1f87b54f0481d655_2d037d9b.webp",
+   "alt_title": "Pendekar Pedang Terkuat dari Ras Dwarf Bereinkarnasi Menjadi Gadis Elf Cilik dan Menjadi Terkuat dalam Penampilan Juga!",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Comedy",
+    "Ecchi",
+    "Fantasy",
+    "Gender Bender",
+    "Reincarnation"
+   ],
+   "synopsis": "Seorang pendekar pedang dwarf yang dikenal sebagai petarung terkuat harus mengakhiri hidupnya setelah melewati masa penuh pertempuran. Namun, takdir memberinya kesempatan kedua melalui reinkarnasi. Ia terlahir kembali sebagai seorang gadis elf cilik dengan wajah imut dan tubuh mungil, sangat bertolak belakang dengan sosoknya di kehidupan sebelumnya.\n\nMeski penampilannya terlihat lemah dan menggemaskan, kemampuan bertarung, pengalaman, serta naluri seorang pendekar legendaris masih melekat dalam dirinya. Dengan identitas baru dan ras yang berbeda, ia menghadapi dunia yang kembali dipenuhi konflik, sambil berusaha beradaptasi dengan tubuh barunya. Perjalanan ini menghadirkan perpaduan aksi fantasi, komedi, dan kejutan dari seorang petarung veteran yang kini tampak seperti anak kecil.",
+   "total_chapters": 3,
+   "missing_chapters": [],
+   "latest": {
+    "n": 3,
+    "u": "?ch=3",
+    "d": "2026-12-14"
+   },
+   "last3": [
+    {
+     "n": 1,
+     "u": "?ch=1",
+     "d": "2026-12-14"
+    },
+    {
+     "n": 2,
+     "u": "?ch=2",
+     "d": "2026-12-14"
+    },
+    {
+     "n": 3,
+     "u": "?ch=3",
      "d": "2026-12-14"
     }
    ],
