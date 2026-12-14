@@ -1,5 +1,5 @@
 {
- "total": 136,
+ "total": 137,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -6814,6 +6814,55 @@
     {
      "n": 22,
      "u": "?ch=22",
+     "d": "2026-12-14"
+    }
+   ],
+   "upd": "2026-12-14"
+  },
+  {
+   "slug": "tanbo-de-hirotta-onna",
+   "title": "Tanbo de Hirotta Onna Kishi, Inaka de Ore no Yome da to Omowareteiru",
+   "folder": "komik",
+   "komikup_slug": "tanbo-de-hirotta-onna-kishi-inaka-de-ore-no-yome-da-to-omowareteiru",
+   "mangaupdates": {
+    "series_id": 42660213665,
+    "title": "Tanbo de Hirotta Onna Kishi, Inaka de Ore no Yome da to Omowareteiru",
+    "matched_title": "Tanbo de Hirotta Onna Kishi, Inaka de Ore no Yome da to Omowareteiru",
+    "url": "https://www.mangaupdates.com/series/jlisfj5/tanbo-de-hirotta-onna-kishi-inaka-de-ore-no-yome-da-to-omowareteiru",
+    "type": "Manga",
+    "year": "2023"
+   },
+   "cover": "https://thumbnail.komiku.org/uploads/manga/tanbo-de-hirotta-onna-kishi-inaka-de-ore-no-yome-da-to-omowareteiru/manga_thumbnail-Head-Tanbo-de-Hirotta-Onna-Kishi-Inaka-de-Ore-no-Yome-da-to-Omowareteiru.jpg",
+   "alt_title": "Kesatria Wanita yang Kutemukan di Sawah Dianggap Istriku di Desa",
+   "genres": [
+    "Fantasy",
+    "Isekai",
+    "Romance",
+    "Shounen",
+    "Slice of Life"
+   ],
+   "synopsis": "Cerita ini mengisahkan seorang pria yang tinggal di sebuah desa kecil dan secara tak terduga menemukan seorang wanita misterius yang ternyata adalah seorang kesatria. Wanita ini ditemukan dekat area persawahan, dan sejak saat itu, penduduk desa mulai menganggapnya sebagai istri si pria. Hubungan mereka yang unik tumbuh di tengah tradisi dan cara hidup pedesaan yang sederhana.\n\nMeskipun berada di lingkungan yang penuh tantangan, keduanya mulai saling mengenal dan menguatkan satu sama lain. Kisah ini menampilkan bagaimana kedekatan yang tidak biasa berkembang menjadi ikatan yang kuat, diiringi dengan konflik dan penerimaan dari warga desa yang awalnya ragu dengan kehadiran wanita kesatria tersebut.",
+   "total_chapters": 47,
+   "missing_chapters": [],
+   "latest": {
+    "n": 47,
+    "u": "?ch=47",
+    "d": "2026-12-14"
+   },
+   "last3": [
+    {
+     "n": 45,
+     "u": "?ch=45",
+     "d": "2026-12-14"
+    },
+    {
+     "n": 46,
+     "u": "?ch=46",
+     "d": "2026-12-14"
+    },
+    {
+     "n": 47,
+     "u": "?ch=47",
      "d": "2026-12-14"
     }
    ],
