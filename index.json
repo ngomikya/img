@@ -1,5 +1,5 @@
 {
- "total": 67,
+ "total": 68,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -3480,6 +3480,55 @@
     {
      "n": 2.2,
      "u": "?ch=2.2",
+     "d": "2026-12-14"
+    }
+   ],
+   "upd": "2026-12-14"
+  },
+  {
+   "slug": "wimp-strategy-guide-conquer",
+   "title": "A Wimp's Strategy Guide to Conquer the Tower",
+   "folder": "komik",
+   "komikup_slug": "a-wimps-strategy-guide-to-conquer-the-tower",
+   "mangaupdates": {
+    "series_id": 29930709927,
+    "title": "A Wimp's Tower Strategy Guide",
+    "matched_title": "A Wimp's Strategy Guide to Conquer the Tower",
+    "url": "https://www.mangaupdates.com/series/dqzyzl3/a-wimp-s-tower-strategy-guide",
+    "type": "Manhwa",
+    "year": "2025"
+   },
+   "cover": "https://thumbnail.komiku.org/img/upload/a_wimp_s_strategy_guide_to_conquer_the_tower/img_69748f55e738c7.02849616.webp",
+   "alt_title": "Panduan Si Penakut Menyusuri Menara",
+   "genres": [
+    "Action",
+    "Comedy",
+    "Fantasy",
+    "Shounen",
+    "Strategy"
+   ],
+   "synopsis": "Cerita ini mengikuti perjuangan seorang pemuda yang dikenal sebagai si penakut dalam menghadapi tantangan besar di sebuah menara misterius. Ia harus belajar mengatasi rasa takut dan mengasah kemampuan bertarungnya untuk melangkah lebih tinggi dan menghadapi musuh yang kuat di setiap lantai. Dengan strategi yang matang dan kecerdikan, ia perlahan membuka rahasia di balik menara tersebut.\n\nSepanjang perjalanan, ia juga bertemu dengan berbagai karakter yang membantunya tumbuh dan memahami arti keberanian sejati. Meski banyak rintangan dan kegagalan, semangatnya tidak pernah padam dan dia terus berusaha menaklukkan menara dengan cara yang unik serta penuh strategi.",
+   "total_chapters": 59,
+   "missing_chapters": [],
+   "latest": {
+    "n": 59,
+    "u": "?ch=59",
+    "d": "2026-12-14"
+   },
+   "last3": [
+    {
+     "n": 57,
+     "u": "?ch=57",
+     "d": "2026-12-14"
+    },
+    {
+     "n": 58,
+     "u": "?ch=58",
+     "d": "2026-12-14"
+    },
+    {
+     "n": 59,
+     "u": "?ch=59",
      "d": "2026-12-14"
     }
    ],
