@@ -1,5 +1,5 @@
 {
- "total": 122,
+ "total": 123,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -6134,6 +6134,54 @@
     {
      "n": 199,
      "u": "?ch=199",
+     "d": "2026-12-14"
+    }
+   ],
+   "upd": "2026-12-14"
+  },
+  {
+   "slug": "noise-ring",
+   "title": "Noise Ring",
+   "folder": "komik",
+   "komikup_slug": "noise-ring",
+   "mangaupdates": {
+    "series_id": 75190311580,
+    "title": "Noisering",
+    "matched_title": "Noise Ring",
+    "url": "https://www.mangaupdates.com/series/yjidbq4/noisering",
+    "type": "Manga",
+    "year": "2026"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/11/20/20261120014616_6e73860c896b4896_569d31b5.jpg",
+   "alt_title": "Cincin Kebisingan",
+   "genres": [
+    "Drama",
+    "Horror",
+    "Psychological",
+    "Sci-fi"
+   ],
+   "synopsis": "Belum ada isi.\n\nBelum ada isi.",
+   "total_chapters": 12,
+   "missing_chapters": [],
+   "latest": {
+    "n": 12,
+    "u": "?ch=12",
+    "d": "2026-12-14"
+   },
+   "last3": [
+    {
+     "n": 10,
+     "u": "?ch=10",
+     "d": "2026-12-14"
+    },
+    {
+     "n": 11,
+     "u": "?ch=11",
+     "d": "2026-12-14"
+    },
+    {
+     "n": 12,
+     "u": "?ch=12",
      "d": "2026-12-14"
     }
    ],
