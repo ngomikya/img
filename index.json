@@ -1,5 +1,5 @@
 {
- "total": 87,
+ "total": 88,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -4451,6 +4451,55 @@
     {
      "n": 78,
      "u": "?ch=78",
+     "d": "2026-12-14"
+    }
+   ],
+   "upd": "2026-12-14"
+  },
+  {
+   "slug": "genius-martial-arts-trainer",
+   "title": "Genius Martial Arts Trainer",
+   "folder": "komik",
+   "komikup_slug": "genius-martial-arts-trainer",
+   "mangaupdates": {
+    "series_id": 46939239188,
+    "title": "The Genius Murim Fitness Trainer",
+    "matched_title": "Genius Martial Arts Trainer",
+    "url": "https://www.mangaupdates.com/series/lkaesr8/the-genius-murim-fitness-trainer",
+    "type": "Manhwa",
+    "year": "2024"
+   },
+   "cover": "https://thumbnail.komiku.org/uploads/manga/genius-martial-arts-trainer/manga_thumbnail-A2-Genius-Martial-Arts-Trainer.jpg",
+   "alt_title": "Pelatih Seni Bela Diri Jenius",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Comedy",
+    "Fantasy",
+    "Martial Arts"
+   ],
+   "synopsis": "Komik ini mengisahkan tentang seorang pemuda yang memiliki bakat luar biasa dalam seni bela diri dan kemampuan melatih yang tak tertandingi. Ia memulai perjalanan untuk menjadi pelatih seni bela diri terbaik, menghadapi berbagai rintangan dan musuh yang kuat sembari membimbing murid-muridnya menuju kesuksesan. Dengan strategi cerdas dan teknik unik, ia mengubah siswa yang lemah menjadi petarung tangguh.\n\nDalam prosesnya, tokoh utama juga mengungkap misteri masa lalunya yang berkaitan dengan dunia seni bela diri. Kisah ini penuh dengan aksi mendebarkan, persahabatan, serta perjuangan untuk mencapai puncak kekuatan dan kehormatan. Setiap bab membawa pembaca menyelami latihan keras dan filosofi yang mendalam di balik setiap teknik yang diajarkan.",
+   "total_chapters": 141,
+   "missing_chapters": [],
+   "latest": {
+    "n": 139,
+    "u": "?ch=139",
+    "d": "2026-12-14"
+   },
+   "last3": [
+    {
+     "n": 137,
+     "u": "?ch=137",
+     "d": "2026-12-14"
+    },
+    {
+     "n": 138,
+     "u": "?ch=138",
+     "d": "2026-12-14"
+    },
+    {
+     "n": 139,
+     "u": "?ch=139",
      "d": "2026-12-14"
     }
    ],
