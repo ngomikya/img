@@ -1,5 +1,5 @@
 {
- "total": 34,
+ "total": 48,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -1867,6 +1867,691 @@
     {
      "n": 71,
      "u": "?ch=71",
+     "d": "2026-12-14"
+    }
+   ],
+   "upd": "2026-12-14"
+  },
+  {
+   "slug": "sword-art-online-unital",
+   "title": "Sword Art Online Unital Ring",
+   "folder": "komik",
+   "komikup_slug": "sword-art-online-unital-ring",
+   "mangaupdates": {
+    "series_id": 31103087580,
+    "title": "Sword Art Online: Unital Ring",
+    "matched_title": "Sword Art Online - Unital Ring",
+    "url": "https://www.mangaupdates.com/series/eadz3z0/sword-art-online-unital-ring",
+    "type": "Manga",
+    "year": "2023"
+   },
+   "cover": "https://thumbnail.komiku.org/uploads/manga/sword-art-online-unital-ring/manga_thumbnail-A2-Sword-Art-Online-Unital-Ring.jpg",
+   "alt_title": "Pedang Seni Daring Lingkaran Unital",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Drama",
+    "Fantasy",
+    "Harem",
+    "Romance",
+    "Sci-fi",
+    "Shounen"
+   ],
+   "synopsis": "Dalam dunia permainan virtual realitas bernama Unital Ring, Kirito kembali menghadapi tantangan baru yang unik dan berbeda dari petualangan sebelumnya. Di sini, semua sistem game terintegrasi menjadi satu, menciptakan sebuah dunia yang kompleks dengan berbagai tantangan yang harus dipecahkan agar bisa bertahan hidup dan kembali ke dunia nyata.\n\nKirito bersama teman-temannya harus beradaptasi dengan lingkungan baru yang penuh dengan misteri dan ancaman. Keberanian dan kekuatan mereka akan diuji, tidak hanya dalam pertarungan melawan musuh tetapi juga dalam memahami teknologi dan aturan baru yang mengatur dunia virtual ini. Petualangan mereka akan mengungkap banyak rahasia serta menguatkan ikatan persahabatan di tengah dunia digital yang terus berubah.",
+   "total_chapters": 28,
+   "missing_chapters": [],
+   "latest": {
+    "n": 22.2,
+    "u": "?ch=22.2",
+    "d": "2026-12-14"
+   },
+   "last3": [
+    {
+     "n": 21,
+     "u": "?ch=21",
+     "d": "2026-12-14"
+    },
+    {
+     "n": 22.1,
+     "u": "?ch=22.1",
+     "d": "2026-12-14"
+    },
+    {
+     "n": 22.2,
+     "u": "?ch=22.2",
+     "d": "2026-12-14"
+    }
+   ],
+   "upd": "2026-12-14"
+  },
+  {
+   "slug": "dungeon-gakuen-no-teihen",
+   "title": "Dungeon Gakuen no Teihen ni Tensei Shita kedo, Naze ka Ore ni wa Kouryaku Hon ga Aru",
+   "folder": "komik",
+   "komikup_slug": "dungeon-gakuen-no-teihen-ni-tensei-shita-kedo-naze-ka-ore-ni-wa-kouryaku-hon-ga-aru",
+   "mangaupdates": {
+    "series_id": 54236122307,
+    "title": "Dungeon Gakuen no Teihen ni Tensei Shita kedo, Naze ka Ore ni wa Kouryaku Hon ga Aru",
+    "matched_title": "Dungeon Gakuen no Teihen ni Tensei Shita kedo, Naze ka Ore ni wa Kouryaku Hon ga Aru",
+    "url": "https://www.mangaupdates.com/series/owysbsz/dungeon-gakuen-no-teihen-ni-tensei-shita-kedo-naze-ka-ore-ni-wa-kouryaku-hon-ga-aru",
+    "type": "Manga",
+    "year": "2024"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/12/09/20261209144553_6c6d87b1a1fe9bbe_4c5ddef7.jpg",
+   "alt_title": "Bereinkarnasi sebagai Siswa Terbawah di Akademi Dungeon, tetapi Entah Mengapa Aku Memiliki Buku Panduan Strategi",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy",
+    "School life",
+    "Seinen"
+   ],
+   "synopsis": "Seorang pemuda bereinkarnasi ke dalam dunia novel fantasi dan mendapati dirinya menjadi siswa dengan peringkat terendah di Akademi Dungeon. Alih-alih terlahir sebagai tokoh utama atau bangsawan berbakat, ia justru berada di posisi yang penuh risiko, dengan kemampuan terbatas dan masa depan yang tampaknya sudah ditentukan untuk berakhir buruk.\n\nNamun, ia memiliki sebuah buku panduan strategi yang berisi informasi penting tentang dungeon, karakter, jebakan, serta berbagai peristiwa yang akan terjadi. Dengan memanfaatkan pengetahuan tersebut, ia berusaha mengubah nasibnya sedikit demi sedikit. Di tengah persaingan akademi, monster berbahaya, dan konspirasi tersembunyi, sang siswa terbawah harus membuktikan bahwa informasi yang tepat bisa menjadi senjata paling kuat.",
+   "total_chapters": 8,
+   "missing_chapters": [],
+   "latest": {
+    "n": 8,
+    "u": "?ch=8",
+    "d": "2026-12-14"
+   },
+   "last3": [
+    {
+     "n": 6,
+     "u": "?ch=6",
+     "d": "2026-12-14"
+    },
+    {
+     "n": 7,
+     "u": "?ch=7",
+     "d": "2026-12-14"
+    },
+    {
+     "n": 8,
+     "u": "?ch=8",
+     "d": "2026-12-14"
+    }
+   ],
+   "upd": "2026-12-14"
+  },
+  {
+   "slug": "childhood-friend-zenith",
+   "title": "Childhood Friend Of The Zenith",
+   "folder": "komik",
+   "komikup_slug": "childhood-friend-of-the-zenith",
+   "mangaupdates": {
+    "series_id": 72969228759,
+    "title": "Shadow of the Supreme",
+    "matched_title": "Childhood Friend of the Zenith",
+    "url": "https://www.mangaupdates.com/series/xirzt93/shadow-of-the-supreme",
+    "type": "Manhwa",
+    "year": "2024"
+   },
+   "cover": "https://thumbnail.komiku.org/uploads/manga/childhood-friend-of-the-zenith/manga_thumbnail-A2-Childhood-Friend-Of-The-Zenith.jpeg",
+   "alt_title": "Teman Masa Kecil dari Zenith",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy",
+    "Martial Arts"
+   ],
+   "synopsis": "Komik ini bercerita tentang perjalanan hidup seorang pemuda yang memiliki teman masa kecil yang selalu ada di sisi dan mendukungnya dalam setiap langkah. Keduanya tumbuh bersama menghadapi tantangan dan perubahan yang terjadi di sekitar mereka, memperkuat ikatan yang sulit dilupakan. \n\nCerita semakin menarik ketika kehadiran konflik dan rahasia masa lalu menguji persahabatan mereka. Dalam menghadapi berbagai konflik tersebut, mereka belajar tentang arti pengorbanan, kepercayaan, dan arti sebenarnya dari persahabatan sejati dalam sebuah perjalanan yang penuh emosi dan kejutan.",
+   "total_chapters": 119,
+   "missing_chapters": [],
+   "latest": {
+    "n": 119,
+    "u": "?ch=119",
+    "d": "2026-12-14"
+   },
+   "last3": [
+    {
+     "n": 117,
+     "u": "?ch=117",
+     "d": "2026-12-14"
+    },
+    {
+     "n": 118,
+     "u": "?ch=118",
+     "d": "2026-12-14"
+    },
+    {
+     "n": 119,
+     "u": "?ch=119",
+     "d": "2026-12-14"
+    }
+   ],
+   "upd": "2026-12-14"
+  },
+  {
+   "slug": "blue-ursus",
+   "title": "Blue Ursus",
+   "folder": "komik",
+   "komikup_slug": "blue-ursus",
+   "mangaupdates": {
+    "series_id": 65393867125,
+    "title": "Blue Ursus",
+    "matched_title": "Blue Ursus",
+    "url": "https://www.mangaupdates.com/series/u1htit1/blue-ursus",
+    "type": "Manga",
+    "year": "2025"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/09/14/20260914180015_d5720e9471f83e3b_2491c646.jpg",
+   "alt_title": "Beruang Biru",
+   "genres": [
+    "Action",
+    "Martial Arts",
+    "School life",
+    "Shounen",
+    "Sports"
+   ],
+   "synopsis": "Belum ada isi.\n\nBelum ada isi.",
+   "total_chapters": 5,
+   "missing_chapters": [],
+   "latest": {
+    "n": 5,
+    "u": "?ch=5",
+    "d": "2026-12-14"
+   },
+   "last3": [
+    {
+     "n": 3,
+     "u": "?ch=3",
+     "d": "2026-12-14"
+    },
+    {
+     "n": 4,
+     "u": "?ch=4",
+     "d": "2026-12-14"
+    },
+    {
+     "n": 5,
+     "u": "?ch=5",
+     "d": "2026-12-14"
+    }
+   ],
+   "upd": "2026-12-14"
+  },
+  {
+   "slug": "rental-hero",
+   "title": "Rental Hero",
+   "folder": "komik",
+   "komikup_slug": "rental-hero",
+   "mangaupdates": {
+    "series_id": 45635046601,
+    "title": "Rental Hero",
+    "matched_title": "Rental Hero",
+    "url": "https://www.mangaupdates.com/series/kypxfbd/rental-hero",
+    "type": "Manhwa",
+    "year": "2023"
+   },
+   "cover": "https://thumbnail.komiku.org/uploads/manga/rental-hero/manga_thumbnail-Head-Rental-Hero.jpg",
+   "alt_title": "Pahlawan Sewa",
+   "genres": [
+    "Action",
+    "Drama",
+    "Fantasy",
+    "Shounen"
+   ],
+   "synopsis": "Cerita ini mengikuti seorang pria bernama Han Seok-gyu yang menjalankan bisnis penyewaan jasa hero. Ia bekerja di sebuah agen layanan spesial yang menyediakan pahlawan sewaan untuk membantu orang-orang menghadapi berbagai masalah, mulai dari urusan pribadi hingga konflik berbahaya. Dengan keahliannya, Han Seok-gyu selalu mencari cara agar pelanggan merasa terbantu tanpa harus berurusan langsung dengan bahaya yang dihadapi.\n\nSeiring berjalannya waktu, Han dan timnya menghadapi situasi yang semakin kompleks dan berbahaya. Tidak hanya harus mengatasi berbagai rintangan fisik, mereka juga terlibat dalam konspirasi yang mengancam keamanan masyarakat. Kisah ini menunjukkan bagaimana keberanian dan keterampilan bisa membuat perbedaan di tengah dunia yang penuh ketidakpastian dan tantangan modern.",
+   "total_chapters": 38,
+   "missing_chapters": [],
+   "latest": {
+    "n": 38,
+    "u": "?ch=38",
+    "d": "2026-12-14"
+   },
+   "last3": [
+    {
+     "n": 36,
+     "u": "?ch=36",
+     "d": "2026-12-14"
+    },
+    {
+     "n": 37,
+     "u": "?ch=37",
+     "d": "2026-12-14"
+    },
+    {
+     "n": 38,
+     "u": "?ch=38",
+     "d": "2026-12-14"
+    }
+   ],
+   "upd": "2026-12-14"
+  },
+  {
+   "slug": "buchigire-reijou-wa-houfuku",
+   "title": "Buchigire Reijou wa Houfuku wo Chikaimashita. ~Madousho no Chikara de Sokoku wo Tataki Tsubushimasu~",
+   "folder": "komik",
+   "komikup_slug": "buchigire-reijou-wa-houfuku-wo-chikaimashita-madousho-no-chikara-de-sokoku-wo-tataki-tsubushimasu",
+   "mangaupdates": {
+    "series_id": 70716077795,
+    "title": "Buchigire Reijou wa Houfuku o Chikaimashita.: Madousho no Chikara de Sokoku o Tataki Tsubushimasu",
+    "matched_title": "Buchigire Reijou wa Houfuku wo Chikaimashita. - Madousho no Chikara de Sokoku wo Tataki Tsubushimasu",
+    "url": "https://www.mangaupdates.com/series/whiiyub/buchigire-reijou-wa-houfuku-o-chikaimashita-madousho-no-chikara-de-sokoku-o-tataki-tsubushimasu",
+    "type": "Manga",
+    "year": "2022"
+   },
+   "cover": "https://thumbnail.komiku.org/img/upload/buchigire_reijou_wa_houfuku_wo_chikaimashita/img_692180e7c221a5.10973363.jpg",
+   "alt_title": "Putri Pemberontak Bertekad Membalas Dendam dengan Kekuatan Buku Sihir untuk Menghancurkan Kerajaan Asal",
+   "genres": [
+    "Drama",
+    "Fantasy",
+    "Josei",
+    "Magic",
+    "Romance",
+    "Seinen"
+   ],
+   "synopsis": "Cerita ini mengikuti seorang putri yang dikenal sebagai sosok pemberontak dalam keluarganya. Setelah mengalami pengkhianatan yang mendalam, dia bersumpah untuk membalas dendam kepada mereka yang telah merugikannya dengan menggunakan kekuatan magis yang dia pelajari dari sebuah buku sihir kuno.\n\nDengan tekad kuat dan kemampuan sihir yang terus berkembang, sang putri memulai perjalanan berbahaya untuk menghancurkan kerajaan asalnya yang korup. Dalam prosesnya, dia menghadapi berbagai rintangan dan musuh tangguh namun tidak pernah menyerah demi keadilan dan pemulihan kehormatan keluarganya.",
+   "total_chapters": 57,
+   "missing_chapters": [],
+   "latest": {
+    "n": 57,
+    "u": "?ch=57",
+    "d": "2026-12-14"
+   },
+   "last3": [
+    {
+     "n": 55,
+     "u": "?ch=55",
+     "d": "2026-12-14"
+    },
+    {
+     "n": 56,
+     "u": "?ch=56",
+     "d": "2026-12-14"
+    },
+    {
+     "n": 57,
+     "u": "?ch=57",
+     "d": "2026-12-14"
+    }
+   ],
+   "upd": "2026-12-14"
+  },
+  {
+   "slug": "invincible-returnee",
+   "title": "The Invincible Returnee",
+   "folder": "komik",
+   "komikup_slug": "the-invincible-returnee",
+   "mangaupdates": {
+    "series_id": 61112641763,
+    "title": "The Invincible Returnee",
+    "matched_title": "The Invincible Returnee",
+    "url": "https://www.mangaupdates.com/series/s2ow06b/the-invincible-returnee",
+    "type": "Manhua",
+    "year": "2026"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/11/24/20261124221512_c90a3c9ab0110d98_1bb30bb8.webp",
+   "alt_title": "Kembalinya Sang Tak Terkalahkan",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Drama",
+    "Fantasy"
+   ],
+   "synopsis": "Belum ada isi.\n\nBelum ada isi.",
+   "total_chapters": 6,
+   "missing_chapters": [],
+   "latest": {
+    "n": 6,
+    "u": "?ch=6",
+    "d": "2026-12-14"
+   },
+   "last3": [
+    {
+     "n": 4,
+     "u": "?ch=4",
+     "d": "2026-12-14"
+    },
+    {
+     "n": 5,
+     "u": "?ch=5",
+     "d": "2026-12-14"
+    },
+    {
+     "n": 6,
+     "u": "?ch=6",
+     "d": "2026-12-14"
+    }
+   ],
+   "upd": "2026-12-14"
+  },
+  {
+   "slug": "stand-hero",
+   "title": "Stand-in Hero",
+   "folder": "komik",
+   "komikup_slug": "stand-in-hero",
+   "mangaupdates": {
+    "series_id": 13092527644,
+    "title": "Substitute Hero",
+    "matched_title": "Stand-in Hero",
+    "url": "https://www.mangaupdates.com/series/60iyazg/substitute-hero",
+    "type": "Manhwa",
+    "year": "2026"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/07/03/20260703031517_f1755b31532fc8a4_5e49e7d9.webp",
+   "alt_title": "Pahlawan Pengganti",
+   "genres": [
+    "Action"
+   ],
+   "synopsis": "Raka adalah pemeran pengganti untuk Aegis Prime, pahlawan berlisensi yang jadi wajah semua billboard di kota neon Valis. Saat Aegis sibuk menjaga citra, Raka yang turun ke lapangan, menahan luka dan menyelamatkan warga tanpa nama. Bersama Yuni, teknisi cerdas yang mengutak-atik armor murahan agar tetap layak pakai, Raka menyeimbangkan misi rahasia, pelanggaran jam kerja, dan kontrak agensi yang bikin napas sesak. Semua tindakan mereka dibungkus NDA, jadi satu-satunya pengakuan yang Raka dapat hanyalah notifikasi tugas berikutnya.\nKetika Aegis Prime menghilang di tengah skandal besar, kota panik dan villain baru memanfaatkan kekosongan. Agensi memerintahkan Raka untuk tetap jadi bayangan, tapi situasi memaksa dia tampil sebagai sosok di balik topeng. Antara menjaga ilusi pahlawan korporat atau membuka kebenaran, Raka dan Yuni menyusun rencana yang mengubah panggung: membalik narasi media, menantang sistem yang toksik, dan membuktikan bahwa kepahlawanan bukan soal logo, melainkan pilihan di saat krisis.",
+   "total_chapters": 24,
+   "missing_chapters": [],
+   "latest": {
+    "n": 25,
+    "u": "?ch=25",
+    "d": "2026-12-14"
+   },
+   "last3": [
+    {
+     "n": 23,
+     "u": "?ch=23",
+     "d": "2026-12-14"
+    },
+    {
+     "n": 24,
+     "u": "?ch=24",
+     "d": "2026-12-14"
+    },
+    {
+     "n": 25,
+     "u": "?ch=25",
+     "d": "2026-12-14"
+    }
+   ],
+   "upd": "2026-12-14"
+  },
+  {
+   "slug": "ashita-mo-ii-hi",
+   "title": "Ashita mo Ii Hi de Arimasu you ni",
+   "folder": "komik",
+   "komikup_slug": "ashita-mo-ii-hi-de-arimasu-you-ni",
+   "mangaupdates": {
+    "series_id": 2537545231,
+    "title": "Ashita mo Ii Hi de Arimasu you ni.: Isekai de Atarashii Kazoku ga Dekimashita - San Kyoudai no Hokkori Gohan Nikki",
+    "matched_title": "Ashita mo Ii Hi de Arimasu You ni",
+    "url": "https://www.mangaupdates.com/series/15ysefj/ashita-mo-ii-hi-de-arimasu-you-ni-isekai-de-atarashii-kazoku-ga-dekimashita-san-kyoudai-no-hokkori-gohan-nikki",
+    "type": "Manga",
+    "year": "2026"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/06/29/20260629194507_a100975f28f0c13a_b6f2385f.webp",
+   "alt_title": "Semoga Besok Juga Hari yang Baik",
+   "genres": [
+    "Adventure",
+    "Fantasy",
+    "Isekai",
+    "Magic"
+   ],
+   "synopsis": "Mina yang baru memulai kerja di kota sering merasa kewalahan oleh target, lembur, dan overthinking. Suatu pagi, ia menemukan papan kecil di stasiun dengan tulisan sederhana, Semoga besok juga hari yang baik. Kalimat itu jadi jangkar hatinya. Dari hari ke hari, Mina mulai menempelkan catatan singkat berisi harapan kecil. Tanpa disadari, catatan itu mendapatkan balasan dari seseorang yang menandatangani diri sebagai R.\nBalas-balasan pesan itu membawa Mina pada kebiasaan baru yang lebih sehat. Saat akhirnya Mina bertemu Ryo, barista kios kopi yang ternyata si R, obrolan mereka tumbuh dari sekadar sapa menjadi ruang aman untuk berbagi rasa takut, mimpi, dan luka lama. Bersama, mereka belajar merayakan kemajuan kecil, berdamai dengan masa lalu, dan menuliskan doa yang sama setiap malam, semoga besok juga hari yang baik.",
+   "total_chapters": 9,
+   "missing_chapters": [],
+   "latest": {
+    "n": 7.1,
+    "u": "?ch=7.1",
+    "d": "2026-12-14"
+   },
+   "last3": [
+    {
+     "n": 6.1,
+     "u": "?ch=6.1",
+     "d": "2026-12-14"
+    },
+    {
+     "n": 6.2,
+     "u": "?ch=6.2",
+     "d": "2026-12-14"
+    },
+    {
+     "n": 7.1,
+     "u": "?ch=7.1",
+     "d": "2026-12-14"
+    }
+   ],
+   "upd": "2026-12-14"
+  },
+  {
+   "slug": "two-worlds-have-ancient",
+   "title": "Two Worlds: I Have an Ancient Martial Arts World",
+   "folder": "komik",
+   "komikup_slug": "two-worlds-i-have-an-ancient-martial-arts-world",
+   "mangaupdates": {
+    "series_id": 43486197971,
+    "title": "Two Worlds: I Have an Ancient Martial Arts World",
+    "matched_title": "Two Worlds: I Have an Ancient Martial Arts World",
+    "url": "https://www.mangaupdates.com/series/jz6k53n/two-worlds-i-have-an-ancient-martial-arts-world",
+    "type": "Manhua",
+    "year": "2026"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/11/17/20261117193115_3d935d70c610e722_151bc903.jpg",
+   "alt_title": "Dua Dunia: Aku Memiliki Dunia Bela Diri Kuno",
+   "genres": [
+    "Action",
+    "Fantasy",
+    "Shounen"
+   ],
+   "synopsis": "Seorang pemuda biasa tiba-tiba terhubung dengan dunia bela diri kuno yang penuh perguruan, pendekar, teknik rahasia, dan persaingan antarklan. Di dunia itu, ia bukan sekadar penonton. Setiap pengalaman, kemampuan, dan peluang yang diperolehnya dapat memengaruhi kehidupannya di dunia modern, membuka jalan menuju kekuatan yang sebelumnya hanya dianggap sebagai legenda.\n\nSambil berusaha memahami hubungan antara dua dunia, ia harus menyembunyikan identitas dan keistimewaannya dari orang-orang yang ingin memanfaatkan kekuatan tersebut. Dari menghadapi konflik kecil hingga berhadapan dengan tokoh-tokoh berpengaruh, sang tokoh utama perlahan membangun jalannya sendiri, mengungkap rahasia dunia bela diri kuno, dan membuktikan bahwa orang biasa pun mampu mengubah takdir.",
+   "total_chapters": 21,
+   "missing_chapters": [],
+   "latest": {
+    "n": 21,
+    "u": "?ch=21",
+    "d": "2026-12-14"
+   },
+   "last3": [
+    {
+     "n": 19.5,
+     "u": "?ch=19.5",
+     "d": "2026-12-14"
+    },
+    {
+     "n": 20,
+     "u": "?ch=20",
+     "d": "2026-12-14"
+    },
+    {
+     "n": 21,
+     "u": "?ch=21",
+     "d": "2026-12-14"
+    }
+   ],
+   "upd": "2026-12-14"
+  },
+  {
+   "slug": "stuck-remote-island-male",
+   "title": "I'm Stuck on a Remote Island With the Male Leads",
+   "folder": "komik",
+   "komikup_slug": "im-stuck-on-a-remote-island-with-the-male-leads",
+   "mangaupdates": {
+    "series_id": 6776121511,
+    "title": "Trapped on a Remote Island With the Male Leads",
+    "matched_title": "I'm Stuck on a Remote Island With the Male Leads",
+    "url": "https://www.mangaupdates.com/series/342bstj/trapped-on-a-remote-island-with-the-male-leads",
+    "type": "Manhwa",
+    "year": "2025"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/12/13/20261213201516_b160a07736be955b_5868b567.webp",
+   "alt_title": "Terjebak di Pulau Terpencil Bersama Para Pemeran Utama Pria",
+   "genres": [
+    "Adaptation",
+    "Fantasy",
+    "Historical",
+    "Isekai",
+    "Romance",
+    "Shoujo"
+   ],
+   "synopsis": "Setelah mengalami kejadian tak terduga, seorang perempuan mendapati dirinya terdampar di sebuah pulau terpencil bersama para tokoh utama pria dari cerita yang pernah ia kenal. Pulau itu jauh dari peradaban, penuh bahaya, dan tidak menyediakan jalan pulang yang mudah. Lebih rumit lagi, masing-masing pria memiliki kepribadian, rahasia, serta tujuan yang berbeda.\n\nUntuk bertahan hidup, mereka harus bekerja sama mencari makanan, membangun tempat berlindung, dan mengungkap misteri pulau tersebut. Di tengah situasi yang serba kacau, hubungan mereka perlahan berubah dari sekadar rekan bertahan hidup menjadi ikatan emosional yang sulit diabaikan. Sang tokoh utama pun harus mencari cara untuk mengubah takdir, tanpa terjebak dalam konflik cinta yang seharusnya hanya terjadi di dalam cerita.",
+   "total_chapters": 53,
+   "missing_chapters": [],
+   "latest": {
+    "n": 58,
+    "u": "?ch=58",
+    "d": "2026-12-14"
+   },
+   "last3": [
+    {
+     "n": 56,
+     "u": "?ch=56",
+     "d": "2026-12-14"
+    },
+    {
+     "n": 57,
+     "u": "?ch=57",
+     "d": "2026-12-14"
+    },
+    {
+     "n": 58,
+     "u": "?ch=58",
+     "d": "2026-12-14"
+    }
+   ],
+   "upd": "2026-12-14"
+  },
+  {
+   "slug": "husband-hid-child",
+   "title": "My Husband Hid the Child",
+   "folder": "komik",
+   "komikup_slug": "my-husband-hid-the-child",
+   "mangaupdates": {
+    "series_id": 18798150381,
+    "title": "My Husband Hid Our Child",
+    "matched_title": "My Husband Hid the Child",
+    "url": "https://www.mangaupdates.com/series/8mvxlnx/my-husband-hid-our-child",
+    "type": "Manhwa",
+    "year": "2026"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/12/13/20261213201510_c5986dfd6be80233_912c9552.webp",
+   "alt_title": "Suamiku Menyembunyikan Anak Itu",
+   "genres": [
+    "Drama",
+    "Josei",
+    "Romance"
+   ],
+   "synopsis": "Kehidupan pernikahan yang tampak tenang berubah ketika sang istri mengetahui bahwa suaminya menyimpan seorang anak secara diam-diam. Rahasia tersebut membuatnya mempertanyakan seluruh hubungan mereka, termasuk alasan suaminya merahasiakan keberadaan anak itu dan siapa sebenarnya ibu kandungnya.\n\nDi tengah konflik keluarga, kesalahpahaman, dan tekanan dari orang-orang di sekitar mereka, sang istri berusaha mencari kebenaran. Setiap jawaban justru membuka misteri baru, memaksanya memilih antara mempertahankan pernikahan atau mengungkap rahasia yang bisa menghancurkan hidup mereka semua.",
+   "total_chapters": 9,
+   "missing_chapters": [],
+   "latest": {
+    "n": 9,
+    "u": "?ch=9",
+    "d": "2026-12-14"
+   },
+   "last3": [
+    {
+     "n": 7,
+     "u": "?ch=7",
+     "d": "2026-12-14"
+    },
+    {
+     "n": 8,
+     "u": "?ch=8",
+     "d": "2026-12-14"
+    },
+    {
+     "n": 9,
+     "u": "?ch=9",
+     "d": "2026-12-14"
+    }
+   ],
+   "upd": "2026-12-14"
+  },
+  {
+   "slug": "isekai-gourmet-de-nariagari",
+   "title": "Isekai Gourmet de Nariagari Musou",
+   "folder": "komik",
+   "komikup_slug": "isekai-gourmet-de-nariagari-musou",
+   "mangaupdates": {
+    "series_id": 7381689063,
+    "title": "Isekai Gourmet de Nariagari Musou",
+    "matched_title": "Isekai Gourmet de Nariagari Musou",
+    "url": "https://www.mangaupdates.com/series/3e2v7qf/isekai-gourmet-de-nariagari-musou",
+    "type": "Manga",
+    "year": "2025"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/09/06/20260906010031_9949b78580e4774c_5aef60ad.jpg",
+   "alt_title": "Menjadi Tak Terkalahkan di Dunia Lain lewat Kuliner",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Comedy",
+    "Cooking",
+    "Demons",
+    "Fantasy",
+    "Isekai",
+    "Magic",
+    "Monster girls",
+    "Monsters",
+    "Reincarnation",
+    "Shounen"
+   ],
+   "synopsis": "Setelah berpindah ke dunia lain, seorang pemuda mendapati bahwa keahliannya bukanlah sihir tempur atau ilmu pedang, melainkan kemampuan memasak yang dianggap sepele. Namun, berkat pengetahuan kuliner dari dunia asalnya, ia mampu mengolah bahan-bahan fantastis menjadi hidangan lezat dengan efek luar biasa. Masakannya bukan hanya memulihkan stamina, tetapi juga meningkatkan kemampuan orang yang menyantapnya.\n\nDengan keahlian tersebut, ia mulai membangun kehidupan baru dan perlahan mendapatkan pengakuan dari para petualang, bangsawan, hingga makhluk-makhluk kuat. Sambil membuka jalan menuju kesuksesan, ia menghadapi berbagai tantangan, menemukan bahan makanan langka, serta membuktikan bahwa kekuatan sejati tidak selalu berasal dari medan perang. Di dunia ini, sebuah hidangan yang tepat bisa menjadi kunci untuk mengubah nasib.",
+   "total_chapters": 16,
+   "missing_chapters": [],
+   "latest": {
+    "n": 16,
+    "u": "?ch=16",
+    "d": "2026-12-14"
+   },
+   "last3": [
+    {
+     "n": 14,
+     "u": "?ch=14",
+     "d": "2026-12-14"
+    },
+    {
+     "n": 15,
+     "u": "?ch=15",
+     "d": "2026-12-14"
+    },
+    {
+     "n": 16,
+     "u": "?ch=16",
+     "d": "2026-12-14"
+    }
+   ],
+   "upd": "2026-12-14"
+  },
+  {
+   "slug": "princess-who-reads-fortune",
+   "title": "A Princess Who Reads Fortune",
+   "folder": "komik",
+   "komikup_slug": "a-princess-who-reads-fortune",
+   "mangaupdates": {
+    "series_id": 14134832016,
+    "title": "Fortune-Telling Lady",
+    "matched_title": "A Princess Who Reads Fortune",
+    "url": "https://www.mangaupdates.com/series/6hrii6o/fortune-telling-lady",
+    "type": "Manhwa",
+    "year": "2023"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/04/15/20260415160123_febb40521c781f63_7bacf829.jpg",
+   "alt_title": "Putri yang Membaca Peruntungan",
+   "genres": [
+    "Fantasy",
+    "Reincarnation",
+    "Romance",
+    "Shoujo"
+   ],
+   "synopsis": "Putri Liora dari Kerajaan Solenne punya bakat membaca peruntungan lewat kartu dan bintang sejak kecil. Saat ia melihat bayangan tragedi di malam pesta penobatan, Liora sadar takdir perlu diutak-atik. Menyamar sebagai peramal istana, ia menelusuri rapat rahasia, memetakan siapa kawan dan lawan, dan menggali kode-kode di balik simbol langit. Di sisi lain, Kael, pengawal baru yang skeptis, terpaksa menjadi partner lapangan yang menguji logika Liora sekaligus menjaga punggungnya.\n\nNamun setiap ramalan selalu menuntut harga. Mengubah satu garis nasib memicu konsekuensi beruntun yang makin rumit. Reputasi Liora sebagai putri mulai retak, sementara gosip pernikahan politik dengan pangeran negeri tetangga mengancam kebebasannya. Di antara kartu-kartu arcana, pesan rahasia dari rakyat jelata, dan intrik bangsawan yang licin, Liora harus memilih: mengamankan tahta dengan kompromi, atau memutar skenario berisiko tinggi demi kebenaran yang bisa mengubah seluruh masa depan kerajaan. Plot twist-nya, masa depan bukan cuma soal apa yang terlihat, tapi juga siapa yang berani mengambil langkah pertama.",
+   "total_chapters": 182,
+   "missing_chapters": [],
+   "latest": {
+    "n": 182,
+    "u": "?ch=182",
+    "d": "2026-12-14"
+   },
+   "last3": [
+    {
+     "n": 180,
+     "u": "?ch=180",
+     "d": "2026-12-14"
+    },
+    {
+     "n": 181,
+     "u": "?ch=181",
+     "d": "2026-12-14"
+    },
+    {
+     "n": 182,
+     "u": "?ch=182",
      "d": "2026-12-14"
     }
    ],
