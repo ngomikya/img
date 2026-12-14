@@ -1,5 +1,5 @@
 {
- "total": 94,
+ "total": 95,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -4784,6 +4784,60 @@
     {
      "n": 85,
      "u": "?ch=85",
+     "d": "2026-12-14"
+    }
+   ],
+   "upd": "2026-12-14"
+  },
+  {
+   "slug": "general-fighting-legend",
+   "title": "The General - Fighting Legend",
+   "folder": "komik",
+   "komikup_slug": "the-general-fighting-legend",
+   "mangaupdates": {
+    "series_id": 1674545898,
+    "title": "The General - Fighting Legend",
+    "matched_title": "The General - Fighting Legend",
+    "url": "https://www.mangaupdates.com/series/0rozbvu/the-general-fighting-legend",
+    "type": "Manhwa",
+    "year": "2024"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/08/25/20260825161509_8582ccc9f828cecc_d9f55847.jpg",
+   "alt_title": "Sang Jenderal: Legenda Petarung",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Drama",
+    "Fight",
+    "Historical",
+    "Long Strip",
+    "Manhwa",
+    "Martial Art",
+    "Martial Arts",
+    "Military"
+   ],
+   "synopsis": "Setelah satuan elitnya dibubarkan dan namanya dipakai sebagai kambing hitam, Arga “The General” Pratama menghilang dari radar. Ia kembali ke kota yang pernah ia lindungi, membawa luka lama dan misinya sendiri: menelusuri dalang di balik operasi gelap yang menghancurkan timnya. Jejak itu menyeretnya ke sirkuit tarung bawah tanah, tempat informasi diperdagangkan dengan keringat dan memar. Di setiap ronde, Arga memadukan taktik tempur lapangan dengan teknik bela diri modern, naik peringkat sekaligus membuka lapis-lapis konspirasi.\n\nKenaikan pamornya menjadikannya sasaran. Divisi Orion, perusahaan militer bayangan, mengirim eksekutor untuk membungkamnya. Bersama Rani si hacker lincah, Malik sang rival lama, dan Zed sang paramedis yang tangguh, Arga menyusun operasi penyamaran yang dibungkus sebagai pertandingan. Dari arena remang hingga ruang rapat berjas mahal, mereka menyingkap alur uang dan senjata. Ketika mentor lama Arga merencanakan aksi palsu untuk memicu kerusuhan, Arga dipaksa memilih: menuntaskan dendam atau menyelamatkan warga yang terjebak, dan mendefinisikan ulang arti kemenangan.",
+   "total_chapters": 35,
+   "missing_chapters": [],
+   "latest": {
+    "n": 36,
+    "u": "?ch=36",
+    "d": "2026-12-14"
+   },
+   "last3": [
+    {
+     "n": 33,
+     "u": "?ch=33",
+     "d": "2026-12-14"
+    },
+    {
+     "n": 35,
+     "u": "?ch=35",
+     "d": "2026-12-14"
+    },
+    {
+     "n": 36,
+     "u": "?ch=36",
      "d": "2026-12-14"
     }
    ],
