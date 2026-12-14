@@ -1,5 +1,5 @@
 {
- "total": 121,
+ "total": 122,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -6089,6 +6089,51 @@
     {
      "n": 9,
      "u": "?ch=9",
+     "d": "2026-12-14"
+    }
+   ],
+   "upd": "2026-12-14"
+  },
+  {
+   "slug": "past-life-regressor",
+   "title": "Past Life Regressor",
+   "folder": "komik",
+   "komikup_slug": "past-life-regressor",
+   "mangaupdates": {
+    "series_id": 59619220568,
+    "title": "Past Life Regressor",
+    "matched_title": "Past Life Regressor",
+    "url": "https://www.mangaupdates.com/series/rdzqt08/past-life-regressor",
+    "type": "Manhwa",
+    "year": "2019"
+   },
+   "cover": "https://thumbnail.komiku.org/uploads/manga/past-life-regressor/manga_thumbnail-Komik-Past-Life-Regressor.jpg",
+   "alt_title": "Regresor Kehidupan Masa Lalu",
+   "genres": [
+    "Action"
+   ],
+   "synopsis": "Past Life Regressor menceritakan tentang seorang pria yang secara tidak sengaja menemukan kemampuan untuk mengingat kehidupan masa lalunya. Dengan kekuatan ini, ia mulai mengungkap misteri dunia yang pelik dan mengubah nasib yang sudah digariskan sejak lama. Perjalanan ini membawanya bertemu dengan berbagai karakter yang memiliki hubungan erat dengan kehidupannya di masa lalu.\n\nSeiring berjalannya waktu, ia menghadapi konflik batin dan tantangan yang menguji tekadnya untuk memperbaiki kesalahan yang pernah dibuat. Kisah ini menggali tema tentang takdir, penebusan, dan bagaimana masa lalu bisa memengaruhi masa depan seseorang dengan cara yang tidak terduga.",
+   "total_chapters": 171,
+   "missing_chapters": [],
+   "latest": {
+    "n": 199,
+    "u": "?ch=199",
+    "d": "2026-12-14"
+   },
+   "last3": [
+    {
+     "n": 197,
+     "u": "?ch=197",
+     "d": "2026-12-14"
+    },
+    {
+     "n": 198,
+     "u": "?ch=198",
+     "d": "2026-12-14"
+    },
+    {
+     "n": 199,
+     "u": "?ch=199",
      "d": "2026-12-14"
     }
    ],
