@@ -1,5 +1,5 @@
 {
- "total": 148,
+ "total": 149,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -7396,6 +7396,56 @@
     {
      "n": 71,
      "u": "?ch=71",
+     "d": "2026-12-14"
+    }
+   ],
+   "upd": "2026-12-14"
+  },
+  {
+   "slug": "rebirth-urban-immortal",
+   "title": "Rebirth Of The Urban Immortal Cultivator",
+   "folder": "komik",
+   "komikup_slug": "rebirth-of-the-urban-immortal-cultivator",
+   "mangaupdates": {
+    "series_id": 76261503296,
+    "title": "Rebirth of the Urban Immortal Cultivator",
+    "matched_title": "Rebirth of the Urban Immortal Cultivator",
+    "url": "https://www.mangaupdates.com/series/z184ojk/rebirth-of-the-urban-immortal-cultivator",
+    "type": "Manhua",
+    "year": "2018"
+   },
+   "cover": "https://thumbnail.komiku.org/uploads/manga/rebirth-of-the-urban-immortal-cultivator/manga_thumbnail-Komik-Rebirth-Of-The-Urban-Immortal-Cultivator.jpg",
+   "alt_title": "Kebangkitan Kultivator Abadi Kota",
+   "genres": [
+    "Action",
+    "Drama",
+    "Fantasy",
+    "Magic",
+    "School life",
+    "Seinen"
+   ],
+   "synopsis": "Cerita ini mengikuti perjalanan hidup seorang kultivator berbakat yang pernah hidup di zaman kuno dan tiba-tiba terlahir kembali di kota modern. Dengan pengetahuan dan kekuatan luar biasa dari kehidupan sebelumnya, dia bertekad untuk menaklukkan berbagai tantangan serta memperbaiki nasibnya yang dulu penuh penderitaan. \n\nDi tengah hiruk-pikuk kehidupan perkotaan, sang protagonis harus beradaptasi dengan dunia yang sangat berbeda dan menghadapi berbagai musuh yang mengancam ketenangan serta kehidupannya. Dalam prosesnya, ia mengungkap rahasia masa lalu sekaligus membangun kekuatan baru untuk menjadi sosok kultivator terkuat yang pernah ada di kota tersebut.",
+   "total_chapters": 1074,
+   "missing_chapters": [],
+   "latest": {
+    "n": 1076,
+    "u": "?ch=1076",
+    "d": "2026-12-14"
+   },
+   "last3": [
+    {
+     "n": 1074,
+     "u": "?ch=1074",
+     "d": "2026-12-14"
+    },
+    {
+     "n": 1075,
+     "u": "?ch=1075",
+     "d": "2026-12-14"
+    },
+    {
+     "n": 1076,
+     "u": "?ch=1076",
      "d": "2026-12-14"
     }
    ],
