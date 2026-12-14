@@ -1,5 +1,5 @@
 {
- "total": 66,
+ "total": 67,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -3431,6 +3431,55 @@
     {
      "n": 189,
      "u": "?ch=189",
+     "d": "2026-12-14"
+    }
+   ],
+   "upd": "2026-12-14"
+  },
+  {
+   "slug": "youjo-na-majo-mori",
+   "title": "Youjo na Majo to Mori no Kuma-san: Isekai de Potion Tsukutte Nonbiri Slow Life ga Shitai no jaga?",
+   "folder": "komik",
+   "komikup_slug": "youjo-na-majo-to-mori-no-kuma-san-isekai-de-potion-tsukutte-nonbiri-slow-life-ga-shitai-no-jaga",
+   "mangaupdates": {
+    "series_id": 57559398027,
+    "title": "Youjo na Majo to Mori no Kuma-san: Isekai de Potion Tsukutte Nonbiri Slow Life ga Shitai no jaga?",
+    "matched_title": "Youjo na Majo to Mori no Kuma-san: Isekai de Potion Tsukutte Nonbiri Slow Life ga Shitai no jaga?",
+    "url": "https://www.mangaupdates.com/series/qfxdnrf/youjo-na-majo-to-mori-no-kuma-san-isekai-de-potion-tsukutte-nonbiri-slow-life-ga-shitai-no-jaga",
+    "type": "Manga",
+    "year": "2026"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/10/12/20261012140014_3a57e817660a8194_6116df16.webp",
+   "alt_title": "Penyihir Cilik dan Beruang Hutan: Ingin Membuat Ramuan dan Menjalani Hidup Santai di Dunia Lain, Tapi!?",
+   "genres": [
+    "Comedy",
+    "Fantasy",
+    "Isekai",
+    "Magic",
+    "Shounen"
+   ],
+   "synopsis": "Seorang gadis kecil yang memiliki bakat sebagai penyihir tiba di dunia lain dengan keinginan sederhana: membuat ramuan, tinggal dengan tenang, dan menikmati kehidupan santai tanpa drama. Di tengah hutan, ia bertemu dengan sosok beruang misterius yang kemudian menjadi teman sekaligus pelindungnya. Bersama-sama, mereka mulai membangun kehidupan baru yang jauh dari hiruk-pikuk kota dan para petualang.\n\nNamun, kemampuan si penyihir cilik dalam meracik ramuan ternyata jauh lebih hebat dari yang ia sadari. Ramuan buatannya menarik perhatian berbagai makhluk, penduduk, dan pihak-pihak yang membutuhkan keahliannya. Rencana hidup damai pun perlahan berubah menjadi rangkaian kejadian hangat, lucu, dan penuh kejutan di dunia fantasi.",
+   "total_chapters": 3,
+   "missing_chapters": [],
+   "latest": {
+    "n": 2.2,
+    "u": "?ch=2.2",
+    "d": "2026-12-14"
+   },
+   "last3": [
+    {
+     "n": 1,
+     "u": "?ch=1",
+     "d": "2026-12-14"
+    },
+    {
+     "n": 2.1,
+     "u": "?ch=2.1",
+     "d": "2026-12-14"
+    },
+    {
+     "n": 2.2,
+     "u": "?ch=2.2",
      "d": "2026-12-14"
     }
    ],
