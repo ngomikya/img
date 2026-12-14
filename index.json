@@ -1,5 +1,5 @@
 {
- "total": 103,
+ "total": 104,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -5209,6 +5209,53 @@
     {
      "n": 75,
      "u": "?ch=75",
+     "d": "2026-12-14"
+    }
+   ],
+   "upd": "2026-12-14"
+  },
+  {
+   "slug": "monsters-come-country-coffee",
+   "title": "Monsters Come to the Country Coffee Shop",
+   "folder": "komik",
+   "komikup_slug": "monsters-come-to-the-country-coffee-shop",
+   "mangaupdates": {
+    "series_id": 60405116374,
+    "title": "Monsters Come to the Country Coffee Shop",
+    "matched_title": "Monsters Come to the Country Coffee Shop",
+    "url": "https://www.mangaupdates.com/series/rqzna3a/monsters-come-to-the-country-coffee-shop",
+    "type": "Manhwa",
+    "year": "2026"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/11/01/20261101183031_21ce10841cfbc693_1ad470dc.webp",
+   "alt_title": "Monster Datang ke Kedai Kopi Desa",
+   "genres": [
+    "Comedy",
+    "Fantasy",
+    "Slice of Life"
+   ],
+   "synopsis": "Di sebuah kedai kopi kecil di pelosok desa, kehidupan berjalan tenang sampai para monster mulai berdatangan. Mereka bukan sekadar makhluk buas, melainkan pelanggan dengan kepribadian, masalah, dan selera kopi yang berbeda. Pemilik kedai pun harus belajar menghadapi tamu-tamu unik ini sambil menjaga bisnisnya tetap berjalan.\n\nDari monster pemalu hingga makhluk raksasa yang sulit mengendalikan kekuatannya, setiap kunjungan menghadirkan kejadian baru. Di balik suasana kocak dan hangat, kedai kopi tersebut perlahan menjadi tempat pertemuan bagi manusia dan monster untuk saling memahami, menemukan kenyamanan, serta membangun hubungan yang tidak terduga.",
+   "total_chapters": 11,
+   "missing_chapters": [],
+   "latest": {
+    "n": 11,
+    "u": "?ch=11",
+    "d": "2026-12-14"
+   },
+   "last3": [
+    {
+     "n": 9,
+     "u": "?ch=9",
+     "d": "2026-12-14"
+    },
+    {
+     "n": 10,
+     "u": "?ch=10",
+     "d": "2026-12-14"
+    },
+    {
+     "n": 11,
+     "u": "?ch=11",
      "d": "2026-12-14"
     }
    ],
