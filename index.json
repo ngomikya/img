@@ -1,5 +1,5 @@
 {
- "total": 95,
+ "total": 96,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -4838,6 +4838,52 @@
     {
      "n": 36,
      "u": "?ch=36",
+     "d": "2026-12-14"
+    }
+   ],
+   "upd": "2026-12-14"
+  },
+  {
+   "slug": "can-life-monetized",
+   "title": "Can Life Be Monetized?",
+   "folder": "komik",
+   "komikup_slug": "can-life-be-monetized",
+   "mangaupdates": {
+    "series_id": 6923172909,
+    "title": "Can Life Be Monetized?",
+    "matched_title": "Can Life Be Monetized?",
+    "url": "https://www.mangaupdates.com/series/36hvmel/can-life-be-monetized",
+    "type": "Manhwa",
+    "year": "2026"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/12/12/20261212234510_957dd86cb69aa2de_dd890061.jpg",
+   "alt_title": "Bisakah Hidup Dimonetisasi?",
+   "genres": [
+    "Drama",
+    "Josei"
+   ],
+   "synopsis": "Seorang tokoh utama yang terdesak masalah finansial menemukan cara misterius untuk menukar bagian dari hidupnya dengan uang. Pada awalnya, pilihan tersebut tampak seperti solusi cepat untuk keluar dari tekanan ekonomi dan menjalani hidup yang lebih nyaman.\n\nNamun, setiap transaksi membawa konsekuensi besar. Ia mulai mempertanyakan nilai waktu, hubungan dengan orang lain, serta batas pengorbanan yang sanggup dilakukan demi uang. Di tengah keputusan-keputusan sulit, ia harus mencari tahu apakah hidup benar-benar bisa dihitung dengan nominal.",
+   "total_chapters": 10,
+   "missing_chapters": [],
+   "latest": {
+    "n": 10,
+    "u": "?ch=10",
+    "d": "2026-12-14"
+   },
+   "last3": [
+    {
+     "n": 8,
+     "u": "?ch=8",
+     "d": "2026-12-14"
+    },
+    {
+     "n": 9,
+     "u": "?ch=9",
+     "d": "2026-12-14"
+    },
+    {
+     "n": 10,
+     "u": "?ch=10",
      "d": "2026-12-14"
     }
    ],
