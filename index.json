@@ -1,5 +1,5 @@
 {
- "total": 150,
+ "total": 151,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -7499,6 +7499,54 @@
     {
      "n": 263,
      "u": "?ch=263",
+     "d": "2026-12-14"
+    }
+   ],
+   "upd": "2026-12-14"
+  },
+  {
+   "slug": "ultimate-shut",
+   "title": "The Ultimate Shut-In",
+   "folder": "komik",
+   "komikup_slug": "the-ultimate-shut-in",
+   "mangaupdates": {
+    "series_id": 14217420473,
+    "title": "Ultimate Shut-in",
+    "matched_title": "The Ultimate Shut-in",
+    "url": "https://www.mangaupdates.com/series/6j4onuh/ultimate-shut-in",
+    "type": "Manhwa",
+    "year": "2024"
+   },
+   "cover": "https://thumbnail.komiku.org/uploads/manga/the-ultimate-shut-in/manga_thumbnail-A2-The-Ultimate-Shut-In.png",
+   "alt_title": "Manusia Terasing Terakhir",
+   "genres": [
+    "Drama",
+    "Fantasy",
+    "Shounen",
+    "Supernatural"
+   ],
+   "synopsis": "The Ultimate Shut-In menceritakan kisah seorang remaja yang memutuskan untuk mengisolasi diri dari dunia luar setelah mengalami trauma besar. Meskipun hidupnya penuh keterbatasan, ia menemukan cara unik untuk bertahan dan menghadapi berbagai tantangan yang muncul di dalam ruangannya. Cerita ini menggambarkan perjuangan mental dan emosional dalam menghadapi ketakutan serta trauma masa lalu.\n\nSeiring waktu, sang tokoh utama mulai membangun hubungan baru dengan orang-orang yang masuk ke dalam dunianya secara perlahan. Komik ini mengeksplorasi proses penyembuhan diri dan pentingnya dukungan sosial, sekaligus menyoroti sisi gelap dari isolasi dan dampaknya terhadap kesehatan jiwa. The Ultimate Shut-In menghadirkan narasi mendalam tentang kekuatan manusia dalam menghadapi keterbatasan hidup.",
+   "total_chapters": 109,
+   "missing_chapters": [],
+   "latest": {
+    "n": 109,
+    "u": "?ch=109",
+    "d": "2026-12-14"
+   },
+   "last3": [
+    {
+     "n": 107,
+     "u": "?ch=107",
+     "d": "2026-12-14"
+    },
+    {
+     "n": 108,
+     "u": "?ch=108",
+     "d": "2026-12-14"
+    },
+    {
+     "n": 109,
+     "u": "?ch=109",
      "d": "2026-12-14"
     }
    ],
