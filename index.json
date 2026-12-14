@@ -1,5 +1,5 @@
 {
- "total": 109,
+ "total": 110,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -5499,6 +5499,56 @@
     {
      "n": 94.1,
      "u": "?ch=94.1",
+     "d": "2026-12-14"
+    }
+   ],
+   "upd": "2026-12-14"
+  },
+  {
+   "slug": "hataraku-maou-sama",
+   "title": "Hataraku Maou-sama!",
+   "folder": "komik",
+   "komikup_slug": "hataraku-maou-sama",
+   "mangaupdates": {
+    "series_id": 50361868554,
+    "title": "Hataraku Maou-sama!",
+    "matched_title": "Hataraku Maou-sama!",
+    "url": "https://www.mangaupdates.com/series/n4w5mh6/hataraku-maou-sama",
+    "type": "Manga",
+    "year": "2012"
+   },
+   "cover": "https://thumbnail.komiku.org/uploads/manga/hataraku-maou-sama/manga_thumbnail-Komik-Hataraku-Maou-sama.jpg",
+   "alt_title": "Kerja Keras Sang Raja Iblis",
+   "genres": [
+    "Comedy",
+    "Fantasy",
+    "Isekai",
+    "Romance",
+    "Shounen",
+    "Supernatural"
+   ],
+   "synopsis": "Kerja Keras Sang Raja Iblis mengisahkan petualangan Maou Sadao, seorang Raja Iblis yang harus meninggalkan dunia asalnya dan terdampar di Tokyo modern. Di dunia baru ini, Maou harus beradaptasi dengan kehidupan manusia biasa sambil mencari cara untuk kembali dan merebut kembali kekuasaannya. Namun, kehidupan kota yang keras dan pekerjaan paruh waktu di sebuah restoran cepat saji mengajarkan Maou banyak tentang kemanusiaan.\n\nDi sisi lain, Emi Yusa, pahlawan yang dahulu menjadi musuh Maou, juga mengikuti jejaknya ke dunia manusia dengan tujuan mengawasinya. Konflik lama mereka perlahan berubah seiring mereka menghadapi berbagai tantangan bersama, menjalin hubungan yang tak terduga sambil mengungkap misteri lebih dalam tentang dunia baru mereka. Cerita ini membaurkan unsur komedi, drama, dan aksi dengan sentuhan realistis dalam kehidupan sehari-hari.",
+   "total_chapters": 112,
+   "missing_chapters": [],
+   "latest": {
+    "n": 132,
+    "u": "?ch=132",
+    "d": "2026-12-14"
+   },
+   "last3": [
+    {
+     "n": 130,
+     "u": "?ch=130",
+     "d": "2026-12-14"
+    },
+    {
+     "n": 131,
+     "u": "?ch=131",
+     "d": "2026-12-14"
+    },
+    {
+     "n": 132,
+     "u": "?ch=132",
      "d": "2026-12-14"
     }
    ],
