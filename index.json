@@ -1,5 +1,5 @@
 {
- "total": 145,
+ "total": 146,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -7255,6 +7255,52 @@
     {
      "n": 60,
      "u": "?ch=60",
+     "d": "2026-12-14"
+    }
+   ],
+   "upd": "2026-12-14"
+  },
+  {
+   "slug": "60-frames-ahead",
+   "title": "60 Frames Ahead",
+   "folder": "komik",
+   "komikup_slug": "60-frames-ahead",
+   "mangaupdates": {
+    "series_id": 58464385551,
+    "title": "60 Frames: My Own Time",
+    "matched_title": "60 Frames Ahead",
+    "url": "https://www.mangaupdates.com/series/quw6olr/60-frames-my-own-time",
+    "type": "Manhwa",
+    "year": "2026"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/11/18/20261118211525_82c28b64c6ec13b6_eb5890f2.webp",
+   "alt_title": "60 Bingkai ke Depan",
+   "genres": [
+    "Action",
+    "Mystery"
+   ],
+   "synopsis": "Belum ada isi.\n\nBelum ada isi.",
+   "total_chapters": 6,
+   "missing_chapters": [],
+   "latest": {
+    "n": 6,
+    "u": "?ch=6",
+    "d": "2026-12-14"
+   },
+   "last3": [
+    {
+     "n": 4,
+     "u": "?ch=4",
+     "d": "2026-12-14"
+    },
+    {
+     "n": 5,
+     "u": "?ch=5",
+     "d": "2026-12-14"
+    },
+    {
+     "n": 6,
+     "u": "?ch=6",
      "d": "2026-12-14"
     }
    ],
