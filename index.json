@@ -1,5 +1,5 @@
 {
- "total": 48,
+ "total": 54,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -2552,6 +2552,307 @@
     {
      "n": 182,
      "u": "?ch=182",
+     "d": "2026-12-14"
+    }
+   ],
+   "upd": "2026-12-14"
+  },
+  {
+   "slug": "isekai-saikouhou-no-guild",
+   "title": "Isekai Saikouhou no Guild Leader",
+   "folder": "komik",
+   "komikup_slug": "isekai-saikouhou-no-guild-leader",
+   "mangaupdates": {
+    "series_id": 53708742207,
+    "title": "Isekai Saikouhou no Guild Leader",
+    "matched_title": "Isekai Saikouhou no Guild Leader",
+    "url": "https://www.mangaupdates.com/series/oo8sqpr/isekai-saikouhou-no-guild-leader",
+    "type": "Manga",
+    "year": "2023"
+   },
+   "cover": "https://thumbnail.komiku.org/uploads/manga/isekai-saikouhou-no-guild-leader/manga_thumbnail-A2-Isekai-Saikouhou-no-Guild-Leader.jpg",
+   "alt_title": "Pemimpin Guild dari Dunia Isekai Terkuat",
+   "genres": [
+    "Fantasy",
+    "Harem",
+    "Isekai",
+    "Mature",
+    "Reincarnation"
+   ],
+   "synopsis": "Cerita ini mengisahkan seorang pemuda yang secara tiba-tiba terbangun di dunia paralel yang dipenuhi dengan sihir dan monster. Ia memulai perjalanannya dengan mendirikan sebuah guild yang bertujuan untuk melindungi para petualang dan memajukan komunitas mereka. Dalam dunia baru ini, ia harus menghadapi berbagai konflik mulai dari ancaman monster hingga persaingan antar guild lain.\n\nSeiring waktu, kemampuan dan strategi yang ia gunakan membuat guildnya semakin maju dan dikenal sebagai yang terkuat. Namun, perjalanan ini tidak mudah karena ia juga harus membangun hubungan dengan tokoh-tokoh penting dan menghadapi masa lalu yang mulai muncul kembali. Dengan tekad yang kuat, ia mengubah dunia barunya menjadi tempat yang penuh harapan dan persahabatan.",
+   "total_chapters": 95,
+   "missing_chapters": [],
+   "latest": {
+    "n": 41.2,
+    "u": "?ch=41.2",
+    "d": "2026-12-14"
+   },
+   "last3": [
+    {
+     "n": 40,
+     "u": "?ch=40",
+     "d": "2026-12-14"
+    },
+    {
+     "n": 41.1,
+     "u": "?ch=41.1",
+     "d": "2026-12-14"
+    },
+    {
+     "n": 41.2,
+     "u": "?ch=41.2",
+     "d": "2026-12-14"
+    }
+   ],
+   "upd": "2026-12-14"
+  },
+  {
+   "slug": "age-terror",
+   "title": "Age of Terror",
+   "folder": "komik",
+   "komikup_slug": "age-of-terror",
+   "mangaupdates": {
+    "series_id": 47549449588,
+    "title": "Era of the Haunted",
+    "matched_title": "Age of Terror",
+    "url": "https://www.mangaupdates.com/series/ludpq44/era-of-the-haunted",
+    "type": "Manhua",
+    "year": "2021"
+   },
+   "cover": "https://thumbnail.komiku.org/uploads/manga/age-of-terror/manga_thumbnail-ageofterrorcover.jpg",
+   "alt_title": "Zaman Teror",
+   "genres": [
+    "Action",
+    "Drama",
+    "Fantasy",
+    "Horror",
+    "Psychological",
+    "Shounen",
+    "Supernatural"
+   ],
+   "synopsis": "Komik Age of Terror mengisahkan perjuangan sekelompok pahlawan yang menghadapi ancaman teror global di masa depan. Mereka harus bersatu dan menggunakan keahlian unik masing-masing untuk mengungkap konspirasi besar yang mengancam kedamaian dunia. Dalam prosesnya, mereka menemukan bahwa musuh terbesar bukan hanya teroris, tetapi juga kekuatan tersembunyi yang berusaha mengendalikan dunia dari balik layar.\n\nKonflik yang terjadi memaksa para tokoh utama merenungkan nilai keberanian dan pengorbanan dalam menghadapi bahaya yang tak terduga. Setiap langkah mereka penuh risiko, namun tekad untuk menjaga keamanan dan harapan bagi generasi mendatang terus mendorong mereka maju. Komik ini menyajikan perpaduan aksi seru dan drama emosional yang menggambarkan kompleksitas global di era modern.",
+   "total_chapters": 366,
+   "missing_chapters": [],
+   "latest": {
+    "n": 363,
+    "u": "?ch=363",
+    "d": "2026-12-14"
+   },
+   "last3": [
+    {
+     "n": 361,
+     "u": "?ch=361",
+     "d": "2026-12-14"
+    },
+    {
+     "n": 362,
+     "u": "?ch=362",
+     "d": "2026-12-14"
+    },
+    {
+     "n": 363,
+     "u": "?ch=363",
+     "d": "2026-12-14"
+    }
+   ],
+   "upd": "2026-12-14"
+  },
+  {
+   "slug": "divine-leveling-system",
+   "title": "Divine Leveling System",
+   "folder": "komik",
+   "komikup_slug": "divine-leveling-system",
+   "mangaupdates": {
+    "series_id": 48485945637,
+    "title": "My God Tier Leveling System",
+    "matched_title": "Divine Leveling System",
+    "url": "https://www.mangaupdates.com/series/m9va339/my-god-tier-leveling-system",
+    "type": "Manhua",
+    "year": "2021"
+   },
+   "cover": "https://thumbnail.komiku.org/uploads/manga/divine-leveling-system/manga_thumbnail-Super-God-System-1.png",
+   "alt_title": "Sistem Leveling Ilahi",
+   "genres": [
+    "Action",
+    "Drama",
+    "Ecchi",
+    "Fantasy",
+    "Sci-fi",
+    "Shounen"
+   ],
+   "synopsis": "Cerita ini mengikuti perjalanan seseorang yang tiba-tiba mendapat kemampuan untuk naik level secara instan melalui sebuah sistem misterius. Dalam dunia yang penuh dengan kekuatan gaib dan ancaman yang mematikan, dia harus belajar memanfaatkan kemampuan barunya untuk bertahan hidup dan melindungi orang-orang yang dia sayangi.\n\nSeiring berjalannya waktu, dia mengalami berbagai tantangan dan bertemu dengan berbagai karakter yang mengubah cara pandangnya tentang kekuatan dan keadilan. Perkembangan diri dan perjuangannya untuk mencapai level tertinggi menjadi fokus utama dalam kisah ini, yang diwarnai oleh konflik seru dan intrik mendalam.",
+   "total_chapters": 215,
+   "missing_chapters": [],
+   "latest": {
+    "n": 218,
+    "u": "?ch=218",
+    "d": "2026-12-14"
+   },
+   "last3": [
+    {
+     "n": 216,
+     "u": "?ch=216",
+     "d": "2026-12-14"
+    },
+    {
+     "n": 217,
+     "u": "?ch=217",
+     "d": "2026-12-14"
+    },
+    {
+     "n": 218,
+     "u": "?ch=218",
+     "d": "2026-12-14"
+    }
+   ],
+   "upd": "2026-12-14"
+  },
+  {
+   "slug": "watashi-datte-seishun-shitai",
+   "title": "Watashi Datte Seishun Shitai Desu yo, Hontou wa.",
+   "folder": "komik",
+   "komikup_slug": "watashi-datte-seishun-shitai-desu-yo-hontou-wa",
+   "mangaupdates": {
+    "series_id": 34303548849,
+    "title": "Watashi Datte Seishun Shitai desu yo, Hontou wa",
+    "matched_title": "Watashi Datte Seishun Shitai desu yo, Hontou wa",
+    "url": "https://www.mangaupdates.com/series/frbg3ox/watashi-datte-seishun-shitai-desu-yo-hontou-wa",
+    "type": "Manga",
+    "year": "2025"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/12/05/20261205093014_51f0c69239df9800_028f3ce4.jpg",
+   "alt_title": "Aku Juga Ingin Menikmati Masa Muda, Sebenarnya",
+   "genres": [
+    "Romance",
+    "Slice of Life",
+    "Yuri"
+   ],
+   "synopsis": "Di balik sikap tenang dan rutinitas yang terlihat biasa, tokoh utama sebenarnya menyimpan keinginan sederhana: merasakan masa muda yang penuh warna. Ia ingin memiliki momen berkesan, hubungan yang dekat, dan keberanian untuk menjalani perasaan tanpa terus menahannya sendiri.\n\nKetika kesempatan untuk membuka diri mulai datang, ia harus berhadapan dengan rasa malu, keraguan, dan ekspektasi yang selama ini membatasi langkahnya. Kisah ini mengikuti prosesnya dalam menemukan arti masa muda, baik melalui hubungan dengan orang lain maupun lewat keberanian untuk menerima keinginannya sendiri.",
+   "total_chapters": 8,
+   "missing_chapters": [],
+   "latest": {
+    "n": 8,
+    "u": "?ch=8",
+    "d": "2026-12-14"
+   },
+   "last3": [
+    {
+     "n": 6,
+     "u": "?ch=6",
+     "d": "2026-12-14"
+    },
+    {
+     "n": 7,
+     "u": "?ch=7",
+     "d": "2026-12-14"
+    },
+    {
+     "n": 8,
+     "u": "?ch=8",
+     "d": "2026-12-14"
+    }
+   ],
+   "upd": "2026-12-14"
+  },
+  {
+   "slug": "last-boss-toubatsugo-ni",
+   "title": "Last Boss Toubatsugo ni Hajimeru Nishuume Boukensha Life - Hajimari no Machi de Wakeari Bishoujo-tachi ga Mechakucha Natsuite kimasu",
+   "folder": "komik",
+   "komikup_slug": "last-boss-toubatsugo-ni-hajimeru-nishuume-boukensha-life-hajimari-no-machi-de-wakeari-bishoujo-tachi-ga-mechakucha-natsuite-kimasu",
+   "mangaupdates": {
+    "series_id": 71115631233,
+    "title": "Last Boss Toubatsugo ni Hajimeru Nishuume Boukensha Life Hajimari no Machi de Wakeari Bishoujo-tachi ga Mechakucha Natsuite kimasu",
+    "matched_title": "Last Boss Toubatsugo ni Hajimeru Nishuume Boukensha Life Hajimari no Machi de Wakeari Bishoujo-tachi ga Mechakucha Natsuite kimasu",
+    "url": "https://www.mangaupdates.com/series/wo4es8x/last-boss-toubatsugo-ni-hajimeru-nishuume-boukensha-life-hajimari-no-machi-de-wakeari-bishoujo-tachi-ga-mechakucha-natsuite-kimasu",
+    "type": "Manga",
+    "year": "2025"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/11/29/20261129020025_a595fce3580ad32a_b75d5d2a.webp",
+   "alt_title": "Kehidupan Petualang untuk Kedua Kalinya Setelah Mengalahkan Bos Terakhir: Gadis-Gadis Cantik Bermasalah di Kota Awal Terlalu Menyukaiku",
+   "genres": [
+    "Action",
+    "Comedy",
+    "Ecchi",
+    "Fantasy",
+    "Harem",
+    "Shounen",
+    "Super Power"
+   ],
+   "synopsis": "Setelah melewati pertarungan panjang dan berhasil mengalahkan bos terakhir, seorang petualang akhirnya memperoleh kesempatan untuk menjalani hidupnya sekali lagi. Kali ini, ia memilih memulai dari kota kecil dan menikmati perjalanan dengan lebih santai, tanpa ambisi besar untuk menjadi pahlawan atau menyelamatkan dunia.\n\nNamun, ketenangan itu segera berubah ketika beberapa gadis cantik dengan latar belakang dan masalah masing-masing mulai mendekatinya. Keahlian, pengalaman, serta sikapnya yang dewasa membuat mereka semakin bergantung kepadanya. Di tengah misi, rahasia masa lalu, dan hubungan yang makin rumit, kehidupan keduanya sebagai petualang justru menjadi jauh lebih ramai dari yang ia bayangkan.",
+   "total_chapters": 4,
+   "missing_chapters": [],
+   "latest": {
+    "n": 4,
+    "u": "?ch=4",
+    "d": "2026-12-14"
+   },
+   "last3": [
+    {
+     "n": 2,
+     "u": "?ch=2",
+     "d": "2026-12-14"
+    },
+    {
+     "n": 3,
+     "u": "?ch=3",
+     "d": "2026-12-14"
+    },
+    {
+     "n": 4,
+     "u": "?ch=4",
+     "d": "2026-12-14"
+    }
+   ],
+   "upd": "2026-12-14"
+  },
+  {
+   "slug": "murim-youngest-miracle-demon",
+   "title": "Murim's Youngest Miracle Demon Doctor",
+   "folder": "komik",
+   "komikup_slug": "murims-youngest-miracle-demon-doctor",
+   "mangaupdates": {
+    "series_id": 75906903583,
+    "title": "Murim's Youngest Miracle Demon Doctor",
+    "matched_title": "Murim's Youngest Miracle Demon Doctor",
+    "url": "https://www.mangaupdates.com/series/yvd0dnj/murim-s-youngest-miracle-demon-doctor",
+    "type": "Manhwa",
+    "year": "2025"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/09/13/20260913134507_07ea7ca8a7e047cb_97352bc0.jpg",
+   "alt_title": "Dokter Ajaib Termuda di Dunia Murim",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Comedy",
+    "Drama",
+    "Fantasy",
+    "Manhwa",
+    "Martial Art",
+    "Martial Arts",
+    "Murim"
+   ],
+   "synopsis": "Di dunia murim yang dipenuhi sekte bela diri, konflik antarklan, dan pertarungan hidup mati, seorang tabib muda menunjukkan kemampuan medis yang jauh melampaui usianya. Dengan pengetahuan pengobatan yang unik, ia mampu menangani luka dan penyakit yang dianggap mustahil disembuhkan oleh para tabib biasa.\n\nNamun, menjadi dokter jenius di dunia murim bukanlah perkara sederhana. Setiap pasien dapat membawanya pada konspirasi baru, sementara berbagai kelompok berusaha memanfaatkan keahliannya. Sambil menyembuhkan orang lain dan menghadapi ancaman dari para pendekar, sang tabib muda perlahan membangun namanya serta mengungkap rahasia besar di balik dunia persilatan.",
+   "total_chapters": 19,
+   "missing_chapters": [],
+   "latest": {
+    "n": 19,
+    "u": "?ch=19",
+    "d": "2026-12-14"
+   },
+   "last3": [
+    {
+     "n": 17,
+     "u": "?ch=17",
+     "d": "2026-12-14"
+    },
+    {
+     "n": 18,
+     "u": "?ch=18",
+     "d": "2026-12-14"
+    },
+    {
+     "n": 19,
+     "u": "?ch=19",
      "d": "2026-12-14"
     }
    ],
