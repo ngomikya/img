@@ -1,5 +1,5 @@
 {
- "total": 144,
+ "total": 145,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -7205,6 +7205,56 @@
     {
      "n": 347,
      "u": "?ch=347",
+     "d": "2026-12-14"
+    }
+   ],
+   "upd": "2026-12-14"
+  },
+  {
+   "slug": "colorist",
+   "title": "Colorist",
+   "folder": "komik",
+   "komikup_slug": "colorist",
+   "mangaupdates": {
+    "series_id": 62196401525,
+    "title": "Colorist",
+    "matched_title": "Colorist",
+    "url": "https://www.mangaupdates.com/series/skm4qk5/colorist",
+    "type": "Manhwa",
+    "year": "2025"
+   },
+   "cover": "https://thumbnail.komiku.org/img/upload/colorist/img_691e855454e799.13150022.png",
+   "alt_title": "Pewarna",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Drama",
+    "Fantasy",
+    "Martial Arts",
+    "Shounen"
+   ],
+   "synopsis": "Cerita ini mengikuti kehidupan seorang seniman pewarna di dunia komik yang berusaha menemukan gaya uniknya sambil menghadapi tekanan deadline dan ekspektasi industri. Ia belajar bagaimana warna tidak hanya menambah estetika tetapi juga bisa menghidupkan cerita dan karakter secara emosional.\n\nDalam perjalanannya, dia bertemu banyak rekan kerja dengan berbagai latar belakang kreatif yang memberinya inspirasi dan tantangan. Konflik muncul ketika ia harus memutuskan antara mengikuti tren pasar atau mempertahankan integritas artistiknya, hingga akhirnya menemukan keseimbangan yang memuaskan dirinya dan pembaca.",
+   "total_chapters": 60,
+   "missing_chapters": [],
+   "latest": {
+    "n": 60,
+    "u": "?ch=60",
+    "d": "2026-12-14"
+   },
+   "last3": [
+    {
+     "n": 58,
+     "u": "?ch=58",
+     "d": "2026-12-14"
+    },
+    {
+     "n": 59,
+     "u": "?ch=59",
+     "d": "2026-12-14"
+    },
+    {
+     "n": 60,
+     "u": "?ch=60",
      "d": "2026-12-14"
     }
    ],
