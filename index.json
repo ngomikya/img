@@ -1,5 +1,5 @@
 {
- "total": 125,
+ "total": 126,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -6278,6 +6278,56 @@
     {
      "n": 172,
      "u": "?ch=172",
+     "d": "2026-12-14"
+    }
+   ],
+   "upd": "2026-12-14"
+  },
+  {
+   "slug": "unrivaled-spear-demon",
+   "title": "Unrivaled Spear Demon",
+   "folder": "komik",
+   "komikup_slug": "unrivaled-spear-demon",
+   "mangaupdates": {
+    "series_id": 61754226276,
+    "title": "Unrivaled Spear Ghost",
+    "matched_title": "Unrivaled Spear Demon",
+    "url": "https://www.mangaupdates.com/series/sdavdyc/unrivaled-spear-ghost",
+    "type": "Manhwa",
+    "year": "2025"
+   },
+   "cover": "https://thumbnail.komiku.org/img/upload/unrivaled_spear_demon/img_685264d0c857b1.20032190.jpg",
+   "alt_title": "Iblis Tombak Tak Tertandingi",
+   "genres": [
+    "Action",
+    "Drama",
+    "Fantasy",
+    "Historical",
+    "Martial Arts",
+    "Seinen"
+   ],
+   "synopsis": "Dalam dunia di mana kekuatan menentukan segalanya, seorang pendekar muda bernama Lin Feng memulai perjalanan untuk menguasai seni tombak yang legendaris. Namun, di balik kemampuannya yang luar biasa, ia menghadapi ancaman dari berbagai musuh yang berusaha merebut kekuatannya.\n\nLin Feng bertekad menaklukkan segala rintangan demi mengungkap rahasia masa lalunya dan mencapai puncak kejayaan sebagai pendekar terkuat. Sepanjang perjalanannya, ia bertemu dengan sekutu dan lawan yang membentuk takdirnya di dunia penuh intrik dan pertarungan sengit ini.",
+   "total_chapters": 64,
+   "missing_chapters": [],
+   "latest": {
+    "n": 64,
+    "u": "?ch=64",
+    "d": "2026-12-14"
+   },
+   "last3": [
+    {
+     "n": 62,
+     "u": "?ch=62",
+     "d": "2026-12-14"
+    },
+    {
+     "n": 63,
+     "u": "?ch=63",
+     "d": "2026-12-14"
+    },
+    {
+     "n": 64,
+     "u": "?ch=64",
      "d": "2026-12-14"
     }
    ],
