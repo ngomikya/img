@@ -1,5 +1,5 @@
 {
- "total": 79,
+ "total": 80,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -4065,6 +4065,54 @@
     {
      "n": 13,
      "u": "?ch=13",
+     "d": "2026-12-14"
+    }
+   ],
+   "upd": "2026-12-14"
+  },
+  {
+   "slug": "reincarnation-fist-king",
+   "title": "Reincarnation Of The Fist King",
+   "folder": "komik",
+   "komikup_slug": "reincarnation-of-the-fist-king",
+   "mangaupdates": {
+    "series_id": 28502488727,
+    "title": "Reincarnation of the Fist King",
+    "matched_title": "Reincarnation of the Fist King",
+    "url": "https://www.mangaupdates.com/series/d3dn91z/reincarnation-of-the-fist-king",
+    "type": "Manhwa",
+    "year": "2025"
+   },
+   "cover": "https://thumbnail.komiku.org/img/upload/reincarnation_of_the_fist_king/img_6870c0af566883.46244480.png",
+   "alt_title": "Reinkarnasi Raja Tinju",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy",
+    "Reincarnation"
+   ],
+   "synopsis": "Cerita ini mengikuti perjalanan seorang juara tinju legendaris yang tiba-tiba terbangun dalam tubuh roh reinkarnasinya yang lebih muda. Dia memanfaatkan ingatan dan teknik bertarung masa lalunya untuk menghadapi berbagai tantangan dan musuh di dunia baru ini. Dalam perjuangannya, dia juga berusaha memperbaiki kesalahan di masa lalu dan melindungi orang terkasih.\n\nSelama perjalanan, sang protagonis menemukan bahwa kekuatan sejati tidak hanya berasal dari kemampuan fisik tetapi juga dari tekad dan hati yang kuat. Dengan kerja keras dan strategi matang, dia mengatasi rintangan besar dan membuktikan bahwa tidak peduli berapa kali seseorang jatuh, yang terpenting adalah bagaimana cara bangkit dan terus maju.",
+   "total_chapters": 59,
+   "missing_chapters": [],
+   "latest": {
+    "n": 65,
+    "u": "?ch=65",
+    "d": "2026-12-14"
+   },
+   "last3": [
+    {
+     "n": 60,
+     "u": "?ch=60",
+     "d": "2026-12-14"
+    },
+    {
+     "n": 61,
+     "u": "?ch=61",
+     "d": "2026-12-14"
+    },
+    {
+     "n": 65,
+     "u": "?ch=65",
      "d": "2026-12-14"
     }
    ],
