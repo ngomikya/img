@@ -1,5 +1,5 @@
 {
- "total": 90,
+ "total": 91,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -4595,6 +4595,53 @@
     {
      "n": 59.5,
      "u": "?ch=59.5",
+     "d": "2026-12-14"
+    }
+   ],
+   "upd": "2026-12-14"
+  },
+  {
+   "slug": "return-frozen-player",
+   "title": "Return of the Frozen Player",
+   "folder": "komik",
+   "komikup_slug": "return-of-the-frozen-player",
+   "mangaupdates": {
+    "series_id": 14166418753,
+    "title": "The Frozen Player Returns",
+    "matched_title": "Return of the Frozen Player",
+    "url": "https://www.mangaupdates.com/series/6iabio1/the-frozen-player-returns",
+    "type": "Manhwa",
+    "year": "2021"
+   },
+   "cover": "https://thumbnail.komiku.org/uploads/manga/return-of-the-frozen-player/manga_thumbnail-Manhwa-Return-of-the-Frozen-Player.jpg",
+   "alt_title": "Kembalinya Pemain Beku",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy"
+   ],
+   "synopsis": "Komik ini mengisahkan perjalanan seorang pemain esports profesional yang tiba-tiba mengalami kecelakaan misterius dan masuk ke dalam kondisi beku selama bertahun-tahun. Saat ia akhirnya bangun, ia harus menyesuaikan diri dengan dunia yang sudah berubah drastis dan menghadapi tantangan baru untuk kembali ke puncak kariernya. \n\nDi tengah perjuangannya, ia juga harus mengungkap kebenaran di balik kecelakaan yang menimpanya dan menghadapi lawan-lawan yang lebih tangguh. Kisah ini penuh dengan aksi seru, strategi permainan yang mendalam, serta pergulatan emosi antara masa lalu dan masa kini.",
+   "total_chapters": 238,
+   "missing_chapters": [],
+   "latest": {
+    "n": 237,
+    "u": "?ch=237",
+    "d": "2026-12-14"
+   },
+   "last3": [
+    {
+     "n": 235,
+     "u": "?ch=235",
+     "d": "2026-12-14"
+    },
+    {
+     "n": 236,
+     "u": "?ch=236",
+     "d": "2026-12-14"
+    },
+    {
+     "n": 237,
+     "u": "?ch=237",
      "d": "2026-12-14"
     }
    ],
