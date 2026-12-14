@@ -1,5 +1,5 @@
 {
- "total": 73,
+ "total": 74,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -3776,6 +3776,57 @@
     {
      "n": 60.5,
      "u": "?ch=60.5",
+     "d": "2026-12-14"
+    }
+   ],
+   "upd": "2026-12-14"
+  },
+  {
+   "slug": "there-no-bad-young",
+   "title": "There Are No Bad Young Ladies in This World",
+   "folder": "komik",
+   "komikup_slug": "there-are-no-bad-young-ladies-in-this-world",
+   "mangaupdates": {
+    "series_id": 34662931010,
+    "title": "There's No Such Thing as a Bad Lady",
+    "matched_title": "There Are No Bad Young Ladies in This World",
+    "url": "https://www.mangaupdates.com/series/fx9ewqq/there-s-no-such-thing-as-a-bad-lady",
+    "type": "Manhwa",
+    "year": "2026"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/03/16/20260316214504_c50da22841f2d9eb_f85d42b2.png",
+   "alt_title": "Tak Ada Nona Muda Jahat di Dunia Ini",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Comedy",
+    "Comic",
+    "Drama",
+    "Fantasy",
+    "Historical"
+   ],
+   "synopsis": "Terlempar ke dunia aristokrat yang rumit, sang tokoh utama menjadi tutor etiket di sebuah akademi khusus putri bangsawan. Berpegang pada keyakinan bahwa tidak ada nona muda yang benar-benar jahat, ia menantang label kejam yang ditempelkan pada para muridnya oleh rumor, politik keluarga, dan standar sosial yang kaku. Dengan membaca situasi, merumuskan strategi, dan bicara dari hati ke hati, ia menolong tiap siswi membongkar akar masalahnya sendiri.\nDi setiap kasus, ia harus menavigasi pertunangan yang dipaksakan, warisan yang diperebutkan, hingga skandal yang bisa menghancurkan reputasi. Usahanya membuat banyak pihak tersentil, dari guru lama yang kolot sampai bangsawan yang diuntungkan oleh kekacauan. Saat simpati publik mulai berpihak pada para muridnya, bayang-bayang konspirasi merapat. Untuk melindungi mereka dan masa depan akademi, ia mesti mengubah aturan main dunia sosial itu sekaligus menghadapi rahasia yang mengaitkan dirinya dengan negeri tersebut.",
+   "total_chapters": 55,
+   "missing_chapters": [],
+   "latest": {
+    "n": 55,
+    "u": "?ch=55",
+    "d": "2026-12-14"
+   },
+   "last3": [
+    {
+     "n": 53,
+     "u": "?ch=53",
+     "d": "2026-12-14"
+    },
+    {
+     "n": 54,
+     "u": "?ch=54",
+     "d": "2026-12-14"
+    },
+    {
+     "n": 55,
+     "u": "?ch=55",
      "d": "2026-12-14"
     }
    ],
