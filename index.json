@@ -1,5 +1,5 @@
 {
- "total": 154,
+ "total": 155,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -7693,6 +7693,53 @@
     {
      "n": 175,
      "u": "?ch=175",
+     "d": "2026-12-14"
+    }
+   ],
+   "upd": "2026-12-14"
+  },
+  {
+   "slug": "return-top-player",
+   "title": "Return of the Top Player",
+   "folder": "komik",
+   "komikup_slug": "return-of-the-top-player",
+   "mangaupdates": {
+    "series_id": 19846556242,
+    "title": "Return of the Apex Player",
+    "matched_title": "Return of the Top Player",
+    "url": "https://www.mangaupdates.com/series/9484ksy/return-of-the-apex-player",
+    "type": "Manhua",
+    "year": "2026"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/08/28/20260828164514_daac50179de8aab3_f4b67686.png",
+   "alt_title": "Kembalinya Sang Pemain Top",
+   "genres": [
+    "Action",
+    "Fantasy",
+    "Shounen"
+   ],
+   "synopsis": "Setelah dunia menyatu dengan sistem permainan yang menghadirkan gerbang, monster, dan ranking, sang ranker nomor satu mengorbankan segalanya untuk menaklukkan raid terakhir. Alih-alih mendapat akhir yang damai, ia justru terlempar kembali ke awal bencana. Berbekal memori build, jalur leveling, dan bug yang pernah ia manfaatkan, ia bertekad melakukan speedrun kehidupan keduanya agar tragedi tidak terulang.\nNama dan prestasinya cepat menyebar, memicu kecurigaan guild besar dan kebangkitan rival lama. Di tengah perebutan artefak dan perekrutan awakener, ia harus memilih antara tetap solo demi efisiensi atau membangun tim yang mampu hard carry endgame. Saat tabir dalang di balik gerbang mulai terangkat, pertarungan tak lagi soal angka damage, melainkan harga yang harus dibayar untuk kembali menjadi nomor satu.",
+   "total_chapters": 26,
+   "missing_chapters": [],
+   "latest": {
+    "n": 26,
+    "u": "?ch=26",
+    "d": "2026-12-14"
+   },
+   "last3": [
+    {
+     "n": 24,
+     "u": "?ch=24",
+     "d": "2026-12-14"
+    },
+    {
+     "n": 25,
+     "u": "?ch=25",
+     "d": "2026-12-14"
+    },
+    {
+     "n": 26,
+     "u": "?ch=26",
      "d": "2026-12-14"
     }
    ],
