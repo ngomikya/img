@@ -1,5 +1,5 @@
 {
- "total": 76,
+ "total": 77,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -3925,6 +3925,54 @@
     {
      "n": 55,
      "u": "?ch=55",
+     "d": "2026-12-14"
+    }
+   ],
+   "upd": "2026-12-14"
+  },
+  {
+   "slug": "30-years-have-passed",
+   "title": "30 Years Have Passed Since The Prologue",
+   "folder": "komik",
+   "komikup_slug": "30-years-have-passed-since-the-prologue",
+   "mangaupdates": {
+    "series_id": 50239896198,
+    "title": "30 Years Have Passed Since the Prologue",
+    "matched_title": "30 Years Have Passed Since the Prologue",
+    "url": "https://www.mangaupdates.com/series/n2vjc06/30-years-have-passed-since-the-prologue",
+    "type": "Manhwa",
+    "year": "2026"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/07/25/20260725234543_c377da8891df2d2c_6b6a7dd7.jpg",
+   "alt_title": "Tiga Puluh Tahun Berlalu Sejak Prolog",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Comedy",
+    "Fantasy"
+   ],
+   "synopsis": "Tiga dekade setelah perang besar yang semua orang kira sudah menutup buku, sang mantan pahlawan memilih hidup low profile di kota kecil. Namun anomali sihir, reruntuhan yang kembali aktif, dan bisik-bisik soal naskah kuno bertajuk Prolog membuatnya sadar bahwa kemenangan dulu cuma pembukaan. Dengan tubuh yang tak lagi sekuat dulu tetapi pengalaman segudang, ia terpaksa comeback dan berduet dengan generasi petualang muda yang berani namun naif.\nSaat jejak masa lalu beririsan dengan krisis baru, rahasia para mantan rekan seperjuangan yang kini jadi pemimpin terkuak. Prolog yang pernah mengantarnya menuju kejayaan ternyata menyimpan skenario yang belum tuntas. Di antara politik kerajaan, kultus yang bangkit, dan luka yang belum sembuh, ia harus memilih: mengulang pola lama atau menulis ulang narasi yang pernah mengikatnya, sekaligus memastikan generasi penerus tidak mewarisi kesalahan yang sama.",
+   "total_chapters": 29,
+   "missing_chapters": [],
+   "latest": {
+    "n": 29,
+    "u": "?ch=29",
+    "d": "2026-12-14"
+   },
+   "last3": [
+    {
+     "n": 27,
+     "u": "?ch=27",
+     "d": "2026-12-14"
+    },
+    {
+     "n": 28,
+     "u": "?ch=28",
+     "d": "2026-12-14"
+    },
+    {
+     "n": 29,
+     "u": "?ch=29",
      "d": "2026-12-14"
     }
    ],
