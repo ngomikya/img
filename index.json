@@ -1,5 +1,5 @@
 {
- "total": 129,
+ "total": 130,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -6472,6 +6472,54 @@
     {
      "n": 25,
      "u": "?ch=25",
+     "d": "2026-12-14"
+    }
+   ],
+   "upd": "2026-12-14"
+  },
+  {
+   "slug": "need-raise-sister-properly",
+   "title": "I Need to Raise My Sister Properly",
+   "folder": "komik",
+   "komikup_slug": "i-need-to-raise-my-sister-properly",
+   "mangaupdates": {
+    "series_id": 27012528978,
+    "title": "Sistervention",
+    "matched_title": "I Need to Raise My Sister Properly",
+    "url": "https://www.mangaupdates.com/series/ceqk8r6/sistervention",
+    "type": "Manhwa",
+    "year": "2023"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/06/13/20260613153027_51a8f0c4f0c4650f_56fee71d.webp",
+   "alt_title": "Aku Harus Membesarkan Adikku dengan Benar",
+   "genres": [
+    "Drama",
+    "Fantasy",
+    "Romance",
+    "Shoujo"
+   ],
+   "synopsis": "Setelah hidupnya berakhir dengan buruk karena adiknya tumbuh menjadi sosok dingin yang terus dimanipulasi orang sekitar, sang kakak mendapatkan kesempatan kedua. Ia kembali ke masa ketika adiknya masih polos dan rapuh, bertekad membesarkannya dengan kasih, pendidikan yang tepat, dan batasan yang sehat. Tujuannya sederhana namun berat: memutus pola toksik keluarga dan mengarahkan adiknya agar punya pilihan hidup yang ia tentukan sendiri.\nPerjuangan itu tidak mudah. Ada politik keluarga, ambisi para bangsawan, hingga godaan kekuatan yang tampak menggiurkan. Dengan pemikiran strategis dan pengalaman hidup sebelumnya, sang kakak menavigasi pertemanan, sekolah, dan intrik sosial sambil membangun kepercayaan adiknya. Di tengah konflik, hadir momen slice-of-life yang hangat, humor yang menyejukkan, dan pelajaran soal tumbuh bersama, bukan sekadar tumbuh besar.",
+   "total_chapters": 172,
+   "missing_chapters": [],
+   "latest": {
+    "n": 172,
+    "u": "?ch=172",
+    "d": "2026-12-14"
+   },
+   "last3": [
+    {
+     "n": 170,
+     "u": "?ch=170",
+     "d": "2026-12-14"
+    },
+    {
+     "n": 171,
+     "u": "?ch=171",
+     "d": "2026-12-14"
+    },
+    {
+     "n": 172,
+     "u": "?ch=172",
      "d": "2026-12-14"
     }
    ],
