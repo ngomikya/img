@@ -1,5 +1,5 @@
 {
- "total": 153,
+ "total": 154,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -7647,6 +7647,52 @@
     {
      "n": 27,
      "u": "?ch=27",
+     "d": "2026-12-14"
+    }
+   ],
+   "upd": "2026-12-14"
+  },
+  {
+   "slug": "full-time-awakening",
+   "title": "Full-Time Awakening",
+   "folder": "komik",
+   "komikup_slug": "full-time-awakening",
+   "mangaupdates": {
+    "series_id": 23256084215,
+    "title": "All-Class Awakening: God Slayer",
+    "matched_title": "Full-Time Awakening",
+    "url": "https://www.mangaupdates.com/series/aom2lfb/all-class-awakening-god-slayer",
+    "type": "Manhua",
+    "year": "2025"
+   },
+   "cover": "https://thumbnail.komiku.org/img/upload/full-time_awakening/img_687dfc3d4330e4.42199864.png",
+   "alt_title": "Kebangkitan Penuh Waktu",
+   "genres": [
+    "Action",
+    "Fantasy"
+   ],
+   "synopsis": "Cerita ini mengikuti perjalanan seorang pemuda yang tanpa sengaja menemukan kekuatan luar biasa yang mengubah kehidupannya secara dramatis. Dalam upayanya untuk menguasai kemampuan baru ini, dia harus menghadapi berbagai tantangan dan musuh yang ingin memanfaatkan kekuatan tersebut untuk tujuan jahat. Meski penuh risiko, ia bertekad untuk melindungi orang-orang yang dicintainya dan mencari kebenaran di balik kekuatan yang ia dapatkan.\n\nSeiring waktu berjalan, sang protagonis bergabung dengan kelompok yang memiliki misi serupa untuk menjaga keseimbangan dunia. Bersama mereka, ia belajar bahwa kebangkitan penuh waktu bukan hanya tentang kekuatan fisik, tetapi juga tentang pertumbuhan pribadi dan keberanian menghadapi masa depan yang tidak pasti. Petualangan ini membawa banyak pelajaran berharga mengenai kepercayaan, persahabatan, dan harapan di tengah kesulitan.",
+   "total_chapters": 175,
+   "missing_chapters": [],
+   "latest": {
+    "n": 175,
+    "u": "?ch=175",
+    "d": "2026-12-14"
+   },
+   "last3": [
+    {
+     "n": 173,
+     "u": "?ch=173",
+     "d": "2026-12-14"
+    },
+    {
+     "n": 174,
+     "u": "?ch=174",
+     "d": "2026-12-14"
+    },
+    {
+     "n": 175,
+     "u": "?ch=175",
      "d": "2026-12-14"
     }
    ],
