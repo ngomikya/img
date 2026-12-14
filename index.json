@@ -1,5 +1,5 @@
 {
- "total": 97,
+ "total": 98,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -4921,6 +4921,53 @@
     {
      "n": 1,
      "u": "?ch=1",
+     "d": "2026-12-14"
+    }
+   ],
+   "upd": "2026-12-14"
+  },
+  {
+   "slug": "shinimodori-reijou-no-karisome",
+   "title": "Shinimodori Reijou no Karisome Kekkon: Nidome no Jinsei wa Kimajime Shougun to Seijuu Mofumofu",
+   "folder": "komik",
+   "komikup_slug": "shinimodori-reijou-no-karisome-kekkon-nidome-no-jinsei-wa-kimajime-shougun-to-seijuu-mofumofu",
+   "mangaupdates": {
+    "series_id": 11310610732,
+    "title": "Shinimodori Reijou no Karisome Kekkon: Nidome no Jinsei wa Kimajime Shougun to Seijuu Mofumofu",
+    "matched_title": "Shinimodori Reijou no Karisome Kekkon: Nidome no Jinsei wa Kimajime Shougun to Seijuu Mofumofu",
+    "url": "https://www.mangaupdates.com/series/5721n3g/shinimodori-reijou-no-karisome-kekkon-nidome-no-jinsei-wa-kimajime-shougun-to-seijuu-mofumofu",
+    "type": "Manga",
+    "year": "2022"
+   },
+   "cover": "https://thumbnail.komiku.org/img/upload/shinimodori_reijou_no_karisome_kekkon__nidome_no_jinsei_wa_kimajime_shougun_to_seijuu_mofumofu/img_6992e2f208e685.84645257.jpg",
+   "alt_title": "Pernikahan Akal-akalan Wanita Bangsawan Shinimodori: Kehidupan Kedua Bersama Shogun Disiplin dan Makhluk Bulu Peliharaan",
+   "genres": [
+    "Fantasy",
+    "Romance",
+    "Shoujo"
+   ],
+   "synopsis": "Setelah kematian dalam kehidupan pertamanya, wanita bangsawan Shinimodori mendapatkan kesempatan kedua untuk memulai hidup baru. Dalam kehidupan barunya ini, dia memutuskan menikah dengan seorang shogun yang dikenal disiplin dan penuh wibawa demi menjaga kehidupannya tetap teratur dan aman. Namun, pernikahan ini membawa mereka ke petualangan yang tidak terduga dengan kehadiran makhluk bulu menggemaskan yang menjadi teman setia mereka.\n\nDi tengah dinamika rumah tangga yang unik ini, mereka belajar menghadapi tantangan bersama, menjalin ikatan yang kuat, dan menemukan arti sebenarnya dari kebahagiaan. Cerita ini membahas perjuangan, cinta, dan bagaimana memaknai kehidupan kedua dengan semangat baru yang segar dan penuh harapan.",
+   "total_chapters": 19,
+   "missing_chapters": [],
+   "latest": {
+    "n": 15.5,
+    "u": "?ch=15.5",
+    "d": "2026-12-14"
+   },
+   "last3": [
+    {
+     "n": 14,
+     "u": "?ch=14",
+     "d": "2026-12-14"
+    },
+    {
+     "n": 15,
+     "u": "?ch=15",
+     "d": "2026-12-14"
+    },
+    {
+     "n": 15.5,
+     "u": "?ch=15.5",
      "d": "2026-12-14"
     }
    ],
