@@ -1,5 +1,5 @@
 {
- "total": 349,
+ "total": 350,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -17910,6 +17910,54 @@
     {
      "n": 5,
      "u": "?ch=5",
+     "d": "2026-12-15"
+    }
+   ],
+   "upd": "2026-12-15"
+  },
+  {
+   "slug": "mankitsu-shitai-jouren-san",
+   "title": "Mankitsu Shitai Jouren-san",
+   "folder": "komik",
+   "komikup_slug": "mankitsu-shitai-jouren-san",
+   "mangaupdates": {
+    "series_id": 32498670271,
+    "title": "Mankitsu Shitai Jouren-san",
+    "matched_title": "Mankitsu Shitai Jouren-san",
+    "url": "https://www.mangaupdates.com/series/exgvagv/mankitsu-shitai-jouren-san",
+    "type": "Manga",
+    "year": "2023"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/03/16/20260316214523_3203e9fb2b4c85a1_7473ef30.jpg",
+   "alt_title": "Pelanggan Tetap yang Ingin Menikmati Sepuasnya",
+   "genres": [
+    "Comedy",
+    "Ecchi",
+    "Romance",
+    "Slice of Life"
+   ],
+   "synopsis": "Di sebuah manga kafe 24 jam, seorang pegawai shift malam rutin bertemu dengan pelanggan tetap yang misterius, dijuluki Jouren-san. Setiap kunjungan selalu berujung pada obrolan ringan, rekomendasi manga, dan momen canggung yang manis, seolah ada jarak yang ingin mereka jaga sekaligus dekati. Latar malam yang hening, minuman isi ulang, dan bilik kecil jadi saksi tumbuhnya kedekatan yang pelan namun pasti.\nSeiring waktu, keduanya belajar membaca kebiasaan satu sama lain dan berani membicarakan hal pribadi yang selama ini disembunyikan. Ketika masa lalu dan pilihan hidup mulai dibuka, mereka harus menentukan apakah hubungan ini akan tetap nyaman sebagai pertemanan di balik konter, atau naik level menjadi sesuatu yang lebih serius di luar dinding manga kafe.",
+   "total_chapters": 55,
+   "missing_chapters": [],
+   "latest": {
+    "n": 37.2,
+    "u": "?ch=37.2",
+    "d": "2026-12-15"
+   },
+   "last3": [
+    {
+     "n": 36.2,
+     "u": "?ch=36.2",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 37.1,
+     "u": "?ch=37.1",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 37.2,
+     "u": "?ch=37.2",
      "d": "2026-12-15"
     }
    ],
