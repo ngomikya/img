@@ -1,5 +1,5 @@
 {
- "total": 160,
+ "total": 161,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -7983,6 +7983,54 @@
     {
      "n": 63,
      "u": "?ch=63",
+     "d": "2026-12-15"
+    }
+   ],
+   "upd": "2026-12-15"
+  },
+  {
+   "slug": "male-lead-biological-daughter",
+   "title": "I'm The Male Lead's Biological Daughter, But I Want To Live With The Second Male Lead!",
+   "folder": "komik",
+   "komikup_slug": "im-the-male-leads-biological-daughter-but-i-want-to-live-with-the-second-male-lead",
+   "mangaupdates": {
+    "series_id": 70407066022,
+    "title": "I'm the Male Lead's Biological Daughter, but I Want to Live With the Second Male Lead!",
+    "matched_title": "I'm the Male Lead's Biological Daughter, but I Want to Live With the Second Male Lead!",
+    "url": "https://www.mangaupdates.com/series/wcejrty/i-m-the-male-lead-s-biological-daughter-but-i-want-to-live-with-the-second-male-lead",
+    "type": "Manhwa",
+    "year": "2026"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/10/16/20261016223022_4049ce6f5dd287cd_93636f1e.jpg",
+   "alt_title": "Aku Putri Kandung Pemeran Utama Pria, tetapi Aku Ingin Tinggal Bersama Pemeran Utama Pria Kedua!",
+   "genres": [
+    "Comedy",
+    "Drama",
+    "Fantasy",
+    "Romance"
+   ],
+   "synopsis": "Seorang gadis mendapati dirinya terlahir sebagai putri kandung dari pemeran utama pria dalam dunia novel. Secara teori, hidupnya seharusnya aman karena ia memiliki hubungan darah dengan tokoh penting. Namun, sang ayah ternyata bukan sosok hangat yang mudah didekati, sehingga ia mulai mencari tempat lain yang terasa lebih nyaman dan aman untuk ditinggali.\n\nAlih-alih bergantung pada ayah kandungnya, ia justru memilih mendekati pemeran utama pria kedua, sosok yang selama ini berada di luar pusat cerita. Keputusan tersebut mengubah alur yang seharusnya dan memunculkan berbagai konflik, salah paham, serta hubungan keluarga yang tidak terduga. Di tengah usaha menghindari nasib buruk, ia perlahan menyadari bahwa perasaannya dapat memengaruhi jalan cerita dan hati orang-orang di sekitarnya.",
+   "total_chapters": 29,
+   "missing_chapters": [],
+   "latest": {
+    "n": 29,
+    "u": "?ch=29",
+    "d": "2026-12-15"
+   },
+   "last3": [
+    {
+     "n": 27,
+     "u": "?ch=27",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 28,
+     "u": "?ch=28",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 29,
+     "u": "?ch=29",
      "d": "2026-12-15"
     }
    ],
