@@ -1,5 +1,5 @@
 {
- "total": 292,
+ "total": 293,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -14580,6 +14580,55 @@
     {
      "n": 17,
      "u": "?ch=17",
+     "d": "2026-12-15"
+    }
+   ],
+   "upd": "2026-12-15"
+  },
+  {
+   "slug": "rebuild-world",
+   "title": "Rebuild World",
+   "folder": "komik",
+   "komikup_slug": "rebuild-world",
+   "mangaupdates": {
+    "series_id": 73393743472,
+    "title": "Rebuild World",
+    "matched_title": "Rebuild World",
+    "url": "https://www.mangaupdates.com/series/xpsqmwg/rebuild-world",
+    "type": "Manga",
+    "year": "2019"
+   },
+   "cover": "https://thumbnail.komiku.org/uploads/manga/rebuild-world/manga_thumbnail-Komik-Rebuild-World.jpg",
+   "alt_title": "Dunia Terbentuk Kembali",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Mystery",
+    "Sci-fi",
+    "Seinen"
+   ],
+   "synopsis": "Di masa depan yang sangat jauh, dunia mengalami kehancuran total akibat perang dan bencana besar. Manusia berusaha membangun kembali peradaban dengan menggabungkan teknologi kuno dan sihir yang ditemukan dari reruntuhan masa lalu. Cerita mengikuti perjalanan seorang pemuda bernama Kael yang memiliki kemampuan unik untuk mengendalikan teknologi purba yang langka dan kuat.\n\nKael bersama dengan teman-temannya melintasi berbagai wilayah berbahaya untuk mengungkap rahasia di balik kehancuran dunia serta mencari cara agar umat manusia bisa hidup damai. Sepanjang perjalanan, mereka menghadapi berbagai musuh dan misteri yang menantang, sekaligus menumbuhkan harapan baru di dunia yang telah kehilangan arah ini.",
+   "total_chapters": 89,
+   "missing_chapters": [],
+   "latest": {
+    "n": 89,
+    "u": "?ch=89",
+    "d": "2026-12-15"
+   },
+   "last3": [
+    {
+     "n": 87,
+     "u": "?ch=87",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 88,
+     "u": "?ch=88",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 89,
+     "u": "?ch=89",
      "d": "2026-12-15"
     }
    ],
