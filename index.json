@@ -1,5 +1,5 @@
 {
- "total": 234,
+ "total": 235,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -11785,6 +11785,54 @@
     {
      "n": 12,
      "u": "?ch=12",
+     "d": "2026-12-15"
+    }
+   ],
+   "upd": "2026-12-15"
+  },
+  {
+   "slug": "dawn-vengeance",
+   "title": "Dawn of Vengeance",
+   "folder": "komik",
+   "komikup_slug": "dawn-of-vengeance",
+   "mangaupdates": {
+    "series_id": 59825277420,
+    "title": "Dawn of Vengeance",
+    "matched_title": "Dawn of Vengeance",
+    "url": "https://www.mangaupdates.com/series/rhefbho/dawn-of-vengeance",
+    "type": "Manhwa",
+    "year": "2025"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/10/27/20261027214534_897a0fd9561ea66f_998c6674.png",
+   "alt_title": "Fajar Pembalasan",
+   "genres": [
+    "Drama",
+    "Fantasy",
+    "Josei",
+    "Romance"
+   ],
+   "synopsis": "Setelah kotanya dihancurkan oleh kekuatan misterius, Arka terbangun dengan kemampuan aneh yang muncul bersamaan dengan hilangnya ingatannya. Ia menemukan bahwa tragedi tersebut bukan serangan acak, melainkan bagian dari rencana besar yang melibatkan kelompok penguasa dan masa lalu keluarganya. Dengan rasa kehilangan sebagai satu-satunya petunjuk, Arka memulai perjalanan untuk menemukan kebenaran.\n\nDalam perjalanannya, Arka bertemu dengan para penyintas yang memiliki tujuan berbeda, mulai dari mencari keadilan hingga memanfaatkan kekacauan untuk kepentingan pribadi. Setiap jawaban justru membuka pengkhianatan baru dan memaksanya mempertanyakan batas antara pahlawan dan penjahat. Saat fajar baru mulai menyinari dunia, Arka harus memilih antara membalas dendam atau menghentikan siklus kehancuran.",
+   "total_chapters": 76,
+   "missing_chapters": [],
+   "latest": {
+    "n": 76,
+    "u": "?ch=76",
+    "d": "2026-12-15"
+   },
+   "last3": [
+    {
+     "n": 74,
+     "u": "?ch=74",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 75,
+     "u": "?ch=75",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 76,
+     "u": "?ch=76",
      "d": "2026-12-15"
     }
    ],
