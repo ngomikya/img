@@ -1,5 +1,5 @@
 {
- "total": 158,
+ "total": 159,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -7886,6 +7886,55 @@
     {
      "n": 32,
      "u": "?ch=32",
+     "d": "2026-12-15"
+    }
+   ],
+   "upd": "2026-12-15"
+  },
+  {
+   "slug": "evolution-begins-big-tree",
+   "title": "Evolution Begins With A Big Tree",
+   "folder": "komik",
+   "komikup_slug": "evolution-begins-with-a-big-tree",
+   "mangaupdates": {
+    "series_id": 64410130862,
+    "title": "Starting Over as a Tree",
+    "matched_title": "Evolution Begins With A Big Tree",
+    "url": "https://www.mangaupdates.com/series/tl84n1q/starting-over-as-a-tree",
+    "type": "Manhua",
+    "year": "2022"
+   },
+   "cover": "https://thumbnail.komiku.org/uploads/manga/evolution-begins-with-a-big-tree/manga_thumbnail-Manhua-Evolution-Begins-With-A-Big-Tree.jpg",
+   "alt_title": "Evolusi Dimulai dari Sebuah Pohon Raksasa",
+   "genres": [
+    "Action",
+    "Drama",
+    "Fantasy",
+    "Shounen",
+    "Supernatural"
+   ],
+   "synopsis": "Cerita ini mengikuti perjalanan seorang pemuda yang hidup di dunia di mana evolusi makhluk hidup terjadi dengan cepat dan ekstrem. Suatu hari, dia menemukan sebuah pohon raksasa yang dianggap sebagai sumber awal dari perubahan besar dalam kehidupan di sekitarnya. Dengan membawa tekad untuk memahami rahasia pohon tersebut, ia menjalani berbagai petualangan yang penuh tantangan dan kejutan.\n\nSepanjang perjalanan, pemuda ini bertemu dengan berbagai makhluk hasil evolusi yang unik dan mempelajari hubungan antar spesies yang berkembang di bawah pengaruh pohon tersebut. Perlahan-lahan, dia menyadari bahwa pohon raksasa ini bukan hanya simbol awal evolusi, tapi juga kunci untuk menjaga keseimbangan alam dan masa depan dunia mereka.",
+   "total_chapters": 541,
+   "missing_chapters": [],
+   "latest": {
+    "n": 547,
+    "u": "?ch=547",
+    "d": "2026-12-15"
+   },
+   "last3": [
+    {
+     "n": 545,
+     "u": "?ch=545",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 546,
+     "u": "?ch=546",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 547,
+     "u": "?ch=547",
      "d": "2026-12-15"
     }
    ],
