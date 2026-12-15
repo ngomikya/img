@@ -1,5 +1,5 @@
 {
- "total": 183,
+ "total": 184,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -9309,6 +9309,54 @@
     {
      "n": 63,
      "u": "?ch=63",
+     "d": "2026-12-15"
+    }
+   ],
+   "upd": "2026-12-15"
+  },
+  {
+   "slug": "shinkon-quest-maou-no",
+   "title": "Shinkon Quest – Maou no Musume wa Majime Yuusha wo Otoshitai",
+   "folder": "komik",
+   "komikup_slug": "shinkon-quest-maou-no-musume-wa-majime-yuusha-wo-otoshitai",
+   "mangaupdates": {
+    "series_id": 51409755396,
+    "title": "Shinkon Quest - Maou no Musume wa Majime Yuusha wo Otoshitai",
+    "matched_title": "Shinkon Quest - Maou no Musume wa Majime Yuusha wo Otoshitai",
+    "url": "https://www.mangaupdates.com/series/nm81h50/shinkon-quest-maou-no-musume-wa-majime-yuusha-wo-otoshitai",
+    "type": "Manga",
+    "year": "2024"
+   },
+   "cover": "https://thumbnail.komiku.org/img/upload/shinkon_quest/img_6850fe4d76bc31.11085632.jpg",
+   "alt_title": "Petualangan Menikah Baru Putri Raja Iblis yang Ingin Menaklukkan Pahlawan Serius",
+   "genres": [
+    "Comedy",
+    "Fantasy",
+    "Romance",
+    "Seinen"
+   ],
+   "synopsis": "Cerita ini mengikuti perjalanan seorang pahlawan penuh dedikasi yang tiba-tiba mendapatkan misi tidak biasa yakni menghadapi putri raja iblis yang ingin menjatuhkannya. Meski tujuan sang putri terkesan antagonis, pahlawan ini harus menggunakan kecerdikan dan keberanian luar biasa untuk mengatasi berbagai rintangan yang muncul. \n\nSeiring berjalannya waktu hubungan antara pahlawan dan putri raja iblis mulai berkembang menjadi sesuatu yang lebih kompleks dan penuh warna. Mereka berdua harus menemukan jalan tengah di antara perbedaan tujuan dan keyakinan, sembari menghadapi ancaman yang lebih besar yang mengancam kedamaian dunia mereka.",
+   "total_chapters": 13,
+   "missing_chapters": [],
+   "latest": {
+    "n": 11.1,
+    "u": "?ch=11.1",
+    "d": "2026-12-15"
+   },
+   "last3": [
+    {
+     "n": 9,
+     "u": "?ch=9",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 10,
+     "u": "?ch=10",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 11.1,
+     "u": "?ch=11.1",
      "d": "2026-12-15"
     }
    ],
