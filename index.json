@@ -1,5 +1,5 @@
 {
- "total": 318,
+ "total": 319,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -15839,6 +15839,53 @@
     {
      "n": 72,
      "u": "?ch=72",
+     "d": "2026-12-15"
+    }
+   ],
+   "upd": "2026-12-15"
+  },
+  {
+   "slug": "healing-academy-convenience",
+   "title": "Healing at the Academy Convenience Store",
+   "folder": "komik",
+   "komikup_slug": "healing-at-the-academy-convenience-store",
+   "mangaupdates": {
+    "series_id": 54650250221,
+    "title": "Healing at the Academy Convenience Store",
+    "matched_title": "Healing at the Academy Convenience Store",
+    "url": "https://www.mangaupdates.com/series/p3tciy5/healing-at-the-academy-convenience-store",
+    "type": "Manhwa",
+    "year": "2026"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/08/25/20260825011508_736876672b7b896f_96900858.webp",
+   "alt_title": "Pemulihan di Minimarket Akademi",
+   "genres": [
+    "Fantasy",
+    "School",
+    "Webtoons"
+   ],
+   "synopsis": "Di minimarket kecil yang menempel pada kompleks akademi, Ara bekerja paruh waktu sembari berjuang menyeimbangkan nilai, organisasi, dan ekspektasi rumah. Setiap malam, rak yang rapi, sup hangat, serta cahaya lampu neon jadi latar bagi obrolan spontan dengan pelanggan yang datang membawa penat. Dari mahasiswa yang panik jelang ujian hingga asisten dosen yang kehilangan arah, minimarket pelan-pelan berubah menjadi tempat singgah yang memulihkan, di mana senyum kasir dan kupon diskon bisa terasa seperti pelukan yang tidak diucapkan.\nKetika rumor pemotongan anggaran kampus mengancam jam operasional toko, Ara dan pelanggan setia merancang cara-cara kreatif agar minimarket tetap hidup. Mereka memasang papan pesan anonim, membuat playlist kolaboratif, dan menghadirkan menu tengah malam yang sehat. Di tengah drama OSIS versi kampus, konflik klub, dan krisis identitas pribadi, Ara belajar bahwa pulih bukan soal kembali seperti semula, melainkan bertumbuh bersama orang-orang yang mau berhenti sejenak, lalu melanjutkan langkah dengan napas yang lebih tenang.",
+   "total_chapters": 27,
+   "missing_chapters": [],
+   "latest": {
+    "n": 27,
+    "u": "?ch=27",
+    "d": "2026-12-15"
+   },
+   "last3": [
+    {
+     "n": 25,
+     "u": "?ch=25",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 26,
+     "u": "?ch=26",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 27,
+     "u": "?ch=27",
      "d": "2026-12-15"
     }
    ],
