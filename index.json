@@ -1,5 +1,5 @@
 {
- "total": 224,
+ "total": 225,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -11296,6 +11296,52 @@
     {
      "n": 16.2,
      "u": "?ch=16.2",
+     "d": "2026-12-15"
+    }
+   ],
+   "upd": "2026-12-15"
+  },
+  {
+   "slug": "lucky-plan-idol-second",
+   "title": "The Lucky Plan of an Idol in His Second Life",
+   "folder": "komik",
+   "komikup_slug": "the-lucky-plan-of-an-idol-in-his-second-life",
+   "mangaupdates": {
+    "series_id": 26737720697,
+    "title": "The Lucky Plan of a Second Life Idol",
+    "matched_title": "The Lucky Plan of an Idol in His Second Life",
+    "url": "https://www.mangaupdates.com/series/ca6y5bt/the-lucky-plan-of-a-second-life-idol",
+    "type": "Manhwa",
+    "year": "2025"
+   },
+   "cover": "https://thumbnail.komiku.org/img/upload/the_lucky_plan_of_an_idol_in_his_second_life/img_693693738171f4.39109017.png",
+   "alt_title": "Rencana Keberuntungan Seorang Idol di Kehidupan Kedua",
+   "genres": [
+    "Drama",
+    "Fantasy"
+   ],
+   "synopsis": "Cerita ini mengikuti perjalanan seorang idol yang tiba-tiba diberikan kesempatan untuk menjalani kehidupan kedua. Dengan pengetahuan dan pengalaman dari masa lalunya, ia berusaha memperbaiki kesalahan dan meraih impian yang sebelumnya tak tercapai. Kehidupan barunya memberinya peluang untuk bertemu dengan orang baru, menghadapi tantangan berbeda, dan mengembangkan bakatnya dengan cara yang sebelumnya tidak pernah ia bayangkan.\n\nSeiring waktu berjalan, sang idol mulai menemukan makna sesungguhnya dari popularitas dan kebahagiaan. Dia belajar bahwa kesuksesan tidak hanya tentang ketenaran semata, melainkan juga tentang hubungan yang tulus dan perjalanan pribadi yang bermakna. Dengan semangat baru, ia bertekad untuk menjalani kehidupannya kali ini tanpa menyesal dan penuh rasa syukur atas kesempatan yang didapatnya.",
+   "total_chapters": 47,
+   "missing_chapters": [],
+   "latest": {
+    "n": 47,
+    "u": "?ch=47",
+    "d": "2026-12-15"
+   },
+   "last3": [
+    {
+     "n": 45,
+     "u": "?ch=45",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 46,
+     "u": "?ch=46",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 47,
+     "u": "?ch=47",
      "d": "2026-12-15"
     }
    ],
