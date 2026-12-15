@@ -1,5 +1,5 @@
 {
- "total": 327,
+ "total": 328,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -16271,6 +16271,56 @@
     {
      "n": 18,
      "u": "?ch=18",
+     "d": "2026-12-15"
+    }
+   ],
+   "upd": "2026-12-15"
+  },
+  {
+   "slug": "hello-veterinarian",
+   "title": "Hello? Veterinarian!",
+   "folder": "komik",
+   "komikup_slug": "hello-veterinarian",
+   "mangaupdates": {
+    "series_id": 39742510426,
+    "title": "Hello, Mr. Veterinarian!",
+    "matched_title": "Hello? Veterinarian!",
+    "url": "https://www.mangaupdates.com/series/i99nxay/hello-mr-veterinarian",
+    "type": "Manhwa",
+    "year": "2023"
+   },
+   "cover": "https://thumbnail.komiku.org/uploads/manga/hello-veterinarian/manga_thumbnail-A2-Hello-Veterinarian.jpg",
+   "alt_title": "Halo Dokter Hewan",
+   "genres": [
+    "Drama",
+    "Shounen",
+    "Slice of Life",
+    "Supernatural"
+   ],
+   "synopsis": "Hello? Veterinarian! menceritakan tentang seorang dokter hewan muda yang penuh semangat dalam merawat hewan-hewan yang sakit dan terluka. Di tengah tantangan profesinya, ia berusaha memahami dan menyelesaikan masalah yang dihadapi pasiennya dengan empati dan keahlian yang terus berkembang. \n\nSelain menghadapi kasus medis, cerita ini juga mengeksplorasi hubungan antara dokter hewan dengan pemilik hewan serta kehidupan pribadinya yang penuh dinamika. Komik ini menawarkan kisah inspiratif yang memadukan drama, persahabatan, dan kecintaan terhadap makhluk hidup.",
+   "total_chapters": 140,
+   "missing_chapters": [
+    103.2
+   ],
+   "latest": {
+    "n": 146,
+    "u": "?ch=146",
+    "d": "2026-12-15"
+   },
+   "last3": [
+    {
+     "n": 142,
+     "u": "?ch=142",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 144,
+     "u": "?ch=144",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 146,
+     "u": "?ch=146",
      "d": "2026-12-15"
     }
    ],
