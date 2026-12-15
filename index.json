@@ -1,5 +1,5 @@
 {
- "total": 225,
+ "total": 226,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -11342,6 +11342,54 @@
     {
      "n": 47,
      "u": "?ch=47",
+     "d": "2026-12-15"
+    }
+   ],
+   "upd": "2026-12-15"
+  },
+  {
+   "slug": "joseon-prince-who-went",
+   "title": "The Joseon Prince Who Went to America and Never Returned",
+   "folder": "komik",
+   "komikup_slug": "the-joseon-prince-who-went-to-america-and-never-returned",
+   "mangaupdates": {
+    "series_id": 31559564677,
+    "title": "The Joseon Prince Who Went to America and Never Returned",
+    "matched_title": "The Joseon Prince Who Went to America and Never Returned",
+    "url": "https://www.mangaupdates.com/series/ehxqzyd/the-joseon-prince-who-went-to-america-and-never-returned",
+    "type": "Manhwa",
+    "year": "2025"
+   },
+   "cover": "https://thumbnail.komiku.org/uploads/manga/the-joseon-prince-who-went-to-america-and-never-returned/manga_thumbnail-A2-The-Joseon-Prince-Who-Went-to-America-and-Never-Returned.jpg",
+   "alt_title": "Pangeran Joseon yang Pergi ke Amerika dan Tak Pernah Kembali",
+   "genres": [
+    "Adventure",
+    "Drama",
+    "Fantasy",
+    "Shounen"
+   ],
+   "synopsis": "Komik ini menceritakan perjalanan seorang pangeran dari Dinasti Joseon yang memutuskan meninggalkan negerinya untuk menemukan kehidupan baru di Amerika Serikat. Perjalanan penuh tantangan dan petualangan tersebut tidak hanya menguji ketangguhan fisik tetapi juga mental sang pangeran saat ia menyesuaikan diri dengan budaya asing yang sangat berbeda dari tanah kelahirannya.\n\nDalam perjalanannya, pangeran ini menghadapi berbagai rintangan mulai dari diskriminasi hingga kesulitan menyesuaikan diri dengan lingkungan baru. Cerita mengangkat tema tentang identitas, keberanian, dan pencarian makna hidup yang lebih dalam di tanah asing, hingga akhirnya dia memilih untuk menjaga rahasia tentang keberadaannya dan tidak pernah kembali ke Joseon.",
+   "total_chapters": 86,
+   "missing_chapters": [],
+   "latest": {
+    "n": 86,
+    "u": "?ch=86",
+    "d": "2026-12-15"
+   },
+   "last3": [
+    {
+     "n": 84,
+     "u": "?ch=84",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 85,
+     "u": "?ch=85",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 86,
+     "u": "?ch=86",
      "d": "2026-12-15"
     }
    ],
