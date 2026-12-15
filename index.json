@@ -1,5 +1,5 @@
 {
- "total": 284,
+ "total": 285,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -14200,6 +14200,53 @@
     {
      "n": 71,
      "u": "?ch=71",
+     "d": "2026-12-15"
+    }
+   ],
+   "upd": "2026-12-15"
+  },
+  {
+   "slug": "obsessive-maniac-trying-confine",
+   "title": "The Obsessive Maniac Is Trying to Confine Me",
+   "folder": "komik",
+   "komikup_slug": "the-obsessive-maniac-is-trying-to-confine-me",
+   "mangaupdates": {
+    "series_id": 9019411844,
+    "title": "Caged by His Obsession",
+    "matched_title": "The Obsessive Maniac Is Trying to Confine Me",
+    "url": "https://www.mangaupdates.com/series/455xapw/caged-by-his-obsession",
+    "type": "Manhwa",
+    "year": "2026"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/05/24/20260524181538_715d658e8e6f6c8a_f71a285e.jpg",
+   "alt_title": "Si Maniak Obsesif Berusaha Mengurungku",
+   "genres": [
+    "Fantasy",
+    "Romance",
+    "Shoujo"
+   ],
+   "synopsis": "Setelah sadar bahwa dirinya terjebak di dalam dunia novel romansa gelap, sang tokoh utama perempuan menyadari satu hal yang paling menakutkan: ia adalah umpan yang ditakdirkan menarik perhatian bangsawan pria yang terkenal obsesif. Setiap pilihan salah dapat berujung pada sang pria berbahaya itu mengurungnya, menjauhkan dirinya dari teman, kebebasan, dan masa depan yang ia mau. Alih-alih kabur membabi buta, ia menyusun strategi low profile, menghindari rute pertemuan, dan memutar otak agar tetap tak terlihat.\n\nNamun rencana rapinya mulai retak ketika takdir terus mendorong keduanya bertemu. Sang pria, dingin dan perfeksionis, membaca kebohongan sekecil apa pun dan menanggapinya dengan perhatian intens yang terasa seperti kurungan emas. Di antara tarik ulur rasa takut dan ketertarikan, ia harus membuat batasan, menawar kebebasan, dan membalik skenario novel demi bertahan tanpa kehilangan dirinya sendiri.",
+   "total_chapters": 48,
+   "missing_chapters": [],
+   "latest": {
+    "n": 48,
+    "u": "?ch=48",
+    "d": "2026-12-15"
+   },
+   "last3": [
+    {
+     "n": 46,
+     "u": "?ch=46",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 47,
+     "u": "?ch=47",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 48,
+     "u": "?ch=48",
      "d": "2026-12-15"
     }
    ],
