@@ -1,5 +1,5 @@
 {
- "total": 275,
+ "total": 276,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -13771,6 +13771,55 @@
     {
      "n": 72,
      "u": "?ch=72",
+     "d": "2026-12-15"
+    }
+   ],
+   "upd": "2026-12-15"
+  },
+  {
+   "slug": "alone-am-true-chaebol",
+   "title": "I Alone Am the True Chaebol",
+   "folder": "komik",
+   "komikup_slug": "i-alone-am-the-true-chaebol",
+   "mangaupdates": {
+    "series_id": 76132362270,
+    "title": "I Am Really the Only Tycoon",
+    "matched_title": "I Alone Am the True Chaebol",
+    "url": "https://www.mangaupdates.com/series/yz38qou/i-am-really-the-only-tycoon",
+    "type": "Manhwa",
+    "year": "2026"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/09/06/20260906004607_a8555621ed57d6b8_9def2196.webp",
+   "alt_title": "Aku Satu-Satunya Chaebol Sejati",
+   "genres": [
+    "Action",
+    "Comedy",
+    "Drama",
+    "Fantasy",
+    "Slice of Life"
+   ],
+   "synopsis": "Seorang pria biasa mendapatkan kesempatan kedua setelah hidupnya berakhir dengan penuh penyesalan. Dengan ingatan dari masa lalu yang masih utuh, ia kembali ke masa ketika keluarganya belum memiliki kekuasaan besar. Berbekal pengetahuan tentang perubahan ekonomi, tren bisnis, dan berbagai peluang yang akan muncul, ia mulai membangun kerajaan finansialnya dari nol.\n\nNamun, menjadi chaebol sejati bukan hanya soal mengumpulkan kekayaan. Ia harus menghadapi persaingan antarkeluarga konglomerat, pengkhianatan dari orang-orang terdekat, serta kekuatan bisnis yang berusaha menghancurkan langkahnya. Sambil mengubah masa depan, ia bertekad membuktikan bahwa dirinya mampu mengendalikan takdir dan menjadi penguasa dunia bisnis dengan caranya sendiri.",
+   "total_chapters": 35,
+   "missing_chapters": [],
+   "latest": {
+    "n": 35,
+    "u": "?ch=35",
+    "d": "2026-12-15"
+   },
+   "last3": [
+    {
+     "n": 33,
+     "u": "?ch=33",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 34,
+     "u": "?ch=34",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 35,
+     "u": "?ch=35",
      "d": "2026-12-15"
     }
    ],
