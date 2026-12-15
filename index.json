@@ -1,5 +1,5 @@
 {
- "total": 278,
+ "total": 279,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -13914,6 +13914,53 @@
     {
      "n": 44,
      "u": "?ch=44",
+     "d": "2026-12-15"
+    }
+   ],
+   "upd": "2026-12-15"
+  },
+  {
+   "slug": "former-absolute-supreme",
+   "title": "The Former Absolute Supreme",
+   "folder": "komik",
+   "komikup_slug": "the-former-absolute-supreme",
+   "mangaupdates": {
+    "series_id": 23528581058,
+    "title": "The Former Supreme",
+    "matched_title": "The Former Absolute Supreme",
+    "url": "https://www.mangaupdates.com/series/at4b5c2/the-former-supreme",
+    "type": "Manhwa",
+    "year": "2026"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/07/30/20260730023013_966db6f54fb2ae74_e4bc2fce.jpg",
+   "alt_title": "Sang Mantan Penguasa Mutlak",
+   "genres": [
+    "Action",
+    "Martial Arts",
+    "Murim"
+   ],
+   "synopsis": "Di masa lampau, ia dijuluki Penguasa Mutlak yang menundukkan sembilan negeri. Pada puncaknya, ia dikhianati tiga murid inti dan seseorang yang paling ia percaya. Inti kultivasinya direbut, tubuhnya hancur, dan namanya dihapus dari sejarah. Ketika membuka mata lagi, ia terbangun sebagai Rayan, remaja lemah dari klan kecil yang hampir punah. Dengan ingatan dan teknik tingkat langit, ia berjanji membalikkan takdir. Langkah pertama: memperbaiki tubuh rapuhnya, menyelamatkan keluarganya, dan merebut kembali pondasi yang dicuri.\n\nRayan bergerak diam-diam, membangun jaringan, menguasai alkimia dan formasi, serta menembus batas satu per satu. Namun tiap kemenangan membuka pintu ke konspirasi lama yang jauh lebih dalam dari sekadar pengkhianatan pribadi. Tanda-tanda bencana kosmik yang dulu ia cegah kembali muncul, seolah takdir memaksanya memilih antara balas dendam atau menyelamatkan dunia. Di tengah duel yang mematikan dan politik sekte yang licik, ia belajar arti kekuatan yang sesungguhnya. Bukan hanya mengalahkan musuh, tapi juga menebus kesalahan masa lalu dan melindungi mereka yang kini memanggilnya keluarga.",
+   "total_chapters": 28,
+   "missing_chapters": [],
+   "latest": {
+    "n": 28,
+    "u": "?ch=28",
+    "d": "2026-12-15"
+   },
+   "last3": [
+    {
+     "n": 26,
+     "u": "?ch=26",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 27,
+     "u": "?ch=27",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 28,
+     "u": "?ch=28",
      "d": "2026-12-15"
     }
    ],
