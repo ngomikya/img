@@ -1,5 +1,5 @@
 {
- "total": 329,
+ "total": 330,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -16372,6 +16372,53 @@
     {
      "n": 18,
      "u": "?ch=18",
+     "d": "2026-12-15"
+    }
+   ],
+   "upd": "2026-12-15"
+  },
+  {
+   "slug": "danjohi-39-no-heikou",
+   "title": "Danjohi 1:39 no Heikou Sekai wa Omoi no Hoka Futsuu",
+   "folder": "komik",
+   "komikup_slug": "danjohi-139-no-heikou-sekai-wa-omoi-no-hoka-futsuu",
+   "mangaupdates": {
+    "series_id": 23644990804,
+    "title": "A Parallel World With a 1:39 Male to Female Ratio Is Unexpectedly Normal",
+    "matched_title": "Danjohi 1:39 no Heikou Sekai wa Omoi no Hoka Futsuu",
+    "url": "https://www.mangaupdates.com/series/av1m7o4/a-parallel-world-with-a-1-39-male-to-female-ratio-is-unexpectedly-normal",
+    "type": "Manga",
+    "year": "2023"
+   },
+   "cover": "https://thumbnail.komiku.org/img/upload/danjohi_1_39_no_heikou_sekai_wa_omoi_no_hoka_futsuu/img_685f83fbcfc1d2.89060415.jpg",
+   "alt_title": "Danjohi 1:39 Nomor Dunia Seimbang Lebih Biasa dari Dugaan",
+   "genres": [
+    "Drama",
+    "Isekai",
+    "Romance"
+   ],
+   "synopsis": "Cerita ini mengisahkan dunia yang tampak seimbang dan normal, namun sebenarnya penuh dengan kejutan yang tidak terduga. Tokoh utama menghadapi berbagai situasi yang mengguncang persepsi tentang keseharian yang dianggap biasa, membuka mata akan realitas di balik dunia yang terlihat tenang. Saat menghadapi konflik dan misteri, karakter ini harus menyesuaikan diri dan mencari arti dari keseimbangan yang sesungguhnya.\n\nSepanjang perjalanan, cerita menyajikan konflik batin dan interaksi dengan karakter lain yang semakin memperdalam pemahaman tentang dunia dan makna keseimbangan. Setiap tantangan yang dihadapi mengajak pembaca untuk merefleksikan nilai-nilai kehidupan dan bagaimana pandangan terhadap sesuatu yang biasa ternyata bisa sangat kompleks dan berlapis.",
+   "total_chapters": 283,
+   "missing_chapters": [],
+   "latest": {
+    "n": 299,
+    "u": "?ch=299",
+    "d": "2026-12-15"
+   },
+   "last3": [
+    {
+     "n": 297,
+     "u": "?ch=297",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 298,
+     "u": "?ch=298",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 299,
+     "u": "?ch=299",
      "d": "2026-12-15"
     }
    ],
