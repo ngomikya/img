@@ -1,5 +1,5 @@
 {
- "total": 254,
+ "total": 255,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -12757,6 +12757,54 @@
     {
      "n": 173,
      "u": "?ch=173",
+     "d": "2026-12-15"
+    }
+   ],
+   "upd": "2026-12-15"
+  },
+  {
+   "slug": "kingdom",
+   "title": "Kingdom",
+   "folder": "komik",
+   "komikup_slug": "kingdom",
+   "mangaupdates": {
+    "series_id": 4324727424,
+    "title": "Kingdom",
+    "matched_title": "Kingdom",
+    "url": "https://www.mangaupdates.com/series/1zitx1c/kingdom",
+    "type": "Manga",
+    "year": "2006"
+   },
+   "cover": "https://thumbnail.komiku.org/uploads/manga/kingdom/manga_thumbnail-Komik-Kingdom.jpg",
+   "alt_title": "Kerajaan",
+   "genres": [
+    "Action",
+    "Drama",
+    "Historical",
+    "Seinen"
+   ],
+   "synopsis": "Kerajaan mengikuti kisah Xin, seorang pemuda yatim piatu yang bercita-cita menjadi jenderal terhebat di Tiongkok pada zaman Negara-negara Berperang. Dalam perjalanannya, Xin bertemu dengan sekutu dan musuh yang memiliki ambisi besar yang sama, memperjuangkan perdamaian dan pemersatuan Tiongkok yang terpecah-pecah. Cerita ini begitu kaya dengan taktik pertempuran dan pembangunan karakter yang mendalam.\n\nSeiring meningkatnya konflik dan intrik politik, Xin harus menavigasi berbagai peperangan brutal serta pengkhianatan dari dalam dan luar. Sambil berjuang untuk idealismenya, ia juga menginspirasi para pengikutnya untuk berani melawan segala rintangan demi masa depan yang lebih baik. Komik ini menghadirkan perpaduan epik antara aksi, strategi, dan dinamika hubungan antar tokoh dengan latar sejarah yang kuat.",
+   "total_chapters": 897,
+   "missing_chapters": [],
+   "latest": {
+    "n": 897,
+    "u": "?ch=897",
+    "d": "2026-12-15"
+   },
+   "last3": [
+    {
+     "n": 895,
+     "u": "?ch=895",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 896,
+     "u": "?ch=896",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 897,
+     "u": "?ch=897",
      "d": "2026-12-15"
     }
    ],
