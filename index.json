@@ -1,5 +1,5 @@
 {
- "total": 200,
+ "total": 201,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -10127,6 +10127,54 @@
     {
      "n": 44,
      "u": "?ch=44",
+     "d": "2026-12-15"
+    }
+   ],
+   "upd": "2026-12-15"
+  },
+  {
+   "slug": "goblin-goblin-god",
+   "title": "From Goblin to Goblin God",
+   "folder": "komik",
+   "komikup_slug": "from-goblin-to-goblin-god",
+   "mangaupdates": {
+    "series_id": 69623294104,
+    "title": "Goblin's Ascent: From Loser to Winner",
+    "matched_title": "From Goblin to Goblin God",
+    "url": "https://www.mangaupdates.com/series/vzfwtjs/goblin-s-ascent-from-loser-to-winner",
+    "type": "Manhua",
+    "year": "2024"
+   },
+   "cover": "https://thumbnail.komiku.org/uploads/manga/from-goblin-to-goblin-god/manga_thumbnail-A2-From-Goblin-to-Goblin-God.jpg",
+   "alt_title": "Dari Goblin Menjadi Dewa Goblin",
+   "genres": [
+    "Action",
+    "Fantasy",
+    "Reincarnation",
+    "Shounen"
+   ],
+   "synopsis": "Cerita ini mengikuti perjalanan seorang Goblin yang sederhana namun gigih, yang terlahir dalam dunia yang keras dan penuh bahaya. Dengan tekad kuat dan keinginan untuk bertahan hidup, dia berusaha melewati berbagai tantangan yang menguji keberanian dan kecerdasannya. Sepanjang perjalanan, Goblin ini bertemu berbagai makhluk dan individu yang memperluas pandangannya tentang dunia serta kekuatan yang tersembunyi dalam dirinya.\nDalam prosesnya, sang Goblin tidak hanya memperkuat dirinya secara fisik, tetapi juga spiritual dan mental. Dengan setiap pertempuran dan rintangan yang dihadapi, ia semakin mendekati tujuan tertingginya yaitu menjadi Dewa Goblin, sosok legendaris yang memiliki kekuatan luar biasa dan pengaruh besar dalam dunia mereka. Kisah ini menyuguhkan perpaduan antara petualangan, perjuangan, dan pertumbuhan diri yang inspiratif bagi para pembaca.",
+   "total_chapters": 133,
+   "missing_chapters": [],
+   "latest": {
+    "n": 133,
+    "u": "?ch=133",
+    "d": "2026-12-15"
+   },
+   "last3": [
+    {
+     "n": 131,
+     "u": "?ch=131",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 132,
+     "u": "?ch=132",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 133,
+     "u": "?ch=133",
      "d": "2026-12-15"
     }
    ],
