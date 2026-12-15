@@ -1,5 +1,5 @@
 {
- "total": 261,
+ "total": 262,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -13089,6 +13089,57 @@
     {
      "n": 23,
      "u": "?ch=23",
+     "d": "2026-12-15"
+    }
+   ],
+   "upd": "2026-12-15"
+  },
+  {
+   "slug": "scoring-sacred-body-ancients",
+   "title": "Scoring the Sacred Body of the Ancients from the Get-go",
+   "folder": "komik",
+   "komikup_slug": "scoring-the-sacred-body-of-the-ancients-from-the-get-go",
+   "mangaupdates": {
+    "series_id": 9897443153,
+    "title": "Kaiju Qiandao Huanggu Sheng Ti",
+    "matched_title": "Scoring the Sacred Body of the Ancients from the Get-go",
+    "url": "https://www.mangaupdates.com/series/4jook0h/kaiju-qiandao-huanggu-sheng-ti",
+    "type": "Manhua",
+    "year": "2023"
+   },
+   "cover": "https://thumbnail.komiku.org/uploads/manga/scoring-the-sacred-body-of-the-ancients-from-the-get-go/manga_thumbnail-Head-Scoring-the-Sacred-Body-of-the-Ancients-from-the-Get-go.jpg",
+   "alt_title": "Mencetak Tubuh Suci Leluhur Sejak Awal",
+   "genres": [
+    "Action",
+    "Drama",
+    "Fantasy",
+    "Martial Arts",
+    "Shounen"
+   ],
+   "synopsis": "Komik ini mengisahkan petualangan seorang pemuda yang menemukan rahasia kuno tentang tubuh suci leluhur yang memiliki kekuatan luar biasa. Dalam perjalanannya, ia harus menghadapi berbagai rintangan dan musuh yang berusaha menguasai kekuatan tersebut demi kepentingan pribadi.\n\nSelain perjuangan melawan musuh, cerita ini juga menyoroti bagaimana sang tokoh utama belajar memahami warisan leluhur dan pentingnya menjaga keharmonisan antara kekuatan dan kemanusiaan. Melalui perjalanan ini, pembaca diajak menyelami nilai-nilai tentang keberanian, tanggung jawab, dan persahabatan dalam menghadapi tantangan terbesar hidup.",
+   "total_chapters": 179,
+   "missing_chapters": [
+    176
+   ],
+   "latest": {
+    "n": 181,
+    "u": "?ch=181",
+    "d": "2026-12-15"
+   },
+   "last3": [
+    {
+     "n": 179,
+     "u": "?ch=179",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 180,
+     "u": "?ch=180",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 181,
+     "u": "?ch=181",
      "d": "2026-12-15"
     }
    ],
