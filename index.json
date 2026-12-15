@@ -1,5 +1,5 @@
 {
- "total": 241,
+ "total": 242,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -12127,6 +12127,56 @@
     {
      "n": 98,
      "u": "?ch=98",
+     "d": "2026-12-15"
+    }
+   ],
+   "upd": "2026-12-15"
+  },
+  {
+   "slug": "ouritsu-academy-no-saikyou",
+   "title": "Ouritsu Academy no Saikyou de Taida na Mahoushi: Kyoushi wo Suru Koto ni Natta Kuzu Kizoku, Jitsu wa Saikyou Mahoushidan no -Eiyuu- Deshita",
+   "folder": "komik",
+   "komikup_slug": "ouritsu-academy-no-saikyou-de-taida-na-mahoushi-kyoushi-wo-suru-koto-ni-natta-kuzu-kizoku-jitsu-wa-saikyou-mahoushidan-no-eiyuu-deshita",
+   "mangaupdates": {
+    "series_id": 8413944203,
+    "title": "Ouritsu Academy no Saikyou de Taida na Mahoushi: Kyoushi wo Suru Koto ni Natta Kuzu Kizoku, Jitsu wa Saikyou Mahoushidan no \"Eiyuu\" Deshita",
+    "matched_title": "Ouritsu Academy no Saikyou de Taida na Mahoushi: Kyoushi wo Suru Koto ni Natta Kuzu Kizoku, Jitsu wa Saikyou Mahoushidan no \"Eiyuu\" Deshita",
+    "url": "https://www.mangaupdates.com/series/3v5g0wb/ouritsu-academy-no-saikyou-de-taida-na-mahoushi-kyoushi-wo-suru-koto-ni-natta-kuzu-kizoku-jitsu-wa-saikyou-mahoushidan-no-eiyuu-deshita",
+    "type": "Manga",
+    "year": "2026"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/12/11/20261211153027_6895d6e3af2aa763_231f068a.webp",
+   "alt_title": "Penyihir Terkuat dan Pemalas di Akademi Kerajaan: Bangsawan Sampah yang Menjadi Guru Ini Ternyata Pahlawan Pasukan Penyihir Terkuat",
+   "genres": [
+    "Action",
+    "Fantasy",
+    "Harem",
+    "Magic",
+    "School",
+    "Shounen"
+   ],
+   "synopsis": "Seorang bangsawan muda yang dikenal malas, tidak berguna, dan hanya membawa aib bagi keluarganya tiba-tiba ditugaskan menjadi guru di Akademi Kerajaan. Sikap santainya membuat banyak orang meremehkannya, apalagi ia terlihat lebih sering menghindari tanggung jawab daripada mengajar para murid.\n\nNamun, di balik citra sebagai bangsawan gagal, ia menyimpan identitas luar biasa. Dirinya ternyata pernah menjadi pahlawan dari pasukan penyihir terkuat di kerajaan. Saat berbagai masalah mulai mengancam akademi, kemampuan dan pengalaman tempurnya perlahan terbongkar, memaksanya menghadapi masa lalu sekaligus membimbing para murid menuju kekuatan mereka sendiri.",
+   "total_chapters": 3,
+   "missing_chapters": [],
+   "latest": {
+    "n": 3.1,
+    "u": "?ch=3.1",
+    "d": "2026-12-15"
+   },
+   "last3": [
+    {
+     "n": 1,
+     "u": "?ch=1",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 2,
+     "u": "?ch=2",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 3.1,
+     "u": "?ch=3.1",
      "d": "2026-12-15"
     }
    ],
