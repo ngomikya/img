@@ -1,5 +1,5 @@
 {
- "total": 263,
+ "total": 264,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -13188,6 +13188,56 @@
     {
      "n": 99,
      "u": "?ch=99",
+     "d": "2026-12-15"
+    }
+   ],
+   "upd": "2026-12-15"
+  },
+  {
+   "slug": "bouryoku-banzai",
+   "title": "Bouryoku Banzai",
+   "folder": "komik",
+   "komikup_slug": "bouryoku-banzai",
+   "mangaupdates": {
+    "series_id": 49301645113,
+    "title": "Bouryoku Banzai",
+    "matched_title": "Bouryoku Banzai",
+    "url": "https://www.mangaupdates.com/series/mncxcu1/bouryoku-banzai",
+    "type": "Manga",
+    "year": "2025"
+   },
+   "cover": "https://thumbnail.komiku.org/img/upload/bouryoku_banzai/img_682d64d968b642.49331531.jpg",
+   "alt_title": "Kemenangan Kekerasan",
+   "genres": [
+    "Action",
+    "Drama",
+    "Martial Arts",
+    "Mature",
+    "School life",
+    "Seinen"
+   ],
+   "synopsis": "Bouryoku Banzai mengikuti kisah seorang pemuda yang dipaksa untuk menghadapi kekerasan di sekitarnya demi melindungi orang-orang yang dicintainya. Dalam perjalanan ini, ia belajar tentang makna kekuatan sejati dan bagaimana menghadapi konflik tanpa kehilangan kemanusiaan.\n\nCerita berkembang ketika karakter utama mulai menyadari bahwa kekerasan bukanlah solusi akhir, melainkan sebuah jalan untuk mencari kedamaian yang lebih dalam. Melalui berbagai pertempuran dan perjuangan batin, ia menemukan bahwa kemenangan sesungguhnya berasal dari keberanian untuk berubah dan berdiri teguh pada prinsipnya.",
+   "total_chapters": 83,
+   "missing_chapters": [],
+   "latest": {
+    "n": 81,
+    "u": "?ch=81",
+    "d": "2026-12-15"
+   },
+   "last3": [
+    {
+     "n": 79,
+     "u": "?ch=79",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 80,
+     "u": "?ch=80",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 81,
+     "u": "?ch=81",
      "d": "2026-12-15"
     }
    ],
