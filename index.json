@@ -1,5 +1,5 @@
 {
- "total": 296,
+ "total": 297,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -14772,6 +14772,55 @@
     {
      "n": 12,
      "u": "?ch=12",
+     "d": "2026-12-15"
+    }
+   ],
+   "upd": "2026-12-15"
+  },
+  {
+   "slug": "death-god",
+   "title": "Death God",
+   "folder": "komik",
+   "komikup_slug": "death-god",
+   "mangaupdates": {
+    "series_id": 27073330278,
+    "title": "Shashin",
+    "matched_title": "Death God",
+    "url": "https://www.mangaupdates.com/series/cfqrfc6/shashin",
+    "type": "Manhwa",
+    "year": "2022"
+   },
+   "cover": "https://thumbnail.komiku.org/uploads/manga/death-god/manga_thumbnail-Death-God-Cover.jpg",
+   "alt_title": "Dewa Kematian",
+   "genres": [
+    "Action",
+    "Drama",
+    "Historical",
+    "Martial Arts",
+    "Seinen"
+   ],
+   "synopsis": "Cerita ini mengikuti perjalanan seorang pemuda yang secara tidak sengaja mendapatkan kekuatan dari Dewa Kematian. Dengan kemampuan barunya, dia harus menghadapi berbagai tantangan dan makhluk gaib yang mengancam keseimbangan dunia manusia. Namun, kekuatan besar itu juga membawa konsekuensi berat yang harus dia tanggung.\n\nDi tengah perjuangannya, karakter utama berusaha menemukan arti sebenarnya dari kekuatan dan takdirnya sebagai Dewa Kematian. Sepanjang perjalanan, dia bertemu dengan teman dan musuh yang membantunya untuk memahami kewajibannya serta menghadapi konflik batin yang mendalam.",
+   "total_chapters": 154,
+   "missing_chapters": [],
+   "latest": {
+    "n": 158,
+    "u": "?ch=158",
+    "d": "2026-12-15"
+   },
+   "last3": [
+    {
+     "n": 156,
+     "u": "?ch=156",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 157,
+     "u": "?ch=157",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 158,
+     "u": "?ch=158",
      "d": "2026-12-15"
     }
    ],
