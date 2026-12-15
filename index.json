@@ -1,5 +1,5 @@
 {
- "total": 293,
+ "total": 294,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -14629,6 +14629,54 @@
     {
      "n": 89,
      "u": "?ch=89",
+     "d": "2026-12-15"
+    }
+   ],
+   "upd": "2026-12-15"
+  },
+  {
+   "slug": "haitatsusaki-no-oneesan-ga",
+   "title": "Haitatsusaki no Oneesan ga Kowasugiru Hanashi",
+   "folder": "komik",
+   "komikup_slug": "haitatsusaki-no-oneesan-ga-kowasugiru-hanashi",
+   "mangaupdates": {
+    "series_id": 10264021569,
+    "title": "Haitatsusaki no Oneesan ga Kowasugiru",
+    "matched_title": "Haitatsusaki no Oneesan ga Kowasugiru Hanashi",
+    "url": "https://www.mangaupdates.com/series/4pqxlq9/haitatsusaki-no-oneesan-ga-kowasugiru",
+    "type": "Manga",
+    "year": "2023"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/11/23/20261123064515_c462d7b858912def_74935f21.jpg",
+   "alt_title": "Kisah Kakak Pengantar yang Terlalu Menakutkan",
+   "genres": [
+    "Comedy",
+    "Drama",
+    "Romance",
+    "Slice of Life"
+   ],
+   "synopsis": "Seorang kurir muda rutin mengantarkan paket ke sebuah rumah yang dihuni oleh seorang kakak perempuan dengan aura sangat mengintimidasi. Tatapan tajam, sikap dingin, dan caranya berbicara membuat setiap kunjungan terasa seperti ujian mental. Meski selalu gugup, ia tetap berusaha menjalankan tugasnya dengan profesional.\n\nNamun, di balik penampilannya yang menyeramkan, sang kakak ternyata menyimpan sisi lain yang tidak terduga. Interaksi mereka yang awalnya canggung perlahan berkembang menjadi rangkaian kejadian lucu dan penuh rasa penasaran. Sang kurir pun mulai bertanya-tanya apakah perempuan itu benar-benar menakutkan, atau hanya kesulitan menunjukkan perasaannya.",
+   "total_chapters": 24,
+   "missing_chapters": [],
+   "latest": {
+    "n": 17,
+    "u": "?ch=17",
+    "d": "2026-12-15"
+   },
+   "last3": [
+    {
+     "n": 15,
+     "u": "?ch=15",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 16,
+     "u": "?ch=16",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 17,
+     "u": "?ch=17",
      "d": "2026-12-15"
     }
    ],
