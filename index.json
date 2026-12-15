@@ -1,5 +1,5 @@
 {
- "total": 244,
+ "total": 245,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -12275,6 +12275,51 @@
     {
      "n": 60,
      "u": "?ch=60",
+     "d": "2026-12-15"
+    }
+   ],
+   "upd": "2026-12-15"
+  },
+  {
+   "slug": "third-prince-fallen-kingdom",
+   "title": "The Third Prince Of The Fallen Kingdom has Regressed",
+   "folder": "komik",
+   "komikup_slug": "the-third-prince-of-the-fallen-kingdom-has-regressed",
+   "mangaupdates": {
+    "series_id": 44055968025,
+    "title": "Regression of the Third Prince",
+    "matched_title": "The Third Prince of the Fallen Kingdom Has Regressed",
+    "url": "https://www.mangaupdates.com/series/k8lsahl/regression-of-the-third-prince",
+    "type": "Manhwa",
+    "year": "2025"
+   },
+   "cover": "https://thumbnail.komiku.org/img/upload/the_third_prince_of_the_fallen_kingdom_has_regressed/img_685509b55d44e5.03853826.jpg",
+   "alt_title": "Putra Ketiga Kerajaan yang Jatuh Kembali ke Masa Lalu",
+   "genres": [
+    "Action"
+   ],
+   "synopsis": "Cerita ini mengikuti seorang pangeran ketiga dari sebuah kerajaan yang telah runtuh dan mengharuskan dirinya untuk mengulang hidupnya dari awal. Dengan pengetahuan masa lalu yang dimilikinya, ia berusaha merubah nasib kerajaan dan mencegah kehancuran yang pernah terjadi. Dalam perjalanan ini, ia menghadapi berbagai konflik politik serta pengkhianatan yang membahayakan dirinya dan orang-orang terdekat.\n\nSelain itu, pangeran ini juga belajar tentang nilai persahabatan dan kepercayaan saat ia membangun aliansi baru untuk memperkuat kerajaan. Perjuangan dan pengorbanannya membawanya untuk menjalani kehidupan yang berbeda dari masa lalunya, sekaligus berusaha menemukan jati diri dan tujuan sejatinya sebagai pewaris takhta.",
+   "total_chapters": 85,
+   "missing_chapters": [],
+   "latest": {
+    "n": 85,
+    "u": "?ch=85",
+    "d": "2026-12-15"
+   },
+   "last3": [
+    {
+     "n": 83,
+     "u": "?ch=83",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 84,
+     "u": "?ch=84",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 85,
+     "u": "?ch=85",
      "d": "2026-12-15"
     }
    ],
