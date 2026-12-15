@@ -1,5 +1,5 @@
 {
- "total": 181,
+ "total": 182,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -9212,6 +9212,54 @@
     {
      "n": 18,
      "u": "?ch=18",
+     "d": "2026-12-15"
+    }
+   ],
+   "upd": "2026-12-15"
+  },
+  {
+   "slug": "student-jo-eun",
+   "title": "Student Jo-Eun",
+   "folder": "komik",
+   "komikup_slug": "student-jo-eun",
+   "mangaupdates": {
+    "series_id": 26157492472,
+    "title": "The Good Student",
+    "matched_title": "Student Jo-Eun",
+    "url": "https://www.mangaupdates.com/series/c0lhud4/the-good-student",
+    "type": "Manhwa",
+    "year": "2025"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/08/23/20260823003016_fab88ef14377c977_e9842a4e.jpg",
+   "alt_title": "Pelajar Jo-Eun",
+   "genres": [
+    "Action",
+    "Drama",
+    "Fight",
+    "School life"
+   ],
+   "synopsis": "Jo-Eun, siswi teladan di SMA Hanbit, hidupnya berubah saat ia difitnah mencontek setelah meraih nilai sempurna di ujian percobaan. Reputasi yang ia jaga rapi runtuh di grup chat sekolah, sementara beasiswanya terancam. Menolak pasrah, Jo-Eun membentuk ruang belajar kecil bernama Room 3:07 di perpustakaan. Di sana, ia mengumpulkan bukti, menyusun strategi, dan pelan-pelan memulihkan kepercayaan diri bersama teman-teman baru yang tak terduga.\nPenyelidikan mereka mengarah pada kebocoran soal yang terkait jaringan bimbel bayangan, melibatkan senior populer hingga staf administrasi. Jo-Eun, Jun-ho sang atlet, Minji si coder, dan Doyeon jurnalis sekolah saling menopang saat intimidasi dan fitnah anonim makin gencar. Ketika bukti akhir terkumpul, Jo-Eun dihadapkan pada pilihan berisiko: membongkar skandal di forum sekolah dengan kemungkinan dikeluarkan, atau diam demi aman. Perjalanan ini menantangnya mendefinisikan ulang arti nilai, keberanian, dan solidaritas.",
+   "total_chapters": 79,
+   "missing_chapters": [],
+   "latest": {
+    "n": 100,
+    "u": "?ch=100",
+    "d": "2026-12-15"
+   },
+   "last3": [
+    {
+     "n": 98,
+     "u": "?ch=98",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 99,
+     "u": "?ch=99",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 100,
+     "u": "?ch=100",
      "d": "2026-12-15"
     }
    ],
