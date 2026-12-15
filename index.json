@@ -1,5 +1,5 @@
 {
- "total": 330,
+ "total": 331,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -16419,6 +16419,56 @@
     {
      "n": 299,
      "u": "?ch=299",
+     "d": "2026-12-15"
+    }
+   ],
+   "upd": "2026-12-15"
+  },
+  {
+   "slug": "shepherd-wizard",
+   "title": "The Shepherd Wizard",
+   "folder": "komik",
+   "komikup_slug": "the-shepherd-wizard",
+   "mangaupdates": {
+    "series_id": 26362302118,
+    "title": "The Shepherd Wizard",
+    "matched_title": "The Shepherd Wizard",
+    "url": "https://www.mangaupdates.com/series/c3zfmhy/the-shepherd-wizard",
+    "type": "Manhwa",
+    "year": "2026"
+   },
+   "cover": "https://thumbnail.komiku.org/img/upload/the_shepherd_wizard/img_699d1127e87a81.24916203.jpg",
+   "alt_title": "Penyihir Gembala",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Drama",
+    "Fantasy",
+    "Magic",
+    "Shounen"
+   ],
+   "synopsis": "Di dunia di mana sihir dan teknologi bersatu, seorang gembala biasa menemukan sebuah tongkat sihir kuno yang mengubah hidupnya. Dengan bantuan kekuatan baru ini, ia berusaha melindungi desanya dari berbagai ancaman yang datang dari makhluk magis serta manusia yang serakah. Namun, perjalanan ini juga memaksanya untuk menghadapi masa lalunya yang penuh misteri dan rahasia keluarga yang tersembunyi.\n\nPerlahan, sang gembala belajar menguasai sihir dengan cara yang unik, memadukan kemampuan magis dengan keterampilan tradisionalnya. Selama perjalanannya, dia bertemu dengan sekutu dan musuh yang membantunya memahami pentingnya keberanian, persahabatan, dan tanggung jawab. Kisah ini menyoroti perjuangan untuk menjaga keseimbangan antara kekuatan dan kemanusiaan di tengah dunia yang berubah cepat.",
+   "total_chapters": 28,
+   "missing_chapters": [],
+   "latest": {
+    "n": 31,
+    "u": "?ch=31",
+    "d": "2026-12-15"
+   },
+   "last3": [
+    {
+     "n": 26,
+     "u": "?ch=26",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 27,
+     "u": "?ch=27",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 31,
+     "u": "?ch=31",
      "d": "2026-12-15"
     }
    ],
