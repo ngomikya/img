@@ -1,5 +1,5 @@
 {
- "total": 217,
+ "total": 218,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -10953,6 +10953,53 @@
     {
      "n": 239,
      "u": "?ch=239",
+     "d": "2026-12-15"
+    }
+   ],
+   "upd": "2026-12-15"
+  },
+  {
+   "slug": "chikasugiru-futari",
+   "title": "Chikasugiru Futari",
+   "folder": "komik",
+   "komikup_slug": "chikasugiru-futari",
+   "mangaupdates": {
+    "series_id": 3236302268,
+    "title": "Chikasugiru Futari",
+    "matched_title": "Chikasugiru Futari",
+    "url": "https://www.mangaupdates.com/series/1hit6t8/chikasugiru-futari",
+    "type": "Manga",
+    "year": "2026"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/03/19/20260319233022_62b59814f5592b51_364cfcc0.jpg",
+   "alt_title": "Dua Orang yang Terlalu Dekat",
+   "genres": [
+    "Comedy",
+    "Romance",
+    "Slice of Life"
+   ],
+   "synopsis": "Di sebuah kompleks apartemen kota yang serbapadat, dua tetangga baru harus hidup berdampingan hanya dipisahkan dinding setipis kertas. Privasi mereka sering bocor lewat suara, kebiasaan kecil, dan ritme harian yang saling bertabrakan. Dari ketukan pintu kebablasan sampai salah paham soal paket kiriman, kedekatan yang tidak disengaja ini memaksa keduanya menyusun aturan bersama agar tetap aman dan nyaman, walau chemistry pelan-pelan tumbuh tanpa disadari.\nSaat gosip mulai beredar di kampus dan tempat kerja, mereka mencoba membatasi jarak sekaligus menjaga reputasi masing-masing. Namun gangguan rutin seperti pemadaman listrik, kunjungan keluarga, hingga deadline yang menumpuk justru mempertemukan mereka dalam momen rentan. Di titik itu, keduanya dihadapkan pada pilihan yang jelas: terus pura-pura tidak peduli atau jujur soal perasaan yang sejak awal tercipta karena terlalu dekat.",
+   "total_chapters": 27,
+   "missing_chapters": [],
+   "latest": {
+    "n": 17.1,
+    "u": "?ch=17.1",
+    "d": "2026-12-15"
+   },
+   "last3": [
+    {
+     "n": 16.1,
+     "u": "?ch=16.1",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 16.2,
+     "u": "?ch=16.2",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 17.1,
+     "u": "?ch=17.1",
      "d": "2026-12-15"
     }
    ],
