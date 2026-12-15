@@ -1,5 +1,5 @@
 {
- "total": 334,
+ "total": 335,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -16875,6 +16875,92 @@
     {
      "n": 21,
      "u": "?ch=21",
+     "d": "2026-12-15"
+    }
+   ],
+   "upd": "2026-12-15"
+  },
+  {
+   "slug": "absolute-regression",
+   "title": "Absolute Regression",
+   "folder": "komik",
+   "komikup_slug": "absolute-regression",
+   "mangaupdates": {
+    "series_id": 73697803962,
+    "title": "Absolute Regression",
+    "matched_title": "Absolute Regression",
+    "url": "https://www.mangaupdates.com/series/xutrph6/absolute-regression",
+    "type": "Manhwa",
+    "year": "2024"
+   },
+   "cover": "https://thumbnail.komiku.org/uploads/manga/absolute-regression/manga_thumbnail-A2-Absolute-Regression.jpg",
+   "alt_title": "Regresi Absolut",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Drama",
+    "Fantasy"
+   ],
+   "synopsis": "Cerita ini mengikuti perjalanan seorang pria yang mengalami sebuah fenomena regresi waktu secara misterius, memaksanya untuk menghadapi kembali peristiwa penting dalam hidupnya yang dulu dianggap remeh. Ketika ia berusaha untuk mengubah masa lalu demi memperbaiki masa depan, ia menyadari bahwa setiap keputusan yang diambil memiliki konsekuensi yang tak terduga dan rumit. \n\nDalam prosesnya, ia bertemu dengan berbagai karakter yang membantunya memahami arti sebenarnya dari penyesalan dan kesempatan kedua. Konflik batin dan dilema moral yang dihadapi membuat perjalanannya tidak hanya tentang perubahan waktu tetapi juga pertumbuhan diri yang mendalam.",
+   "total_chapters": 94,
+   "missing_chapters": [
+    1,
+    3,
+    4,
+    5,
+    77,
+    78,
+    80,
+    83,
+    84,
+    90,
+    92,
+    95,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109,
+    110,
+    111,
+    112,
+    113,
+    114,
+    115,
+    116,
+    117,
+    118,
+    120,
+    121,
+    122,
+    123,
+    124,
+    125,
+    126,
+    127,
+    128,
+    129
+   ],
+   "latest": {
+    "n": 130,
+    "u": "?ch=130",
+    "d": "2026-12-15"
+   },
+   "last3": [
+    {
+     "n": 103,
+     "u": "?ch=103",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 119,
+     "u": "?ch=119",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 130,
+     "u": "?ch=130",
      "d": "2026-12-15"
     }
    ],
