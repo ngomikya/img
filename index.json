@@ -1,5 +1,5 @@
 {
- "total": 252,
+ "total": 253,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -12660,6 +12660,53 @@
     {
      "n": 82,
      "u": "?ch=82",
+     "d": "2026-12-15"
+    }
+   ],
+   "upd": "2026-12-15"
+  },
+  {
+   "slug": "strongest-assassin-gets",
+   "title": "The strongest assassin gets transferred to another world with his whole class",
+   "folder": "komik",
+   "komikup_slug": "the-strongest-assassin-gets-transferred-to-another-world-with-his-whole-class",
+   "mangaupdates": {
+    "series_id": 39141294162,
+    "title": "Saikyou Ansatsusha, Class Ten'i de Isekai e",
+    "matched_title": "The Strongest Assassin Gets Transferred to Another World With His Whole Class",
+    "url": "https://www.mangaupdates.com/series/hzbprv6/saikyou-ansatsusha-class-ten-i-de-isekai-e",
+    "type": "Manga",
+    "year": "2023"
+   },
+   "cover": "https://thumbnail.komiku.org/uploads/manga/the-strongest-assassin-gets-transferred-to-another-world-with-his-whole-class/manga_thumbnail-Head-The-strongest-assassin-gets-transferred-to-another-world-with-his-whole-class.jpg",
+   "alt_title": "Pembunuh Terkuat yang Dipindahkan ke Dunia Lain Bersama Kelasnya",
+   "genres": [
+    "Action",
+    "Fantasy",
+    "Shounen"
+   ],
+   "synopsis": "Seorang pembunuh terkuat di dunia nyata tiba-tiba beserta seluruh anggota kelasnya dipindahkan ke dunia lain yang penuh dengan sihir dan makhluk mistis. Di dunia baru ini, dia harus memanfaatkan kemampuan membunuhnya untuk bertahan hidup dan melindungi teman sekelasnya dari berbagai ancaman berbahaya.\n\nKetika menghadapi konflik antara kerajaan dan monster yang mengancam kedamaian dunia tersebut, sang pembunuh berusaha mengungkap misteri mengapa mereka bisa terdampar di tempat ini. Dalam perjalanan, ia membangun aliansi, mengasah keterampilannya, dan menemukan arti baru dari kekuatan dan kepercayaan dalam hidup barunya.",
+   "total_chapters": 154,
+   "missing_chapters": [],
+   "latest": {
+    "n": 154,
+    "u": "?ch=154",
+    "d": "2026-12-15"
+   },
+   "last3": [
+    {
+     "n": 152,
+     "u": "?ch=152",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 153,
+     "u": "?ch=153",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 154,
+     "u": "?ch=154",
      "d": "2026-12-15"
     }
    ],
