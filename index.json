@@ -1,5 +1,5 @@
 {
- "total": 337,
+ "total": 338,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -17342,6 +17342,54 @@
     {
      "n": 33,
      "u": "?ch=33",
+     "d": "2026-12-15"
+    }
+   ],
+   "upd": "2026-12-15"
+  },
+  {
+   "slug": "gyaru-shinkan-wa-rizare",
+   "title": "Gyaru Shinkan wa Rizare ga Darui",
+   "folder": "komik",
+   "komikup_slug": "gyaru-shinkan-wa-rizare-ga-darui",
+   "mangaupdates": {
+    "series_id": 47383008304,
+    "title": "Gyaru Shinkan wa Rizare ga Darui",
+    "matched_title": "Gyaru Shinkan wa Rizare ga Darui",
+    "url": "https://www.mangaupdates.com/series/lrmmb74/gyaru-shinkan-wa-rizare-ga-darui",
+    "type": "Manga",
+    "year": "2025"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/04/15/20260415163023_06a0e7de79055166_0366d434.webp",
+   "alt_title": "Rekrutmen Gyaru Bikin Rizare Kewalahan",
+   "genres": [
+    "Comedy",
+    "Fantasy",
+    "Romance",
+    "Shounen"
+   ],
+   "synopsis": "Rizare, mahasiswa baru yang lebih nyaman berdiam di balik layar, terjebak menjadi panitia saat pekan rekrutmen klub di kampus. Di tengah keramaian stan dan spanduk warna-warni, ia bertemu kelompok gyaru yang super percaya diri dan berisik, kompak menawarkan segala hal demi menarik anggota baru. Dari ide promosi gokil sampai gesture manis yang bikin salah paham, Rizare dipaksa keluar dari zona nyaman sambil mencoba menjaga acara tetap tertib.\nSeiring hari-hari rekrutmen berjalan, interaksi Rizare dan seorang gyaru karismatik berubah dari sekadar keperluan kerja menjadi hubungan yang saling mendukung. Saat aturan kampus memperketat kuota dan anggaran, mereka berkolaborasi menyusun strategi kreatif agar klub tidak sepi peminat. Di persimpangan antara ambisi, citra diri, dan perasaan yang tumbuh diam-diam, Rizare belajar bahwa keberanian bukan sekadar tampil keren di depan keramaian, melainkan jujur pada apa yang ia inginkan.",
+   "total_chapters": 33,
+   "missing_chapters": [],
+   "latest": {
+    "n": 26,
+    "u": "?ch=26",
+    "d": "2026-12-15"
+   },
+   "last3": [
+    {
+     "n": 24,
+     "u": "?ch=24",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 25,
+     "u": "?ch=25",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 26,
+     "u": "?ch=26",
      "d": "2026-12-15"
     }
    ],
