@@ -1,5 +1,5 @@
 {
- "total": 251,
+ "total": 252,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -12613,6 +12613,53 @@
     {
      "n": 66,
      "u": "?ch=66",
+     "d": "2026-12-15"
+    }
+   ],
+   "upd": "2026-12-15"
+  },
+  {
+   "slug": "face-genius-year-old",
+   "title": "Face Genius, 0 Year-Old Top Star",
+   "folder": "komik",
+   "komikup_slug": "face-genius-0-year-old-top-star",
+   "mangaupdates": {
+    "series_id": 17173244162,
+    "title": "Born to Be Beautifully Famous",
+    "matched_title": "Face Genius, 0 Year-Old Top Star",
+    "url": "https://www.mangaupdates.com/series/7w0i802/born-to-be-beautifully-famous",
+    "type": "Manhwa",
+    "year": "2025"
+   },
+   "cover": "https://thumbnail.komiku.org/img/upload/face_genius__0_year-old_top_star/img_68bff884b4f1a1.94021241.jpg",
+   "alt_title": "Bintang Top Usia Nol Tahun",
+   "genres": [
+    "Drama",
+    "Fantasy",
+    "Shounen"
+   ],
+   "synopsis": "Cerita ini mengikuti perjalanan seorang bayi ajaib yang tiba-tiba menjadi bintang terkenal di dunia hiburan. Meskipun usianya sangat muda, ia memiliki kemampuan luar biasa dalam dunia akting dan musik yang membawanya ke puncak ketenaran dengan cepat. Di tengah gemerlapnya dunia selebriti, ia harus belajar menghadapi tekanan dan ekspektasi para penggemar serta media.\n\nDi sisi lain, ada berbagai konflik yang muncul dari orang-orang di sekitarnya yang ingin memanfaatkan popularitasnya. Namun, dengan dukungan keluarga dan teman sejati, sang bayi bintang berjuang menemukan jati dirinya dan arti sebenarnya dari kebahagiaan dalam hidup di luar panggung gemerlap yang selalu mengikutinya.",
+   "total_chapters": 75,
+   "missing_chapters": [],
+   "latest": {
+    "n": 82,
+    "u": "?ch=82",
+    "d": "2026-12-15"
+   },
+   "last3": [
+    {
+     "n": 80,
+     "u": "?ch=80",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 81,
+     "u": "?ch=81",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 82,
+     "u": "?ch=82",
      "d": "2026-12-15"
     }
    ],
