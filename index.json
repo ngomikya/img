@@ -1,5 +1,5 @@
 {
- "total": 247,
+ "total": 248,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -12417,6 +12417,56 @@
     {
      "n": 65,
      "u": "?ch=65",
+     "d": "2026-12-15"
+    }
+   ],
+   "upd": "2026-12-15"
+  },
+  {
+   "slug": "tantei-wa-mou-shindeiru",
+   "title": "Tantei wa Mou, Shindeiru",
+   "folder": "komik",
+   "komikup_slug": "tantei-wa-mou-shindeiru",
+   "mangaupdates": {
+    "series_id": 30997179517,
+    "title": "Tantei wa Mou, Shinde Iru.",
+    "matched_title": "Tantei wa Mou, Shindeiru",
+    "url": "https://www.mangaupdates.com/series/e8mx4sd/tantei-wa-mou-shinde-iru",
+    "type": "Manga",
+    "year": "2020"
+   },
+   "cover": "https://thumbnail.komiku.org/uploads/manga/tantei-wa-mou-shindeiru/manga_thumbnail-Manga-Tantei-wa-Mou-Shindeiru.jpg",
+   "alt_title": "Detektif Itu Sudah Mati",
+   "genres": [
+    "Comedy",
+    "Drama",
+    "Mystery",
+    "Romance",
+    "School life",
+    "Seinen"
+   ],
+   "synopsis": "Komik ini mengisahkan tentang seorang detektif muda yang hebat dan terkenal karena keahliannya memecahkan berbagai kasus misterius. Namun, pada suatu hari, ia mengalami kecelakaan yang membuatnya kehilangan nyawa. Meskipun begitu, detektif tersebut tetap berusaha menyelesaikan kasus terakhir yang belum terpecahkan dengan bantuan teman-temannya.\n\nCerita ini memadukan unsur misteri, petualangan, dan drama ketika para tokoh menghadapi berbagai rintangan dalam mengungkap kebenaran. Perjuangan dan kerja sama menjadi fokus utama yang memperlihatkan bagaimana mereka melanjutkan warisan detektif tersebut agar keadilan tetap ditegakkan meskipun tanpa kehadiran sang detektif secara langsung.",
+   "total_chapters": 12,
+   "missing_chapters": [],
+   "latest": {
+    "n": 11,
+    "u": "?ch=11",
+    "d": "2026-12-15"
+   },
+   "last3": [
+    {
+     "n": 9,
+     "u": "?ch=9",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 10,
+     "u": "?ch=10",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 11,
+     "u": "?ch=11",
      "d": "2026-12-15"
     }
    ],
