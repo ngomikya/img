@@ -1,5 +1,5 @@
 {
- "total": 326,
+ "total": 327,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -16223,6 +16223,54 @@
     {
      "n": 6,
      "u": "?ch=6",
+     "d": "2026-12-15"
+    }
+   ],
+   "upd": "2026-12-15"
+  },
+  {
+   "slug": "kyuu-boukensha-ga-ayumu",
+   "title": "S-Kyuu Boukensha ga Ayumu Michi: Tsuihou Sareta Shounen wa Shin no Nouryoku ‘Buki Master’ de Sekai Saikyou ni Itaru",
+   "folder": "komik",
+   "komikup_slug": "s-kyuu-boukensha-ga-ayumu-michi-tsuihou-sareta-shounen-wa-shin-no-nouryoku-buki-master-de-sekai-saikyou-ni-itaru",
+   "mangaupdates": {
+    "series_id": 35222129420,
+    "title": "S-Class Boukensha ga Ayumu Michi ~Tsuihou Sareta Shounen wa Shin no Nouryoku \"Buki Master\" de Sekai Saikyou ni Itaru~",
+    "matched_title": "S-Kyuu Boukensha ga Ayumu Michi: Tsuihou Sareta Shounen wa Shin no Nouryoku 'Buki Master' de Sekai Saikyou ni Itaru",
+    "url": "https://www.mangaupdates.com/series/g6icgzw/s-class-boukensha-ga-ayumu-michi-tsuihou-sareta-shounen-wa-shin-no-nouryoku-buki-master-de-sekai-saikyou-ni-itaru",
+    "type": "Manga",
+    "year": "2024"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/04/15/20260415164606_21d369af8bd9dc38_8f0cf74a.jpg",
+   "alt_title": "Jalan Petualang S-Kelas: Bocah Terbuang Menjadi Terkuat di Dunia dengan Kemampuan Sejati \"Master Senjata\"",
+   "genres": [
+    "Adventure",
+    "Fantasy",
+    "Magic",
+    "Shounen"
+   ],
+   "synopsis": "Seorang bocah petualang ditendang dari party karena dianggap tidak berguna dan minim bakat sihir. Di titik terendah, ia membangkitkan kemampuan sejatinya, Master Senjata, yang memungkinkannya menyelaraskan diri dengan berbagai persenjataan, mengekstrak potensi penuh, dan mengganti gaya bertarung secara instan. Dengan modal insting tempur dan grind tanpa henti, ia mulai menaklukkan dungeon, menarik perhatian sekutu baru yang percaya pada kerja keras dan hasil nyata.\nSaat reputasinya meroket, jalan menuju peringkat S terbuka bersamaan dengan intrik guild, dendam mantan rekan, dan konspirasi bangsawan yang mengincar relik kuno yang bereaksi pada kemampuannya. Di antara duel sengit, kombinasi senjata unik, dan strategi yang terus berevolusi, ia belajar bahwa kekuatan sejati bukan sekadar angka, melainkan pilihan akan rekan, prinsip, dan keberanian untuk menulis jalannya sendiri.",
+   "total_chapters": 26,
+   "missing_chapters": [],
+   "latest": {
+    "n": 18,
+    "u": "?ch=18",
+    "d": "2026-12-15"
+   },
+   "last3": [
+    {
+     "n": 16,
+     "u": "?ch=16",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 17,
+     "u": "?ch=17",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 18,
+     "u": "?ch=18",
      "d": "2026-12-15"
     }
    ],
