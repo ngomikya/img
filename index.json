@@ -1,5 +1,5 @@
 {
- "total": 228,
+ "total": 229,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -11488,6 +11488,60 @@
     {
      "n": 23,
      "u": "?ch=23",
+     "d": "2026-12-15"
+    }
+   ],
+   "upd": "2026-12-15"
+  },
+  {
+   "slug": "hell-mode-yarikomi-suki",
+   "title": "Hell Mode: Yarikomi Suki no Gamer wa Hai Settei no Isekai de Musou Suru",
+   "folder": "komik",
+   "komikup_slug": "hell-mode-yarikomi-suki-no-gamer-wa-hai-settei-no-isekai-de-musou-suru",
+   "mangaupdates": {
+    "series_id": 20386050578,
+    "title": "Hell Mode: Yarikomi-zuki no Gamer wa Haisettei no Isekai de Musou Suru - Hajimari no Shoukanshi",
+    "matched_title": "Hell Mode: Yarikomi Suki no Gamer wa Hai Settei no Isekai de Musou Suru",
+    "url": "https://www.mangaupdates.com/series/9d5btaq/hell-mode-yarikomi-zuki-no-gamer-wa-haisettei-no-isekai-de-musou-suru-hajimari-no-shoukanshi",
+    "type": "Manga",
+    "year": "2020"
+   },
+   "cover": "https://thumbnail.komiku.org/uploads/manga/hell-mode-yarikomi-suki-no-gamer-wa-hai-settei-no-isekai-de-musou-suru/manga_thumbnail-Manga-Hell-Mode-Yarikomi-Suki-no-Gamer-wa-Hai-Settei-no-Isekai-de-Musou-Suru.jpg",
+   "alt_title": "Mode Neraka: Gamer Pecinta Action Yang Memainkan Game Berlebihan Berkuasa di Dunia Isekai",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Comedy",
+    "Fantasy",
+    "Isekai"
+   ],
+   "synopsis": "Seorang gamer yang gemar bermain game dengan cara berlebihan dan penuh dedikasi tiba-tiba terlempar ke dunia paralel yang penuh dengan petualangan dan tantangan. Di dunia baru ini, ia mendapatkan kemampuan luar biasa yang memungkinkannya untuk mengatasi berbagai rintangan dengan mudah, menjadikannya legenda di antara para penghuni dunia tersebut. \n\nMeski menghadapi berbagai musuh yang kuat dan situasi berbahaya, gamer ini terus mengandalkan keterampilan dan instingnya dalam bermain untuk melaju tanpa hambatan. Perjalanan penuh aksi dan strategi ini memperlihatkan bagaimana semangatnya sebagai penggemar game membantu ia bertahan dan menguasai dunia isekai yang sangat berbeda dari dunia asalnya.",
+   "total_chapters": 125,
+   "missing_chapters": [
+    53,
+    54,
+    55,
+    56
+   ],
+   "latest": {
+    "n": 108.1,
+    "u": "?ch=108.1",
+    "d": "2026-12-15"
+   },
+   "last3": [
+    {
+     "n": 107.1,
+     "u": "?ch=107.1",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 107.2,
+     "u": "?ch=107.2",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 108.1,
+     "u": "?ch=108.1",
      "d": "2026-12-15"
     }
    ],
