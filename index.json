@@ -1,5 +1,5 @@
 {
- "total": 346,
+ "total": 347,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -17767,6 +17767,53 @@
     {
      "n": 52,
      "u": "?ch=52",
+     "d": "2026-12-15"
+    }
+   ],
+   "upd": "2026-12-15"
+  },
+  {
+   "slug": "fight-delivery",
+   "title": "Fight Delivery",
+   "folder": "komik",
+   "komikup_slug": "fight-delivery",
+   "mangaupdates": {
+    "series_id": 49043782966,
+    "title": "Fight Delivery",
+    "matched_title": "Fight Delivery",
+    "url": "https://www.mangaupdates.com/series/mj3eh4m/fight-delivery",
+    "type": "Manhwa",
+    "year": "2026"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/05/13/20260513164504_7f1bb6e21f820b6f_0cfefd87.jpg",
+   "alt_title": "Kurir Petarung",
+   "genres": [
+    "Action",
+    "School life",
+    "Shounen"
+   ],
+   "synopsis": "Di masa depan dekat, jalanan kota jadi arena rebutan rute tercepat dan rating tertinggi. Raka, kurir yang selalu mengejar target, terseret ke jaringan bawah tanah bernama Fight Delivery setelah aksinya melindungi paket pelanggan viral. Di sana, setiap pesanan bisa berubah jadi duel, setiap rute punya risiko, dan setiap kemenangan membuka akses jalur aman serta bonus yang menggiurkan.\n\nSaat perusahaan aplikasi raksasa mendorong monopoli dengan taktik kotor, Raka harus menyeimbangkan pekerjaan, latihan, dan keluarganya yang ikut terdampak. Bersama tim kecilnya, ia memodifikasi e-bike, meretas peta kota, dan menghadapi petarung profesional di tengah hujan, kemacetan, serta kamera yang selalu siaga. Pertarungan di jalan memaksanya memilih antara aman secara pribadi atau adil untuk semua kurir.",
+   "total_chapters": 33,
+   "missing_chapters": [],
+   "latest": {
+    "n": 34,
+    "u": "?ch=34",
+    "d": "2026-12-15"
+   },
+   "last3": [
+    {
+     "n": 32,
+     "u": "?ch=32",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 33,
+     "u": "?ch=33",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 34,
+     "u": "?ch=34",
      "d": "2026-12-15"
     }
    ],
