@@ -1,5 +1,5 @@
 {
- "total": 155,
+ "total": 156,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -7744,6 +7744,54 @@
     }
    ],
    "upd": "2026-12-14"
+  },
+  {
+   "slug": "disciples-all-big-villains",
+   "title": "My Disciples Are All Big Villains",
+   "folder": "komik",
+   "komikup_slug": "my-disciples-are-all-big-villains",
+   "mangaupdates": {
+    "series_id": 39304353491,
+    "title": "My Disciples Are All Villains",
+    "matched_title": "My Disciples Are All Big Villains",
+    "url": "https://www.mangaupdates.com/series/i20sp8z/my-disciples-are-all-villains",
+    "type": "Manhua",
+    "year": "2022"
+   },
+   "cover": "https://thumbnail.komiku.org/uploads/manga/my-disciples-are-all-big-villains/manga_thumbnail-My-Disciples-Are-All-Big-Villains-1.jpg",
+   "alt_title": "Para Muridku Semua Penjahat Besar",
+   "genres": [
+    "Action",
+    "Drama",
+    "Fantasy",
+    "Reincarnation"
+   ],
+   "synopsis": "My Disciples Are All Big Villains mengisahkan tentang seorang master yang secara tak sengaja memiliki murid-murid yang ternyata adalah para penjahat besar di dunia mereka. Meskipun memiliki niat baik untuk mendidik dan membimbing mereka, sang master harus menghadapi dilema moral serta konflik yang muncul akibat masa lalu kelam para muridnya. Cerita ini menggambarkan perjuangan dalam merubah arah hidup mereka yang awalnya penuh keburukan.\n\nDalam perjalanannya, sang master belajar banyak tentang arti pengampunan, perubahan, dan kekuatan hubungan antar manusia. Setiap murid memegang cerita dan rahasia tersendiri yang perlahan terungkap, memunculkan tantangan dan dinamika yang kompleks. Dengan campuran aksi, drama, dan nilai-nilai kehidupan, komik ini membawa pembaca untuk memahami sisi manusiawi dari para karakter yang selama ini dikenal sebagai penjahat besar.",
+   "total_chapters": 598,
+   "missing_chapters": [],
+   "latest": {
+    "n": 594,
+    "u": "?ch=594",
+    "d": "2026-12-15"
+   },
+   "last3": [
+    {
+     "n": 592,
+     "u": "?ch=592",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 593,
+     "u": "?ch=593",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 594,
+     "u": "?ch=594",
+     "d": "2026-12-15"
+    }
+   ],
+   "upd": "2026-12-15"
   }
  ]
 }
