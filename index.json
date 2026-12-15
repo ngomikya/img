@@ -1,5 +1,5 @@
 {
- "total": 218,
+ "total": 219,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -11000,6 +11000,53 @@
     {
      "n": 17.1,
      "u": "?ch=17.1",
+     "d": "2026-12-15"
+    }
+   ],
+   "upd": "2026-12-15"
+  },
+  {
+   "slug": "isekai-walking",
+   "title": "Isekai Walking",
+   "folder": "komik",
+   "komikup_slug": "isekai-walking",
+   "mangaupdates": {
+    "series_id": 70452344700,
+    "title": "Isekai Walking",
+    "matched_title": "Isekai Walking",
+    "url": "https://www.mangaupdates.com/series/wd5i930/isekai-walking",
+    "type": "Manga",
+    "year": "2022"
+   },
+   "cover": "https://thumbnail.komiku.org/uploads/manga/isekai-walking/manga_thumbnail-Head-isekai-walking.jpg",
+   "alt_title": "Jalan Kaki di Dunia Lain",
+   "genres": [
+    "Adventure",
+    "Fantasy",
+    "Isekai"
+   ],
+   "synopsis": "Seorang pemuda biasa tiba-tiba terlempar ke dunia lain yang penuh dengan misteri dan makhluk ajaib. Ia harus belajar beradaptasi dengan lingkungan baru sambil mencari cara kembali ke dunia asalnya. Dalam perjalanannya, ia bertemu berbagai karakter unik yang membantunya memahami kekuatan tersembunyi yang dimilikinya.\n\nSambil menjelajahi dunia baru itu, sang tokoh utama menghadapi berbagai tantangan yang menguji keberanian dan kecerdasannya. Ia juga mulai menggali rahasia dunia tersebut yang bisa mengubah segala sesuatu, termasuk nasib dirinya dan dunia asalnya. Kisah ini memadukan petualangan seru dengan elemen magis yang kaya.",
+   "total_chapters": 107,
+   "missing_chapters": [],
+   "latest": {
+    "n": 107,
+    "u": "?ch=107",
+    "d": "2026-12-15"
+   },
+   "last3": [
+    {
+     "n": 105,
+     "u": "?ch=105",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 106,
+     "u": "?ch=106",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 107,
+     "u": "?ch=107",
      "d": "2026-12-15"
     }
    ],
