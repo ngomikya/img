@@ -1,5 +1,5 @@
 {
- "total": 207,
+ "total": 208,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -10467,6 +10467,52 @@
     {
      "n": 58,
      "u": "?ch=58",
+     "d": "2026-12-15"
+    }
+   ],
+   "upd": "2026-12-15"
+  },
+  {
+   "slug": "assassin-son-law",
+   "title": "This Assassin is a Son-in-Law",
+   "folder": "komik",
+   "komikup_slug": "this-assassin-is-a-son-in-law",
+   "mangaupdates": {
+    "series_id": 75793635388,
+    "title": "This Killer Is a Son-in-Law",
+    "matched_title": "This Assassin Is a Son-in-Law",
+    "url": "https://www.mangaupdates.com/series/ythkncs/this-killer-is-a-son-in-law",
+    "type": "Manhua",
+    "year": "2026"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/04/24/20260424010158_76fd481bf0b95609_945ea8f9.webp",
+   "alt_title": "Pembunuh Bayaran Ini Adalah Menantu",
+   "genres": [
+    "Action",
+    "Fantasy"
+   ],
+   "synopsis": "Seorang pembunuh bayaran papan atas yang hidupnya selalu di balik bayang-bayang tiba-tiba harus pensiun dini dan menjalani peran paling tidak terduga dalam kariernya: menjadi menantu keluarga pengusaha. Demi menghapus jejak dan mendapatkan perlindungan, ia menerima pernikahan yang diatur. Kini, ia belajar tampil low profile di tengah makan malam formal, rapat keluarga, serta aturan tak tertulis dunia elite, sambil menutupi refleks mematikan yang selalu siap muncul kapan saja.\nNamun masa lalunya tidak tinggal diam. Saat ancaman dari organisasi lama mulai menyusup ke lingkungan keluarga, ia dipaksa memainkan dua peran sekaligus: suami yang bisa diandalkan dan bayangan yang melindungi tanpa ketahuan. Hubungannya dengan sang istri yang cerdas dan berprinsip tumbuh dari basa-basi jadi kepercayaan penuh. Bersama, mereka menavigasi intrik bisnis, rencana balas dendam, dan pilihan sulit antara identitas lama atau keluarga baru yang akhirnya membuatnya merasa pulang.",
+   "total_chapters": 42,
+   "missing_chapters": [],
+   "latest": {
+    "n": 42,
+    "u": "?ch=42",
+    "d": "2026-12-15"
+   },
+   "last3": [
+    {
+     "n": 40,
+     "u": "?ch=40",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 41,
+     "u": "?ch=41",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 42,
+     "u": "?ch=42",
      "d": "2026-12-15"
     }
    ],
