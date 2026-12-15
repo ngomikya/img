@@ -1,5 +1,5 @@
 {
- "total": 270,
+ "total": 271,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -13528,6 +13528,57 @@
     {
      "n": 187,
      "u": "?ch=187",
+     "d": "2026-12-15"
+    }
+   ],
+   "upd": "2026-12-15"
+  },
+  {
+   "slug": "futoku-no-guild",
+   "title": "Futoku no Guild",
+   "folder": "komik",
+   "komikup_slug": "futoku-no-guild",
+   "mangaupdates": {
+    "series_id": 23606628393,
+    "title": "Futoku no Guild",
+    "matched_title": "Futoku no Guild",
+    "url": "https://www.mangaupdates.com/series/auerz1l/futoku-no-guild",
+    "type": "Manga",
+    "year": "2017"
+   },
+   "cover": "https://thumbnail.komiku.org/uploads/manga/futoku-no-guild/manga_thumbnail-Futoku-no-Guild-1.jpg",
+   "alt_title": "Guild yang Malang",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Comedy",
+    "Ecchi",
+    "Fantasy",
+    "Harem",
+    "Shounen"
+   ],
+   "synopsis": "Futoku no Guild berkisah tentang sebuah guild yang pernah berjaya namun kini berada di titik terendah setelah menghadapi berbagai masalah internal dan eksternal. Cerita mengikuti perjuangan para anggotanya yang berusaha mengembalikan kejayaan serta kehormatannya dalam dunia petualangan yang penuh tantangan.\n\nDalam perjalanan mereka, para karakter menghadapi konflik personal dan perjuangan tim yang menguji kekuatan persahabatan dan tekad mereka. Dengan latar dunia fantasi yang luas, cerita ini menampilkan campuran aksi, drama, dan humor yang membangun karakter unik dan kisah yang menarik untuk diikuti oleh para pembaca muda terutama generasi Z.",
+   "total_chapters": 38,
+   "missing_chapters": [],
+   "latest": {
+    "n": 34,
+    "u": "?ch=34",
+    "d": "2026-12-15"
+   },
+   "last3": [
+    {
+     "n": 32,
+     "u": "?ch=32",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 33,
+     "u": "?ch=33",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 34,
+     "u": "?ch=34",
      "d": "2026-12-15"
     }
    ],
