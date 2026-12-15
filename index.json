@@ -1,5 +1,5 @@
 {
- "total": 193,
+ "total": 194,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -9792,6 +9792,54 @@
     {
      "n": 14,
      "u": "?ch=14",
+     "d": "2026-12-15"
+    }
+   ],
+   "upd": "2026-12-15"
+  },
+  {
+   "slug": "dokushin-kizoku-wa-isekai",
+   "title": "Dokushin Kizoku wa Isekai wo Ouka Suru: Kekkon Shinai Otoko no Yuuga na Ohitori-sama Life",
+   "folder": "komik",
+   "komikup_slug": "dokushin-kizoku-wa-isekai-wo-ouka-suru-kekkon-shinai-otoko-no-yuuga-na-ohitori-sama-life",
+   "mangaupdates": {
+    "series_id": 18573591560,
+    "title": "Dokushin Kizoku wa Isekai wo Ouka Suru: Kekkon Shinai Otoko no Yuuga na Ohitori-sama Life",
+    "matched_title": "Dokushin Kizoku wa Isekai wo Ouka Suru: Kekkon Shinai Otoko no Yuuga na Ohitori-sama Life",
+    "url": "https://www.mangaupdates.com/series/8j68iyw/dokushin-kizoku-wa-isekai-wo-ouka-suru-kekkon-shinai-otoko-no-yuuga-na-ohitori-sama-life",
+    "type": "Manga",
+    "year": "2022"
+   },
+   "cover": "https://thumbnail.komiku.org/uploads/manga/dokushin-kizoku-wa-isekai-wo-ouka-suru-kekkon-shinai-otoko-no-yuuga-na-ohitori-sama-life/manga_thumbnail-Dokushin-Kizoku-wa-Isekai-wo-Ouka-Suru-1.jpg",
+   "alt_title": "Bangsawan Lajang Menguasai Dunia Lain: Kehidupan Elegan Sang Pria yang Tidak Menikah",
+   "genres": [
+    "Comedy",
+    "Fantasy",
+    "Isekai",
+    "Romance"
+   ],
+   "synopsis": "Cerita mengikuti kehidupan seorang bangsawan yang memutuskan untuk tidak menikah dan menjalani hidupnya sendirian di dunia lain yang penuh dengan kekuatan sihir dan politik. Dengan kebebasan mutlak, ia mengeksplorasi berbagai kesempatan dan menghadapi tantangan yang datang dari lingkungan kerajaan serta makhluk-makhluk fantastis di sekitarnya. \n\nDalam perjalanannya, sang bangsawan menunjukkan sisi elegan dan penuh perhitungan yang membuatnya mampu bertahan dan unggul di dunia baru ini. Kehidupan soliter yang dijalani membawanya pada pengalaman unik, menciptakan strategi serta hubungan baru tanpa terikat dengan ikatan pernikahan yang biasanya menjadi norma masyarakat bangsawan di dunia tersebut.",
+   "total_chapters": 33,
+   "missing_chapters": [],
+   "latest": {
+    "n": 33,
+    "u": "?ch=33",
+    "d": "2026-12-15"
+   },
+   "last3": [
+    {
+     "n": 31,
+     "u": "?ch=31",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 32,
+     "u": "?ch=32",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 33,
+     "u": "?ch=33",
      "d": "2026-12-15"
     }
    ],
