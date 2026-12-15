@@ -1,5 +1,5 @@
 {
- "total": 257,
+ "total": 258,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -12900,6 +12900,58 @@
     {
      "n": 13.2,
      "u": "?ch=13.2",
+     "d": "2026-12-15"
+    }
+   ],
+   "upd": "2026-12-15"
+  },
+  {
+   "slug": "evil-son-does-not",
+   "title": "Evil Son Does Not Want to Perish",
+   "folder": "komik",
+   "komikup_slug": "evil-son-does-not-want-to-perish",
+   "mangaupdates": {
+    "series_id": 26945976487,
+    "title": "Xie Shen Sheng Zi Bu Xiang Mie Shi",
+    "matched_title": "Evil Son Does Not Want to Perish",
+    "url": "https://www.mangaupdates.com/series/cdmxsiv/xie-shen-sheng-zi-bu-xiang-mie-shi",
+    "type": "Manhua",
+    "year": "2022"
+   },
+   "cover": "https://thumbnail.komiku.org/uploads/manga/evil-son-does-not-want-to-perish/manga_thumbnail-Evil-Son-Cover-2-scaled.jpg",
+   "alt_title": "Anak Jahat yang Tak Ingin Binasa",
+   "genres": [
+    "Action",
+    "Demons",
+    "Fantasy",
+    "Horror",
+    "Shounen",
+    "Supernatural",
+    "Thriller",
+    "Tragedy"
+   ],
+   "synopsis": "Kisah ini mengikuti perjalanan seorang anak yang dikenal sebagai sosok jahat di mata orang-orang di sekitarnya. Meskipun demikian, dia memiliki tekad kuat untuk bertahan hidup dan membuktikan bahwa dirinya lebih dari sekadar label yang diberikan. Dalam perjuangannya menghadapi berbagai rintangan dan konflik keluarga, dia berusaha menemukan jati diri serta arti sebenarnya dari kekuatan dan kasih sayang.\n\nDi tengah pertempuran batin dan ancaman dari berbagai pihak, anak tersebut mulai membangun ikatan dengan orang-orang yang bisa dipercaya. Cerita ini menyoroti bagaimana kesalahpahaman dan prasangka bisa mengubah pandangan seseorang, dan bagaimana keberanian serta ketulusan dapat membuka jalan menuju perubahan yang lebih baik bagi dirinya dan orang-orang di sekitarnya.",
+   "total_chapters": 5,
+   "missing_chapters": [],
+   "latest": {
+    "n": 4,
+    "u": "?ch=4",
+    "d": "2026-12-15"
+   },
+   "last3": [
+    {
+     "n": 2,
+     "u": "?ch=2",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 3,
+     "u": "?ch=3",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 4,
+     "u": "?ch=4",
      "d": "2026-12-15"
     }
    ],
