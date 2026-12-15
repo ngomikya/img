@@ -1,5 +1,5 @@
 {
- "total": 282,
+ "total": 283,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -14105,6 +14105,54 @@
     {
      "n": 18,
      "u": "?ch=18",
+     "d": "2026-12-15"
+    }
+   ],
+   "upd": "2026-12-15"
+  },
+  {
+   "slug": "high-school-musical-genius",
+   "title": "High School Musical Genius Is Paganini Reincarnated",
+   "folder": "komik",
+   "komikup_slug": "high-school-musical-genius-is-paganini-reincarnated",
+   "mangaupdates": {
+    "series_id": 49202304094,
+    "title": "Our High School Music Genius Is Paganini's Reincarnate",
+    "matched_title": "High School Musical Genius Is Paganini Reincarnated",
+    "url": "https://www.mangaupdates.com/series/mlps4ta/our-high-school-music-genius-is-paganini-s-reincarnate",
+    "type": "Manhwa",
+    "year": "2024"
+   },
+   "cover": "https://thumbnail.komiku.org/uploads/manga/high-school-musical-genius-is-paganini-reincarnated/manga_thumbnail-A2-High-School-Musical-Genius-Is-Paganini.jpg",
+   "alt_title": "Jenius SMA: Reinkarnasi Paganini",
+   "genres": [
+    "Drama",
+    "Fantasy",
+    "School life",
+    "Slice of Life"
+   ],
+   "synopsis": "Cerita ini mengikuti perjalanan seorang siswa SMA yang jenius dalam musik, yang ternyata adalah reinkarnasi dari maestro biola legendaris Paganini. Dengan bakat luar biasa dan kenangan masa lalu yang tersembunyi, ia menghadapi berbagai tantangan dalam dunia sekolah dan seni musik.\n\nKetika ia mulai mengeksplorasi kemampuan yang diwarisinya, konflik antara masa lalu dan masa kini muncul, mempengaruhi hubungan dengan teman-teman dan rivalnya. Cerita ini menggabungkan intrik, persahabatan, dan pertumbuhan pribadi dalam atmosfer sekolah yang hidup dan penuh warna.",
+   "total_chapters": 123,
+   "missing_chapters": [],
+   "latest": {
+    "n": 123,
+    "u": "?ch=123",
+    "d": "2026-12-15"
+   },
+   "last3": [
+    {
+     "n": 121,
+     "u": "?ch=121",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 122,
+     "u": "?ch=122",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 123,
+     "u": "?ch=123",
      "d": "2026-12-15"
     }
    ],
