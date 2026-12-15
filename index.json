@@ -1,5 +1,5 @@
 {
- "total": 210,
+ "total": 211,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -10611,6 +10611,53 @@
     {
      "n": 24,
      "u": "?ch=24",
+     "d": "2026-12-15"
+    }
+   ],
+   "upd": "2026-12-15"
+  },
+  {
+   "slug": "chou-binbou-na-ore",
+   "title": "Chou Binbou na Ore wa Osananajimi ni Kaware, Shiawase de Choppiri Shigekiteki na Seikatsu wo Okutteimasu",
+   "folder": "komik",
+   "komikup_slug": "chou-binbou-na-ore-wa-osananajimi-ni-kaware-shiawase-de-choppiri-shigekiteki-na-seikatsu-wo-okutteimasu",
+   "mangaupdates": {
+    "series_id": 70221759745,
+    "title": "The Dirt-Poor Me Was Bought by My Childhood Friend, and Now I'm Living a Slightly Thrilling Life",
+    "matched_title": "Chou Binbou na Ore wa Osananajimi ni Kaware, Shiawase de Choppiri Shigekiteki na Seikatsu wo Okutteimasu",
+    "url": "https://www.mangaupdates.com/series/w9c80ld/the-dirt-poor-me-was-bought-by-my-childhood-friend-and-now-i-m-living-a-slightly-thrilling-life",
+    "type": "Manga",
+    "year": "2026"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/11/18/20261118080025_f0bdb7feac233e9b_b56606a4.jpg",
+   "alt_title": "Aku yang Sangat Miskin Dibeli oleh Teman Masa Kecil, Lalu Menjalani Hidup Bahagia yang Sedikit Menggairahkan",
+   "genres": [
+    "Comedy",
+    "Romance",
+    "Slice of Life"
+   ],
+   "synopsis": "Hidup tokoh utama berada di titik paling sulit karena kemiskinan membuatnya kesulitan memenuhi kebutuhan sehari-hari. Di tengah keadaan tersebut, teman masa kecilnya datang dengan sebuah tawaran tak terduga: ia akan menanggung hidup sang tokoh utama dan membawanya tinggal bersama. Tawaran itu terasa seperti jalan keluar, tetapi juga membuat hubungan mereka berubah menjadi lebih rumit.\n\nDalam kehidupan baru yang serba berkecukupan, tokoh utama mulai merasakan kenyamanan, perhatian, dan kebahagiaan yang sebelumnya tidak pernah ia dapatkan. Namun, tinggal bersama teman masa kecil yang sudah lama mengenalnya menghadirkan banyak momen canggung, manis, serta sedikit menggoda. Sambil beradaptasi dengan rutinitas baru, keduanya perlahan menyadari bahwa perasaan mereka mungkin telah berkembang lebih jauh daripada sekadar persahabatan.",
+   "total_chapters": 5,
+   "missing_chapters": [],
+   "latest": {
+    "n": 4.2,
+    "u": "?ch=4.2",
+    "d": "2026-12-15"
+   },
+   "last3": [
+    {
+     "n": 3,
+     "u": "?ch=3",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 4.1,
+     "u": "?ch=4.1",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 4.2,
+     "u": "?ch=4.2",
      "d": "2026-12-15"
     }
    ],
