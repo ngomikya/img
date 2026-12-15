@@ -1,5 +1,5 @@
 {
- "total": 164,
+ "total": 165,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -8175,6 +8175,54 @@
     {
      "n": 24,
      "u": "?ch=24",
+     "d": "2026-12-15"
+    }
+   ],
+   "upd": "2026-12-15"
+  },
+  {
+   "slug": "executioner",
+   "title": "Executioner",
+   "folder": "komik",
+   "komikup_slug": "executioner",
+   "mangaupdates": {
+    "series_id": 71217606502,
+    "title": "The Executioner",
+    "matched_title": "The Executioner",
+    "url": "https://www.mangaupdates.com/series/wpt4gva/the-executioner",
+    "type": "Manhwa",
+    "year": "2017"
+   },
+   "cover": "https://thumbnail.komiku.org/uploads/manga/executioner/manga_thumbnail-Head-Executioner.jpg",
+   "alt_title": "Algojo",
+   "genres": [
+    "Action",
+    "Drama",
+    "Fantasy",
+    "Seinen"
+   ],
+   "synopsis": "Executioner bercerita tentang seorang pria yang bekerja sebagai algojo di sebuah kerajaan yang penuh dengan intrik. Tugasnya bukan hanya menghukum mati para penjahat tetapi juga menjaga keseimbangan kekuasaan di tengah perebutan tahta. Sepanjang perjalanan, ia harus menghadapi dilema moral serta rahasia kelam yang tersembunyi di balik profesinya.\n\nDalam menghadapi ancaman dari musuh dan pengkhianatan di istana, protagonis ini belajar bahwa eksekusi bukan hanya tentang kematian tetapi juga keadilan dan pengampunan. Cerita ini mengupas perjuangan internal dan eksternal seorang algojo yang berusaha menjaga kehormatan sekaligus menyelamatkan orang-orang yang ia sayangi dari kehancuran.",
+   "total_chapters": 83,
+   "missing_chapters": [],
+   "latest": {
+    "n": 84,
+    "u": "?ch=84",
+    "d": "2026-12-15"
+   },
+   "last3": [
+    {
+     "n": 82,
+     "u": "?ch=82",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 83,
+     "u": "?ch=83",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 84,
+     "u": "?ch=84",
      "d": "2026-12-15"
     }
    ],
