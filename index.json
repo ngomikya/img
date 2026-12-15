@@ -1,5 +1,5 @@
 {
- "total": 295,
+ "total": 296,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -14725,6 +14725,53 @@
     {
      "n": 140,
      "u": "?ch=140",
+     "d": "2026-12-15"
+    }
+   ],
+   "upd": "2026-12-15"
+  },
+  {
+   "slug": "mistaken-class-employee",
+   "title": "I Was Mistaken as a S-Class Employee",
+   "folder": "komik",
+   "komikup_slug": "i-was-mistaken-as-a-s-class-employee",
+   "mangaupdates": {
+    "series_id": 66531324857,
+    "title": "I Am Being Mistaken for an S-Class Employee",
+    "matched_title": "I Was Mistaken as a S-Class Employee",
+    "url": "https://www.mangaupdates.com/series/ukb16t5/i-am-being-mistaken-for-an-s-class-employee",
+    "type": "Manhwa",
+    "year": "2026"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/11/01/20261101011611_9dbe457eff6a805b_79a8b925.png",
+   "alt_title": "Aku Disangka Karyawan Kelas S",
+   "genres": [
+    "Action",
+    "Drama",
+    "Shounen"
+   ],
+   "synopsis": "Seorang pekerja biasa tiba-tiba dianggap sebagai karyawan kelas S, golongan elit yang memiliki kemampuan dan reputasi luar biasa. Kesalahpahaman ini membuatnya mendapat perhatian dari banyak pihak, padahal ia sendiri tidak pernah merasa memiliki keistimewaan seperti yang mereka bayangkan.\n\nDemi mempertahankan pekerjaannya dan menghindari terbongkarnya kenyataan, ia harus menjalani berbagai tugas berisiko sambil memanfaatkan kecerdikan, keberuntungan, dan kemampuan beradaptasi. Di tengah tekanan dari rekan kerja serta organisasi yang mengandalkannya, ia perlahan menemukan bahwa kesalahpahaman tersebut mungkin berkaitan dengan rahasia yang lebih besar.",
+   "total_chapters": 12,
+   "missing_chapters": [],
+   "latest": {
+    "n": 12,
+    "u": "?ch=12",
+    "d": "2026-12-15"
+   },
+   "last3": [
+    {
+     "n": 10,
+     "u": "?ch=10",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 11,
+     "u": "?ch=11",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 12,
+     "u": "?ch=12",
      "d": "2026-12-15"
     }
    ],
