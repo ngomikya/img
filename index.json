@@ -1,5 +1,5 @@
 {
- "total": 303,
+ "total": 304,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -15103,6 +15103,54 @@
     {
      "n": 26,
      "u": "?ch=26",
+     "d": "2026-12-15"
+    }
+   ],
+   "upd": "2026-12-15"
+  },
+  {
+   "slug": "chairman-pharmaceutical-company",
+   "title": "The Chairman of Pharmaceutical Company is a Poison King",
+   "folder": "komik",
+   "komikup_slug": "the-chairman-of-pharmaceutical-company-is-a-poison-king",
+   "mangaupdates": {
+    "series_id": 78259811976,
+    "title": "The Chairman of Pharmaceutical Company Is a Poison King",
+    "matched_title": "The Chairman of Pharmaceutical Company Is a Poison King",
+    "url": "https://www.mangaupdates.com/series/zy9vde0/the-chairman-of-pharmaceutical-company-is-a-poison-king",
+    "type": "Manhwa",
+    "year": "2026"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/03/28/20260328060020_31bc014fc3df47f8_6778fe4e.jpg",
+   "alt_title": "Ketua Perusahaan Farmasi adalah Raja Racun",
+   "genres": [
+    "Action",
+    "Fantasy",
+    "Martial Arts",
+    "Shounen"
+   ],
+   "synopsis": "Di balik ketenangan dingin sang ketua termuda di konglomerat farmasi, tersembunyi identitas yang bikin industri gemetar: Raja Racun. Saat perusahaan diguncang skandal uji klinis dan ancaman akuisisi, ia memanfaatkan jaringan rahasia, keahlian toksikologi ekstrem, serta keberanian meracik microdosing presisi untuk menciptakan antidot terobosan. Satu penyelamatan pasien mengguncang bursa, satu langkah di ruang rapat menggagalkan kudeta, dan misinya jelas: merombak peta kekuatan obat dari hulu ke hilir.\n\nNamun setiap obat punya sisi racun. Musuhnya bukan hanya pesaing korporat, melainkan juga guild peracik bayangan, regulator yang mudah dipengaruhi, serta masa lalu yang siap meledak kapan saja. Bersama seorang farmakolog klinis yang menantangnya secara etika dan emosi, sang Ketua menapaki garis tipis antara penyelamatan dan manipulasi. Saat konspirasi makin kompleks dan nyawa dipertaruhkan, pilihan abu-abunya akan menentukan apakah ia tetap menjadi penguasa racun atau tumbuh menjadi penyembuh yang layak dipercaya.",
+   "total_chapters": 44,
+   "missing_chapters": [],
+   "latest": {
+    "n": 44,
+    "u": "?ch=44",
+    "d": "2026-12-15"
+   },
+   "last3": [
+    {
+     "n": 42,
+     "u": "?ch=42",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 43,
+     "u": "?ch=43",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 44,
+     "u": "?ch=44",
      "d": "2026-12-15"
     }
    ],
