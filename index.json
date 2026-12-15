@@ -1,5 +1,5 @@
 {
- "total": 156,
+ "total": 157,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -7788,6 +7788,54 @@
     {
      "n": 594,
      "u": "?ch=594",
+     "d": "2026-12-15"
+    }
+   ],
+   "upd": "2026-12-15"
+  },
+  {
+   "slug": "ruler-darkness",
+   "title": "The Ruler Of Darkness",
+   "folder": "komik",
+   "komikup_slug": "the-ruler-of-darkness",
+   "mangaupdates": {
+    "series_id": 1178117464,
+    "title": "The Ruler of Darkness",
+    "matched_title": "The Ruler of Darkness",
+    "url": "https://www.mangaupdates.com/series/0jhf594/the-ruler-of-darkness",
+    "type": "Manhwa",
+    "year": "2026"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/07/03/20260703064510_f594ac5797f0fa65_c1cebf58.jpg",
+   "alt_title": "Penguasa Kegelapan",
+   "genres": [
+    "Action",
+    "Demon",
+    "Martial Arts",
+    "Murim"
+   ],
+   "synopsis": "Di tengah hiruk pikuk kota Neo-Semesta, Arga yang terlihat biasa mendadak mewarisi takhta gelap setelah sebuah insiden memecahkan segel bayangan di dalam dirinya. Sejak itu, sosok entitas bernama Umbra menempel seperti bayang kedua, menawarkan kekuatan yang bisa melipat ruang, menelan cahaya, dan menyamarkan jejak. Keberadaan Arga langsung terdeteksi dua faksi yang saling bermusuhan, Ordo Fajar yang mengaku penjaga keseimbangan dan Konsorsium Malam yang mengincar tahta lama. Terdesak dan diburu, Arga harus menentukan siapa yang bisa ia percaya, sementara kota mulai retak oleh gangguan yang merembes dari celah antara dunia.\n\nBersama Mira, peretas yang peka energi, dan Raka, eksorsis yang keluar dari garis keras, Arga belajar bahwa kegelapan bukan sekadar lawan cahaya, melainkan bahasa rasa takut dan keinginan yang belum selesai. Saat gerhana langka mendekat, gerbang ke Ranah Noctis akan terbuka dan perebutan legitimasi memanas. Untuk mencegah kehancuran dua dunia, Arga harus berhenti menjadi pelarian dan berdiri sebagai penguasa yang memimpin, bukan mendikte. Pilihan yang ia ambil pada malam gerhana akan menentukan apakah kegelapan menjadi pelindung atau penjarah.",
+   "total_chapters": 43,
+   "missing_chapters": [],
+   "latest": {
+    "n": 43,
+    "u": "?ch=43",
+    "d": "2026-12-15"
+   },
+   "last3": [
+    {
+     "n": 41,
+     "u": "?ch=41",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 42,
+     "u": "?ch=42",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 43,
+     "u": "?ch=43",
      "d": "2026-12-15"
     }
    ],
