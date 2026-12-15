@@ -1,5 +1,5 @@
 {
- "total": 301,
+ "total": 302,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -15009,6 +15009,53 @@
     {
      "n": 93,
      "u": "?ch=93",
+     "d": "2026-12-15"
+    }
+   ],
+   "upd": "2026-12-15"
+  },
+  {
+   "slug": "ultimate-romanticist",
+   "title": "The Ultimate Romanticist",
+   "folder": "komik",
+   "komikup_slug": "the-ultimate-romanticist",
+   "mangaupdates": {
+    "series_id": 35061936562,
+    "title": "The Strongest Romantic",
+    "matched_title": "The Ultimate Romanticist",
+    "url": "https://www.mangaupdates.com/series/g3uyzea/the-strongest-romantic",
+    "type": "Manhwa",
+    "year": "2026"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/05/04/20260504223103_e195749535309ccd_0c036efd.jpg",
+   "alt_title": "Sang Romantis Ulung",
+   "genres": [
+    "Action",
+    "Comedy",
+    "Fantasy"
+   ],
+   "synopsis": "Arga, mahasiswa komunikasi yang perfeksionis, menjalani alter ego anonim sebagai Ultimate Romanticist, penulis blog nasihat cinta yang viral. Ia percaya cinta bisa diatur seperti resep, lengkap dengan langkah dan deadline. Pandangannya goyah saat bertemu Rana, ilustrator yang sinis terhadap romansa klise namun diam-diam rindu kejujuran. Keduanya dipaksa kolaborasi untuk program radio kampus bertema pengakuan cinta, memicu serangkaian eksperimen kencan yang bikin mereka saling menantang sekaligus saling membuka.\nSaat blog Arga makin meledak, tawaran sponsor berdatangan dan ekspektasi publik kian menekan. Garis antara konten dan perasaan makin kabur, apalagi ketika ada akun anonim lain mencoba membongkar identitasnya. Arga dihadapkan pada pilihan sulit: mempertahankan persona yang sempurna atau mengakui rapuhnya diri di hadapan Rana. Di final program, ia menulis surat yang tak lagi mengejar like, melainkan kejujuran. Dari situ, mereka belajar bahwa romansa terbaik bukan yang terencana rapi, melainkan yang tumbuh dari keberanian untuk jujur.",
+   "total_chapters": 40,
+   "missing_chapters": [],
+   "latest": {
+    "n": 40,
+    "u": "?ch=40",
+    "d": "2026-12-15"
+   },
+   "last3": [
+    {
+     "n": 38,
+     "u": "?ch=38",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 39,
+     "u": "?ch=39",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 40,
+     "u": "?ch=40",
      "d": "2026-12-15"
     }
    ],
