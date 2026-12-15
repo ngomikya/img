@@ -1,5 +1,5 @@
 {
- "total": 344,
+ "total": 345,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -17674,6 +17674,50 @@
     {
      "n": 43,
      "u": "?ch=43",
+     "d": "2026-12-15"
+    }
+   ],
+   "upd": "2026-12-15"
+  },
+  {
+   "slug": "beautiful-legends",
+   "title": "Beautiful Legends",
+   "folder": "komik",
+   "komikup_slug": "beautiful-legends",
+   "mangaupdates": {
+    "series_id": 17002822161,
+    "title": "Beautiful Legends",
+    "matched_title": "Beautiful Legends",
+    "url": "https://www.mangaupdates.com/series/7t71hjl/beautiful-legends",
+    "type": "Manhwa",
+    "year": "2014"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/12/09/20261209230012_a06f60f29171bd9d_9cfd2f2f.jpg",
+   "alt_title": "Legenda-Legenda Indah",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Drama",
+    "Fantasy",
+    "Shounen"
+   ],
+   "synopsis": "Belum ada isi.\n\nBelum ada isi.",
+   "total_chapters": 2,
+   "missing_chapters": [],
+   "latest": {
+    "n": 2,
+    "u": "?ch=2",
+    "d": "2026-12-15"
+   },
+   "last3": [
+    {
+     "n": 1,
+     "u": "?ch=1",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 2,
+     "u": "?ch=2",
      "d": "2026-12-15"
     }
    ],
