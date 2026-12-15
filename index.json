@@ -1,5 +1,5 @@
 {
- "total": 315,
+ "total": 316,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -15691,6 +15691,57 @@
     {
      "n": 43,
      "u": "?ch=43",
+     "d": "2026-12-15"
+    }
+   ],
+   "upd": "2026-12-15"
+  },
+  {
+   "slug": "watashi-no-koto-suki",
+   "title": "Watashi no Koto Suki ja Nakatta no ka yo!?",
+   "folder": "komik",
+   "komikup_slug": "watashi-no-koto-suki-ja-nakatta-no-ka-yo",
+   "mangaupdates": {
+    "series_id": 77122511908,
+    "title": "Watashi no Koto Suki ja Nakatta no ka yo!?",
+    "matched_title": "Watashi no Koto Suki ja Nakatta no ka yo!?",
+    "url": "https://www.mangaupdates.com/series/zfgr31g/watashi-no-koto-suki-ja-nakatta-no-ka-yo",
+    "type": "Manga",
+    "year": "2026"
+   },
+   "cover": "https://thumbnail.komiku.org/img/upload/watashi_no_koto_suki_ja_nakatta_no_ka_yo__/img_6992e241c2f287.77269529.jpg",
+   "alt_title": "Apakah Kamu Tidak Pernah Suka Padaku",
+   "genres": [
+    "Adult",
+    "Comedy",
+    "Ecchi",
+    "Harem",
+    "Romance",
+    "School life",
+    "Seinen"
+   ],
+   "synopsis": "Cerita ini mengikuti perjalanan emosional seorang gadis yang mulai mempertanyakan perasaannya setelah menyadari bahwa orang yang selama ini ia kagumi mungkin tidak pernah membalas cintanya. Konflik batin dan kebingungan mengiringi bagaimana ia mencoba memahami hubungan yang selama ini ia anggap spesial. Dalam prosesnya, ia menemukan banyak hal tentang dirinya sendiri dan arti cinta sejati.\n\nSeiring waktu berjalan, kisah ini mengupas tumbuh kembang karakter utama dari seorang yang ragu menjadi pribadi yang lebih kuat dan dewasa. Dia belajar untuk menghadapi kenyataan tanpa perlu merasa kehilangan semangat atau harapan. Komik ini menghidupkan emosi yang kompleks dengan cara yang relatable dan membuat pembaca terhubung dengan perjalanan perasaan sang tokoh utama.",
+   "total_chapters": 39,
+   "missing_chapters": [],
+   "latest": {
+    "n": 39,
+    "u": "?ch=39",
+    "d": "2026-12-15"
+   },
+   "last3": [
+    {
+     "n": 37,
+     "u": "?ch=37",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 38,
+     "u": "?ch=38",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 39,
+     "u": "?ch=39",
      "d": "2026-12-15"
     }
    ],
