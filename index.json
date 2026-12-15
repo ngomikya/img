@@ -1,5 +1,5 @@
 {
- "total": 188,
+ "total": 189,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -9552,6 +9552,53 @@
     {
      "n": 108.5,
      "u": "?ch=108.5",
+     "d": "2026-12-15"
+    }
+   ],
+   "upd": "2026-12-15"
+  },
+  {
+   "slug": "second",
+   "title": "1 Second",
+   "folder": "komik",
+   "komikup_slug": "1-second",
+   "mangaupdates": {
+    "series_id": 16632594365,
+    "title": "1 Second",
+    "matched_title": "1 Second",
+    "url": "https://www.mangaupdates.com/series/7n2m7y5/1-second",
+    "type": "Manhwa",
+    "year": "2019"
+   },
+   "cover": "https://thumbnail.komiku.org/uploads/manga/1-second/manga_thumbnail-Manhwa-1-Second.png",
+   "alt_title": "Satu Detik",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Drama"
+   ],
+   "synopsis": "Cerita ini berfokus pada seorang pria bernama Minwoo yang mengalami kehilangan ingatan setelah kecelakaan. Untuk mengembalikan memorinya, ia harus mengandalkan orang-orang di sekelilingnya dan menghadapi berbagai tantangan emosional dan misteri dari masa lalu yang tersembunyi. Setiap detik yang berlalu menjadi sangat berarti dalam usaha Minwoo memahami siapa dirinya sebenarnya.\n\nSeiring waktu, Minwoo mulai membangun hubungan baru dan menemukan kembali kepercayaan dirinya. Namun, perjalanan ini tidak mudah karena ada pihak-pihak yang ingin menyembunyikan kebenaran di balik kecelakaannya. Komik ini menyajikan perpaduan antara drama, misteri, dan perjuangan personal yang menguras emosi pembaca sambil menggambarkan pentingnya waktu yang singkat tetapi penuh makna.",
+   "total_chapters": 43,
+   "missing_chapters": [],
+   "latest": {
+    "n": 43,
+    "u": "?ch=43",
+    "d": "2026-12-15"
+   },
+   "last3": [
+    {
+     "n": 41,
+     "u": "?ch=41",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 42,
+     "u": "?ch=42",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 43,
+     "u": "?ch=43",
      "d": "2026-12-15"
     }
    ],
