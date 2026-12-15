@@ -1,5 +1,5 @@
 {
- "total": 302,
+ "total": 303,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -15056,6 +15056,53 @@
     {
      "n": 40,
      "u": "?ch=40",
+     "d": "2026-12-15"
+    }
+   ],
+   "upd": "2026-12-15"
+  },
+  {
+   "slug": "rats-gutter",
+   "title": "Rats of the Gutter",
+   "folder": "komik",
+   "komikup_slug": "rats-of-the-gutter",
+   "mangaupdates": {
+    "series_id": 33207232688,
+    "title": "Sewer Rats",
+    "matched_title": "Rats of the Gutter",
+    "url": "https://www.mangaupdates.com/series/f96q8q8/sewer-rats",
+    "type": "Manhwa",
+    "year": "2026"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/12/03/20261203013041_22ffa8f79f528b99_a723cbe3.webp",
+   "alt_title": "Tikus-Tikus Selokan",
+   "genres": [
+    "Drama",
+    "Josei",
+    "Romance"
+   ],
+   "synopsis": "Belum ada isi.\n\nBelum ada isi.",
+   "total_chapters": 9,
+   "missing_chapters": [],
+   "latest": {
+    "n": 26,
+    "u": "?ch=26",
+    "d": "2026-12-15"
+   },
+   "last3": [
+    {
+     "n": 24,
+     "u": "?ch=24",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 25,
+     "u": "?ch=25",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 26,
+     "u": "?ch=26",
      "d": "2026-12-15"
     }
    ],
