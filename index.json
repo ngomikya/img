@@ -1,5 +1,5 @@
 {
- "total": 347,
+ "total": 348,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -17814,6 +17814,54 @@
     {
      "n": 34,
      "u": "?ch=34",
+     "d": "2026-12-15"
+    }
+   ],
+   "upd": "2026-12-15"
+  },
+  {
+   "slug": "there-no-sejong-joseon",
+   "title": "There Is No Sejong in My Joseon",
+   "folder": "komik",
+   "komikup_slug": "there-is-no-sejong-in-my-joseon",
+   "mangaupdates": {
+    "series_id": 61608119887,
+    "title": "There Is No Sejong in My Joseon",
+    "matched_title": "There Is No Sejong in My Joseon",
+    "url": "https://www.mangaupdates.com/series/savvtjj/there-is-no-sejong-in-my-joseon",
+    "type": "Manhwa",
+    "year": "2026"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/11/29/20261129013037_f9aa7c24a54e77c0_68d3be82.jpg",
+   "alt_title": "Tidak Ada Sejong di Joseon-ku",
+   "genres": [
+    "Drama",
+    "Fantasy",
+    "Historical",
+    "Shounen"
+   ],
+   "synopsis": "Seorang pria dari zaman modern tiba di dunia alternatif yang menyerupai era Joseon, tetapi tanpa sosok Raja Sejong yang dikenal sebagai pencipta Hunminjeongeum, cikal bakal aksara Korea modern. Berbekal pengetahuan dari kehidupan sebelumnya, ia menyadari bahwa banyak perubahan besar dalam sejarah belum terjadi dan masa depan kerajaan masih terbuka untuk dibentuk.\n\nDi tengah intrik istana, keterbatasan teknologi, serta pertarungan kepentingan para bangsawan, ia berusaha memperkenalkan gagasan baru tanpa mengubah keadaan secara sembarangan. Setiap keputusan membawa risiko, karena kemajuan yang terlalu cepat dapat mengancam kekuasaannya sekaligus memicu konflik dengan pihak yang ingin mempertahankan tatanan lama.",
+   "total_chapters": 15,
+   "missing_chapters": [],
+   "latest": {
+    "n": 15,
+    "u": "?ch=15",
+    "d": "2026-12-15"
+   },
+   "last3": [
+    {
+     "n": 13,
+     "u": "?ch=13",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 14,
+     "u": "?ch=14",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 15,
+     "u": "?ch=15",
      "d": "2026-12-15"
     }
    ],
