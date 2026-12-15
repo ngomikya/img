@@ -1,5 +1,5 @@
 {
- "total": 206,
+ "total": 207,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -10416,6 +10416,57 @@
     {
      "n": 28,
      "u": "?ch=28",
+     "d": "2026-12-15"
+    }
+   ],
+   "upd": "2026-12-15"
+  },
+  {
+   "slug": "kujibiki-tokushou-musou-harem",
+   "title": "Kujibiki Tokushou: Musou Harem-ken",
+   "folder": "komik",
+   "komikup_slug": "kujibiki-tokushou-musou-harem-ken",
+   "mangaupdates": {
+    "series_id": 28511195809,
+    "title": "Kujibiki Tokushou Musou Harem-ken",
+    "matched_title": "Kujibiki Tokushou Musou Harem-ken",
+    "url": "https://www.mangaupdates.com/series/d3itvhd/kujibiki-tokushou-musou-harem-ken",
+    "type": "Manga",
+    "year": "2018"
+   },
+   "cover": "https://thumbnail.komiku.org/uploads/manga/kujibiki-tokushou-musou-harem-ken/manga_thumbnail-Komik-Kujibiki-Tokushou-Musou-Harem-ken.jpeg",
+   "alt_title": "Kujibiki Tokushou: Seni Harem Tak Terkalahkan",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Comedy",
+    "Ecchi",
+    "Fantasy",
+    "Harem",
+    "Isekai"
+   ],
+   "synopsis": "Komik Kujibiki Tokushou: Musou Harem-ken mengikuti kisah seorang pemuda yang secara tidak sengaja mendapatkan kekuatan luar biasa setelah mengikuti sebuah undian misterius. Dengan kekuatan barunya, ia memulai perjalanan penuh tantangan dalam menghadapi berbagai musuh sambil berusaha menjaga keseimbangan dunia di sekitarnya. \n\nDalam perjalanannya, dia mengumpulkan sekumpulan wanita dengan kekuatan unik yang menjadi bagian dari haremen tak terkalahkan. Bersama mereka, ia melawan ancaman yang mengancam kedamaian sekaligus mengungkap rahasia di balik asal usul kekuatan yang dimilikinya, membawa cerita ke dalam petualangan penuh aksi dan romansa yang seru.",
+   "total_chapters": 105,
+   "missing_chapters": [],
+   "latest": {
+    "n": 58,
+    "u": "?ch=58",
+    "d": "2026-12-15"
+   },
+   "last3": [
+    {
+     "n": 56,
+     "u": "?ch=56",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 57,
+     "u": "?ch=57",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 58,
+     "u": "?ch=58",
      "d": "2026-12-15"
     }
    ],
