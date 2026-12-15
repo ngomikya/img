@@ -1,5 +1,5 @@
 {
- "total": 202,
+ "total": 203,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -10225,6 +10225,54 @@
     {
      "n": 221,
      "u": "?ch=221",
+     "d": "2026-12-15"
+    }
+   ],
+   "upd": "2026-12-15"
+  },
+  {
+   "slug": "chosen-woman-who-verge",
+   "title": "I Was Chosen by a Woman Who Was on the Verge of Freezing to Death",
+   "folder": "komik",
+   "komikup_slug": "i-was-chosen-by-a-woman-who-was-on-the-verge-of-freezing-to-death",
+   "mangaupdates": {
+    "series_id": 2536689492,
+    "title": "I Was Chosen by a Woman Who Was on the Verge of Freezing to Death",
+    "matched_title": "I Was Chosen by a Woman Who Was on the Verge of Freezing to Death",
+    "url": "https://www.mangaupdates.com/series/15ya250/i-was-chosen-by-a-woman-who-was-on-the-verge-of-freezing-to-death",
+    "type": "Manhwa",
+    "year": "2026"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/11/29/20261129013018_3fdf702ff4163e3c_e3bd027a.webp",
+   "alt_title": "Aku Dipilih oleh Wanita yang Hampir Mati Kedinginan",
+   "genres": [
+    "Comedy",
+    "Romance",
+    "Slice of Life",
+    "Supernatural"
+   ],
+   "synopsis": "Seorang pemuda menemukan seorang wanita dalam kondisi kritis setelah hampir membeku sampai mati. Di tengah situasi yang penuh misteri, wanita itu justru memilihnya untuk terlibat dalam sebuah hubungan dan takdir yang jauh lebih besar daripada yang pernah ia bayangkan. Pertemuan tersebut menjadi awal dari kehidupan baru yang dipenuhi rahasia, ancaman, dan kehangatan emosional yang tidak terduga.\n\nSambil berusaha membantu wanita itu pulih, sang tokoh utama perlahan menyadari bahwa kejadian tersebut bukan sekadar kecelakaan biasa. Ada alasan mengapa dirinya dipilih, begitu pula rahasia di balik identitas dan masa lalu wanita tersebut. Keduanya harus menghadapi berbagai rintangan sembari membangun kepercayaan dalam hubungan yang berkembang secara perlahan.",
+   "total_chapters": 8,
+   "missing_chapters": [],
+   "latest": {
+    "n": 8,
+    "u": "?ch=8",
+    "d": "2026-12-15"
+   },
+   "last3": [
+    {
+     "n": 6,
+     "u": "?ch=6",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 7,
+     "u": "?ch=7",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 8,
+     "u": "?ch=8",
      "d": "2026-12-15"
     }
    ],
