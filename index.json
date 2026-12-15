@@ -1,5 +1,5 @@
 {
- "total": 184,
+ "total": 185,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -9357,6 +9357,53 @@
     {
      "n": 11.1,
      "u": "?ch=11.1",
+     "d": "2026-12-15"
+    }
+   ],
+   "upd": "2026-12-15"
+  },
+  {
+   "slug": "sekai-de-ichiban-kawaii",
+   "title": "Sekai de Ichiban “Kawaii” Amamiya-san, Nibanme wa Ore.",
+   "folder": "komik",
+   "komikup_slug": "sekai-de-ichiban-kawaii-amamiya-san-nibanme-wa-ore",
+   "mangaupdates": {
+    "series_id": 62802502989,
+    "title": "Sekai de Ichiban \"Kawaii\" Amamiya-san, Nibanme wa Ore.",
+    "matched_title": "Sekai de Ichiban \"Kawaii\" Amamiya-san, Nibanme wa Ore.",
+    "url": "https://www.mangaupdates.com/series/sumzlfx/sekai-de-ichiban-kawaii-amamiya-san-nibanme-wa-ore",
+    "type": "Manga",
+    "year": "2023"
+   },
+   "cover": "https://thumbnail.komiku.org/img/upload/sekai_de_ichiban____kawaii____amamiya-san__nibanme_wa_ore_/img_6839741dc43982.04973428.jpg",
+   "alt_title": "Sekai de Paling Imut Amamiya-san Nomor Dua Adalah Aku",
+   "genres": [
+    "Comedy",
+    "Romance",
+    "School life"
+   ],
+   "synopsis": "Amamiya-san dikenal sebagai gadis paling imut di sekolah, memikat perhatian semua orang tanpa terkecuali. Namun, di balik pesonanya yang luar biasa, ada rahasia yang hanya diketahui oleh beberapa orang terdekat. Seorang siswa yang menganggap dirinya nomor dua dalam hal keimutannya berniat membuktikan bahwa dia bisa bersinar lebih terang dari Amamiya-san.\n\nPertarungan ringan antara Amamiya-san dan siswa tersebut membawa berbagai interaksi lucu dan manis yang menghangatkan hati. Kisah ini mengeksplorasi persahabatan dan bagaimana setiap orang dapat menemukan keunikan dan nilai diri mereka tanpa harus bersaing secara negatif.",
+   "total_chapters": 22,
+   "missing_chapters": [],
+   "latest": {
+    "n": 20,
+    "u": "?ch=20",
+    "d": "2026-12-15"
+   },
+   "last3": [
+    {
+     "n": 18,
+     "u": "?ch=18",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 19,
+     "u": "?ch=19",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 20,
+     "u": "?ch=20",
      "d": "2026-12-15"
     }
    ],
