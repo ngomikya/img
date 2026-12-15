@@ -1,5 +1,5 @@
 {
- "total": 176,
+ "total": 177,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -8754,6 +8754,57 @@
     {
      "n": 541.6,
      "u": "?ch=541.6",
+     "d": "2026-12-15"
+    }
+   ],
+   "upd": "2026-12-15"
+  },
+  {
+   "slug": "if-captured-devil-please",
+   "title": "If You Are Captured by the Devil Please Wave a Carrot",
+   "folder": "komik",
+   "komikup_slug": "if-you-are-captured-by-the-devil-please-wave-a-carrot",
+   "mangaupdates": {
+    "series_id": 61450308955,
+    "title": "If You Are Being Held Captive By the Devil, Please Wave a Carrot",
+    "matched_title": "If You Are Captured by the Devil, Please Wave a Carrot",
+    "url": "https://www.mangaupdates.com/series/s89xduj/if-you-are-being-held-captive-by-the-devil-please-wave-a-carrot",
+    "type": "Manhwa",
+    "year": "2023"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/11/17/20261117193109_45ff09466a0fca91_558d6b71.webp",
+   "alt_title": "Jika Ditangkap Iblis, Lambaikan Wortel",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Comedy",
+    "Fantasy",
+    "Romance",
+    "Shounen",
+    "Supernatural"
+   ],
+   "synopsis": "Komik ini mengangkat premis fantasi yang unik dan penuh humor tentang seseorang yang berada dalam situasi genting setelah tertangkap oleh sosok iblis. Di tengah ancaman, kekacauan, dan aturan dunia supernatural, wortel justru menjadi simbol penting yang memicu rangkaian kejadian tak terduga.\n\nDengan perpaduan komedi, fantasi, dan ketegangan, cerita berfokus pada cara tokoh utama menghadapi makhluk berbahaya serta mencari celah untuk bertahan hidup. Setiap interaksi menghadirkan kejutan baru, membuat hubungan antara manusia dan iblis berkembang ke arah yang tidak mudah ditebak.",
+   "total_chapters": 41,
+   "missing_chapters": [],
+   "latest": {
+    "n": 41,
+    "u": "?ch=41",
+    "d": "2026-12-15"
+   },
+   "last3": [
+    {
+     "n": 39,
+     "u": "?ch=39",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 40,
+     "u": "?ch=40",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 41,
+     "u": "?ch=41",
      "d": "2026-12-15"
     }
    ],
