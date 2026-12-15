@@ -1,5 +1,5 @@
 {
- "total": 281,
+ "total": 282,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -14058,6 +14058,53 @@
     {
      "n": 12.1,
      "u": "?ch=12.1",
+     "d": "2026-12-15"
+    }
+   ],
+   "upd": "2026-12-15"
+  },
+  {
+   "slug": "class-boukensha-ga-ayumu",
+   "title": "S-Class Boukensha ga Ayumu Michi ~Tsuihou Sareta Shounen wa Shin no Nouryoku “Buki Master” de Sekai Saikyou ni Itaru~",
+   "folder": "komik",
+   "komikup_slug": "s-class-boukensha-ga-ayumu-michi-tsuihou-sareta-shounen-wa-shin-no-nouryoku-buki-master-de-sekai-saikyou-ni-itaru",
+   "mangaupdates": {
+    "series_id": 35222129420,
+    "title": "S-Class Boukensha ga Ayumu Michi ~Tsuihou Sareta Shounen wa Shin no Nouryoku \"Buki Master\" de Sekai Saikyou ni Itaru~",
+    "matched_title": "S-Class Boukensha ga Ayumu Michi ~Tsuihou Sareta Shounen wa Shin no Nouryoku \"Buki Master\" de Sekai Saikyou ni Itaru~",
+    "url": "https://www.mangaupdates.com/series/g6icgzw/s-class-boukensha-ga-ayumu-michi-tsuihou-sareta-shounen-wa-shin-no-nouryoku-buki-master-de-sekai-saikyou-ni-itaru",
+    "type": "Manga",
+    "year": "2024"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/04/15/20260415170018_47e666d8c58c7e10_23ec2c10.jpg",
+   "alt_title": "Jalan yang Ditempuh Petualang Kelas-S ~Pemuda yang Diusir Menjadi Terkuat di Dunia dengan Kemampuan Sejati 'Master Senjata'~",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy"
+   ],
+   "synopsis": "Setelah dicap sebagai beban dan diusir dari kelompok petualang, seorang pemuda akhirnya menemukan bahwa bakat tersembunyinya bukan sihir atau kekuatan mentah, melainkan kemampuan unik bernama Master Senjata. Dengan skill ini, ia bisa memahami, menyesuaikan, dan mengombinasikan karakteristik senjata apa pun, dari belati murahan sampai artefak kuno. Berbekal kebebasan yang baru, ia mulai menjelajah dungeon sendirian, menguji batas kemampuannya, dan membuktikan bahwa label gagal hanya menutupi potensi aslinya.\n\nPerjalanan yang awalnya soal bertahan hidup berubah menjadi misi membongkar intrik guild, ambisi bangsawan, dan rahasia masa lalu yang membuatnya dibuang. Di tengah perebutan kekuasaan dan ancaman monster tingkat bencana, ia merakit tim baru dengan orang-orang yang percaya pada proses, naik kelas hingga S-Class, dan mengubah medan tempur lewat strategi senjata yang fleksibel. Saat reputasinya menanjak, masa lalu terus membayang, memaksanya memilih: balas dendam cepat atau jalan panjang menjadi yang terkuat tanpa kehilangan jati diri.",
+   "total_chapters": 26,
+   "missing_chapters": [],
+   "latest": {
+    "n": 18,
+    "u": "?ch=18",
+    "d": "2026-12-15"
+   },
+   "last3": [
+    {
+     "n": 16,
+     "u": "?ch=16",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 17,
+     "u": "?ch=17",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 18,
+     "u": "?ch=18",
      "d": "2026-12-15"
     }
    ],
