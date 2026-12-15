@@ -1,5 +1,5 @@
 {
- "total": 198,
+ "total": 199,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -10031,6 +10031,54 @@
     {
      "n": 148,
      "u": "?ch=148",
+     "d": "2026-12-15"
+    }
+   ],
+   "upd": "2026-12-15"
+  },
+  {
+   "slug": "gimai-nin-iru",
+   "title": "Gimai 5-nin Iru",
+   "folder": "komik",
+   "komikup_slug": "gimai-5-nin-iru",
+   "mangaupdates": {
+    "series_id": 77018292409,
+    "title": "Gimai 5-nin Iru",
+    "matched_title": "Gimai 5-nin Iru",
+    "url": "https://www.mangaupdates.com/series/zdqpard/gimai-5-nin-iru",
+    "type": "Manga",
+    "year": "2026"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/05/04/20260504221556_dbdd8bfb16fb1ed2_da95e077.webp",
+   "alt_title": "Aku Punya Lima Adik Tiri",
+   "genres": [
+    "Comedy",
+    "Harem",
+    "Romance",
+    "Slice of Life"
+   ],
+   "synopsis": "Setelah ayahnya menikah lagi, Kazuto mendadak tinggal serumah dengan lima adik tiri yang karakternya tabrakan. Ada Aya si perfeksionis, Momo sang gamer-penyiar, Reina yang atletis, Shiori si kutu buku pendiam, dan Hina yang ceria. Dari jadwal kamar mandi sampai siapa yang masak, setiap hari terasa seperti mini-game keluarga yang tidak ada tamatnya.\n\nDi tengah kekacauan yang lucu itu, Kazuto jadi penengah dan belajar menetapkan batas sehat. Proyek sekolah, pekerjaan paruh waktu, dan rahasia kecil di masa lalu orang tua mengetes kekompakan mereka. Yang tadinya canggung berubah jadi keakraban, menghadirkan momen hangat yang membuktikan bahwa keluarga tidak harus sedarah untuk terasa pulang.",
+   "total_chapters": 12,
+   "missing_chapters": [],
+   "latest": {
+    "n": 7.1,
+    "u": "?ch=7.1",
+    "d": "2026-12-15"
+   },
+   "last3": [
+    {
+     "n": 6.1,
+     "u": "?ch=6.1",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 6.2,
+     "u": "?ch=6.2",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 7.1,
+     "u": "?ch=7.1",
      "d": "2026-12-15"
     }
    ],
