@@ -1,5 +1,5 @@
 {
- "total": 227,
+ "total": 228,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -11440,6 +11440,54 @@
     {
      "n": 13,
      "u": "?ch=13",
+     "d": "2026-12-15"
+    }
+   ],
+   "upd": "2026-12-15"
+  },
+  {
+   "slug": "yami-kakusei-shite-shujinkou",
+   "title": "Yami Kakusei Shite Shujinkou ni Bokosareru Kamaseinu ni Hyoui Shita ga Gensaku to Chigaisugite Tomadotteru",
+   "folder": "komik",
+   "komikup_slug": "yami-kakusei-shite-shujinkou-ni-bokosareru-kamaseinu-ni-hyoui-shita-ga-gensaku-to-chigaisugite-tomadotteru",
+   "mangaupdates": {
+    "series_id": 76554249001,
+    "title": "Yami Kakusei Shite Shujinkou ni Bokosareru Kamaseinu ni Hyoui Shita ga Gensaku to Chigaisugite Tomadotteru",
+    "matched_title": "Yami Kakusei Shite Shujinkou ni Bokosareru Kamaseinu ni Hyoui Shita ga Gensaku to Chigaisugite Tomadotteru",
+    "url": "https://www.mangaupdates.com/series/z62f8kp/yami-kakusei-shite-shujinkou-ni-bokosareru-kamaseinu-ni-hyoui-shita-ga-gensaku-to-chigaisugite-tomadotteru",
+    "type": "Manga",
+    "year": "2026"
+   },
+   "cover": "https://thumbnail.komiku.org/images",
+   "alt_title": "Aku Merasuki Si Bulan-bulanan yang Tersadar Kegelapan dan Selalu Dibantai Protagonis, tapi Ceritanya Beda Jauh dari Aslinya",
+   "genres": [
+    "Comedy",
+    "Fantasy",
+    "Isekai",
+    "Romance"
+   ],
+   "synopsis": "Seorang pembaca hardcore tiba-tiba membuka mata di tubuh “kamaseinu” kelas tiga yang dikenal hanya sebagai bulan-bulanan sang protagonis setelah bangkitnya kegelapan. Dengan pengetahuan lengkap tentang karya asli, ia yakin ajalnya tinggal menunggu adegan wajib dihajar habis-habisan. Namun sejak awal semuanya terasa melenceng: urutan event berubah, karakter yang seharusnya muncul raib, dan kota awal menyimpan rahasia yang tidak pernah ada di naskah.\nMau tidak mau, ia menyusun strategi meta. Ia menahan aura gelapnya agar tidak memicu flag boss, menambal reputasi buruk karakter ini, dan mencoba menyelamatkan figur sampingan yang biasanya dibiarkan gugur. Tapi setiap perubahan memunculkan anomali baru seolah dunia menolak disetir ulang. Untuk bertahan, ia harus memutuskan apakah akan menghadapi sang protagonis sebagai musuh bebuyutan yang ditakdirkan kalah, atau mengubah dinamika mereka menjadi aliansi yang mengguncang jalur cerita asli.",
+   "total_chapters": 23,
+   "missing_chapters": [],
+   "latest": {
+    "n": 23,
+    "u": "?ch=23",
+    "d": "2026-12-15"
+   },
+   "last3": [
+    {
+     "n": 21,
+     "u": "?ch=21",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 22,
+     "u": "?ch=22",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 23,
+     "u": "?ch=23",
      "d": "2026-12-15"
     }
    ],
