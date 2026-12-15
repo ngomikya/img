@@ -1,5 +1,5 @@
 {
- "total": 203,
+ "total": 204,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -10273,6 +10273,54 @@
     {
      "n": 8,
      "u": "?ch=8",
+     "d": "2026-12-15"
+    }
+   ],
+   "upd": "2026-12-15"
+  },
+  {
+   "slug": "ss-rank-freshman-dawn",
+   "title": "The SS-Rank Freshman at Dawn Academy",
+   "folder": "komik",
+   "komikup_slug": "the-ss-rank-freshman-at-dawn-academy",
+   "mangaupdates": {
+    "series_id": 54386560506,
+    "title": "Chaoji Mofa Xueyuan de SS-Ji Xinsheng",
+    "matched_title": "The SS-Rank Freshman at Dawn Academy",
+    "url": "https://www.mangaupdates.com/series/ozgcqnu/chaoji-mofa-xueyuan-de-ss-ji-xinsheng",
+    "type": "Manhua",
+    "year": "2026"
+   },
+   "cover": "https://thumbnail.komiku.org/img/upload/the_ss-rank_freshman_at_dawn_academy/img_69ac8d6f8e5354.96195829.webp",
+   "alt_title": "Siswa Baru Peringkat SS di Akademi Fajar",
+   "genres": [
+    "Action",
+    "Fantasy",
+    "School life",
+    "Shounen"
+   ],
+   "synopsis": "Aster Velin datang ke Akademi Fajar dengan niat rendah hati: lulus dengan tenang dan menjaga jarak dari sorotan. Namun ujian bakat justru menempatkannya pada peringkat SS, sebuah capaian mitis yang terakhir kali muncul puluhan tahun lalu. Di tengah sorak kagum dan kecemburuan, Aster memilih menyamarkan kemampuannya, masuk ke kelas paling bawah, dan menyelidiki kenapa segel kuno akademi bereaksi hanya padanya.\nSaat turnamen internal dan misi luar tembok bergulir, Aster menemukan jejak konspirasi yang menukar prestasi dengan politik. Akademi rupanya menjadi benteng terakhir terhadap gelombang makhluk malam yang menguat setiap fajar. Ketika sebuah relik inti hampir dicuri saat festival, Aster dipaksa memutuskan: tetap tersembunyi demi aman, atau menyalakan cahaya fajar yang bisa mengubah nasib semua orang, sekaligus membongkar rahasia asal kekuatannya sendiri.",
+   "total_chapters": 44,
+   "missing_chapters": [],
+   "latest": {
+    "n": 44,
+    "u": "?ch=44",
+    "d": "2026-12-15"
+   },
+   "last3": [
+    {
+     "n": 42,
+     "u": "?ch=42",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 43,
+     "u": "?ch=43",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 44,
+     "u": "?ch=44",
      "d": "2026-12-15"
     }
    ],
