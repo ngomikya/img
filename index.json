@@ -1,5 +1,5 @@
 {
- "total": 255,
+ "total": 256,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -12805,6 +12805,53 @@
     {
      "n": 897,
      "u": "?ch=897",
+     "d": "2026-12-15"
+    }
+   ],
+   "upd": "2026-12-15"
+  },
+  {
+   "slug": "solo-farming-tower",
+   "title": "Solo Farming In The Tower",
+   "folder": "komik",
+   "komikup_slug": "solo-farming-in-the-tower",
+   "mangaupdates": {
+    "series_id": 33457087483,
+    "title": "The Top Dungeon Farmer",
+    "matched_title": "Solo Farming in the Tower",
+    "url": "https://www.mangaupdates.com/series/fdbhhx7/the-top-dungeon-farmer",
+    "type": "Manhwa",
+    "year": "2023"
+   },
+   "cover": "https://thumbnail.komiku.org/uploads/manga/solo-farming-in-the-tower/manga_thumbnail-Head-Solo-Farming-In-The-Tower.jpg",
+   "alt_title": "Bertani Sendiri di Menara",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy"
+   ],
+   "synopsis": "Di dunia yang menggabungkan elemen fantasi dan realitas modern, Solo Farming In The Tower mengikuti kisah seorang pemuda yang memutuskan untuk hidup mandiri dengan bertani di sebuah menara misterius. Menara tersebut merupakan tempat yang penuh rahasia dan bahaya, namun juga menyimpan sumber daya yang melimpah bagi siapa saja yang berani menjelajahinya. Dengan tekad kuat dan kemampuan bertani yang unik, ia berusaha mengubah menara tersebut menjadi lahan subur sekaligus rumah yang aman.\n\nSeiring perjalanan, ia berinteraksi dengan berbagai makhluk dan menghadapi berbagai rintangan yang menguji ketangguhan serta inovasi dalam bertani. Cerita ini mengangkat tema tentang ketekunan, keberanian mengambil risiko, serta pentingnya menjaga keseimbangan antara alam dan teknologi dalam kehidupan modern. Solo Farming In The Tower memberikan pandangan segar tentang bagaimana seseorang bisa berkembang sendiri di tengah lingkungan yang penuh tantangan.",
+   "total_chapters": 158,
+   "missing_chapters": [],
+   "latest": {
+    "n": 156,
+    "u": "?ch=156",
+    "d": "2026-12-15"
+   },
+   "last3": [
+    {
+     "n": 154.5,
+     "u": "?ch=154.5",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 155,
+     "u": "?ch=155",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 156,
+     "u": "?ch=156",
      "d": "2026-12-15"
     }
    ],
