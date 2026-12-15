@@ -1,5 +1,5 @@
 {
- "total": 274,
+ "total": 275,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -13724,6 +13724,53 @@
     {
      "n": 619,
      "u": "?ch=619",
+     "d": "2026-12-15"
+    }
+   ],
+   "upd": "2026-12-15"
+  },
+  {
+   "slug": "wandering-knight-survival-manual",
+   "title": "The Wandering Knight's Survival Manual",
+   "folder": "komik",
+   "komikup_slug": "the-wandering-knights-survival-manual",
+   "mangaupdates": {
+    "series_id": 42518075791,
+    "title": "How to Survive as a Wandering Knight",
+    "matched_title": "The Wandering Knight's Survival Manual",
+    "url": "https://www.mangaupdates.com/series/jj65x8v/how-to-survive-as-a-wandering-knight",
+    "type": "Manhwa",
+    "year": "2025"
+   },
+   "cover": "https://thumbnail.komiku.org/img/upload/the_wandering_knight_s_survival_manual/img_6927fbeb2befe8.71479509.webp",
+   "alt_title": "Manual Bertahan Hidup Ksatria Pengembara",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy"
+   ],
+   "synopsis": "The Wandering Knight's Survival Manual mengikuti kisah seorang ksatria muda yang berkelana di dunia penuh konflik dan bahaya untuk mencari tujuan hidupnya. Dalam perjalanannya, ia menghadapi berbagai tantangan mulai dari makhluk mistis hingga perselisihan antar kerajaan, sambil mempelajari nilai sejati keberanian dan persahabatan.\n\nDengan bekal buku panduan lama yang diwariskan oleh gurunya, ksatria tersebut menggunakan strategi dan ilmu bertahan hidup unik untuk mengatasi rintangan yang ada. Setiap bab komik ini mengungkap pelajaran berharga serta senjata rahasia yang membuatnya terus melangkah meski dunia di sekitarnya penuh ketidakpastian.",
+   "total_chapters": 70,
+   "missing_chapters": [],
+   "latest": {
+    "n": 72,
+    "u": "?ch=72",
+    "d": "2026-12-15"
+   },
+   "last3": [
+    {
+     "n": 70,
+     "u": "?ch=70",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 71,
+     "u": "?ch=71",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 72,
+     "u": "?ch=72",
      "d": "2026-12-15"
     }
    ],
