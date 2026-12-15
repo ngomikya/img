@@ -1,5 +1,5 @@
 {
- "total": 348,
+ "total": 349,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -17862,6 +17862,54 @@
     {
      "n": 15,
      "u": "?ch=15",
+     "d": "2026-12-15"
+    }
+   ],
+   "upd": "2026-12-15"
+  },
+  {
+   "slug": "koori-no-jouheki",
+   "title": "Koori no Jouheki",
+   "folder": "komik",
+   "komikup_slug": "koori-no-jouheki",
+   "mangaupdates": {
+    "series_id": 12335954301,
+    "title": "Koori no Jouheki",
+    "matched_title": "Koori no Jouheki",
+    "url": "https://www.mangaupdates.com/series/5o0ib99/koori-no-jouheki",
+    "type": "Manga",
+    "year": "2020"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/11/11/20261111223008_b7e89b0d6d2b7a45_e6f37cb7.jpg",
+   "alt_title": "Tembok Es",
+   "genres": [
+    "Drama",
+    "Josei",
+    "Romance",
+    "School"
+   ],
+   "synopsis": "Koyuki dikenal sebagai siswi yang sulit didekati. Ia cenderung menjaga jarak dari orang lain, terutama laki-laki, sehingga banyak orang menganggapnya dingin dan tidak ramah. Di balik sikap tersebut, Koyuki sebenarnya menyimpan kesulitan dalam berkomunikasi serta pengalaman yang membuatnya membangun tembok pelindung di sekitar dirinya.\n\nKehidupan Koyuki mulai berubah ketika hubungan dengan Minato, teman masa kecilnya, kembali menjadi lebih dekat. Bersama teman-teman mereka, Koyuki perlahan belajar memahami perasaan, menghadapi kesalahpahaman, dan membuka diri kepada orang lain. Kisah ini mengikuti perjalanan emosional para remaja yang berusaha mengenal diri sendiri serta menemukan arti hubungan yang tulus.",
+   "total_chapters": 5,
+   "missing_chapters": [],
+   "latest": {
+    "n": 5,
+    "u": "?ch=5",
+    "d": "2026-12-15"
+   },
+   "last3": [
+    {
+     "n": 3,
+     "u": "?ch=3",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 4,
+     "u": "?ch=4",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 5,
+     "u": "?ch=5",
      "d": "2026-12-15"
     }
    ],
