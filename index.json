@@ -1,5 +1,5 @@
 {
- "total": 231,
+ "total": 232,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -11638,6 +11638,55 @@
     {
      "n": 6,
      "u": "?ch=6",
+     "d": "2026-12-15"
+    }
+   ],
+   "upd": "2026-12-15"
+  },
+  {
+   "slug": "roguish-guard-medieval-fantasy",
+   "title": "Roguish Guard in a Medieval Fantasy",
+   "folder": "komik",
+   "komikup_slug": "roguish-guard-in-a-medieval-fantasy",
+   "mangaupdates": {
+    "series_id": 16225693527,
+    "title": "The Roguish Guard in a Medieval Fantasy",
+    "matched_title": "Roguish Guard in a Medieval Fantasy",
+    "url": "https://www.mangaupdates.com/series/7gccx93/the-roguish-guard-in-a-medieval-fantasy",
+    "type": "Manhwa",
+    "year": "2024"
+   },
+   "cover": "https://thumbnail.komiku.org/uploads/manga/roguish-guard-in-a-medieval-fantasy/manga_thumbnail-A2-Roguish-Guard-in-a-Medieval-Fantasy.jpg",
+   "alt_title": "Penjaga Nakal di Dunia Fantasi Abad Pertengahan",
+   "genres": [
+    "Action",
+    "Drama",
+    "Fantasy",
+    "Historical",
+    "Seinen"
+   ],
+   "synopsis": "Cerita ini mengikuti perjalanan seorang penjaga kota yang terkenal karena kelicikannya di sebuah dunia fantasi abad pertengahan. Meskipun memiliki reputasi sebagai sosok pemberontak, dia selalu berusaha melindungi warga dari berbagai ancaman yang datang, baik dari manusia maupun makhluk magis. Kehidupannya penuh dengan momen penuh aksi dan strategi cerdik yang membuatnya selalu selangkah lebih maju dari musuhnya.\n\nNamun, dibalik sikap nakalnya, sang penjaga menyimpan rahasia besar yang dapat mengubah nasib seluruh kerajaan. Saat konflik antara kekuasaan dan keadilan memanas, ia harus menghadapi dilema moral dan memilih jalan yang tidak hanya membawa keselamatan bagi dirinya sendiri, tapi juga bagi orang-orang yang ia sayangi. Cerita ini menggambarkan perjuangan melawan rintangan dengan keberanian dan kecerdasan dalam dunia yang penuh keajaiban dan intrik politik.",
+   "total_chapters": 61,
+   "missing_chapters": [],
+   "latest": {
+    "n": 61,
+    "u": "?ch=61",
+    "d": "2026-12-15"
+   },
+   "last3": [
+    {
+     "n": 59,
+     "u": "?ch=59",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 60,
+     "u": "?ch=60",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 61,
+     "u": "?ch=61",
      "d": "2026-12-15"
     }
    ],
