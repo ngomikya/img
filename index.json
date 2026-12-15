@@ -1,5 +1,5 @@
 {
- "total": 342,
+ "total": 343,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -17580,6 +17580,53 @@
     {
      "n": 38,
      "u": "?ch=38",
+     "d": "2026-12-15"
+    }
+   ],
+   "upd": "2026-12-15"
+  },
+  {
+   "slug": "morino-san-darugaramu",
+   "title": "Morino-san Darugaramu",
+   "folder": "komik",
+   "komikup_slug": "morino-san-darugaramu",
+   "mangaupdates": {
+    "series_id": 11136569623,
+    "title": "Morino-san Darugaramu",
+    "matched_title": "Morino-san Darugaramu",
+    "url": "https://www.mangaupdates.com/series/546fc47/morino-san-darugaramu",
+    "type": "Manga",
+    "year": "2026"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/09/07/20260907200121_bf0d6478ebe6f823_86f4709e.jpg",
+   "alt_title": "Morino-san Darugaramu",
+   "genres": [
+    "Comedy",
+    "Romance",
+    "Seinen"
+   ],
+   "synopsis": "Belum ada isi.\n\nBelum ada isi.",
+   "total_chapters": 14,
+   "missing_chapters": [],
+   "latest": {
+    "n": 14,
+    "u": "?ch=14",
+    "d": "2026-12-15"
+   },
+   "last3": [
+    {
+     "n": 12,
+     "u": "?ch=12",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 13,
+     "u": "?ch=13",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 14,
+     "u": "?ch=14",
      "d": "2026-12-15"
     }
    ],
