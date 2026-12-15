@@ -1,5 +1,5 @@
 {
- "total": 240,
+ "total": 241,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -12077,6 +12077,56 @@
     {
      "n": 92,
      "u": "?ch=92",
+     "d": "2026-12-15"
+    }
+   ],
+   "upd": "2026-12-15"
+  },
+  {
+   "slug": "marrying-vegetative-marriage",
+   "title": "Marrying With Vegetative Marriage",
+   "folder": "komik",
+   "komikup_slug": "marrying-with-vegetative-marriage",
+   "mangaupdates": {
+    "series_id": 25938842539,
+    "title": "The Unlikely Union With a Comatose Billionaire",
+    "matched_title": "Marrying With Vegetative Marriage",
+    "url": "https://www.mangaupdates.com/series/bwzbezv/the-unlikely-union-with-a-comatose-billionaire",
+    "type": "Manhua",
+    "year": "2025"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/12/11/20261211153021_2867bbca3cf21138_67dc7c80.webp",
+   "alt_title": "Menikah dengan Pria dalam Koma",
+   "genres": [
+    "Drama",
+    "Josei",
+    "Regression",
+    "Romance",
+    "Shoujo",
+    "Shounen"
+   ],
+   "synopsis": "Demi menyelamatkan keluarganya dari krisis, seorang perempuan terpaksa menerima pernikahan dengan pria yang telah lama berada dalam kondisi vegetatif. Pernikahan itu awalnya hanya dianggap sebagai kesepakatan tanpa perasaan, apalagi sang suami tidak mampu memberikan respons apa pun. Namun, kehidupan baru yang aneh tersebut perlahan membawa perubahan dalam diri sang istri.\n\nDi tengah tekanan keluarga, rahasia masa lalu, dan berbagai konflik warisan, ia mulai menyadari bahwa pernikahan ini tidak sesederhana yang terlihat. Saat tanda-tanda tak terduga muncul dari suaminya, hubungan mereka berubah menjadi penuh misteri. Ia pun harus mencari tahu kebenaran di balik kondisi sang suami sekaligus menghadapi orang-orang yang ingin memanfaatkan pernikahan tersebut.",
+   "total_chapters": 98,
+   "missing_chapters": [],
+   "latest": {
+    "n": 98,
+    "u": "?ch=98",
+    "d": "2026-12-15"
+   },
+   "last3": [
+    {
+     "n": 96,
+     "u": "?ch=96",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 97,
+     "u": "?ch=97",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 98,
+     "u": "?ch=98",
      "d": "2026-12-15"
     }
    ],
