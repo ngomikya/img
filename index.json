@@ -1,5 +1,5 @@
 {
- "total": 178,
+ "total": 179,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -8854,6 +8854,53 @@
     {
      "n": 6,
      "u": "?ch=6",
+     "d": "2026-12-15"
+    }
+   ],
+   "upd": "2026-12-15"
+  },
+  {
+   "slug": "murim-login",
+   "title": "Murim Login",
+   "folder": "komik",
+   "komikup_slug": "murim-login",
+   "mangaupdates": {
+    "series_id": 76874161220,
+    "title": "Log-In Murim",
+    "matched_title": "Murim Login",
+    "url": "https://www.mangaupdates.com/series/zbcw2f8/log-in-murim",
+    "type": "Manhwa",
+    "year": "2020"
+   },
+   "cover": "https://thumbnail.komiku.org/uploads/manga/murim-login/manga_thumbnail-Manhwa-Murim-Login.jpg",
+   "alt_title": "Masuk Dunia Murim",
+   "genres": [
+    "Action",
+    "Game",
+    "Martial Arts"
+   ],
+   "synopsis": "Kim Soo-Hyun adalah seorang pemuda yang tiba-tiba terlibat dalam dunia Murim melalui sebuah aplikasi misterius bernama Murim Login. Dalam dunia ini, ia harus bertahan hidup dengan mempelajari seni bela diri dan menghadapi berbagai tantangan serta musuh yang kuat. Perjalanan ini mengubahnya dari orang biasa menjadi pejuang yang tangguh dan bijaksana.\n\nSeiring waktu, Soo-Hyun menemukan rahasia di balik dunia Murim dan mengungkap intrik serta konflik yang mengancam keseimbangan kekuasaan di sana. Dengan tekad kuat dan bantuan teman-teman seperjuangan, ia berusaha menyelamatkan dunia tersebut dari kehancuran sambil mengungkap jati dirinya yang sebenarnya.",
+   "total_chapters": 259,
+   "missing_chapters": [],
+   "latest": {
+    "n": 257,
+    "u": "?ch=257",
+    "d": "2026-12-15"
+   },
+   "last3": [
+    {
+     "n": 255,
+     "u": "?ch=255",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 256,
+     "u": "?ch=256",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 257,
+     "u": "?ch=257",
      "d": "2026-12-15"
     }
    ],
