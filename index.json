@@ -1,5 +1,5 @@
 {
- "total": 191,
+ "total": 192,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -9696,6 +9696,52 @@
     {
      "n": 8,
      "u": "?ch=8",
+     "d": "2026-12-15"
+    }
+   ],
+   "upd": "2026-12-15"
+  },
+  {
+   "slug": "killer-peter",
+   "title": "Killer Peter",
+   "folder": "komik",
+   "komikup_slug": "killer-peter",
+   "mangaupdates": {
+    "series_id": 11930339093,
+    "title": "Killer Peter",
+    "matched_title": "Killer Peter",
+    "url": "https://www.mangaupdates.com/series/5hb0kk5/killer-peter",
+    "type": "Manhwa",
+    "year": "2023"
+   },
+   "cover": "https://thumbnail.komiku.org/uploads/manga/killer-peter/manga_thumbnail-Head-Killer-Peter.jpg",
+   "alt_title": "Pembunuh Peter",
+   "genres": [
+    "Action",
+    "Drama"
+   ],
+   "synopsis": "Killer Peter mengikuti kisah Peter, seorang pria dengan masa lalu kelam yang secara misterius berubah menjadi pembunuh berdarah dingin. Ketika hidupnya yang biasa-biasa saja terusik oleh sebuah insiden tragis, Peter pun memulai perjalanan penuh darah untuk membalas dendam dan mencari kebenaran di balik kejadian yang menimpanya. Ketegangan semakin memuncak saat ia berhadapan dengan musuh yang tak terduga, menguji batas moral dan kemanusiaannya.\n\nDalam perjalanan penuh bahaya tersebut, Peter menemukan bahwa dunia di sekitarnya jauh lebih rumit dan berbahaya daripada yang ia bayangkan. Setiap langkah membawanya pada konflik internal yang dalam serta pilihan-pilihan sulit antara keadilan dan pembalasan. Komik ini menggambarkan perjuangan batin dan aksi yang menegangkan dalam dunia yang penuh tipu daya dan pengkhianatan.",
+   "total_chapters": 143,
+   "missing_chapters": [],
+   "latest": {
+    "n": 146,
+    "u": "?ch=146",
+    "d": "2026-12-15"
+   },
+   "last3": [
+    {
+     "n": 143,
+     "u": "?ch=143",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 144,
+     "u": "?ch=144",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 146,
+     "u": "?ch=146",
      "d": "2026-12-15"
     }
    ],
