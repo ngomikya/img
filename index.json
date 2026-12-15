@@ -1,5 +1,5 @@
 {
- "total": 259,
+ "total": 260,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -12997,6 +12997,51 @@
     {
      "n": 33,
      "u": "?ch=33",
+     "d": "2026-12-15"
+    }
+   ],
+   "upd": "2026-12-15"
+  },
+  {
+   "slug": "end-has-come",
+   "title": "The End Has Come",
+   "folder": "komik",
+   "komikup_slug": "the-end-has-come",
+   "mangaupdates": {
+    "series_id": 18072716773,
+    "title": "The End Has Come",
+    "matched_title": "The End Has Come",
+    "url": "https://www.mangaupdates.com/series/8aw11id/the-end-has-come",
+    "type": "Manhwa",
+    "year": "2025"
+   },
+   "cover": "https://thumbnail.komiku.org/img/upload/the_end_has_come/img_68333c5737e773.60040220.png",
+   "alt_title": "Kiamat Telah Datang",
+   "genres": [
+    "Action"
+   ],
+   "synopsis": "Di dunia yang hancur akibat bencana besar, kelompok penyintas berjuang mengatasi kekacauan dan ancaman dari makhluk misterius. Tokoh utama, seorang remaja pemberani, berusaha mengungkap rahasia di balik kehancuran ini sambil menjaga harapan untuk masa depan.\n\nDalam perjalanannya, ia bertemu dengan berbagai karakter yang memiliki tujuan berbeda namun bersatu demi bertahan hidup. Namun, benih pengkhianatan dan konflik internal mengancam upaya mereka untuk membangun kembali dunia yang telah runtuh.",
+   "total_chapters": 92,
+   "missing_chapters": [],
+   "latest": {
+    "n": 91,
+    "u": "?ch=91",
+    "d": "2026-12-15"
+   },
+   "last3": [
+    {
+     "n": 89,
+     "u": "?ch=89",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 90,
+     "u": "?ch=90",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 91,
+     "u": "?ch=91",
      "d": "2026-12-15"
     }
    ],
