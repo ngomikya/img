@@ -1,5 +1,5 @@
 {
- "total": 194,
+ "total": 195,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -9840,6 +9840,53 @@
     {
      "n": 33,
      "u": "?ch=33",
+     "d": "2026-12-15"
+    }
+   ],
+   "upd": "2026-12-15"
+  },
+  {
+   "slug": "became-god-devouring-souls",
+   "title": "I Became a God Devouring Souls at the Crematorium",
+   "folder": "komik",
+   "komikup_slug": "i-became-a-god-devouring-souls-at-the-crematorium",
+   "mangaupdates": {
+    "series_id": 55266617815,
+    "title": "I Became a God Devouring Souls at the Crematorium",
+    "matched_title": "I Became a God Devouring Souls at the Crematorium",
+    "url": "https://www.mangaupdates.com/series/pe0bf87/i-became-a-god-devouring-souls-at-the-crematorium",
+    "type": "Manhua",
+    "year": "2026"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/03/24/20260324060050_4855abb9405027de_d3734b14.webp",
+   "alt_title": "Aku Menjadi Dewa Pemangsa Jiwa di Krematorium",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy"
+   ],
+   "synopsis": "Seorang petugas krematorium shift malam tanpa sengaja membangunkan naluri kuno di dalam dirinya saat menangani abu jenazah yang aneh. Sejak itu, ia dapat melihat serpihan jiwa yang tertinggal, menelannya, dan mengubahnya menjadi fragmen ketuhanan. Setiap jiwa yang ia santap membawa peningkatan kemampuan, ingatan asing, serta dorongan lapar yang makin sulit dikendalikan. Di balik tungku yang terus menyala, terbentang sistem tak kasatmata yang mencatat level, otoritas, dan harga yang harus dibayar.\n\nKetika kekuatannya meroket, kota mulai bergeser. Kelompok pemburu roh, kultus pemurni, sampai broker dunia gaib berebut pengaruh, sementara rahasia krematorium sebagai gerbang menuju Pintu Abu perlahan terbuka. Sang protagonis dipaksa memilih antara menjadi pelindung yang membersihkan dendam para arwah atau dewa kelaparan yang menelan segalanya. Dengan setiap langkah naik, konsekuensi moral makin berat, dan satu keputusan keliru bisa menyeret seluruh kota ke dalam kegelapan abadi.",
+   "total_chapters": 34,
+   "missing_chapters": [],
+   "latest": {
+    "n": 34,
+    "u": "?ch=34",
+    "d": "2026-12-15"
+   },
+   "last3": [
+    {
+     "n": 32,
+     "u": "?ch=32",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 33,
+     "u": "?ch=33",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 34,
+     "u": "?ch=34",
      "d": "2026-12-15"
     }
    ],
