@@ -1,5 +1,5 @@
 {
- "total": 266,
+ "total": 267,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -13336,6 +13336,55 @@
     {
      "n": 375,
      "u": "?ch=375",
+     "d": "2026-12-15"
+    }
+   ],
+   "upd": "2026-12-15"
+  },
+  {
+   "slug": "became-patron-villains",
+   "title": "Became The Patron Of Villains",
+   "folder": "komik",
+   "komikup_slug": "became-the-patron-of-villains",
+   "mangaupdates": {
+    "series_id": 61048080321,
+    "title": "The Patron of Villains",
+    "matched_title": "Became the Patron of Villains",
+    "url": "https://www.mangaupdates.com/series/s1mg88x/the-patron-of-villains",
+    "type": "Manhwa",
+    "year": "2025"
+   },
+   "cover": "https://thumbnail.komiku.org/img/upload/became_the_patron_of_villains/img_68fb1d5e505ad1.35527108.jpg",
+   "alt_title": "Menjadi Pelindung Para Penjahat",
+   "genres": [
+    "Action",
+    "Drama",
+    "Fantasy",
+    "Isekai",
+    "Reincarnation"
+   ],
+   "synopsis": "Seorang gadis muda yang secara ajaib terlahir kembali di dunia fantasi menemukan dirinya menjadi pelindung sekaligus sekutu para tokoh antagonis. Di tengah pergolakan kekuasaan dan konflik yang rumit, ia menggunakan kecerdasan dan kepekaannya untuk membangun hubungan dengan para penjahat yang sebenarnya memiliki sisi kemanusiaan. Dengan cara ini, dia mengubah pandangan masyarakat tentang mereka dan melindungi mereka dari ancaman yang lebih besar.\n\nNamun, perjalanan menjadi pelindung para penjahat tidaklah mudah. Gadis ini harus menghadapi tekanan dari berbagai pihak yang ingin mempertahankan status quo. Sambil menavigasi intrik dan pengkhianatan, ia juga berusaha mengungkap rahasia kelam yang menyelimuti dunia barunya. Kisah ini menawarkan sudut pandang berbeda tentang kebaikan dan kejahatan yang saling terkait dalam dunia penuh warna dan tantangan tersebut.",
+   "total_chapters": 64,
+   "missing_chapters": [],
+   "latest": {
+    "n": 64,
+    "u": "?ch=64",
+    "d": "2026-12-15"
+   },
+   "last3": [
+    {
+     "n": 62,
+     "u": "?ch=62",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 63,
+     "u": "?ch=63",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 64,
+     "u": "?ch=64",
      "d": "2026-12-15"
     }
    ],
