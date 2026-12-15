@@ -1,5 +1,5 @@
 {
- "total": 322,
+ "total": 323,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -16035,6 +16035,53 @@
     {
      "n": 91,
      "u": "?ch=91",
+     "d": "2026-12-15"
+    }
+   ],
+   "upd": "2026-12-15"
+  },
+  {
+   "slug": "heavenly-demon-wants-quiet",
+   "title": "The Heavenly Demon Wants A Quiet Life",
+   "folder": "komik",
+   "komikup_slug": "the-heavenly-demon-wants-a-quiet-life",
+   "mangaupdates": {
+    "series_id": 33693980950,
+    "title": "The Heavenly Demon Wants a Quiet Life",
+    "matched_title": "The Heavenly Demon Wants a Quiet Life",
+    "url": "https://www.mangaupdates.com/series/fh8iy3a/the-heavenly-demon-wants-a-quiet-life",
+    "type": "Manhwa",
+    "year": "2024"
+   },
+   "cover": "https://thumbnail.komiku.org/uploads/manga/the-heavenly-demon-wants-a-quiet-life/manga_thumbnail-A2-The-Heavenly-Demon-Wants-A-Quiet-Life.jpg",
+   "alt_title": "Setan Surgawi Ingin Hidup Tenang",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Martial Arts"
+   ],
+   "synopsis": "Komik ini mengisahkan seorang setan surgawi yang memutuskan untuk meninggalkan kehidupannya yang penuh konflik demi mencari kedamaian dan kehidupan yang sederhana. Ia menghadapi berbagai tantangan saat mencoba menyesuaikan diri dengan dunia baru tanpa mengandalkan kekuatannya yang luar biasa.\n\nDi tengah perjalanan, karakter utama bertemu dengan berbagai individu yang memperkaya pengalaman hidupnya dan mengajarkan arti persahabatan serta ketenangan sejati. Cerita ini menggambarkan perjuangan dan adaptasi dalam meraih kehidupan yang diimpikan tanpa kekerasan dan intrik yang biasanya menyertai kehidupannya sebagai setan surgawi.",
+   "total_chapters": 109,
+   "missing_chapters": [],
+   "latest": {
+    "n": 499,
+    "u": "?ch=499",
+    "d": "2026-12-15"
+   },
+   "last3": [
+    {
+     "n": 108,
+     "u": "?ch=108",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 109,
+     "u": "?ch=109",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 499,
+     "u": "?ch=499",
      "d": "2026-12-15"
     }
    ],
