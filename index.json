@@ -1,5 +1,5 @@
 {
- "total": 190,
+ "total": 191,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -9646,6 +9646,56 @@
     {
      "n": 200,
      "u": "?ch=200",
+     "d": "2026-12-15"
+    }
+   ],
+   "upd": "2026-12-15"
+  },
+  {
+   "slug": "honzuki-no-gekokujou-part",
+   "title": "Honzuki no Gekokujou Part 5",
+   "folder": "komik",
+   "komikup_slug": "honzuki-no-gekokujou-part-5",
+   "mangaupdates": {
+    "series_id": 53597387279,
+    "title": "Honzuki no Gekokujou Part 5",
+    "matched_title": "Honzuki no Gekokujou Part 5",
+    "url": "https://www.mangaupdates.com/series/omei0pb/honzuki-no-gekokujou-part-5",
+    "type": "Manga",
+    "year": "2026"
+   },
+   "cover": "https://thumbnail.komiku.org/img/upload/honzuki_no_gekokujou__shisho_ni_naru_tame_ni_wa_shudan_o_erandeiraremasen___dai_5-bu__todaeta_chishiki_wo_tsunageyou_/img_69859b7fc25b97.88228366.jpg",
+   "alt_title": "Kebangkitan Honzuki Bagian 5",
+   "genres": [
+    "Comedy",
+    "Drama",
+    "Fantasy",
+    "School life",
+    "Shoujo",
+    "Slice of Life"
+   ],
+   "synopsis": "Di bagian kelima dari Honzuki no Gekokujou, protagonis utama terus menggali dunia literasi dengan semangat yang tak pernah padam. Dia menghadapi berbagai tantangan baru sambil mengembangkan kemampuan menulis dan memperluas jaringan pertemanannya dalam masyarakat yang penuh intrik. Pengetahuan yang sebelumnya didapatkan mulai membuahkan hasil yang signifikan, membuatnya semakin dihormati dan diperhitungkan oleh orang lain. \n\nSelain itu, tokoh utama juga harus menghadapi perubahan dalam dirina dan lingkungan yang seiring waktu membawa dinamika baru dalam hubungan antar karakter. Konflik dan persaingan semakin kompleks, memaksa sang protagonis untuk terus beradaptasi dan menemukan cara agar tetap berada di puncak dalam dunia tulis-menulis sambil mempertahankan integritas dan mimpinya.",
+   "total_chapters": 9,
+   "missing_chapters": [],
+   "latest": {
+    "n": 8,
+    "u": "?ch=8",
+    "d": "2026-12-15"
+   },
+   "last3": [
+    {
+     "n": 6,
+     "u": "?ch=6",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 7,
+     "u": "?ch=7",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 8,
+     "u": "?ch=8",
      "d": "2026-12-15"
     }
    ],
