@@ -1,5 +1,5 @@
 {
- "total": 157,
+ "total": 158,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -7836,6 +7836,56 @@
     {
      "n": 43,
      "u": "?ch=43",
+     "d": "2026-12-15"
+    }
+   ],
+   "upd": "2026-12-15"
+  },
+  {
+   "slug": "kidnapped-youngest-daughter",
+   "title": "Kidnapped The Youngest Daughter of The Sichuan Tang Family",
+   "folder": "komik",
+   "komikup_slug": "kidnapped-the-youngest-daughter-of-the-sichuan-tang-family",
+   "mangaupdates": {
+    "series_id": 14706434398,
+    "title": "I Kidnapped the Youngest Daughter of the Sichuan Tang Clan",
+    "matched_title": "Kidnapped the Youngest Daughter of the Sichuan Tang Family",
+    "url": "https://www.mangaupdates.com/series/6r7txem/i-kidnapped-the-youngest-daughter-of-the-sichuan-tang-clan",
+    "type": "Manhwa",
+    "year": "2026"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/07/25/20260725234535_169f52fecf0bcb24_3f3090c4.jpg",
+   "alt_title": "Penculikan Putri Bungsu Keluarga Tang Sichuan",
+   "genres": [
+    "Action",
+    "Comedy",
+    "Historical",
+    "Martial Arts",
+    "Romance",
+    "Shounen"
+   ],
+   "synopsis": "Seorang pemburu bayaran level jalanan nekat menculik putri bungsu Keluarga Tang dari Sichuan, klan legendaris ahli racun dan senjata rahasia. Targetnya tampak rapuh, tetapi ternyata jenius taktis yang paham tiap jarum, pegas, dan formula. Taktik singkat untuk tebusan malah berujung kejar-kejaran lintas Jianghu, karena banyak faksi mengincar rahasia keluarga Tang. Di tengah intrik politik dan bounty yang terus naik, keduanya terpaksa bersekutu demi bertahan.\nPerjalanan ini membuka lapisan rahasia: pengkhianatan internal, proyek senjata terlarang, dan masa lalu kelam si penculik. Sembari menyusun rencana balasan, sang putri menegosiasikan kebebasannya dari takhta racun, sementara si penculik menimbang ulang kompas moralnya. Dari kota pelabuhan penuh mata-mata sampai lembah racun yang terlupakan, mereka membangun kepercayaan yang rapuh untuk menantang tradisi klan dan menentukan siapa sebenarnya yang memegang kendali.",
+   "total_chapters": 32,
+   "missing_chapters": [],
+   "latest": {
+    "n": 32,
+    "u": "?ch=32",
+    "d": "2026-12-15"
+   },
+   "last3": [
+    {
+     "n": 30,
+     "u": "?ch=30",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 31,
+     "u": "?ch=31",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 32,
+     "u": "?ch=32",
      "d": "2026-12-15"
     }
    ],
