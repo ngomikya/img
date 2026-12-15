@@ -1,5 +1,5 @@
 {
- "total": 242,
+ "total": 243,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -12177,6 +12177,56 @@
     {
      "n": 3.1,
      "u": "?ch=3.1",
+     "d": "2026-12-15"
+    }
+   ],
+   "upd": "2026-12-15"
+  },
+  {
+   "slug": "zombie-apocalypse-82-08",
+   "title": "Zombie Apocalypse 82-08",
+   "folder": "komik",
+   "komikup_slug": "zombie-apocalypse-82-08",
+   "mangaupdates": {
+    "series_id": 77000986902,
+    "title": "Zombie Revelation: 82-08",
+    "matched_title": "Zombie Apocalypse 82-08",
+    "url": "https://www.mangaupdates.com/series/zdgedqu/zombie-revelation-82-08",
+    "type": "Manhwa",
+    "year": "2023"
+   },
+   "cover": "https://thumbnail.komiku.org/uploads/manga/zombie-apocalypse-82-08/manga_thumbnail-Head-Zombie-Apocalypse-82-08.jpg",
+   "alt_title": "Apokalips Zombi 82-08",
+   "genres": [
+    "Action",
+    "Drama",
+    "Horror",
+    "Mature",
+    "Seinen",
+    "Supernatural"
+   ],
+   "synopsis": "Di masa depan yang suram, dunia dilanda wabah zombi yang membuat peradaban manusia hampir punah. Sekelompok kecil penyintas berusaha bertahan dengan mencari sumber wabah dan cara untuk menghentikan penyebarannya. Mereka menghadapi berbagai bahaya mulai dari serangan zombi hingga konflik antar kelompok manusia yang saling berebut sumber daya.\nDalam perjalanan mereka, para penyintas menemukan kenyataan bahwa wabah zombi tidak muncul secara tiba-tiba, melainkan hasil eksperimen manusia yang gagal. Mereka harus berjuang tidak hanya untuk hidup mereka tetapi juga untuk mengembalikan harapan bagi dunia yang hampir hancur. Kisah ini menggabungkan aksi, drama, dan ketegangan yang menggambarkan sisi gelap dan ketangguhan manusia dalam menghadapi bencana besar.",
+   "total_chapters": 135,
+   "missing_chapters": [],
+   "latest": {
+    "n": 134,
+    "u": "?ch=134",
+    "d": "2026-12-15"
+   },
+   "last3": [
+    {
+     "n": 132,
+     "u": "?ch=132",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 133,
+     "u": "?ch=133",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 134,
+     "u": "?ch=134",
      "d": "2026-12-15"
     }
    ],
