@@ -1,5 +1,5 @@
 {
- "total": 310,
+ "total": 311,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -15455,6 +15455,54 @@
     {
      "n": 562,
      "u": "?ch=562",
+     "d": "2026-12-15"
+    }
+   ],
+   "upd": "2026-12-15"
+  },
+  {
+   "slug": "mairimashita-iruma-kun",
+   "title": "Mairimashita! Iruma-kun",
+   "folder": "komik",
+   "komikup_slug": "mairimashita-iruma-kun",
+   "mangaupdates": {
+    "series_id": 59033416183,
+    "title": "Mairimashita! Iruma-kun",
+    "matched_title": "Mairimashita! Iruma-kun",
+    "url": "https://www.mangaupdates.com/series/r4ayzg7/mairimashita-iruma-kun",
+    "type": "Manga",
+    "year": "2017"
+   },
+   "cover": "https://thumbnail.komiku.org/uploads/manga/mairimashita-iruma-kun/manga_thumbnail-Komik-Mairimashita-Iruma-kun.jpg",
+   "alt_title": "Selamat Datang! Iruma-kun",
+   "genres": [
+    "Comedy",
+    "Demons",
+    "Fantasy",
+    "Shounen"
+   ],
+   "synopsis": "Iruma Suzuki adalah seorang remaja biasa yang secara tak terduga dijual oleh orang tuanya kepada iblis. Ia kemudian dibawa ke dunia iblis dan harus beradaptasi dengan kehidupannya di Sekolah Sihir Babyls, tempat dimana makhluk supranatural belajar dan berlatih sihir. Meskipun awalnya merasa canggung dan takut, Iruma berusaha keras untuk bertahan dan menemukan teman sejati di lingkungan yang asing ini.\n\nDalam perjalanannya, Iruma menghadapi berbagai tantangan dan musuh yang menguji keberanian serta kecerdasannya. Ia mulai mengembangkan kemampuan sihirnya dan perlahan-lahan mengungkap rahasia di balik dunia iblis. Kisah ini penuh dengan petualangan, persahabatan, dan perjalanan seorang anak manusia yang belajar menjadi bagian dari dunia gaib yang kompleks.",
+   "total_chapters": 484,
+   "missing_chapters": [],
+   "latest": {
+    "n": 470,
+    "u": "?ch=470",
+    "d": "2026-12-15"
+   },
+   "last3": [
+    {
+     "n": 468,
+     "u": "?ch=468",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 469,
+     "u": "?ch=469",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 470,
+     "u": "?ch=470",
      "d": "2026-12-15"
     }
    ],
