@@ -1,5 +1,5 @@
 {
- "total": 343,
+ "total": 344,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -17627,6 +17627,53 @@
     {
      "n": 14,
      "u": "?ch=14",
+     "d": "2026-12-15"
+    }
+   ],
+   "upd": "2026-12-15"
+  },
+  {
+   "slug": "turn-skills-into-broken",
+   "title": "I Turn Skills Into Broken Ones With a Single Word",
+   "folder": "komik",
+   "komikup_slug": "i-turn-skills-into-broken-ones-with-a-single-word",
+   "mangaupdates": {
+    "series_id": 39537184998,
+    "title": "Just One Character Changed, and I Broke Their World",
+    "matched_title": "I Turn Skills Into Broken Ones With a Single Word",
+    "url": "https://www.mangaupdates.com/series/i5vf36u/just-one-character-changed-and-i-broke-their-world",
+    "type": "Manhua",
+    "year": "2026"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/07/08/20260708143038_3bd85518b1f2f4d9_c3bc3952.webp",
+   "alt_title": "Aku Mengubah Skill Jadi OP Hanya dengan Satu Kata",
+   "genres": [
+    "Action",
+    "Fantasy",
+    "Shounen"
+   ],
+   "synopsis": "Di dunia berbasis guild dan skill, seorang support kelas bawah menemukan bakat absurd: cukup mengucapkan satu kata pemicu, ia bisa mengubah skill apa pun menjadi terlalu kuat. Dari buff receh sampai teknik langka, semuanya bisa diubah jadi mesin kemenangan. Awalnya ia dianggap beban, tapi setelah menyelamatkan satu party yang nyaris bubar, namanya mulai naik dan lawan-lawannya menilai ulang meta pertempuran.\nSaat reputasinya melejit, sistem yang mengatur skill mulai menunjukkan celah. Guild besar, kerajaan, sampai sindikat pemburu relik berlomba merekrut atau memanfaatkan dirinya. Di tengah euforia jadi carry mendadak, ia harus membatasi kata-kata yang diucapkan, menyusun aturan main sendiri, dan menghadapi musuh yang belajar mengakali kekuatannya. Pertarungan tidak lagi sekadar soal damage, tapi tentang kapan berbicara dan kapan diam, karena satu kata salah bisa merusak segalanya.",
+   "total_chapters": 43,
+   "missing_chapters": [],
+   "latest": {
+    "n": 43,
+    "u": "?ch=43",
+    "d": "2026-12-15"
+   },
+   "last3": [
+    {
+     "n": 41,
+     "u": "?ch=41",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 42,
+     "u": "?ch=42",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 43,
+     "u": "?ch=43",
      "d": "2026-12-15"
     }
    ],
