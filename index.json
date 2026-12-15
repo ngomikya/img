@@ -1,5 +1,5 @@
 {
- "total": 162,
+ "total": 163,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -8078,6 +8078,54 @@
     {
      "n": 27,
      "u": "?ch=27",
+     "d": "2026-12-15"
+    }
+   ],
+   "upd": "2026-12-15"
+  },
+  {
+   "slug": "rewriting-third-life",
+   "title": "Rewriting My Third Life",
+   "folder": "komik",
+   "komikup_slug": "rewriting-my-third-life",
+   "mangaupdates": {
+    "series_id": 4509627180,
+    "title": "Rewriting My Third Life",
+    "matched_title": "Rewriting My Third Life",
+    "url": "https://www.mangaupdates.com/series/22kwylo/rewriting-my-third-life",
+    "type": "Manhwa",
+    "year": "2023"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/10/12/20261012223028_328a2a8b00294100_6248f0dd.jpg",
+   "alt_title": "Menulis Ulang Kehidupan Ketigaku",
+   "genres": [
+    "Fantasy",
+    "Isekai",
+    "Romance",
+    "Shoujo"
+   ],
+   "synopsis": "Belum ada isi.",
+   "total_chapters": 36,
+   "missing_chapters": [],
+   "latest": {
+    "n": 36,
+    "u": "?ch=36",
+    "d": "2026-12-15"
+   },
+   "last3": [
+    {
+     "n": 34,
+     "u": "?ch=34",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 35,
+     "u": "?ch=35",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 36,
+     "u": "?ch=36",
      "d": "2026-12-15"
     }
    ],
