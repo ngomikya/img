@@ -1,5 +1,5 @@
 {
- "total": 239,
+ "total": 240,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -12025,6 +12025,58 @@
     {
      "n": 66,
      "u": "?ch=66",
+     "d": "2026-12-15"
+    }
+   ],
+   "upd": "2026-12-15"
+  },
+  {
+   "slug": "why-do-love-when",
+   "title": "Why Do You Love Me When I Refuse Your Request?",
+   "folder": "komik",
+   "komikup_slug": "why-do-you-love-me-when-i-refuse-your-request",
+   "mangaupdates": {
+    "series_id": 39993702567,
+    "title": "Obsessed With Shuelina",
+    "matched_title": "Why Do You Love Me When I Refuse Your Request?",
+    "url": "https://www.mangaupdates.com/series/idf7uef/obsessed-with-shuelina",
+    "type": "Manhwa",
+    "year": "2024"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/12/11/20261211153009_110bd86639dc7fa7_566ed371.webp",
+   "alt_title": "Mengapa Kau Mencintaiku Saat Aku Menolak Permintaanmu?",
+   "genres": [
+    "Adventure",
+    "Drama",
+    "Fantasy",
+    "Historical",
+    "Isekai",
+    "Reincarnation",
+    "Shoujo",
+    "Webtoons"
+   ],
+   "synopsis": "Belum ada isi.",
+   "total_chapters": 92,
+   "missing_chapters": [],
+   "latest": {
+    "n": 92,
+    "u": "?ch=92",
+    "d": "2026-12-15"
+   },
+   "last3": [
+    {
+     "n": 90,
+     "u": "?ch=90",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 91,
+     "u": "?ch=91",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 92,
+     "u": "?ch=92",
      "d": "2026-12-15"
     }
    ],
