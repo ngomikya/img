@@ -1,5 +1,5 @@
 {
- "total": 283,
+ "total": 284,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -14153,6 +14153,53 @@
     {
      "n": 123,
      "u": "?ch=123",
+     "d": "2026-12-15"
+    }
+   ],
+   "upd": "2026-12-15"
+  },
+  {
+   "slug": "when-genius-office-worker",
+   "title": "When a Genius Office Worker Goes Too Far",
+   "folder": "komik",
+   "komikup_slug": "when-a-genius-office-worker-goes-too-far",
+   "mangaupdates": {
+    "series_id": 32496840124,
+    "title": "When a Genius Employee Crosses the Line",
+    "matched_title": "When a Genius Office Worker Goes Too Far",
+    "url": "https://www.mangaupdates.com/series/exfs2bg/when-a-genius-employee-crosses-the-line",
+    "type": "Manhwa",
+    "year": "2025"
+   },
+   "cover": "https://thumbnail.komiku.org/img/upload/when_a_genius_office_worker_goes_too_far/img_6888877602bba2.17008715.jpg",
+   "alt_title": "Ketika Karyawan Jenius Kantor Terlalu Berlebihan",
+   "genres": [
+    "Drama",
+    "Fantasy",
+    "Slice of Life"
+   ],
+   "synopsis": "Cerita ini mengikuti seorang karyawan kantor yang memiliki kecerdasan luar biasa namun sering merasa frustasi dengan sistem kerja yang kaku dan tidak adil. Ia mulai mengambil langkah-langkah di luar batas demi membuktikan kemampuannya dan mengubah lingkungan kerja yang stagnan.\n\nDalam perjalanannya, berbagai konflik dan tantangan muncul ketika usahanya yang ekstrem mulai menimbulkan dampak besar pada rekan kerja dan atasan. Namun dengan kecerdasan serta strateginya, ia berusaha mencari solusi agar perubahan yang dilakukan tetap memberikan manfaat tanpa merusak hubungan di kantor.",
+   "total_chapters": 71,
+   "missing_chapters": [],
+   "latest": {
+    "n": 71,
+    "u": "?ch=71",
+    "d": "2026-12-15"
+   },
+   "last3": [
+    {
+     "n": 69,
+     "u": "?ch=69",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 70,
+     "u": "?ch=70",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 71,
+     "u": "?ch=71",
      "d": "2026-12-15"
     }
    ],
