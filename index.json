@@ -1,5 +1,5 @@
 {
- "total": 235,
+ "total": 236,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -11833,6 +11833,53 @@
     {
      "n": 76,
      "u": "?ch=76",
+     "d": "2026-12-15"
+    }
+   ],
+   "upd": "2026-12-15"
+  },
+  {
+   "slug": "weakest-awakened-rises-through",
+   "title": "The Weakest Awakened Rises Through Slime Synthesis",
+   "folder": "komik",
+   "komikup_slug": "the-weakest-awakened-rises-through-slime-synthesis",
+   "mangaupdates": {
+    "series_id": 50009093965,
+    "title": "All-Round Farmer With Slime Synthesis",
+    "matched_title": "The Weakest Awakened Rises Through Slime Synthesis",
+    "url": "https://www.mangaupdates.com/series/mz24fv1/all-round-farmer-with-slime-synthesis",
+    "type": "Manhwa",
+    "year": "2026"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/12/11/20261211154553_6857f77ece65cc4b_e5bfc5d0.webp",
+   "alt_title": "Yang Terlemah Bangkit lewat Sintesis Slime",
+   "genres": [
+    "Action",
+    "Fantasy",
+    "Shounen"
+   ],
+   "synopsis": "Di dunia tempat para manusia terbangun dengan kemampuan khusus, seorang pemuda mendapatkan status yang dianggap paling tidak berguna. Ia hanya mampu melakukan sintesis slime, kemampuan yang diremehkan karena makhluk tersebut dikenal lemah dan tidak berbahaya. Namun, alih-alih menyerah, ia mulai bereksperimen dengan menggabungkan berbagai jenis slime untuk menciptakan makhluk baru dengan kemampuan yang tidak terduga.\n\nPerlahan, slime hasil sintesisnya berkembang menjadi senjata sekaligus partner yang luar biasa. Dengan strategi, ketekunan, dan kreativitas, sang pemuda menantang batas sistem kebangkitan yang selama ini menganggapnya sebagai yang terlemah. Dalam perjalanannya, ia mengungkap potensi tersembunyi dari slime dan membuktikan bahwa kemampuan yang diremehkan pun dapat membawa seseorang menuju puncak.",
+   "total_chapters": 24,
+   "missing_chapters": [],
+   "latest": {
+    "n": 24,
+    "u": "?ch=24",
+    "d": "2026-12-15"
+   },
+   "last3": [
+    {
+     "n": 22,
+     "u": "?ch=22",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 23,
+     "u": "?ch=23",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 24,
+     "u": "?ch=24",
      "d": "2026-12-15"
     }
    ],
