@@ -1,5 +1,5 @@
 {
- "total": 323,
+ "total": 324,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -16082,6 +16082,53 @@
     {
      "n": 499,
      "u": "?ch=499",
+     "d": "2026-12-15"
+    }
+   ],
+   "upd": "2026-12-15"
+  },
+  {
+   "slug": "star-embracing-swordmaster",
+   "title": "Star-Embracing Swordmaster",
+   "folder": "komik",
+   "komikup_slug": "star-embracing-swordmaster",
+   "mangaupdates": {
+    "series_id": 27558584427,
+    "title": "The Stellar Swordmaster",
+    "matched_title": "Star-Embracing Swordmaster",
+    "url": "https://www.mangaupdates.com/series/cnro3u3/the-stellar-swordmaster",
+    "type": "Manhwa",
+    "year": "2023"
+   },
+   "cover": "https://thumbnail.komiku.org/uploads/manga/star-embracing-swordmaster/manga_thumbnail-Head-Star-Embracing-Swordmaster.jpg",
+   "alt_title": "Pendekar Pedang yang Memeluk Bintang",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy"
+   ],
+   "synopsis": "Cerita ini mengikuti perjalanan seorang pendekar muda yang memiliki kekuatan luar biasa dari bintang. Ia berkelana untuk menemukan jati dirinya sekaligus melindungi dunia dari ancaman kegelapan yang semakin membesar. Di sepanjang perjalanannya, ia bertemu dengan sekutu dan musuh yang menguji keberanian serta tekadnya.\n\nMelalui beragam pertarungan dan pengalaman, sang pendekar belajar bahwa kekuatan sejati bukan hanya berasal dari kemampuan fisik, tapi juga dari hati dan semangat yang tidak pernah menyerah. Kisah ini menampilkan perpaduan antara aksi seru dan pelajaran tentang pengorbanan serta persahabatan yang mendalam.",
+   "total_chapters": 149,
+   "missing_chapters": [],
+   "latest": {
+    "n": 148,
+    "u": "?ch=148",
+    "d": "2026-12-15"
+   },
+   "last3": [
+    {
+     "n": 146,
+     "u": "?ch=146",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 147,
+     "u": "?ch=147",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 148,
+     "u": "?ch=148",
      "d": "2026-12-15"
     }
    ],
