@@ -1,5 +1,5 @@
 {
- "total": 246,
+ "total": 247,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -12368,6 +12368,55 @@
     {
      "n": 38,
      "u": "?ch=38",
+     "d": "2026-12-15"
+    }
+   ],
+   "upd": "2026-12-15"
+  },
+  {
+   "slug": "rebirth-divine-demon",
+   "title": "Rebirth of the Divine Demon",
+   "folder": "komik",
+   "komikup_slug": "rebirth-of-the-divine-demon",
+   "mangaupdates": {
+    "series_id": 16944109194,
+    "title": "Rebirth of the Divine Demon",
+    "matched_title": "Rebirth of the Divine Demon",
+    "url": "https://www.mangaupdates.com/series/7s832bu/rebirth-of-the-divine-demon",
+    "type": "Manhwa",
+    "year": "2025"
+   },
+   "cover": "https://thumbnail.komiku.org/img/upload/rebirth_of_the_divine_demon/img_68f67b00d3a194.38354839.jpg",
+   "alt_title": "Kelahiran Kembali Iblis Ilahi",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Drama",
+    "Fantasy",
+    "Martial Arts"
+   ],
+   "synopsis": "Cerita mengikuti perjalanan seorang tokoh yang dulunya merupakan iblis yang kuat, namun mengalami kemunduran dan kehilangan kekuatannya. Dalam upaya untuk bangkit kembali, ia menghadapi berbagai tantangan dan musuh yang berusaha menghalangi pencapaiannya. Ia harus menggali kembali kekuatan ilahi yang tersembunyi dalam dirinya untuk mengatasi rintangan tersebut.\n\nSepanjang perjalanan, protagonis tidak hanya mengembangkan kekuatannya tetapi juga memahami makna sejati dari kekuasaan dan pengorbanan. Dengan kombinasi strategi, keberanian, dan bantuan dari sekutu yang tidak terduga, ia bertekad untuk merebut kembali posisi yang sempat hilang dan mengukir ulang takdirnya sebagai penguasa terkuat di dunia tersebut.",
+   "total_chapters": 65,
+   "missing_chapters": [],
+   "latest": {
+    "n": 65,
+    "u": "?ch=65",
+    "d": "2026-12-15"
+   },
+   "last3": [
+    {
+     "n": 63,
+     "u": "?ch=63",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 64,
+     "u": "?ch=64",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 65,
+     "u": "?ch=65",
      "d": "2026-12-15"
     }
    ],
