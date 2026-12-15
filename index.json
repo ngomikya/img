@@ -1,5 +1,5 @@
 {
- "total": 238,
+ "total": 239,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -11975,6 +11975,56 @@
     {
      "n": 6,
      "u": "?ch=6",
+     "d": "2026-12-15"
+    }
+   ],
+   "upd": "2026-12-15"
+  },
+  {
+   "slug": "marriage-convenience",
+   "title": "Marriage of Convenience 2 - An Unforgettable Song",
+   "folder": "komik",
+   "komikup_slug": "marriage-of-convenience-2-an-unforgettable-song",
+   "mangaupdates": {
+    "series_id": 46694091700,
+    "title": "Marriage of Convenience 2: The Unforgettable Song",
+    "matched_title": "Marriage of Convenience 2 - An Unforgettable Song",
+    "url": "https://www.mangaupdates.com/series/lg8gfqs/marriage-of-convenience-2-the-unforgettable-song",
+    "type": "Manhwa",
+    "year": "2025"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/12/11/20261211154600_21a32f8ce550bbdb_0b6050e9.webp",
+   "alt_title": "Pernikahan Kenyamanan 2: Lagu yang Tak Terlupakan",
+   "genres": [
+    "Age Gap",
+    "Drama",
+    "Josei",
+    "Regression",
+    "Romance",
+    "Shoujo"
+   ],
+   "synopsis": "Kisah berlanjut setelah hubungan Bianca dan Zachary melewati berbagai ujian dalam pernikahan yang awalnya hanya didasari kesepakatan. Di tengah perubahan perasaan dan tanggung jawab sebagai pasangan, sebuah lagu dari masa lalu membawa kembali kenangan yang belum sepenuhnya mereka pahami. Melodi itu perlahan membuka sisi emosional yang selama ini mereka sembunyikan.\n\nSaat Bianca dan Zachary berusaha menghadapi masa lalu, hubungan mereka kembali diuji oleh kesalahpahaman, tekanan keluarga, dan pilihan yang dapat memengaruhi masa depan bersama. Dengan perasaan yang semakin kuat, keduanya harus menentukan apakah pernikahan mereka akan tetap menjadi sebuah kesepakatan atau berubah menjadi ikatan yang benar-benar lahir dari cinta.",
+   "total_chapters": 66,
+   "missing_chapters": [],
+   "latest": {
+    "n": 66,
+    "u": "?ch=66",
+    "d": "2026-12-15"
+   },
+   "last3": [
+    {
+     "n": 63,
+     "u": "?ch=63",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 65,
+     "u": "?ch=65",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 66,
+     "u": "?ch=66",
      "d": "2026-12-15"
     }
    ],
