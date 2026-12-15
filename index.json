@@ -1,5 +1,5 @@
 {
- "total": 299,
+ "total": 300,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -14915,6 +14915,54 @@
     {
      "n": 34,
      "u": "?ch=34",
+     "d": "2026-12-15"
+    }
+   ],
+   "upd": "2026-12-15"
+  },
+  {
+   "slug": "blues-ao-ni-nare",
+   "title": "Be Blues ~Ao ni Nare~",
+   "folder": "komik",
+   "komikup_slug": "be-blues-ao-ni-nare",
+   "mangaupdates": {
+    "series_id": 59100857859,
+    "title": "Be Blues! - Ao ni Nare",
+    "matched_title": "Be Blues! - Ao ni Nare",
+    "url": "https://www.mangaupdates.com/series/r5f4hs3/be-blues-ao-ni-nare",
+    "type": "Manga",
+    "year": "2011"
+   },
+   "cover": "https://thumbnail.komiku.org/uploads/manga/be-blues-ao-ni-nare/manga_thumbnail-Head-Be-Blues-Ao-ni-Nare.jpg",
+   "alt_title": "Jadilah Biru",
+   "genres": [
+    "Drama",
+    "School life",
+    "Shounen",
+    "Sports"
+   ],
+   "synopsis": "Be Blues ~Ao ni Nare~ mengisahkan perjalanan Namito Izumi, seorang anak laki-laki dengan bakat luar biasa di dunia sepak bola. Dari masa kecilnya yang penuh perjuangan di lingkungan kota kecil, Namito berusaha menggapai mimpinya menjadi pesepakbola profesional meski menghadapi berbagai rintangan baik di dalam maupun di luar lapangan. \n\nCerita ini menggambarkan perjalanan Namito yang tidak hanya fokus pada skill dan pertandingan, tetapi juga pada pembentukan karakter, persahabatan, dan kerja keras. Sepanjang perjalanan, fans diajak merasakan emosi, kegigihan, hingga dinamika hubungan dengan teman dan keluarganya yang menjadi penopang utama dalam meraih sukses.",
+   "total_chapters": 38,
+   "missing_chapters": [],
+   "latest": {
+    "n": 38,
+    "u": "?ch=38",
+    "d": "2026-12-15"
+   },
+   "last3": [
+    {
+     "n": 36,
+     "u": "?ch=36",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 37,
+     "u": "?ch=37",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 38,
+     "u": "?ch=38",
      "d": "2026-12-15"
     }
    ],
