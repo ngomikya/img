@@ -1,5 +1,5 @@
 {
- "total": 290,
+ "total": 291,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -14486,6 +14486,53 @@
     {
      "n": 33,
      "u": "?ch=33",
+     "d": "2026-12-15"
+    }
+   ],
+   "upd": "2026-12-15"
+  },
+  {
+   "slug": "became-most-terrifying",
+   "title": "I Became the Most Terrifying Stepmother in History?!",
+   "folder": "komik",
+   "komikup_slug": "i-became-the-most-terrifying-stepmother-in-history",
+   "mangaupdates": {
+    "series_id": 35616402826,
+    "title": "Shijou Saikyou no Mamahaha ni Hyoui Shimashita",
+    "matched_title": "I Became the Most Terrifying Stepmother in History?!",
+    "url": "https://www.mangaupdates.com/series/gd134ay/shijou-saikyou-no-mamahaha-ni-hyoui-shimashita",
+    "type": "Manga",
+    "year": "2026"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/06/26/20260626133011_e7d265435b969308_1a00ec73.jpg",
+   "alt_title": "Aku Menjadi Ibu Tiri Paling Mengerikan dalam Sejarah?!",
+   "genres": [
+    "Fantasy",
+    "Romance",
+    "Shoujo"
+   ],
+   "synopsis": "Seorang perempuan modern tiba-tiba terbangun dalam tubuh tokoh ibu tiri yang dicap paling mengerikan dalam sebuah kerajaan fantasi. Menurut naskah asli, ia seharusnya menjadi antagonis yang menghancurkan hati dua anak bangsawan dan berakhir tragis. Tidak mau mengikuti naskah, ia memilih jalur baru. Ia tampil tegas, mengatur ulang rumah tangga, dan mematahkan intimidasi para bangsawan dengan otak bisnis serta trik sehari-hari ala pekerja kantoran, sambil diam-diam berusaha jadi figur ibu yang aman bagi anak-anaknya.\n\nReputasi “mengerikan” justru ia pakai sebagai tameng untuk melindungi keluarga dari intrik politik. Sang suami yang dingin mulai goyah melihat konsistensi dan kepeduliannya. Di balik komedi keseharian, kepercayaan tumbuh perlahan, sementara musuh menajamkan siasat. Saat konspirasi mengarah ke anak-anak, ia harus memilih untuk kabur atau benar-benar menjadi sosok paling menakutkan bagi para penjahat agar bisa menulis ulang akhir cerita mereka.",
+   "total_chapters": 43,
+   "missing_chapters": [],
+   "latest": {
+    "n": 43,
+    "u": "?ch=43",
+    "d": "2026-12-15"
+   },
+   "last3": [
+    {
+     "n": 41,
+     "u": "?ch=41",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 42,
+     "u": "?ch=42",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 43,
+     "u": "?ch=43",
      "d": "2026-12-15"
     }
    ],
