@@ -1,5 +1,5 @@
 {
- "total": 289,
+ "total": 290,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -14438,6 +14438,54 @@
     {
      "n": 31,
      "u": "?ch=31",
+     "d": "2026-12-15"
+    }
+   ],
+   "upd": "2026-12-15"
+  },
+  {
+   "slug": "get-out-romance-fantasy",
+   "title": "Get Out of My Romance Fantasy",
+   "folder": "komik",
+   "komikup_slug": "get-out-of-my-romance-fantasy",
+   "mangaupdates": {
+    "series_id": 39144018628,
+    "title": "Get Out of My Romance Fantasy",
+    "matched_title": "Get Out of My Romance Fantasy",
+    "url": "https://www.mangaupdates.com/series/hzdc62s/get-out-of-my-romance-fantasy",
+    "type": "Manhwa",
+    "year": "2026"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/08/27/20260827011516_347ad518853a30ad_82eaee06.jpg",
+   "alt_title": "Keluar dari Romansa Fantasiku",
+   "genres": [
+    "Drama",
+    "Fantasy",
+    "Romance",
+    "Shoujo"
+   ],
+   "synopsis": "Seorang perempuan modern tiba-tiba terbangun sebagai tokoh sampingan di dunia novel romansa fantasi yang dulu sering ia kritik. Alih-alih mengikuti naskah yang menjerumuskannya ke rute cinta berujung tragedi, ia menulis aturan main sendiri: putuskan tunangan politik, fokus bangun karier, dan jangan beri panggung pada pangeran, ksatria, atau penyihir mana pun yang mencoba memaksa takdir. Dengan kepala dingin, ia menata ulang reputasi, menyusun kontrak batasan, dan mengubah alur yang seharusnya klise menjadi peluang untuk hidup normal.\nNamun semakin ia menolak rute romansa, semakin para kandidat pemeran utama mendekat. Rencana sederhana untuk hidup tenang berubah jadi duel kecerdasan, negosiasi, dan permainan citra publik. Di tengah gempuran takdir dan ekspektasi genre, ia memilih konsensus, kejujuran, dan kendali atas tubuh serta pilihan sendiri. Saat akhir cerita mendekat, ia menyadari bahwa kebebasan bukan berarti anti-cinta, melainkan hak untuk menentukan kapan, dengan siapa, dan seperti apa cinta itu terjadi.",
+   "total_chapters": 35,
+   "missing_chapters": [],
+   "latest": {
+    "n": 33,
+    "u": "?ch=33",
+    "d": "2026-12-15"
+   },
+   "last3": [
+    {
+     "n": 31,
+     "u": "?ch=31",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 32,
+     "u": "?ch=32",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 33,
+     "u": "?ch=33",
      "d": "2026-12-15"
     }
    ],
