@@ -1,5 +1,5 @@
 {
- "total": 249,
+ "total": 250,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -12515,6 +12515,54 @@
     {
      "n": 71,
      "u": "?ch=71",
+     "d": "2026-12-15"
+    }
+   ],
+   "upd": "2026-12-15"
+  },
+  {
+   "slug": "global-player-can-choose",
+   "title": "Global Player: I Can Choose My Own Dungeon Rewards",
+   "folder": "komik",
+   "komikup_slug": "global-player-i-can-choose-my-own-dungeon-rewards",
+   "mangaupdates": {
+    "series_id": 45493870162,
+    "title": "I Pick My Own Dungeon Rewards",
+    "matched_title": "Global Player: I Can Choose My Own Dungeon Rewards",
+    "url": "https://www.mangaupdates.com/series/kwdvivm/i-pick-my-own-dungeon-rewards",
+    "type": "Manhua",
+    "year": "2026"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/08/05/20260805223013_cf4c70fbed3622ff_d69d847f.jpg",
+   "alt_title": "Pemain Global: Aku Bisa Memilih Hadiah Dungeonku Sendiri",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy",
+    "Long Strip"
+   ],
+   "synopsis": "Di era ketika gerbang dungeon bermunculan di seluruh dunia, para pemburu hidup dari hadiah acak yang diberikan sistem. Namun seorang pemula tiba-tiba memperoleh keistimewaan langka: antarmuka yang menampilkan beberapa opsi loot, skill, atau buff setiap kali ia menaklukkan dungeon. Dengan kemampuan untuk mengkurasi hadiahnya sendiri, ia mulai merancang build yang tidak lazim, memadukan relik, skill, dan sinergi yang biasanya mustahil terjadi. Dari peringkat terbawah, ia menanjak cepat sambil memecahkan pola dungeon dan mematahkan meta yang diyakini mustahil diubah.\nSaat pilihannya semakin berani, perhatian guild raksasa, pemerintah, dan sindikat gelap pun tertarik. Rahasia sistemnya menjadi incaran, sementara dungeon berevolusi dan menyodorkan opsi hadiah dengan harga yang tidak selalu terlihat. Ia membentuk tim yang melengkapi gaya bertarungnya, menimbang antara kecepatan panjat peringkat dan keselamatan rekan. Di tengah raid global, sabotase, serta lelang artefak yang panas, ia harus memutuskan apakah akan menjaga keunggulan sendirian atau mengubah aturan permainan untuk semua orang.",
+   "total_chapters": 30,
+   "missing_chapters": [],
+   "latest": {
+    "n": 30,
+    "u": "?ch=30",
+    "d": "2026-12-15"
+   },
+   "last3": [
+    {
+     "n": 28,
+     "u": "?ch=28",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 29,
+     "u": "?ch=29",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 30,
+     "u": "?ch=30",
      "d": "2026-12-15"
     }
    ],
