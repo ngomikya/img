@@ -1,5 +1,5 @@
 {
- "total": 204,
+ "total": 205,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -10321,6 +10321,54 @@
     {
      "n": 44,
      "u": "?ch=44",
+     "d": "2026-12-15"
+    }
+   ],
+   "upd": "2026-12-15"
+  },
+  {
+   "slug": "dungeon-odyssey",
+   "title": "Dungeon Odyssey",
+   "folder": "komik",
+   "komikup_slug": "dungeon-odyssey",
+   "mangaupdates": {
+    "series_id": 67341137571,
+    "title": "Dungeon Odyssey",
+    "matched_title": "Dungeon Odyssey",
+    "url": "https://www.mangaupdates.com/series/uxp6aar/dungeon-odyssey",
+    "type": "Manhwa",
+    "year": "2022"
+   },
+   "cover": "https://thumbnail.komiku.org/uploads/manga/dungeon-odyssey/manga_thumbnail-Manhwa-Dungeon-Odyssey.jpg",
+   "alt_title": "Odise Dungeon",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Drama",
+    "Fantasy"
+   ],
+   "synopsis": "Dungeon Odyssey mengisahkan petualangan seorang pahlawan muda yang menjelajahi sebuah dunia bawah tanah penuh misteri dan bahaya. Dalam perjalanannya, ia bertemu dengan berbagai makhluk aneh dan menghadapi tantangan berat yang menguji keberanian serta kecerdasannya. \n\nSelain berjuang melawan musuh, sang protagonis juga mencari jawaban tentang asal-usul dunianya yang penuh teka-teki. Kisah ini menyajikan perpaduan antara aksi seru dan pengembangan karakter yang mendalam, memberikan pengalaman membaca yang memikat dan menginspirasi.",
+   "total_chapters": 181,
+   "missing_chapters": [],
+   "latest": {
+    "n": 181,
+    "u": "?ch=181",
+    "d": "2026-12-15"
+   },
+   "last3": [
+    {
+     "n": 179,
+     "u": "?ch=179",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 180,
+     "u": "?ch=180",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 181,
+     "u": "?ch=181",
      "d": "2026-12-15"
     }
    ],
