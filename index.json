@@ -1,5 +1,5 @@
 {
- "total": 353,
+ "total": 354,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -18108,6 +18108,53 @@
     {
      "n": 231,
      "u": "?ch=231",
+     "d": "2026-12-15"
+    }
+   ],
+   "upd": "2026-12-15"
+  },
+  {
+   "slug": "immediately-mistaken-monster",
+   "title": "I Was Immediately Mistaken for a Monster Genius Actor",
+   "folder": "komik",
+   "komikup_slug": "i-was-immediately-mistaken-for-a-monster-genius-actor",
+   "mangaupdates": {
+    "series_id": 14198681629,
+    "title": "The Otherworldly Genius Method Actor",
+    "matched_title": "I Was Immediately Mistaken for a Monster Genius Actor",
+    "url": "https://www.mangaupdates.com/series/6itj0v1/the-otherworldly-genius-method-actor",
+    "type": "Manhwa",
+    "year": "2024"
+   },
+   "cover": "https://thumbnail.komiku.org/uploads/manga/i-was-immediately-mistaken-for-a-monster-genius-actor/manga_thumbnail-A2-I-Was-Immediately-Mistaken-for-a-Monster-Genius-Actor.jpg",
+   "alt_title": "Aku Langsung Disangka Aktor Jenius Monster",
+   "genres": [
+    "Drama",
+    "Fantasy",
+    "Seinen"
+   ],
+   "synopsis": "Cerita ini mengikuti perjalanan seorang pemuda yang secara tak sengaja dianggap sebagai aktor jenius dengan kemampuan monster yang luar biasa. Awalnya, ia hanya menjalani hidup biasa, namun salah persepsi dari orang-orang di sekitarnya membawanya ke dunia hiburan dengan cepat. Dengan naluri alami dan keberanian, ia mulai menavigasi tantangan di industri yang kejam sambil menjaga identitas aslinya tetap tersembunyi.\n\nPelan-pelan, ia menemukan bahwa anggapan menjadi aktor jenius monster memberinya peluang yang tak terduga untuk mengembangkan bakat dan mempengaruhi orang lain. Namun di balik popularitas dan kesuksesan, ia harus menghadapi dilema besar tentang siapa dirinya sebenarnya dan bagaimana ia ingin dikenang. Cerita ini menggabungkan elemen drama, komedi, dan fantasi dengan cara yang memikat pembaca generasi muda.",
+   "total_chapters": 122,
+   "missing_chapters": [],
+   "latest": {
+    "n": 122,
+    "u": "?ch=122",
+    "d": "2026-12-15"
+   },
+   "last3": [
+    {
+     "n": 120,
+     "u": "?ch=120",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 121,
+     "u": "?ch=121",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 122,
+     "u": "?ch=122",
      "d": "2026-12-15"
     }
    ],
