@@ -1,5 +1,5 @@
 {
- "total": 314,
+ "total": 315,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -15644,6 +15644,53 @@
     {
      "n": 94,
      "u": "?ch=94",
+     "d": "2026-12-15"
+    }
+   ],
+   "upd": "2026-12-15"
+  },
+  {
+   "slug": "ano-shima-no-umine",
+   "title": "Ano Shima no Umine-sou",
+   "folder": "komik",
+   "komikup_slug": "ano-shima-no-umine-sou",
+   "mangaupdates": {
+    "series_id": 49427866955,
+    "title": "Ano Shima no Umine-sou",
+    "matched_title": "Ano Shima no Umine-sou",
+    "url": "https://www.mangaupdates.com/series/mpg2q8b/ano-shima-no-umine-sou",
+    "type": "Manga",
+    "year": "2026"
+   },
+   "cover": "https://thumbnail.komiku.org/img/upload/ano_shima_no_umine-sou/img_6972e9551066c2.32649942.png",
+   "alt_title": "Penginapan Elang Laut di Pulau Ano",
+   "genres": [
+    "Comedy",
+    "Ecchi",
+    "Romance"
+   ],
+   "synopsis": "Selain itu, cerita juga menyoroti konflik batin dari para karakter utama yang berusaha menemukan jati diri mereka di tengah kesibukan dan tantangan menjalankan penginapan. Interaksi dengan warga lokal serta kisah-kisah masa lalu yang perlahan terungkap menambah kedalaman cerita dan menghadirkan nuansa hangat sekaligus dramatis. Komik ini tidak hanya menghibur, tetapi juga mengajak pembaca merenungkan nilai kehidupan dan hubungan antar manusia.",
+   "total_chapters": 44,
+   "missing_chapters": [],
+   "latest": {
+    "n": 43,
+    "u": "?ch=43",
+    "d": "2026-12-15"
+   },
+   "last3": [
+    {
+     "n": 41,
+     "u": "?ch=41",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 42,
+     "u": "?ch=42",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 43,
+     "u": "?ch=43",
      "d": "2026-12-15"
     }
    ],
