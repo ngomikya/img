@@ -1,5 +1,5 @@
 {
- "total": 271,
+ "total": 272,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -13579,6 +13579,52 @@
     {
      "n": 34,
      "u": "?ch=34",
+     "d": "2026-12-15"
+    }
+   ],
+   "upd": "2026-12-15"
+  },
+  {
+   "slug": "amphisbaena-no-kuchizuke",
+   "title": "Amphisbaena no Kuchizuke",
+   "folder": "komik",
+   "komikup_slug": "amphisbaena-no-kuchizuke",
+   "mangaupdates": {
+    "series_id": 12947823036,
+    "title": "Amphisbaena no Kuchizuke",
+    "matched_title": "Amphisbaena no Kuchizuke",
+    "url": "https://www.mangaupdates.com/series/5y4ss70/amphisbaena-no-kuchizuke",
+    "type": "Manga",
+    "year": "2026"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/10/06/20261006153100_cd6b5414b912545a_4747bf8d.jpg",
+   "alt_title": "Ciuman Amfisbaena",
+   "genres": [
+    "Fantasy",
+    "Shounen"
+   ],
+   "synopsis": "Seorang gadis menjalani hidup yang terasa biasa sampai ia bertemu sosok misterius yang menyimpan hubungan dengan Amfisbaena, makhluk ular berkepala dua dalam mitologi. Pertemuan itu membawa perubahan besar karena setiap ciuman membuka potongan rahasia tentang masa lalu, rasa takut, dan ikatan yang sulit dijelaskan secara logis.\n\nDi tengah suasana penuh misteri, sang tokoh utama harus menentukan apakah ia akan mempercayai sosok tersebut atau menjauh demi keselamatannya sendiri. Hubungan mereka perlahan mengungkap tema tentang cinta, identitas, pengorbanan, dan batas tipis antara manusia dengan dunia supernatural.",
+   "total_chapters": 3,
+   "missing_chapters": [],
+   "latest": {
+    "n": 3,
+    "u": "?ch=3",
+    "d": "2026-12-15"
+   },
+   "last3": [
+    {
+     "n": 1,
+     "u": "?ch=1",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 2,
+     "u": "?ch=2",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 3,
+     "u": "?ch=3",
      "d": "2026-12-15"
     }
    ],
