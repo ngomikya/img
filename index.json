@@ -1,5 +1,5 @@
 {
- "total": 305,
+ "total": 306,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -15199,6 +15199,56 @@
     {
      "n": 27,
      "u": "?ch=27",
+     "d": "2026-12-15"
+    }
+   ],
+   "upd": "2026-12-15"
+  },
+  {
+   "slug": "destiny-unchain-online",
+   "title": "Destiny Unchain Online",
+   "folder": "komik",
+   "komikup_slug": "destiny-unchain-online",
+   "mangaupdates": {
+    "series_id": 19616880204,
+    "title": "Destiny Unchain Online: Kyuuketsuki Shoujo to natte, Yagate \"Aka no Maou\" to Yobareru you ni narimashita",
+    "matched_title": "Destiny Unchain Online",
+    "url": "https://www.mangaupdates.com/series/90fdtn0/destiny-unchain-online-kyuuketsuki-shoujo-to-natte-yagate-aka-no-maou-to-yobareru-you-ni-narimashita",
+    "type": "Manga",
+    "year": "2022"
+   },
+   "cover": "https://thumbnail.komiku.org/uploads/manga/destiny-unchain-online/manga_thumbnail-DestinyUnchainCover.png",
+   "alt_title": "Takdir Tanpa Ikatan Online",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy",
+    "Gender Bender",
+    "Magic",
+    "Shounen"
+   ],
+   "synopsis": "Destiny Unchain Online mengisahkan petualangan para pemain dalam dunia virtual game yang penuh misteri dan tantangan. Di sini, para karakter harus bekerja sama untuk mengungkap rahasia di balik sistem permainan yang tak terduga dan mengatasi berbagai musuh serta rintangan yang mengancam keberlangsungan dunia mereka.\n\nSeiring berjalannya waktu, para pemain mulai menyadari bahwa batas antara dunia nyata dan dunia game semakin kabur. Mereka menghadapi konflik pribadi dan dilema moral yang menguji tekad serta persahabatan mereka, semua demi menyelamatkan dunia maya dan diri mereka sendiri dari kehancuran yang mengintai.",
+   "total_chapters": 55,
+   "missing_chapters": [],
+   "latest": {
+    "n": 55,
+    "u": "?ch=55",
+    "d": "2026-12-15"
+   },
+   "last3": [
+    {
+     "n": 53,
+     "u": "?ch=53",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 54,
+     "u": "?ch=54",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 55,
+     "u": "?ch=55",
      "d": "2026-12-15"
     }
    ],
