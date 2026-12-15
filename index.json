@@ -1,5 +1,5 @@
 {
- "total": 213,
+ "total": 214,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -10756,6 +10756,55 @@
     {
      "n": 13.1,
      "u": "?ch=13.1",
+     "d": "2026-12-15"
+    }
+   ],
+   "upd": "2026-12-15"
+  },
+  {
+   "slug": "monster-streaming-star",
+   "title": "Monster Streaming Star",
+   "folder": "komik",
+   "komikup_slug": "monster-streaming-star",
+   "mangaupdates": {
+    "series_id": 52171890868,
+    "title": "Monster's Live Streaming",
+    "matched_title": "Monster Streaming Star",
+    "url": "https://www.mangaupdates.com/series/nytsoms/monster-s-live-streaming",
+    "type": "Manhwa",
+    "year": "2026"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/10/27/20261027213010_a411389acc81da00_5a411b5e.jpg",
+   "alt_title": "Bintang Streaming Monster",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Comedy",
+    "Drama",
+    "Fantasy"
+   ],
+   "synopsis": "Seorang streamer kecil yang nyaris kehilangan penonton tiba-tiba menemukan kemampuan untuk melihat makhluk monster yang bersembunyi di balik dunia manusia. Saat sebuah siaran tidak sengaja merekam kemunculan monster, videonya viral dan mengubahnya menjadi sensasi internet dalam semalam. Demi mempertahankan popularitas, ia mulai melakukan siaran langsung dari lokasi-lokasi berbahaya yang selama ini tidak diketahui publik.\n\nNamun, ketenaran itu membawa masalah yang jauh lebih besar daripada sekadar komentar negatif dan persaingan antarstreamer. Setiap konten baru membuat para monster semakin sadar akan keberadaannya, sementara perusahaan media, pemburu bayaran, dan penggemar fanatik ikut memburu rahasia sang streamer. Ia pun harus memilih antara mengejar angka penonton atau melindungi orang-orang yang terancam oleh dunia monster.",
+   "total_chapters": 15,
+   "missing_chapters": [],
+   "latest": {
+    "n": 15,
+    "u": "?ch=15",
+    "d": "2026-12-15"
+   },
+   "last3": [
+    {
+     "n": 13,
+     "u": "?ch=13",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 14,
+     "u": "?ch=14",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 15,
+     "u": "?ch=15",
      "d": "2026-12-15"
     }
    ],
