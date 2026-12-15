@@ -1,5 +1,5 @@
 {
- "total": 331,
+ "total": 332,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -16469,6 +16469,52 @@
     {
      "n": 31,
      "u": "?ch=31",
+     "d": "2026-12-15"
+    }
+   ],
+   "upd": "2026-12-15"
+  },
+  {
+   "slug": "bully-charge",
+   "title": "The Bully In Charge",
+   "folder": "komik",
+   "komikup_slug": "the-bully-in-charge",
+   "mangaupdates": {
+    "series_id": 31552147067,
+    "title": "Designated Bully",
+    "matched_title": "Bully In Charge",
+    "url": "https://www.mangaupdates.com/series/ehtc0hn/designated-bully",
+    "type": "Manhwa",
+    "year": "2022"
+   },
+   "cover": "https://thumbnail.komiku.org/uploads/manga/the-bully-in-charge/manga_thumbnail-thebullycover.png",
+   "alt_title": "Penguasa Pengganggu",
+   "genres": [
+    "Drama",
+    "Seinen"
+   ],
+   "synopsis": "Cerita ini mengikuti kisah seorang siswa baru yang berusaha bertahan di sekolah yang dipenuhi oleh para pengganggu yang selalu mencari sasaran untuk diintimidasi. Meskipun awalnya merasa terisolasi dan takut, ia mulai menemukan kekuatan dan keberanian dalam dirinya untuk menghadapi para pengganggu tersebut.\n\nSeiring waktu, protagonis membangun jaringan persahabatan dan strategi untuk menggulingkan kekuasaan para pengganggu yang selama ini menguasai sekolah. Komik ini menampilkan perjalanan mereka dalam mengatasi rintangan, membangun kepercayaan diri, dan mengubah lingkungan sekolah menjadi tempat yang lebih aman dan nyaman bagi semua siswa.",
+   "total_chapters": 210,
+   "missing_chapters": [],
+   "latest": {
+    "n": 210,
+    "u": "?ch=210",
+    "d": "2026-12-15"
+   },
+   "last3": [
+    {
+     "n": 208,
+     "u": "?ch=208",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 209,
+     "u": "?ch=209",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 210,
+     "u": "?ch=210",
      "d": "2026-12-15"
     }
    ],
