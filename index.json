@@ -1,5 +1,5 @@
 {
- "total": 279,
+ "total": 280,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -13961,6 +13961,55 @@
     {
      "n": 28,
      "u": "?ch=28",
+     "d": "2026-12-15"
+    }
+   ],
+   "upd": "2026-12-15"
+  },
+  {
+   "slug": "terminally-ill-genius-dark",
+   "title": "Terminally-Ill Genius Dark Knight",
+   "folder": "komik",
+   "komikup_slug": "terminally-ill-genius-dark-knight",
+   "mangaupdates": {
+    "series_id": 77084457305,
+    "title": "Time-Limited Genius Dark Knight",
+    "matched_title": "Terminally-Ill Genius Dark Knight",
+    "url": "https://www.mangaupdates.com/series/zeu3fx5/time-limited-genius-dark-knight",
+    "type": "Manhwa",
+    "year": "2023"
+   },
+   "cover": "https://thumbnail.komiku.org/uploads/manga/terminally-ill-genius-dark-knight/manga_thumbnail-Head-Terminally-Ill-Genius-Dark-Knight.jpg",
+   "alt_title": "Ksatria Gelap Jenius yang Terkena Penyakit Terminal",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy",
+    "Game",
+    "Psychological"
+   ],
+   "synopsis": "Cerita ini mengikuti seorang jenius muda yang mengidap penyakit terminal dan menggunakan kecerdasannya untuk menjadi seorang ksatria gelap demi melindungi orang-orang yang dicintainya. Dengan waktu yang terbatas, ia harus menghadapi berbagai musuh dan tantangan yang menguji batas kemampuan serta tekadnya. Dalam perjalanannya, ia juga menggali makna kehidupan dan keberanian sejati. \n\nKetika ancaman baru muncul yang mengancam kedamaian kota, sang protagonist harus memutuskan antara memprioritaskan keselamatan orang lain atau menghadapi kenyataan pahit dari penyakit yang dideritanya. Transformasi mental dan emosionalnya menjadi salah satu fokus utama cerita ini yang menggabungkan aksi, drama, dan filosofi hidup dalam sebuah kisah yang menginspirasi dan menyentuh hati.",
+   "total_chapters": 177,
+   "missing_chapters": [],
+   "latest": {
+    "n": 177,
+    "u": "?ch=177",
+    "d": "2026-12-15"
+   },
+   "last3": [
+    {
+     "n": 175,
+     "u": "?ch=175",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 176,
+     "u": "?ch=176",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 177,
+     "u": "?ch=177",
      "d": "2026-12-15"
     }
    ],
