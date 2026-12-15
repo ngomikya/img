@@ -1,5 +1,5 @@
 {
- "total": 287,
+ "total": 288,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -14342,6 +14342,54 @@
     {
      "n": 38,
      "u": "?ch=38",
+     "d": "2026-12-15"
+    }
+   ],
+   "upd": "2026-12-15"
+  },
+  {
+   "slug": "wicked-husband",
+   "title": "A Wicked Husband",
+   "folder": "komik",
+   "komikup_slug": "a-wicked-husband",
+   "mangaupdates": {
+    "series_id": 76845200314,
+    "title": "A Wicked Husband",
+    "matched_title": "A Wicked Husband",
+    "url": "https://www.mangaupdates.com/series/zavnc1m/a-wicked-husband",
+    "type": "Manhwa",
+    "year": "2025"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/03/13/20260313213010_b27bb01ae1d87a30_d23a7aa4.webp",
+   "alt_title": "Suami Jahat",
+   "genres": [
+    "Fantasy",
+    "Josei",
+    "Mature",
+    "Romance"
+   ],
+   "synopsis": "Ketika perusahaan keluarganya terancam runtuh, Naya setuju menikah dengan Darius Vale, pengusaha paling ditakuti di kota. Reputasinya kejam, dingin, dan penuh rahasia membuat semua orang yakin pernikahan itu hanya jalan buntu. Naya datang dengan batasan tegas dan rencana keluar satu tahun. Namun ritme hidup bersama menguak sisi lain Darius yang sulit ditebak, sementara bayang-bayang intrik bisnis terus menekan dari segala arah.\nDi tengah serangan rumor dan sabotase, Naya perlahan menemukan pola yang menunjukkan Darius sebenarnya memagari dirinya dari bahaya yang lebih besar. Mereka mulai bernegosiasi, kerja sama, lalu menyusun strategi untuk membongkar dalang yang menjerat keluarga Naya dan menodai nama Darius. Perasaan tumbuh seiring kebenaran terkuak, memaksa keduanya menentukan pilihan berani antara percaya sepenuhnya atau berpisah. Panggung akhir di sebuah gala bergengsi menjadi momen pengungkapan sekaligus ujian terakhir bagi status pernikahan mereka.",
+   "total_chapters": 47,
+   "missing_chapters": [],
+   "latest": {
+    "n": 56,
+    "u": "?ch=56",
+    "d": "2026-12-15"
+   },
+   "last3": [
+    {
+     "n": 54,
+     "u": "?ch=54",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 55,
+     "u": "?ch=55",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 56,
+     "u": "?ch=56",
      "d": "2026-12-15"
     }
    ],
