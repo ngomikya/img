@@ -1,5 +1,5 @@
 {
- "total": 297,
+ "total": 298,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -14821,6 +14821,53 @@
     {
      "n": 158,
      "u": "?ch=158",
+     "d": "2026-12-15"
+    }
+   ],
+   "upd": "2026-12-15"
+  },
+  {
+   "slug": "villain-kill",
+   "title": "Villain To Kill",
+   "folder": "komik",
+   "komikup_slug": "villain-to-kill",
+   "mangaupdates": {
+    "series_id": 66426531763,
+    "title": "Villain to Kill",
+    "matched_title": "Villain to Kill",
+    "url": "https://www.mangaupdates.com/series/uikn3xv/villain-to-kill",
+    "type": "Manhwa",
+    "year": "2021"
+   },
+   "cover": "https://thumbnail.komiku.org/uploads/manga/villain-to-kill/manga_thumbnail-Manhwa-Villain-To-Kill.jpg",
+   "alt_title": "Penjahat yang Harus Dibunuh",
+   "genres": [
+    "Action",
+    "Fantasy",
+    "Reincarnation"
+   ],
+   "synopsis": "Villain To Kill mengikuti kisah seorang pria bernama Bae Dangun yang kehilangan segalanya karena serangkaian peristiwa tragis yang menimpa keluarganya. Setelah hancur dan dikhianati, ia memutuskan untuk bangkit kembali dan membalas dendam kepada orang-orang yang telah menghancurkan hidupnya. Dengan tekad kuat dan kemampuan bertarung yang luar biasa, Dangun bersiap menghadapi musuh-musuh berbahaya yang menguasai dunia bawah kota.\n\nDalam perjalanannya, Dangun tidak hanya harus melawan para antagonis tetapi juga menghadapi konflik internal yang rumit. Ia bergabung dengan kelompok unik yang memiliki tujuan sama, dan bersama mereka, ia mencoba mengungkap konspirasi besar yang tersembunyi di balik dunia kejahatan. Konflik dan ketegangan terus meningkat seiring Dangun mendekati kebenaran yang mungkin mengubah segalanya.",
+   "total_chapters": 266,
+   "missing_chapters": [],
+   "latest": {
+    "n": 264,
+    "u": "?ch=264",
+    "d": "2026-12-15"
+   },
+   "last3": [
+    {
+     "n": 262,
+     "u": "?ch=262",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 263,
+     "u": "?ch=263",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 264,
+     "u": "?ch=264",
      "d": "2026-12-15"
     }
    ],
