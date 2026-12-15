@@ -1,5 +1,5 @@
 {
- "total": 167,
+ "total": 168,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -8318,6 +8318,56 @@
     {
      "n": 31,
      "u": "?ch=31",
+     "d": "2026-12-15"
+    }
+   ],
+   "upd": "2026-12-15"
+  },
+  {
+   "slug": "ogami-tsumiki-kinichijou",
+   "title": "Ogami Tsumiki to Kinichijou",
+   "folder": "komik",
+   "komikup_slug": "ogami-tsumiki-to-kinichijou",
+   "mangaupdates": {
+    "series_id": 36302230109,
+    "title": "Ogami Tsumiki to Kinichijou.",
+    "matched_title": "Ogami Tsumiki to Kinichijou.",
+    "url": "https://www.mangaupdates.com/series/godes0t/ogami-tsumiki-to-kinichijou",
+    "type": "Manga",
+    "year": "2023"
+   },
+   "cover": "https://thumbnail.komiku.org/uploads/manga/ogami-tsumiki-to-kinichijou/manga_thumbnail-A2-Ogami-Tsumiki-to-Kinichijou.jpg",
+   "alt_title": "Ogami Tsumiki dan Kinichijou",
+   "genres": [
+    "Comedy",
+    "Romance",
+    "School life",
+    "Shounen",
+    "Slice of Life",
+    "Supernatural"
+   ],
+   "synopsis": "Cerita ini mengikuti perjalanan Ogami Tsumiki, seorang tokoh dengan masa lalu yang misterius yang bertemu dengan Kinichijou, sosok yang penuh rahasia dan kekuatan tersembunyi. Keduanya terjebak dalam situasi yang menguji ikatan mereka sambil menghadapi konflik batin dan bahaya dari luar yang semakin nyata.\n\nSelama perjalanan mereka, Ogami dan Kinichijou belajar arti persahabatan dan pengorbanan. Mereka harus menghadapi berbagai rintangan yang tidak hanya mengancam hidup mereka, tapi juga menguak rahasia kelam yang dapat mengubah dunia mereka selamanya.",
+   "total_chapters": 124,
+   "missing_chapters": [],
+   "latest": {
+    "n": 124,
+    "u": "?ch=124",
+    "d": "2026-12-15"
+   },
+   "last3": [
+    {
+     "n": 122,
+     "u": "?ch=122",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 123,
+     "u": "?ch=123",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 124,
+     "u": "?ch=124",
      "d": "2026-12-15"
     }
    ],
