@@ -1,5 +1,5 @@
 {
- "total": 345,
+ "total": 346,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -17718,6 +17718,55 @@
     {
      "n": 2,
      "u": "?ch=2",
+     "d": "2026-12-15"
+    }
+   ],
+   "upd": "2026-12-15"
+  },
+  {
+   "slug": "eight-empresses-betrayed-only",
+   "title": "The Eight Empresses Betrayed Me, Only to Deeply Regret It After Being Reborn",
+   "folder": "komik",
+   "komikup_slug": "the-eight-empresses-betrayed-me-only-to-deeply-regret-it-after-being-reborn",
+   "mangaupdates": {
+    "series_id": 14650110612,
+    "title": "Reborn After the Eight Empresses Betrayed Me, Now I'll Make Them Regret It",
+    "matched_title": "The Eight Empresses Betrayed Me, Only to Deeply Regret It After Being Reborn",
+    "url": "https://www.mangaupdates.com/series/6qaapp0/reborn-after-the-eight-empresses-betrayed-me-now-i-ll-make-them-regret-it",
+    "type": "Manhua",
+    "year": "2025"
+   },
+   "cover": "https://thumbnail.komiku.org/img/upload/the_eight_empresses_betrayed_me__only_to_deeply_regret_it_after_being_reborn/img_693d2187298976.58704336.jpg",
+   "alt_title": "Delapan Permaisuri yang Mengkhianatku, Baru Menyesal Setelah Reinkarnasi",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Drama",
+    "Harem",
+    "Romance"
+   ],
+   "synopsis": "Setelah dirampok dan dikhianati oleh delapan permaisuri yang pernah dipercayainya, protagonis mengalami kematian tragis. Namun, takdir memberinya kesempatan kedua untuk hidup kembali dan mengubah masa lalunya yang penuh pengkhianatan. Dalam hidup barunya, dia bertekad untuk membalas dendam dan mengungkap rahasia gelap di balik pengkhianatan delapan permaisuri tersebut.\n\nDengan kecerdasan dan pengalaman yang sudah dimilikinya, protagonis mulai merajut strategi untuk menghadapi para permaisuri yang merancang kejatuhannya dulu. Namun, seiring berjalannya waktu, para permaisuri mulai merasakan penyesalan yang mendalam atas kesalahan mereka. Kisah ini tidak hanya menyoroti pertarungan untuk keadilan, tetapi juga nilai penebusan dan perubahan hati dalam dunia politik yang penuh intrik dan pengkhianatan.",
+   "total_chapters": 52,
+   "missing_chapters": [],
+   "latest": {
+    "n": 52,
+    "u": "?ch=52",
+    "d": "2026-12-15"
+   },
+   "last3": [
+    {
+     "n": 50,
+     "u": "?ch=50",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 51,
+     "u": "?ch=51",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 52,
+     "u": "?ch=52",
      "d": "2026-12-15"
     }
    ],
