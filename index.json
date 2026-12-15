@@ -1,5 +1,5 @@
 {
- "total": 208,
+ "total": 209,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -10513,6 +10513,56 @@
     {
      "n": 42,
      "u": "?ch=42",
+     "d": "2026-12-15"
+    }
+   ],
+   "upd": "2026-12-15"
+  },
+  {
+   "slug": "strongest-family-has-arrived",
+   "title": "The Strongest Family Has Arrived!",
+   "folder": "komik",
+   "komikup_slug": "the-strongest-family-has-arrived",
+   "mangaupdates": {
+    "series_id": 57424923040,
+    "title": "The Strongest Family Is Here!",
+    "matched_title": "The Strongest Family Has Arrived!",
+    "url": "https://www.mangaupdates.com/series/qdpbe74/the-strongest-family-is-here",
+    "type": "Manhwa",
+    "year": "2026"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/12/01/20261201173018_59a72a6a02cec1e8_06cacfb9.jpg",
+   "alt_title": "Keluarga Terkuat Telah Tiba!",
+   "genres": [
+    "Adventure",
+    "Comedy",
+    "Drama",
+    "Fantasy",
+    "Romance",
+    "Slice of Life"
+   ],
+   "synopsis": "Di dunia yang dipenuhi kekuatan luar biasa dan berbagai ancaman, sebuah keluarga misterius tiba-tiba muncul dengan kemampuan yang jauh melampaui manusia biasa. Kehadiran mereka mengguncang keseimbangan dunia, terutama karena setiap anggota keluarga memiliki keahlian unik dan cara bertarung yang sulit diprediksi.\n\nDi balik kekuatan mereka, keluarga ini tetap menghadapi masalah sehari-hari, perbedaan sifat, serta konflik yang menguji hubungan antaranggota. Saat musuh mulai berdatangan dan rahasia masa lalu perlahan terbongkar, mereka harus bekerja sama untuk melindungi keluarga sekaligus membuktikan alasan mereka disebut sebagai keluarga terkuat.",
+   "total_chapters": 13,
+   "missing_chapters": [],
+   "latest": {
+    "n": 13,
+    "u": "?ch=13",
+    "d": "2026-12-15"
+   },
+   "last3": [
+    {
+     "n": 11,
+     "u": "?ch=11",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 12,
+     "u": "?ch=12",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 13,
+     "u": "?ch=13",
      "d": "2026-12-15"
     }
    ],
