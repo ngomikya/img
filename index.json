@@ -1,5 +1,5 @@
 {
- "total": 205,
+ "total": 206,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -10369,6 +10369,53 @@
     {
      "n": 181,
      "u": "?ch=181",
+     "d": "2026-12-15"
+    }
+   ],
+   "upd": "2026-12-15"
+  },
+  {
+   "slug": "miss-ji-hye-uncool",
+   "title": "Miss Ji-Hye, The Uncool Adult",
+   "folder": "komik",
+   "komikup_slug": "miss-ji-hye-the-uncool-adult",
+   "mangaupdates": {
+    "series_id": 15115814909,
+    "title": "Miss Ji-Hye, the Uncool Adult",
+    "matched_title": "Miss Ji-Hye, the Uncool Adult",
+    "url": "https://www.mangaupdates.com/series/6xzkdfh/miss-ji-hye-the-uncool-adult",
+    "type": "Manhwa",
+    "year": "2026"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/06/04/20260604224512_f097f9ce7ecbbe63_61008515.webp",
+   "alt_title": "Nona Ji-Hye, Orang Dewasa yang Tak Keren",
+   "genres": [
+    "Comedy",
+    "Drama",
+    "Romance"
+   ],
+   "synopsis": "Ji-Hye, karyawan kantoran awal 30-an yang dianggap ketinggalan tren, terjebak di antara tuntutan kerja dan kultur pop yang berubah cepat. Ia dipaksa jadi mentor tim intern Gen Z, memicu serangkaian momen canggung yang bikin cringe sekaligus hangat. Dari salah paham soal meme sampai presentasi yang berujung kacau, Ji-Hye belajar bahwa pengalaman hidupnya bukan kelemahan, melainkan kompas.\nKetika proyek besar kantor mengancam kariernya, Ji-Hye menata ulang cara kerja, merangkul masukan anak muda, dan berdamai dengan masa lalu yang membuatnya ragu. Persahabatan, sedikit romansa, dan keberanian untuk jujur pada diri sendiri menjadi kunci. Pada akhirnya, Ji-Hye menyadari arti keren bukan soal mengikuti tren, melainkan berani memilih jalannya sendiri.",
+   "total_chapters": 29,
+   "missing_chapters": [],
+   "latest": {
+    "n": 28,
+    "u": "?ch=28",
+    "d": "2026-12-15"
+   },
+   "last3": [
+    {
+     "n": 26,
+     "u": "?ch=26",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 27,
+     "u": "?ch=27",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 28,
+     "u": "?ch=28",
      "d": "2026-12-15"
     }
    ],
