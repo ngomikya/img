@@ -1,5 +1,5 @@
 {
- "total": 265,
+ "total": 266,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -13286,6 +13286,56 @@
     {
      "n": 23,
      "u": "?ch=23",
+     "d": "2026-12-15"
+    }
+   ],
+   "upd": "2026-12-15"
+  },
+  {
+   "slug": "apex-future-martial-arts",
+   "title": "Apex Future Martial Arts",
+   "folder": "komik",
+   "komikup_slug": "apex-future-martial-arts",
+   "mangaupdates": {
+    "series_id": 22904829999,
+    "title": "Log into the Future",
+    "matched_title": "Apex Future Martial Arts",
+    "url": "https://www.mangaupdates.com/series/aisxzxr/log-into-the-future",
+    "type": "Manhua",
+    "year": "2022"
+   },
+   "cover": "https://thumbnail.komiku.org/uploads/manga/apex-future-martial-arts/manga_thumbnail-Apex-Future-Martial-Arts-1.jpg",
+   "alt_title": "Seni Bela Diri Masa Depan Apex",
+   "genres": [
+    "Action",
+    "Drama",
+    "Fantasy",
+    "Harem",
+    "Martial Arts",
+    "Shounen"
+   ],
+   "synopsis": "Apex Future Martial Arts mengikuti perjalanan seorang pemuda berbakat yang terjun ke dunia seni bela diri masa depan, di mana teknologi dan kemampuan fisik bersatu untuk menciptakan pertarungan yang luar biasa. Dalam usahanya untuk menjadi yang terbaik, ia harus menghadapi berbagai lawan hebat serta menguasai teknik-teknik baru yang belum pernah dilihat sebelumnya.\n\nSelain itu, cerita ini juga menyoroti perjuangan karakter utama dalam menjaga nilai-nilai dan integritasnya di tengah persaingan yang semakin ketat. Dengan kombinasi antara seni bela diri tradisional dan teknologi modern, komik ini menampilkan aksi penuh strategi dan emosi yang kuat dari para petarung di era masa depan.",
+   "total_chapters": 375,
+   "missing_chapters": [],
+   "latest": {
+    "n": 375,
+    "u": "?ch=375",
+    "d": "2026-12-15"
+   },
+   "last3": [
+    {
+     "n": 373,
+     "u": "?ch=373",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 374,
+     "u": "?ch=374",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 375,
+     "u": "?ch=375",
      "d": "2026-12-15"
     }
    ],
