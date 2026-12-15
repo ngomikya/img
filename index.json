@@ -1,5 +1,5 @@
 {
- "total": 351,
+ "total": 352,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -18006,6 +18006,59 @@
     {
      "n": 38,
      "u": "?ch=38",
+     "d": "2026-12-15"
+    }
+   ],
+   "upd": "2026-12-15"
+  },
+  {
+   "slug": "warrior-grandpa-supreme",
+   "title": "Warrior Grandpa and Supreme Granddaughter",
+   "folder": "komik",
+   "komikup_slug": "warrior-grandpa-and-supreme-granddaughter",
+   "mangaupdates": {
+    "series_id": 10887543492,
+    "title": "Warrior Grandpa and His Supreme Granddaughter",
+    "matched_title": "Warrior Grandpa and Supreme Granddaughter",
+    "url": "https://www.mangaupdates.com/series/5025ubo/warrior-grandpa-and-his-supreme-granddaughter",
+    "type": "Manhwa",
+    "year": "2023"
+   },
+   "cover": "https://thumbnail.komiku.org/uploads/manga/warrior-grandpa-and-supreme-granddaughter/manga_thumbnail-Head-Warrior-Grandpa-and-Supreme-Granddaughter.jpg",
+   "alt_title": "Kakek Pejuang dan Cucu Perempuan Tertinggi",
+   "genres": [
+    "Action",
+    "Comedy",
+    "Drama",
+    "Fantasy",
+    "Historical",
+    "Martial Arts",
+    "Shounen",
+    "Slice of Life",
+    "Tragedy"
+   ],
+   "synopsis": "Cerita ini mengikuti petualangan seorang kakek yang merupakan pejuang ulung dari masa lalu dan cucunya yang memiliki kemampuan luar biasa. Mereka bersatu untuk menghadapi ancaman yang membahayakan dunia mereka, menggunakan kecerdasan dan kekuatan masing-masing untuk melindungi orang-orang yang mereka cintai. Meskipun ada perbedaan usia dan pengalaman, hubungan mereka tumbuh semakin kuat seiring mereka melewati berbagai rintangan dan musuh yang tangguh.\n\nSelain aksi dan pertarungan yang mendebarkan, cerita ini juga menampilkan dinamika keluarga yang hangat dan penuh kasih. Cucu perempuan tertinggi berhasil memadukan tradisi leluhur dengan pemikiran modern, memberikan sentuhan segar pada perjuangan sang kakek. Bersama, mereka mengajarkan nilai keberanian, kerja sama, dan pengorbanan dalam menghadapi masa depan yang tidak pasti.",
+   "total_chapters": 113,
+   "missing_chapters": [],
+   "latest": {
+    "n": 116,
+    "u": "?ch=116",
+    "d": "2026-12-15"
+   },
+   "last3": [
+    {
+     "n": 111,
+     "u": "?ch=111",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 112,
+     "u": "?ch=112",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 116,
+     "u": "?ch=116",
      "d": "2026-12-15"
     }
    ],
