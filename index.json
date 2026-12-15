@@ -1,5 +1,5 @@
 {
- "total": 316,
+ "total": 317,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -15742,6 +15742,56 @@
     {
      "n": 39,
      "u": "?ch=39",
+     "d": "2026-12-15"
+    }
+   ],
+   "upd": "2026-12-15"
+  },
+  {
+   "slug": "celestial-cosmos",
+   "title": "Celestial in the Cosmos",
+   "folder": "komik",
+   "komikup_slug": "celestial-in-the-cosmos",
+   "mangaupdates": {
+    "series_id": 8978227651,
+    "title": "Celestial in the Cosmos",
+    "matched_title": "Celestial in the Cosmos",
+    "url": "https://www.mangaupdates.com/series/44heksj/celestial-in-the-cosmos",
+    "type": "Manhua",
+    "year": "2026"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/10/21/20261021203014_c94f19e581921b71_145ca817.jpg",
+   "alt_title": "Sang Celestial di Jagat Raya",
+   "genres": [
+    "Action",
+    "Drama",
+    "Fantasy",
+    "Martial Arts",
+    "Sci-fi",
+    "Shounen"
+   ],
+   "synopsis": "Di tengah masa depan ketika manusia telah menjelajah berbagai planet, seorang teknisi muda bernama Aruna menemukan sinyal misterius dari wilayah kosmos yang belum dipetakan. Sinyal itu membawanya pada jejak sebuah peradaban kuno dan sosok celestial yang dipercaya mampu menjaga keseimbangan seluruh galaksi.\n\nBersama kru kecil yang memiliki tujuan masing-masing, Aruna memulai perjalanan melintasi nebula, reruntuhan bintang, dan koloni yang terancam perang. Namun, semakin dekat ia pada sumber sinyal tersebut, semakin jelas bahwa kekuatan celestial itu bukan sekadar penyelamat. Aruna harus memilih antara menyelamatkan umat manusia atau mengungkap kebenaran yang dapat mengubah tatanan jagat raya selamanya.",
+   "total_chapters": 15,
+   "missing_chapters": [],
+   "latest": {
+    "n": 15,
+    "u": "?ch=15",
+    "d": "2026-12-15"
+   },
+   "last3": [
+    {
+     "n": 13,
+     "u": "?ch=13",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 14,
+     "u": "?ch=14",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 15,
+     "u": "?ch=15",
      "d": "2026-12-15"
     }
    ],
