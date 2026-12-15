@@ -1,5 +1,5 @@
 {
- "total": 172,
+ "total": 173,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -8560,6 +8560,54 @@
     {
      "n": 7,
      "u": "?ch=7",
+     "d": "2026-12-15"
+    }
+   ],
+   "upd": "2026-12-15"
+  },
+  {
+   "slug": "husband-thief",
+   "title": "Husband Thief",
+   "folder": "komik",
+   "komikup_slug": "husband-thief",
+   "mangaupdates": {
+    "series_id": 19725243648,
+    "title": "Husband Thief",
+    "matched_title": "Husband Thief",
+    "url": "https://www.mangaupdates.com/series/927wfeo/husband-thief",
+    "type": "Manhwa",
+    "year": "2026"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/06/02/20260602101518_fdac583c5de9d712_6e2e568d.jpg",
+   "alt_title": "Perebut Suami",
+   "genres": [
+    "Drama",
+    "Fantasy",
+    "Josei",
+    "Romance"
+   ],
+   "synopsis": "Naya Atmadja, perencana pernikahan paling hits di kotanya, mendadak viral karena tuduhan jadi perebut suami klien. Dalam semalam, endorsement bubar, akun dibanjiri hujatan, dan kontrak dicabut. Merasa dijebak, Naya menelusuri jejak rumor yang selalu muncul di momen krusial. Ia bertemu Arga Prasetyo, pengacara perceraian yang sinis tapi tajam, yang punya arsip klien tertaut ke pola serupa. Keduanya sepakat kerja sama: membersihkan nama Naya sambil membongkar jaringan yang diduga menjual formula menggoda dan memecah rumah tangga demi cuan.\n\nMasuk ke lingkaran eksklusif para socialite, Naya memerankan peran yang dunia maya sudah tempelkan padanya, sembari merekam bukti. Semakin dalam, semakin jelas sosok bayangan bernama Venus yang mengorkestrasi drama demi viralisasi dan sponsor gelap. Di tengah misi, Naya dan Arga dipaksa menghadapi luka pribadi tentang kepercayaan dan komitmen, sementara benih perasaan ikut tumbuh. Saat identitas Venus hampir terkuak, Naya menemukan kaitan mengejutkan dengan keluarganya sendiri. Ia harus memilih antara melindungi masa lalu atau menyalakan lampu sorot ke kebenaran, apa pun harganya.",
+   "total_chapters": 45,
+   "missing_chapters": [],
+   "latest": {
+    "n": 45,
+    "u": "?ch=45",
+    "d": "2026-12-15"
+   },
+   "last3": [
+    {
+     "n": 43,
+     "u": "?ch=43",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 44,
+     "u": "?ch=44",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 45,
+     "u": "?ch=45",
      "d": "2026-12-15"
     }
    ],
