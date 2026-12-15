@@ -1,5 +1,5 @@
 {
- "total": 317,
+ "total": 318,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -15792,6 +15792,53 @@
     {
      "n": 15,
      "u": "?ch=15",
+     "d": "2026-12-15"
+    }
+   ],
+   "upd": "2026-12-15"
+  },
+  {
+   "slug": "kidnapped-dragons",
+   "title": "Kidnapped Dragons",
+   "folder": "komik",
+   "komikup_slug": "kidnapped-dragons",
+   "mangaupdates": {
+    "series_id": 29491001037,
+    "title": "Dragonnap",
+    "matched_title": "Kidnapped Dragons",
+    "url": "https://www.mangaupdates.com/series/djq6i19/dragonnap",
+    "type": "Manhwa",
+    "year": "2025"
+   },
+   "cover": "https://thumbnail.komiku.org/img/upload/kidnapped_dragons/img_693d229aa7b428.37751037.jpg",
+   "alt_title": "Naga yang Diculik",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy"
+   ],
+   "synopsis": "Komik ini mengikuti petualangan seorang pemuda yang tanpa sengaja menemukan sekelompok naga yang telah diculik dari habitat aslinya. Saat ia mencoba mengungkap misteri di balik penculikan ini, ia menghadapi berbagai konflik dengan pihak-pihak yang ingin memanfaatkan kekuatan naga untuk tujuan gelap.\n\nDalam perjalanannya, sang tokoh utama membangun ikatan kuat dengan para naga dan secara perlahan membuka rahasia dunia yang penuh makhluk fantastis. Kisah ini menggabungkan elemen aksi, persahabatan, dan perjuangan untuk melindungi yang lemah di tengah bahaya yang mengancam keseimbangan alam.",
+   "total_chapters": 72,
+   "missing_chapters": [],
+   "latest": {
+    "n": 72,
+    "u": "?ch=72",
+    "d": "2026-12-15"
+   },
+   "last3": [
+    {
+     "n": 70,
+     "u": "?ch=70",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 71,
+     "u": "?ch=71",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 72,
+     "u": "?ch=72",
      "d": "2026-12-15"
     }
    ],
