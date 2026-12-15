@@ -1,5 +1,5 @@
 {
- "total": 280,
+ "total": 281,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -14010,6 +14010,54 @@
     {
      "n": 177,
      "u": "?ch=177",
+     "d": "2026-12-15"
+    }
+   ],
+   "upd": "2026-12-15"
+  },
+  {
+   "slug": "mandragora-tte-baretara-toubatsu",
+   "title": "Mandragora tte Baretara Toubatsu desu ka?: Hana no Majo no Hohoemi wa Kanchigai no Tane o Maku",
+   "folder": "komik",
+   "komikup_slug": "mandragora-tte-baretara-toubatsu-desu-ka-hana-no-majo-no-hohoemi-wa-kanchigai-no-tane-o-maku",
+   "mangaupdates": {
+    "series_id": 54652231255,
+    "title": "Mandragora tte Baretara Toubatsu desu ka?: Hana no Majo no Hohoemi wa Kanchigai no Tane o Maku",
+    "matched_title": "Mandragora tte Baretara Toubatsu desu ka?: Hana no Majo no Hohoemi wa Kanchigai no Tane o Maku",
+    "url": "https://www.mangaupdates.com/series/p3uiziv/mandragora-tte-baretara-toubatsu-desu-ka-hana-no-majo-no-hohoemi-wa-kanchigai-no-tane-o-maku",
+    "type": "Manga",
+    "year": "2026"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/05/13/20260513163132_b3194aee653ed8b4_894e7319.jpg",
+   "alt_title": "Kalau Ketahuan Aku Mandragora, Apa Aku Akan Dibasmi? Senyum Penyihir Bunga yang Menabur Benih Kesalahpahaman",
+   "genres": [
+    "Comedy",
+    "Fantasy",
+    "Shoujo",
+    "Slice of Life"
+   ],
+   "synopsis": "Di dunia di mana makhluk ajaib diburu, seorang mandragora menyamar sebagai penyihir bunga yang kalem dan helpful. Ia membuka kios ramuan kecil di tepi kota, menyembuhkan luka dengan herbal dan menenangkan monster hutan dengan kelopak yang ia panggil. Masalahnya, legenda bilang mandragora harus ditumpas, jadi identitas aslinya wajib dirahasiakan. Setiap kali ia berusaha low profile, tindakannya justru terlihat super hebat sehingga semua orang salah paham dan menganggapnya pahlawan misterius.\nKetika seorang ksatria pemula dikirim untuk menyelidiki keberadaan mandragora di sekitar kota, ia malah terpesona oleh kebaikan sang penyihir bunga. Rangkaian misi guild, tanaman liar yang overpowered, dan momen nyaris ketahuan memicu komedi kesalahpahaman yang intens tapi wholesome. Di antara tawa dan deg-degan, sang mandragora belajar menumbuhkan keberanian untuk melindungi kebunnya, sementara benih-benih perasaan diam-diam tumbuh di hati orang-orang yang dulu siap memburunya.",
+   "total_chapters": 22,
+   "missing_chapters": [],
+   "latest": {
+    "n": 12.1,
+    "u": "?ch=12.1",
+    "d": "2026-12-15"
+   },
+   "last3": [
+    {
+     "n": 11.1,
+     "u": "?ch=11.1",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 11.2,
+     "u": "?ch=11.2",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 12.1,
+     "u": "?ch=12.1",
      "d": "2026-12-15"
     }
    ],
