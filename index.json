@@ -1,5 +1,5 @@
 {
- "total": 229,
+ "total": 230,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -11542,6 +11542,54 @@
     {
      "n": 108.1,
      "u": "?ch=108.1",
+     "d": "2026-12-15"
+    }
+   ],
+   "upd": "2026-12-15"
+  },
+  {
+   "slug": "seiken-chan-wa-kojirasete",
+   "title": "Seiken-chan wa Kojirasete Iru",
+   "folder": "komik",
+   "komikup_slug": "seiken-chan-wa-kojirasete-iru",
+   "mangaupdates": {
+    "series_id": 15874916218,
+    "title": "Seiken-chan wa Kojirasete Iru",
+    "matched_title": "Seiken-chan wa Kojirasete Iru",
+    "url": "https://www.mangaupdates.com/series/7ajijqy/seiken-chan-wa-kojirasete-iru",
+    "type": "Manga",
+    "year": "2026"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/06/13/20260613154549_b9360397f830e795_95ac070b.webp",
+   "alt_title": "Pedang Suci-chan yang Terlalu Rumit",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Comedy",
+    "Fantasy"
+   ],
+   "synopsis": "Di dunia fantasi yang penuh guild dan quest, sebuah pedang suci legendaris terbangun dengan kesadaran sendiri dan wujud gadis mungil yang disebut Seiken-chan. Ia dipasangkan dengan seorang petualang pemula yang tulus namun ceroboh. Masalahnya, Seiken-chan gampang overthinking: takut ditinggal, cemburu saat sang partner melirik senjata lain, dan kaku saat harus bersikap “pedang ideal”. Hasilnya adalah serangkaian momen kocak, pertarungan ringan, dan salah paham yang bikin hubungan mereka maju mundur tapi tetap hangat.\nSeiring naik level, duo ini menantang dungeon, menemui rekan satu tim sementara, dan berurusan dengan aturan guild yang ribet. Di tengah semua itu, Seiken-chan belajar menyeimbangkan perannya sebagai alat tempur dan sebagai individu dengan perasaan, sementara sang petualang belajar cara berkomunikasi yang jujur. Keduanya tumbuh lewat kepercayaan, timing yang pas di medan laga, dan keberanian untuk menerima kekurangan masing-masing.",
+   "total_chapters": 6,
+   "missing_chapters": [],
+   "latest": {
+    "n": 6,
+    "u": "?ch=6",
+    "d": "2026-12-15"
+   },
+   "last3": [
+    {
+     "n": 4,
+     "u": "?ch=4",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 5,
+     "u": "?ch=5",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 6,
+     "u": "?ch=6",
      "d": "2026-12-15"
     }
    ],
