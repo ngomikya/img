@@ -1,5 +1,5 @@
 {
- "total": 304,
+ "total": 305,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -15151,6 +15151,54 @@
     {
      "n": 44,
      "u": "?ch=44",
+     "d": "2026-12-15"
+    }
+   ],
+   "upd": "2026-12-15"
+  },
+  {
+   "slug": "rebel-doomsday-academy",
+   "title": "Rebel of the Doomsday Academy",
+   "folder": "komik",
+   "komikup_slug": "rebel-of-the-doomsday-academy",
+   "mangaupdates": {
+    "series_id": 17590255786,
+    "title": "Rebel of the Doomsday Academy",
+    "matched_title": "Rebel of the Doomsday Academy",
+    "url": "https://www.mangaupdates.com/series/82ws88a/rebel-of-the-doomsday-academy",
+    "type": "Manhua",
+    "year": "2026"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/10/16/20261016224511_3865545664b50216_67a62fa7.jpg",
+   "alt_title": "Pemberontak Akademi Kiamat",
+   "genres": [
+    "Action",
+    "Fantasy",
+    "School life",
+    "Shounen"
+   ],
+   "synopsis": "Di dunia yang berada di ambang kehancuran, sebuah akademi khusus didirikan untuk melatih generasi yang akan menghadapi kiamat. Para siswa dipaksa mengikuti aturan ketat, sementara kemampuan mereka terus diuji melalui misi berbahaya dan persaingan tanpa ampun. Namun, seorang siswa baru mulai menyadari bahwa akademi tersebut menyimpan rahasia besar tentang penyebab kehancuran dunia.\n\nAlih-alih menerima takdir sebagai calon penyelamat, ia memilih melawan sistem yang dianggapnya penuh manipulasi. Bersama beberapa siswa lain yang memiliki alasan masing-masing, ia berusaha membongkar kebenaran di balik akademi, para pengajarnya, dan ancaman kiamat yang terus mendekat. Setiap langkah pemberontakan membawa mereka pada bahaya yang lebih besar sekaligus membuka peluang untuk mengubah masa depan.",
+   "total_chapters": 27,
+   "missing_chapters": [],
+   "latest": {
+    "n": 27,
+    "u": "?ch=27",
+    "d": "2026-12-15"
+   },
+   "last3": [
+    {
+     "n": 25,
+     "u": "?ch=25",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 26,
+     "u": "?ch=26",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 27,
+     "u": "?ch=27",
      "d": "2026-12-15"
     }
    ],
