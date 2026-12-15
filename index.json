@@ -1,5 +1,5 @@
 {
- "total": 324,
+ "total": 325,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -16129,6 +16129,53 @@
     {
      "n": 148,
      "u": "?ch=148",
+     "d": "2026-12-15"
+    }
+   ],
+   "upd": "2026-12-15"
+  },
+  {
+   "slug": "high-martial-world-one",
+   "title": "High-Martial World: One Hand to Overwhelm Three Thousand Emperors!",
+   "folder": "komik",
+   "komikup_slug": "high-martial-world-one-hand-to-overwhelm-three-thousand-emperors",
+   "mangaupdates": {
+    "series_id": 13191372304,
+    "title": "High-Martial World: One Hand to Overwhelm Three Thousand Emperors!",
+    "matched_title": "High-Martial World: One Hand to Overwhelm Three Thousand Emperors!",
+    "url": "https://www.mangaupdates.com/series/625sw0g/high-martial-world-one-hand-to-overwhelm-three-thousand-emperors",
+    "type": "Manhua",
+    "year": "2025"
+   },
+   "cover": "https://thumbnail.komiku.org/img/upload/high-martial_world__one_hand_to_overwhelm_three_thousand_emperors_/img_6932ac75acb573.00617305.png",
+   "alt_title": "Dunia Bela Diri Tinggi: Satu Tangan Mengalahkan Tiga Ribu Kaisar",
+   "genres": [
+    "Action",
+    "Fantasy",
+    "Martial Arts"
+   ],
+   "synopsis": "Cerita ini mengikuti perjalanan seorang pendekar muda yang memiliki kekuatan luar biasa dengan satu tangan saja. Dalam dunia yang penuh dengan kaisar dan pejuang legendaris, ia berusaha menaklukkan berbagai tantangan serta musuh yang kuat demi menemukan jati dirinya dan mengungkap rahasia kekuatan terbesarnya. Dengan tekad dan semangat juang yang tak tergoyahkan, ia menghadapi pertarungan demi pertarungan yang menguji kemampuan dan keyakinannya.\n\nDi tengah perjalanan, ia bertemu dengan sekutu yang beragam dan musuh yang ingin menguasai dunia bela diri. Berbagai konflik dan intrik politik turut melibatkan dirinya dalam skala yang jauh lebih besar daripada yang pernah dibayangkan. Cerita ini sarat dengan aksi intens, strategi jitu, dan perkembangan karakter yang membuat pembaca terus penasaran dengan kelanjutan petualangannya.",
+   "total_chapters": 93,
+   "missing_chapters": [],
+   "latest": {
+    "n": 93,
+    "u": "?ch=93",
+    "d": "2026-12-15"
+   },
+   "last3": [
+    {
+     "n": 91,
+     "u": "?ch=91",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 92,
+     "u": "?ch=92",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 93,
+     "u": "?ch=93",
      "d": "2026-12-15"
     }
    ],
