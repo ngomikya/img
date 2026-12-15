@@ -1,5 +1,5 @@
 {
- "total": 186,
+ "total": 187,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -9453,6 +9453,53 @@
     {
      "n": 18,
      "u": "?ch=18",
+     "d": "2026-12-15"
+    }
+   ],
+   "upd": "2026-12-15"
+  },
+  {
+   "slug": "black-market-golden-workplace",
+   "title": "The Black Market Is a Golden Workplace",
+   "folder": "komik",
+   "komikup_slug": "the-black-market-is-a-golden-workplace",
+   "mangaupdates": {
+    "series_id": 27361362912,
+    "title": "The Dream Job Is in the Villain's House",
+    "matched_title": "The Black Market Is a Golden Workplace",
+    "url": "https://www.mangaupdates.com/series/cki8yqo/the-dream-job-is-in-the-villain-s-house",
+    "type": "Manhwa",
+    "year": "2026"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/12/12/20261212083009_fd3e89c63ac611a7_933d33cd.webp",
+   "alt_title": "Pasar Gelap Adalah Tempat Kerja Emas",
+   "genres": [
+    "Drama",
+    "Fantasy",
+    "Romance"
+   ],
+   "synopsis": "Setelah menemukan peluang yang tidak biasa, seorang tokoh utama memulai pekerjaan di dunia pasar gelap, tempat berbagai barang langka, informasi rahasia, dan transaksi berisiko tinggi diperjualbelikan. Berbeda dari bayangannya tentang organisasi kriminal, tempat itu justru menawarkan gaji besar, fasilitas menarik, serta lingkungan kerja yang tampak lebih profesional daripada perusahaan biasa.\n\nNamun, pekerjaan tersebut tidak pernah benar-benar aman. Di balik keuntungan dan kenyamanan yang menggiurkan, terdapat klien berbahaya, persaingan antar kelompok, serta rahasia besar yang dapat mengubah keseimbangan dunia. Sambil beradaptasi dengan aturan pasar gelap, tokoh utama harus membuktikan kemampuannya dan menentukan batas antara ambisi, loyalitas, dan moralitas.",
+   "total_chapters": 17,
+   "missing_chapters": [],
+   "latest": {
+    "n": 17,
+    "u": "?ch=17",
+    "d": "2026-12-15"
+   },
+   "last3": [
+    {
+     "n": 15,
+     "u": "?ch=15",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 16,
+     "u": "?ch=16",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 17,
+     "u": "?ch=17",
      "d": "2026-12-15"
     }
    ],
