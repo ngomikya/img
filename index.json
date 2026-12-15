@@ -1,5 +1,5 @@
 {
- "total": 253,
+ "total": 254,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -12707,6 +12707,56 @@
     {
      "n": 154,
      "u": "?ch=154",
+     "d": "2026-12-15"
+    }
+   ],
+   "upd": "2026-12-15"
+  },
+  {
+   "slug": "marriagetoxin",
+   "title": "Marriagetoxin",
+   "folder": "komik",
+   "komikup_slug": "marriagetoxin",
+   "mangaupdates": {
+    "series_id": 70656405072,
+    "title": "Marriagetoxin",
+    "matched_title": "Marriagetoxin",
+    "url": "https://www.mangaupdates.com/series/wgizz2o/marriagetoxin",
+    "type": "Manga",
+    "year": "2022"
+   },
+   "cover": "https://thumbnail.komiku.org/uploads/manga/marriagetoxin/manga_thumbnail-Manga-Marriagetoxin.jpg",
+   "alt_title": "Racun Pernikahan",
+   "genres": [
+    "Action",
+    "Comedy",
+    "Drama",
+    "Gender Bender",
+    "Romance",
+    "Shounen"
+   ],
+   "synopsis": "Di sebuah dunia di mana pernikahan menjadi alat politik dan kekuasaan, seorang wanita muda bernama Aria terpaksa menikah dengan pria yang dingin dan misterius bernama Leon. Perjodohan yang tidak diinginkan ini membawa Aria ke dalam dunia intrik dan bahaya yang penuh dengan rahasia tersembunyi serta konflik keluarga yang kompleks. Meski awalnya saling menjauh, mereka mulai memahami satu sama lain dan menghadapi musuh bersama, membuka lembaran baru dalam hubungan mereka.\n\nSeiring perjalanan waktu, Aria dan Leon berjuang untuk menyelamatkan cinta mereka dari racun yang tersebar di lingkungan mereka. Mereka tidak hanya harus melawan tekanan dari keluarga dan tradisi, tetapi juga menghadapi ancaman dari pihak luar yang tidak ingin mereka bahagia. Dalam proses itu, Aria menemukan kekuatan dalam dirinya yang selama ini tersembunyi, menjadikan pernikahan mereka bukan lagi sekadar ikatan, melainkan batu loncatan menuju kebebasan dan kebahagiaan sejati.",
+   "total_chapters": 186,
+   "missing_chapters": [],
+   "latest": {
+    "n": 173,
+    "u": "?ch=173",
+    "d": "2026-12-15"
+   },
+   "last3": [
+    {
+     "n": 171,
+     "u": "?ch=171",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 172,
+     "u": "?ch=172",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 173,
+     "u": "?ch=173",
      "d": "2026-12-15"
     }
    ],
