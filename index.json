@@ -1,5 +1,5 @@
 {
- "total": 339,
+ "total": 340,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -17438,6 +17438,53 @@
     {
      "n": 160,
      "u": "?ch=160",
+     "d": "2026-12-15"
+    }
+   ],
+   "upd": "2026-12-15"
+  },
+  {
+   "slug": "become-lord-cthulhu",
+   "title": "Become The Lord Of Cthulhu",
+   "folder": "komik",
+   "komikup_slug": "become-the-lord-of-cthulhu",
+   "mangaupdates": {
+    "series_id": 21317220566,
+    "title": "Becoming a Cthulhuian Overlord",
+    "matched_title": "Become the Lord of Cthulhu",
+    "url": "https://www.mangaupdates.com/series/9sjq0nq/becoming-a-cthulhuian-overlord",
+    "type": "Manhua",
+    "year": "2021"
+   },
+   "cover": "https://thumbnail.komiku.org/uploads/manga/become-the-lord-of-cthulhu/manga_thumbnail-Manhua-Become-The-Lord-Of-Cthulhu.jpg",
+   "alt_title": "Menjadi Penguasa Cthulhu",
+   "genres": [
+    "Mystery",
+    "Shounen",
+    "Supernatural"
+   ],
+   "synopsis": "Cerita ini mengikuti perjalanan seorang pemuda yang secara tak sengaja terlibat dengan kekuatan kuno dari Cthulhu. Saat menemukan artefak mistis, ia mulai mengalami kemampuan supranatural yang mengubah hidupnya secara drastis dan membawanya ke dunia lain yang penuh dengan makhluk menakutkan dan rahasia gelap.\n\nDalam usahanya mengendalikan kekuatan baru dan mempertahankan kewarasannya, ia harus menghadapi berbagai ancaman dari makhluk lain yang berusaha merebut kekuatan tersebut. Pertempuran batin dan pertempuran nyata berlangsung saat ia mencoba menjadi penguasa tak terbantahkan dari dunia tersebut sekaligus melindungi orang-orang yang ia cintai.",
+   "total_chapters": 62,
+   "missing_chapters": [],
+   "latest": {
+    "n": 62,
+    "u": "?ch=62",
+    "d": "2026-12-15"
+   },
+   "last3": [
+    {
+     "n": 60,
+     "u": "?ch=60",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 61,
+     "u": "?ch=61",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 62,
+     "u": "?ch=62",
      "d": "2026-12-15"
     }
    ],
