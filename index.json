@@ -1,5 +1,5 @@
 {
- "total": 319,
+ "total": 320,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -15886,6 +15886,54 @@
     {
      "n": 27,
      "u": "?ch=27",
+     "d": "2026-12-15"
+    }
+   ],
+   "upd": "2026-12-15"
+  },
+  {
+   "slug": "married-dragon-killed",
+   "title": "I Married the Dragon I Killed",
+   "folder": "komik",
+   "komikup_slug": "i-married-the-dragon-i-killed",
+   "mangaupdates": {
+    "series_id": 60245310503,
+    "title": "I Married the Dragon I Killed",
+    "matched_title": "I Married the Dragon I Killed",
+    "url": "https://www.mangaupdates.com/series/roci33b/i-married-the-dragon-i-killed",
+    "type": "Manhwa",
+    "year": "2026"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/07/21/20260721121542_0d2e2d7c3b698950_1e6ec851.webp",
+   "alt_title": "Aku Menikahi Naga yang Kubunuh",
+   "genres": [
+    "Action",
+    "Fantasy",
+    "Magic",
+    "Shounen"
+   ],
+   "synopsis": "Setelah menumbangkan naga terakhir yang meneror perbatasan, seorang ksatria muda bernama Rhea mendapati kemenangannya memicu kutukan darah kuno. Alih-alih lenyap, roh sang naga terikat pada dirinya dan bangkit kembali dalam wujud manusia bernama Aster. Demi mencegah perang antara manusia dan kaum naga, penguasa kerajaan menetapkan pernikahan paksa sebagai perjanjian damai. Rhea yang tegas dan Aster yang tajam lidah terjebak dalam rumah tangga kontrak dengan aturan sihir yang tidak bisa dilanggar.\nDi balik status pasangan dadakan, keduanya harus bekerja sama mengurai mantra yang menyatukan jiwa mereka. Intrik istana, perburuan artefak, hingga rahasia masa lalu menguji batas kepercayaan. Dari obrolan tengah malam sampai duel melawan pemburu bayaran, hubungan mereka tumbuh pelan namun pasti. Saat retakan sihir di langit mulai melebar, Rhea dan Aster dihadapkan pada pilihan sulit: memutus ikatan dan kehilangan sebagian diri, atau menerima takdir baru yang mungkin menyelamatkan dunia sekaligus hati mereka.",
+   "total_chapters": 26,
+   "missing_chapters": [],
+   "latest": {
+    "n": 26,
+    "u": "?ch=26",
+    "d": "2026-12-15"
+   },
+   "last3": [
+    {
+     "n": 24,
+     "u": "?ch=24",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 25,
+     "u": "?ch=25",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 26,
+     "u": "?ch=26",
      "d": "2026-12-15"
     }
    ],
