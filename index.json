@@ -1,5 +1,5 @@
 {
- "total": 236,
+ "total": 237,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -11880,6 +11880,53 @@
     {
      "n": 24,
      "u": "?ch=24",
+     "d": "2026-12-15"
+    }
+   ],
+   "upd": "2026-12-15"
+  },
+  {
+   "slug": "cruelty-salvation",
+   "title": "The Cruelty of Salvation",
+   "folder": "komik",
+   "komikup_slug": "the-cruelty-of-salvation",
+   "mangaupdates": {
+    "series_id": 46172900937,
+    "title": "The Cruelty of Salvation",
+    "matched_title": "The Cruelty of Salvation",
+    "url": "https://www.mangaupdates.com/series/l7m5idl/the-cruelty-of-salvation",
+    "type": "Manhwa",
+    "year": "2025"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/12/11/20261211154525_d3f2fb73c7620d67_453c5007.webp",
+   "alt_title": "Kekejaman Keselamatan",
+   "genres": [
+    "Drama",
+    "Fantasy",
+    "Romance"
+   ],
+   "synopsis": "Di sebuah kota yang terus dilanda bencana, keselamatan hanya bisa diperoleh melalui sebuah ritual misterius. Nara, seorang remaja yang kehilangan keluarganya, menemukan bahwa ritual tersebut tidak benar-benar menyelamatkan manusia. Setiap orang yang terpilih harus mengorbankan ingatan, emosi, atau seseorang yang mereka cintai demi memperpanjang hidup masyarakat.\n\nSaat Nara mengetahui bahwa dirinya adalah kunci dari ritual berikutnya, ia mulai mempertanyakan arti keselamatan yang selama ini diagungkan. Bersama sekelompok penyintas dengan masa lalu kelam, ia berusaha membongkar rahasia di balik sistem tersebut. Namun, semakin dekat mereka pada kebenaran, semakin jelas bahwa menghentikan ritual dapat membawa kehancuran bagi semua orang.",
+   "total_chapters": 30,
+   "missing_chapters": [],
+   "latest": {
+    "n": 30,
+    "u": "?ch=30",
+    "d": "2026-12-15"
+   },
+   "last3": [
+    {
+     "n": 28,
+     "u": "?ch=28",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 29,
+     "u": "?ch=29",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 30,
+     "u": "?ch=30",
      "d": "2026-12-15"
     }
    ],
