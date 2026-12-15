@@ -1,5 +1,5 @@
 {
- "total": 325,
+ "total": 326,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -16176,6 +16176,53 @@
     {
      "n": 93,
      "u": "?ch=93",
+     "d": "2026-12-15"
+    }
+   ],
+   "upd": "2026-12-15"
+  },
+  {
+   "slug": "shiryoumajutsu-no-yougisha",
+   "title": "Shiryoumajutsu no Yougisha",
+   "folder": "komik",
+   "komikup_slug": "shiryoumajutsu-no-yougisha",
+   "mangaupdates": {
+    "series_id": 76493845873,
+    "title": "Shiryou Majutsu no Yougisha",
+    "matched_title": "Shiryoumajutsu no Yougisha",
+    "url": "https://www.mangaupdates.com/series/z52gl81/shiryou-majutsu-no-yougisha",
+    "type": "Manga",
+    "year": "2024"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/12/03/20261203193011_8f567ee14296529b_04e3758d.webp",
+   "alt_title": "Manga",
+   "genres": [
+    "Fantasy",
+    "Romance",
+    "Shounen"
+   ],
+   "synopsis": "",
+   "total_chapters": 6,
+   "missing_chapters": [],
+   "latest": {
+    "n": 6,
+    "u": "?ch=6",
+    "d": "2026-12-15"
+   },
+   "last3": [
+    {
+     "n": 4,
+     "u": "?ch=4",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 5,
+     "u": "?ch=5",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 6,
+     "u": "?ch=6",
      "d": "2026-12-15"
     }
    ],
