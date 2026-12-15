@@ -1,5 +1,5 @@
 {
- "total": 189,
+ "total": 190,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -9599,6 +9599,53 @@
     {
      "n": 43,
      "u": "?ch=43",
+     "d": "2026-12-15"
+    }
+   ],
+   "upd": "2026-12-15"
+  },
+  {
+   "slug": "chronicles-demon-faction",
+   "title": "Chronicles of the Demon Faction",
+   "folder": "komik",
+   "komikup_slug": "chronicles-of-the-demon-faction",
+   "mangaupdates": {
+    "series_id": 45403722734,
+    "title": "Chronicles of the Demon Faction",
+    "matched_title": "Chronicles of the Demon Faction",
+    "url": "https://www.mangaupdates.com/series/kuw7coe/chronicles-of-the-demon-faction",
+    "type": "Manhwa",
+    "year": "2023"
+   },
+   "cover": "https://thumbnail.komiku.org/uploads/manga/chronicles-of-the-demon-faction/manga_thumbnail-Head-Chronicles-of-the-Demon-Faction.jpg",
+   "alt_title": "Kronik Faksi Iblis",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Demons"
+   ],
+   "synopsis": "Di dunia yang terjerat konflik antara manusia dan makhluk iblis, seorang pemuda yang awalnya biasa menemukan dirinya terjebak dalam peperangan besar antar faksi. Ia harus belajar mengendalikan kekuatan baru yang diwariskan dari leluhurnya untuk melindungi orang-orang yang dicintainya dan menemukan kebenaran di balik asal usul konflik tersebut. \n\nDalam perjalanan yang penuh tantangan ini, dia tidak hanya menghadapi musuh eksternal tetapi juga perjuangan internal untuk mengatasi keraguan dan ketakutan. Setiap keputusan membawa konsekuensi besar yang bisa mengubah nasib dunia selamanya, membuatnya harus bertindak dengan bijak dan penuh keberanian.",
+   "total_chapters": 200,
+   "missing_chapters": [],
+   "latest": {
+    "n": 200,
+    "u": "?ch=200",
+    "d": "2026-12-15"
+   },
+   "last3": [
+    {
+     "n": 198,
+     "u": "?ch=198",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 199,
+     "u": "?ch=199",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 200,
+     "u": "?ch=200",
      "d": "2026-12-15"
     }
    ],
