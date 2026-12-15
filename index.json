@@ -1,5 +1,5 @@
 {
- "total": 321,
+ "total": 322,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -15983,6 +15983,58 @@
     {
      "n": 26,
      "u": "?ch=26",
+     "d": "2026-12-15"
+    }
+   ],
+   "upd": "2026-12-15"
+  },
+  {
+   "slug": "took-over-academy-single",
+   "title": "I Took over The Academy With a Single Sashimi Knife",
+   "folder": "komik",
+   "komikup_slug": "i-took-over-the-academy-with-a-single-sashimi-knife",
+   "mangaupdates": {
+    "series_id": 10381352233,
+    "title": "The Academy's Sashimi Sword Master",
+    "matched_title": "I Took Over the Academy With a Single Sashimi Knife",
+    "url": "https://www.mangaupdates.com/series/4rosend/the-academy-s-sashimi-sword-master",
+    "type": "Manhwa",
+    "year": "2024"
+   },
+   "cover": "https://thumbnail.komiku.org/uploads/manga/i-took-over-the-academy-with-a-single-sashimi-knife/manga_thumbnail-A2-I-Took-over-The-Academy-With-a-Single-Sashimi-Knife.jpg",
+   "alt_title": "Aku Menguasai Akademi dengan Sebilah Pisau Sashimi",
+   "genres": [
+    "Action",
+    "Drama",
+    "Fantasy",
+    "School life",
+    "Seinen"
+   ],
+   "synopsis": "Di dunia di mana kekuatan dan keterampilan menentukan status seseorang, seorang murid biasa menemukan dirinya dengan sebuah pisau sashimi yang memiliki kekuatan luar biasa. Dengan senjata yang tidak biasa ini, ia mulai menaklukkan berbagai tantangan di akademi elit tempatnya belajar. Perjalanan ini tidak hanya menguji kemampuannya, tetapi juga mengubah pandangannya tentang kekuasaan dan keadilan.\n\nSepanjang perjalanan, ia bertemu dengan teman dan musuh yang kuat serta menghadapi konspirasi yang mengancam keseimbangan akademi. Dengan kecerdikan dan keuletannya, sang protagonis harus menguasai seni bertarung yang unik dan mengungkap misteri di balik kekuatan pisau sashimi tersebut, demi mengubah nasib dirinya dan seluruh dunia akademi.",
+   "total_chapters": 88,
+   "missing_chapters": [
+    49.5,
+    57.2
+   ],
+   "latest": {
+    "n": 91,
+    "u": "?ch=91",
+    "d": "2026-12-15"
+   },
+   "last3": [
+    {
+     "n": 86,
+     "u": "?ch=86",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 89,
+     "u": "?ch=89",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 91,
+     "u": "?ch=91",
      "d": "2026-12-15"
     }
    ],
