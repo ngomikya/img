@@ -1,5 +1,5 @@
 {
- "total": 171,
+ "total": 172,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -8512,6 +8512,54 @@
     {
      "n": 22,
      "u": "?ch=22",
+     "d": "2026-12-15"
+    }
+   ],
+   "upd": "2026-12-15"
+  },
+  {
+   "slug": "hoshikita-kirara-wa-kiramekitai",
+   "title": "Hoshikita Kirara wa Kiramekitai!",
+   "folder": "komik",
+   "komikup_slug": "hoshikita-kirara-wa-kiramekitai",
+   "mangaupdates": {
+    "series_id": 57603533632,
+    "title": "Hoshikita Kirara wa Kiramekitai!",
+    "matched_title": "Hoshikita Kirara wa Kiramekitai!",
+    "url": "https://www.mangaupdates.com/series/qgnnn0g/hoshikita-kirara-wa-kiramekitai",
+    "type": "Manga",
+    "year": "2026"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/10/10/20261010150008_5e21bc2b5235d5f8_dcaba2bf.webp",
+   "alt_title": "Hoshikita Kirara Ingin Bersinar!",
+   "genres": [
+    "Comedy",
+    "Romance",
+    "School life",
+    "Slice of Life"
+   ],
+   "synopsis": "Belum ada isi.\n\nBelum ada isi.",
+   "total_chapters": 8,
+   "missing_chapters": [],
+   "latest": {
+    "n": 7,
+    "u": "?ch=7",
+    "d": "2026-12-15"
+   },
+   "last3": [
+    {
+     "n": 5.2,
+     "u": "?ch=5.2",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 6,
+     "u": "?ch=6",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 7,
+     "u": "?ch=7",
      "d": "2026-12-15"
     }
    ],
