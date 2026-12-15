@@ -1,5 +1,5 @@
 {
- "total": 354,
+ "total": 355,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -18155,6 +18155,53 @@
     {
      "n": 122,
      "u": "?ch=122",
+     "d": "2026-12-15"
+    }
+   ],
+   "upd": "2026-12-15"
+  },
+  {
+   "slug": "monsters-fight-monsters",
+   "title": "Monsters Fight Monsters",
+   "folder": "komik",
+   "komikup_slug": "monsters-fight-monsters",
+   "mangaupdates": {
+    "series_id": 929881383,
+    "title": "Monsters Fight Monsters",
+    "matched_title": "Monsters Fight Monsters",
+    "url": "https://www.mangaupdates.com/series/0fdml2f/monsters-fight-monsters",
+    "type": "Manhwa",
+    "year": "2026"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/06/22/20260622224522_dcba50dc59813c42_fc069bcd.jpg",
+   "alt_title": "Monster Lawan Monster",
+   "genres": [
+    "Action",
+    "Fantasy",
+    "Shounen"
+   ],
+   "synopsis": "Di sebuah metropolis yang terus berjaga, amarah dan rasa takut manusia kadang mewujud sebagai makhluk buas bernama Rengkah. Satu-satunya cara menahan mereka adalah mengadu dengan makhluk lain yang bisa dikontrak melalui ikatan jiwa. Raka, kurir malam yang terbiasa jalan sunyi, tanpa sengaja menyatu dengan entitas kuno bernama Kheir. Ikatan itu memaksanya masuk ke jaringan resmi para Binder, tempat duel tak hanya soal otot, tetapi taktik, kepercayaan, dan harga diri.\n\nSemakin jauh Raka melangkah, semakin jelas bahwa pertempuran di jalanan hanya permukaan. Ada korporasi keamanan yang merawat ketakutan publik, promotor laga yang memonetisasi kekacauan, dan faksi Binder yang bermain aturan sendiri. Saat ledakan Rengkah skala kota dipicu oleh amuk kolektif, Raka dan Kheir harus memilih antara mengikuti sistem yang membesarkan mereka atau membongkarnya, sambil menjaga batas tipis antara melindungi dan menjadi ancaman.",
+   "total_chapters": 54,
+   "missing_chapters": [],
+   "latest": {
+    "n": 54,
+    "u": "?ch=54",
+    "d": "2026-12-15"
+   },
+   "last3": [
+    {
+     "n": 52,
+     "u": "?ch=52",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 53,
+     "u": "?ch=53",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 54,
+     "u": "?ch=54",
      "d": "2026-12-15"
     }
    ],
