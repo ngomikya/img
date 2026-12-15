@@ -1,5 +1,5 @@
 {
- "total": 232,
+ "total": 233,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -11687,6 +11687,57 @@
     {
      "n": 61,
      "u": "?ch=61",
+     "d": "2026-12-15"
+    }
+   ],
+   "upd": "2026-12-15"
+  },
+  {
+   "slug": "jashin-no-kusogaki",
+   "title": "Jashin no Kusogaki",
+   "folder": "komik",
+   "komikup_slug": "jashin-no-kusogaki",
+   "mangaupdates": {
+    "series_id": 23269542354,
+    "title": "Jashin no Kusogaki",
+    "matched_title": "Jashin no Kusogaki",
+    "url": "https://www.mangaupdates.com/series/aou31si/jashin-no-kusogaki",
+    "type": "Manga",
+    "year": "2026"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/12/11/20261211160024_8a04c3026c1ab517_3a159ead.png",
+   "alt_title": "Bocah Brengsek Sang Dewa Jahat",
+   "genres": [
+    "Comedy",
+    "Ecchi",
+    "Fantasy",
+    "Romance",
+    "Seinen",
+    "Slice of Life",
+    "Supernatural"
+   ],
+   "synopsis": "Belum ada isi.\n\nBelum ada isi.",
+   "total_chapters": 6,
+   "missing_chapters": [],
+   "latest": {
+    "n": 6,
+    "u": "?ch=6",
+    "d": "2026-12-15"
+   },
+   "last3": [
+    {
+     "n": 4,
+     "u": "?ch=4",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 5,
+     "u": "?ch=5",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 6,
+     "u": "?ch=6",
      "d": "2026-12-15"
     }
    ],
