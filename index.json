@@ -1,5 +1,5 @@
 {
- "total": 220,
+ "total": 221,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -11101,6 +11101,54 @@
     {
      "n": 291,
      "u": "?ch=291",
+     "d": "2026-12-15"
+    }
+   ],
+   "upd": "2026-12-15"
+  },
+  {
+   "slug": "moto-tansakusha-no-ojii",
+   "title": "Moto Tansakusha no Ojii-chan: Mago ni Segamarete Dungeon Haishin o Hajimeta njaga, Nazeka Bazuriotta wai",
+   "folder": "komik",
+   "komikup_slug": "moto-tansakusha-no-ojii-chan-mago-ni-segamarete-dungeon-haishin-o-hajimeta-njaga-nazeka-bazuriotta-wai",
+   "mangaupdates": {
+    "series_id": 26701136477,
+    "title": "Moto Tansakusha no Ojii-chan: Mago ni Segamarete Dungeon Haishin o Hajimeta njaga, Nazeka Bazuriotta wai",
+    "matched_title": "Moto Tansakusha no Ojii-chan: Mago ni Segamarete Dungeon Haishin o Hajimeta njaga, Nazeka Bazuriotta wai",
+    "url": "https://www.mangaupdates.com/series/c9l60rh/moto-tansakusha-no-ojii-chan-mago-ni-segamarete-dungeon-haishin-o-hajimeta-njaga-nazeka-bazuriotta-wai",
+    "type": "Manga",
+    "year": "2025"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/10/16/20261016223032_4e929e3e21026c3f_a9048b94.webp",
+   "alt_title": "Kakek Mantan Penjelajah: Dipaksa Cucu, Ia Mulai Siaran Langsung dari Dungeon, tetapi Entah Kenapa Jadi Viral",
+   "genres": [
+    "Adventure",
+    "Comedy",
+    "Fantasy",
+    "Shounen"
+   ],
+   "synopsis": "Seorang kakek yang pernah menjadi penjelajah dungeon menjalani masa pensiun dengan tenang. Namun, sang cucu membujuknya untuk memulai siaran langsung dari dungeon demi menarik perhatian penonton. Dengan pengalaman bertahun-tahun, kemampuan bertarung yang luar biasa, dan gaya bicara yang santai, ia menghadapi monster serta berbagai jebakan seolah semua itu hanyalah rutinitas biasa.\n\nTanpa disadari, siaran tersebut meledak dan membuat sang kakek menjadi sensasi di internet. Penonton terpukau oleh aksinya, sementara para petualang muda mulai menyadari bahwa sosok lansia itu menyimpan kekuatan dan pengalaman yang jauh di atas dugaan mereka. Dari konten iseng bersama cucu, petualangannya berubah menjadi fenomena yang menghibur sekaligus mengungkap kisah masa lalunya.",
+   "total_chapters": 18,
+   "missing_chapters": [],
+   "latest": {
+    "n": 14.1,
+    "u": "?ch=14.1",
+    "d": "2026-12-15"
+   },
+   "last3": [
+    {
+     "n": 13.1,
+     "u": "?ch=13.1",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 13.2,
+     "u": "?ch=13.2",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 14.1,
+     "u": "?ch=14.1",
      "d": "2026-12-15"
     }
    ],
