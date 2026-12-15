@@ -1,5 +1,5 @@
 {
- "total": 174,
+ "total": 175,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -8659,6 +8659,54 @@
     {
      "n": 120,
      "u": "?ch=120",
+     "d": "2026-12-15"
+    }
+   ],
+   "upd": "2026-12-15"
+  },
+  {
+   "slug": "dad-strongest-under-heaven",
+   "title": "My Dad Is The Strongest Under Heaven",
+   "folder": "komik",
+   "komikup_slug": "my-dad-is-the-strongest-under-heaven",
+   "mangaupdates": {
+    "series_id": 66902287686,
+    "title": "My Dad Is the Zenith",
+    "matched_title": "My Dad Is the Strongest Under Heaven",
+    "url": "https://www.mangaupdates.com/series/uqfw7k6/my-dad-is-the-zenith",
+    "type": "Manhwa",
+    "year": "2026"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/08/16/20260816173011_03ba2cb2765510a3_6cfbab62.jpg",
+   "alt_title": "Ayahku adalah yang Terkuat di Bawah Langit",
+   "genres": [
+    "Action",
+    "Martial Arts",
+    "Murim",
+    "Slice of Life"
+   ],
+   "synopsis": "Sejak kecil, aku cuma tahu ayah sebagai pria santai yang kerja serabutan dan selalu melarangku pamer. Begitu aku masuk sekte untuk mengejar mimpiku, baru kebongkar kalau semua tetua dan bandit yang sok galak itu diam-diam takut pada satu nama yang sama. Ternyata ayahku adalah legenda hidup dunia persilatan, sosok yang konon tak pernah kalah dan memilih hidup sederhana agar aku bisa tumbuh normal.\nSaat musuh-musuh lama mulai bergerak dan turnamen antar sekte memanas, ayah terus mendorongku naik ring dengan kekuatanku sendiri, turun tangan hanya ketika nyawaku benar-benar terancam. Dari duel kocak sampai baku hantam level langit, aku belajar bahwa menjadi kuat bukan sekadar menghajar lawan, tapi berani bertanggung jawab. Di balik semua tawa, rahasia masa lalu ayah perlahan terkuak, dan hubunganku dengan beliau berubah dari bergantung menjadi berdampingan.",
+   "total_chapters": 41,
+   "missing_chapters": [],
+   "latest": {
+    "n": 41,
+    "u": "?ch=41",
+    "d": "2026-12-15"
+   },
+   "last3": [
+    {
+     "n": 39,
+     "u": "?ch=39",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 40,
+     "u": "?ch=40",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 41,
+     "u": "?ch=41",
      "d": "2026-12-15"
     }
    ],
