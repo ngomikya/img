@@ -1,5 +1,5 @@
 {
- "total": 211,
+ "total": 212,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -10658,6 +10658,56 @@
     {
      "n": 4.2,
      "u": "?ch=4.2",
+     "d": "2026-12-15"
+    }
+   ],
+   "upd": "2026-12-15"
+  },
+  {
+   "slug": "became-munchkin-skill-thief",
+   "title": "I Became a Munchkin Skill Thief",
+   "folder": "komik",
+   "komikup_slug": "i-became-a-munchkin-skill-thief",
+   "mangaupdates": {
+    "series_id": 60435684423,
+    "title": "Becoming a Cheat-Level Skill Thief",
+    "matched_title": "I Became a Munchkin Skill Thief",
+    "url": "https://www.mangaupdates.com/series/rrhugjr/becoming-a-cheat-level-skill-thief",
+    "type": "Manhwa",
+    "year": "2025"
+   },
+   "cover": "https://thumbnail.komiku.org/img/upload/i_became_a_munchkin_skill_thief/img_695b3947a06586.62165287.png",
+   "alt_title": "Aku Menjadi Pencuri Skill Munchkin",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Comedy",
+    "Drama",
+    "Historical",
+    "Mangatoon"
+   ],
+   "synopsis": "Cerita ini mengikuti perjalanan seorang pemuda yang tiba-tiba terjebak di dunia game dengan kemampuan untuk mencuri skill orang lain. Dengan kekuatan unik ini, dia menghadapi berbagai tantangan serta musuh yang kuat, berusaha bertahan hidup dan menemukan tujuan baru di dunia tersebut. \n\nDi tengah perjalanannya, ia belajar arti persahabatan dan kepercayaan sambil mengungkap rahasia dunia yang penuh misteri. Setiap langkah yang diambil membuka lebih banyak kemungkinan dan risiko yang harus ia hadapi demi mencapai kekuatan tertinggi.",
+   "total_chapters": 54,
+   "missing_chapters": [],
+   "latest": {
+    "n": 54,
+    "u": "?ch=54",
+    "d": "2026-12-15"
+   },
+   "last3": [
+    {
+     "n": 52,
+     "u": "?ch=52",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 53,
+     "u": "?ch=53",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 54,
+     "u": "?ch=54",
      "d": "2026-12-15"
     }
    ],
