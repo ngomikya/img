@@ -1,5 +1,5 @@
 {
- "total": 226,
+ "total": 227,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -11390,6 +11390,56 @@
     {
      "n": 86,
      "u": "?ch=86",
+     "d": "2026-12-15"
+    }
+   ],
+   "upd": "2026-12-15"
+  },
+  {
+   "slug": "ryuuzaki-san-ga-ore",
+   "title": "Ryuuzaki-san ga Ore no Mae dake de Dereru Riyuu",
+   "folder": "komik",
+   "komikup_slug": "ryuuzaki-san-ga-ore-no-mae-dake-de-dereru-riyuu",
+   "mangaupdates": {
+    "series_id": 15047132125,
+    "title": "Ryuuzaki-san ga Ore no Mae dake de Dereru Riyuu",
+    "matched_title": "Ryuuzaki-san ga Ore no Mae dake de Dereru Riyuu",
+    "url": "https://www.mangaupdates.com/series/6wuo9gd/ryuuzaki-san-ga-ore-no-mae-dake-de-dereru-riyuu",
+    "type": "Manga",
+    "year": "2025"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/03/19/20260319234614_b86f50ab5c621fff_c4bd9616.jpg",
+   "alt_title": "Alasan Ryuuzaki-san Hanya Bersikap Manis di Depanku",
+   "genres": [
+    "Comedy",
+    "Fantasy",
+    "Romance",
+    "School life",
+    "Slice of Life",
+    "Supernatural"
+   ],
+   "synopsis": "Di sekolah, Ryuuzaki-san dikenal sebagai gadis cantik yang tenang, rapi, dan sulit didekati. Namun entah kenapa, setiap berada di dekatku, ia berubah total jadi lembut, perhatian, dan sedikit malu-malu. Dari obrolan singkat saat piket sampai pulang bareng di bawah hujan, sisi manisnya yang jarang terlihat itu selalu muncul hanya untukku, membuatku bingung apakah ini kebetulan, rahasia, atau… perasaan.\nSeiring hari-hari berjalan, momen kecil yang kami bagi pelan-pelan menggambar jarak baru di antara kami. Rumor teman sekelas, acara sekolah, tugas kelompok, dan salah paham yang kocak sering menguji keberanian untuk jujur. Di balik tatapan cool yang dijaga Ryuuzaki-san di depan orang lain, ada kelembutan yang terus ia sembunyikan. Pertanyaannya tinggal satu: berani kah kami mengaku kalau yang spesial ini bukan sekadar kebetulan?",
+   "total_chapters": 15,
+   "missing_chapters": [],
+   "latest": {
+    "n": 13,
+    "u": "?ch=13",
+    "d": "2026-12-15"
+   },
+   "last3": [
+    {
+     "n": 11,
+     "u": "?ch=11",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 12,
+     "u": "?ch=12",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 13,
+     "u": "?ch=13",
      "d": "2026-12-15"
     }
    ],
