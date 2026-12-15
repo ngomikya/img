@@ -1,5 +1,5 @@
 {
- "total": 165,
+ "total": 166,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -8223,6 +8223,54 @@
     {
      "n": 84,
      "u": "?ch=84",
+     "d": "2026-12-15"
+    }
+   ],
+   "upd": "2026-12-15"
+  },
+  {
+   "slug": "regressed-doctor-just-wanted",
+   "title": "The Regressed Doctor Just Wanted to Live Quietly",
+   "folder": "komik",
+   "komikup_slug": "the-regressed-doctor-just-wanted-to-live-quietly",
+   "mangaupdates": {
+    "series_id": 76798747864,
+    "title": "The Regressed Doctor Just Wanted to Live Quietly",
+    "matched_title": "The Regressed Doctor Just Wanted to Live Quietly",
+    "url": "https://www.mangaupdates.com/series/za3zp3s/the-regressed-doctor-just-wanted-to-live-quietly",
+    "type": "Manhwa",
+    "year": "2025"
+   },
+   "cover": "https://thumbnail.komiku.org/img/upload/the_regressed_doctor_just_wanted_to_live_quietly/img_682d6393120271.21747254.jpg",
+   "alt_title": "Dokter yang Kembali ke Masa Lalu Hanya Ingin Hidup Tenang",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Drama",
+    "Fantasy"
+   ],
+   "synopsis": "Setelah mengalami kejadian tragis dalam kehidupannya, seorang dokter yang berbakat mendapatkan kesempatan untuk kembali ke masa lalu. Dengan tekad kuat, ia berusaha menghindari kesalahan yang sebelumnya telah menghancurkan hidupnya dan orang-orang di sekitarnya. Berharap menjalani kehidupan yang damai, ia memilih untuk tidak terlibat dalam konflik besar dan fokus pada pekerjaan serta keluarga. Namun, masa lalu yang penuh intrik dan bahaya mulai mengancam ketenangannya, memaksanya menghadapi berbagai rintangan yang sulit.\n\nDalam prosesnya, dokter tersebut menyadari bahwa melarikan diri dari masalah bukanlah solusi. Ia mulai menggali cara agar bisa melindungi orang-orang tercinta tanpa harus memicu kesalahan masa lalu. Perjalanan ini tidak hanya menjadi ajang untuk memperbaiki diri, tetapi juga membuka pemahaman baru tentang arti kehidupan dan tanggung jawab. Dengan kombinasi pengetahuan medis dan pengalaman masa lalu, ia berjuang untuk membangun masa depan yang lebih baik bagi dirinya dan orang di sekelilingnya.",
+   "total_chapters": 78,
+   "missing_chapters": [],
+   "latest": {
+    "n": 80,
+    "u": "?ch=80",
+    "d": "2026-12-15"
+   },
+   "last3": [
+    {
+     "n": 78,
+     "u": "?ch=78",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 79,
+     "u": "?ch=79",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 80,
+     "u": "?ch=80",
      "d": "2026-12-15"
     }
    ],
