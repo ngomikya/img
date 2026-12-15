@@ -1,5 +1,5 @@
 {
- "total": 273,
+ "total": 274,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -13674,6 +13674,56 @@
     {
      "n": 41,
      "u": "?ch=41",
+     "d": "2026-12-15"
+    }
+   ],
+   "upd": "2026-12-15"
+  },
+  {
+   "slug": "lookism",
+   "title": "Lookism",
+   "folder": "komik",
+   "komikup_slug": "lookism",
+   "mangaupdates": {
+    "series_id": 1837085795,
+    "title": "Lookism",
+    "matched_title": "Lookism",
+    "url": "https://www.mangaupdates.com/series/0udr4gz/lookism",
+    "type": "Manhwa",
+    "year": "2014"
+   },
+   "cover": "https://thumbnail.komiku.org/img/upload/lookism/img_683169399d3869.32259029.jpg",
+   "alt_title": "Penampilan",
+   "genres": [
+    "Action",
+    "Comedy",
+    "Drama",
+    "School life",
+    "Shounen",
+    "Supernatural"
+   ],
+   "synopsis": "Bercerita tentang seorang remaja bernama Park Hyung Suk yang mengalami diskriminasi karena penampilannya yang dianggap jelek. Suatu hari ia terbangun di tubuh baru yang sangat menarik dan mulai menghadapi dunia dengan identitas baru tersebut. Cerita ini mengeksplorasi bagaimana penampilan mempengaruhi perlakuan sosial dan perjuangan hyung suk untuk menemukan jati dirinya.\n\nDi dalam perjalanannya, Hyung Suk menghadapi berbagai konflik sosial mulai dari perundungan hingga masalah pertemanan dan cinta. Ia mempelajari nilai sejati dari kepribadian dan bagaimana orang lain melihat dirinya bukan hanya lewat penampilan fisik, melainkan dari sikap dan tindakan yang ia lakukan selama cerita berlangsung.",
+   "total_chapters": 614,
+   "missing_chapters": [],
+   "latest": {
+    "n": 619,
+    "u": "?ch=619",
+    "d": "2026-12-15"
+   },
+   "last3": [
+    {
+     "n": 613,
+     "u": "?ch=613",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 617,
+     "u": "?ch=617",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 619,
+     "u": "?ch=619",
      "d": "2026-12-15"
     }
    ],
