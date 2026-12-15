@@ -1,5 +1,5 @@
 {
- "total": 180,
+ "total": 181,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -9163,6 +9163,55 @@
     {
      "n": 223,
      "u": "?ch=223",
+     "d": "2026-12-15"
+    }
+   ],
+   "upd": "2026-12-15"
+  },
+  {
+   "slug": "copy-skills-affinity",
+   "title": "Copy Skills With Affinity!",
+   "folder": "komik",
+   "komikup_slug": "copy-skills-with-affinity",
+   "mangaupdates": {
+    "series_id": 50999232220,
+    "title": "Copy Skills With Affinity!",
+    "matched_title": "Copy Skills With Affinity!",
+    "url": "https://www.mangaupdates.com/series/nffmjfg/copy-skills-with-affinity",
+    "type": "Manhwa",
+    "year": "2026"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/10/03/20261003081521_df127fe4a4e4113c_fc50e8de.jpg",
+   "alt_title": "Menyalin Keterampilan dengan Afinitas!",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Comedy",
+    "Fantasy",
+    "Romance"
+   ],
+   "synopsis": "Di dunia tempat kemampuan menentukan posisi seseorang, afinitas menjadi faktor penting dalam mempelajari dan mengembangkan keterampilan. Seorang tokoh utama menemukan kemampuan unik yang memungkinkannya menyalin skill orang lain, tetapi hasil salinannya bergantung pada tingkat kecocokan afinitas yang ia miliki. Kemampuan ini membuatnya berbeda dari kebanyakan orang sekaligus menarik perhatian berbagai pihak.\n\nUntuk menguasai kekuatan tersebut, ia harus memahami batas kemampuan, memilih keterampilan yang tepat, dan menghadapi risiko dari setiap salinan. Dalam perjalanan mengembangkan potensinya, ia bertemu sekutu, rival, serta ancaman yang menguji kecerdikan dan tekadnya. Dengan perpaduan strategi, aksi, dan perkembangan karakter, kisah ini mengikuti usahanya membuktikan bahwa afinitas bukanlah satu-satunya penentu kekuatan.",
+   "total_chapters": 18,
+   "missing_chapters": [],
+   "latest": {
+    "n": 18,
+    "u": "?ch=18",
+    "d": "2026-12-15"
+   },
+   "last3": [
+    {
+     "n": 16,
+     "u": "?ch=16",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 17,
+     "u": "?ch=17",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 18,
+     "u": "?ch=18",
      "d": "2026-12-15"
     }
    ],
