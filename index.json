@@ -1,5 +1,5 @@
 {
- "total": 309,
+ "total": 310,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -15404,6 +15404,57 @@
     {
      "n": 133,
      "u": "?ch=133",
+     "d": "2026-12-15"
+    }
+   ],
+   "upd": "2026-12-15"
+  },
+  {
+   "slug": "all-hail-sect-leader",
+   "title": "All Hail the Sect Leader",
+   "folder": "komik",
+   "komikup_slug": "all-hail-the-sect-leader",
+   "mangaupdates": {
+    "series_id": 54351362408,
+    "title": "All Hail the Sect Leader",
+    "matched_title": "All Hail the Sect Leader",
+    "url": "https://www.mangaupdates.com/series/oyvebmw/all-hail-the-sect-leader",
+    "type": "Manhua",
+    "year": "2021"
+   },
+   "cover": "https://thumbnail.komiku.org/uploads/manga/all-hail-the-sect-leader/manga_thumbnail-Manhua-All-Hail-the-Sect-Leader.jpg",
+   "alt_title": "Semua Hormat kepada Pemimpin Sekte",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Comedy",
+    "Fantasy",
+    "Historical",
+    "Martial Arts",
+    "Shounen"
+   ],
+   "synopsis": "Komik ini mengikuti perjalanan seorang pemuda yang tiba-tiba menjadi pemimpin sebuah sekte di dunia yang penuh dengan kekuatan supranatural dan persaingan antar sekte. Dengan kemampuan unik dan kepemimpinan yang tegas, dia berusaha membangun kembali kejayaan sekte yang hampir punah serta melindungi anggotanya dari berbagai ancaman yang terus mengintai.\n\nDalam menghadapi konflik dan intrik di lingkungan sekte, sang tokoh utama tidak hanya mengandalkan kekuatannya, namun juga kecerdasan dan strategi untuk mengalahkan musuh dan menjaga kedamaian dalam kelompoknya. Cerita ini menyajikan perpaduan antara aksi, politik, dan drama yang menarik perhatian para pembaca muda masa kini.",
+   "total_chapters": 562,
+   "missing_chapters": [],
+   "latest": {
+    "n": 562,
+    "u": "?ch=562",
+    "d": "2026-12-15"
+   },
+   "last3": [
+    {
+     "n": 560,
+     "u": "?ch=560",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 561,
+     "u": "?ch=561",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 562,
+     "u": "?ch=562",
      "d": "2026-12-15"
     }
    ],
