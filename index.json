@@ -1,5 +1,5 @@
 {
- "total": 277,
+ "total": 278,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -13867,6 +13867,53 @@
     {
      "n": 50,
      "u": "?ch=50",
+     "d": "2026-12-15"
+    }
+   ],
+   "upd": "2026-12-15"
+  },
+  {
+   "slug": "lowest-ranking-nis-agent",
+   "title": "The Lowest-Ranking NIS Agent",
+   "folder": "komik",
+   "komikup_slug": "the-lowest-ranking-nis-agent",
+   "mangaupdates": {
+    "series_id": 29360511061,
+    "title": "National Intelligence Service Junior Staff",
+    "matched_title": "The Lowest-Ranking NIS Agent",
+    "url": "https://www.mangaupdates.com/series/dhkhnbp/national-intelligence-service-junior-staff",
+    "type": "Manhwa",
+    "year": "2026"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/04/14/20260414151532_d36d3ac8403067f6_9c6d85a7.webp",
+   "alt_title": "Agen NIS Peringkat Terendah",
+   "genres": [
+    "Action",
+    "Comedy",
+    "Shounen"
+   ],
+   "synopsis": "Ji-ho, anak magang yang naik status jadi agen paling bontot di NIS, cuma kebagian urusan arsip dan belanja kopi. Hidupnya berubah saat kegagalan misi membuatnya jadi kambing hitam, memaksa ia terjun ke lapangan tanpa pelatihan penuh. Dengan modal otak encer, insting OSINT, dan keberanian nekat, Ji-ho menemukan jejak jaringan bayangan yang menjual data warga. Ia terpaksa berduet dengan senior yang reputasinya rusak, sambil menghindari mata-mata internal yang ingin menutup mulutnya.\n\nDi tengah kejar-kejaran di jalanan Seoul dan serangan siber yang tak henti, Ji-ho belajar bahwa pangkat tidak menentukan nilai. Saat kepingan bukti menunjuk ke pengkhianat di pucuk pimpinan, ia harus memilih antara loyalitas pada institusi atau kebenaran yang bisa menghancurkan semuanya. Keputusan Ji-ho mendorongnya dari posisi terendah menuju sorotan berbahaya, tempat setiap langkah salah bisa jadi langkah terakhir. Ini bukan sekadar misi, ini ujian tentang siapa yang layak disebut agen.",
+   "total_chapters": 46,
+   "missing_chapters": [],
+   "latest": {
+    "n": 44,
+    "u": "?ch=44",
+    "d": "2026-12-15"
+   },
+   "last3": [
+    {
+     "n": 42,
+     "u": "?ch=42",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 43,
+     "u": "?ch=43",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 44,
+     "u": "?ch=44",
      "d": "2026-12-15"
     }
    ],
