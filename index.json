@@ -1,5 +1,5 @@
 {
- "total": 215,
+ "total": 216,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -10854,6 +10854,57 @@
     {
      "n": 40,
      "u": "?ch=40",
+     "d": "2026-12-15"
+    }
+   ],
+   "upd": "2026-12-15"
+  },
+  {
+   "slug": "supreme-curse-master",
+   "title": "Supreme Curse Master",
+   "folder": "komik",
+   "komikup_slug": "supreme-curse-master",
+   "mangaupdates": {
+    "series_id": 56980592189,
+    "title": "I Became the Strongest Forbidden Mage",
+    "matched_title": "Supreme Curse Master",
+    "url": "https://www.mangaupdates.com/series/q6crubh/i-became-the-strongest-forbidden-mage",
+    "type": "Manhua",
+    "year": "2025"
+   },
+   "cover": "https://thumbnail.komiku.org/img/upload/supreme_curse_master/img_682a1c9c21b7f5.13258156.jpg",
+   "alt_title": "Penguasa Kutukan Tertinggi",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy",
+    "Isekai",
+    "Magic",
+    "Martial Arts",
+    "Supernatural"
+   ],
+   "synopsis": "Dalam dunia yang dipenuhi oleh kutukan dan gelapnya kekuatan supranatural, seorang remaja bernama Jin bertekad untuk menjadi Penguasa Kutukan Tertinggi demi menyelamatkan orang-orang yang dicintainya. Ia memulai perjalanan berbahaya dengan menguasai seni kutukan kuno yang penuh misteri, menghadapi musuh kuat, serta mengungkap rahasia kelam masa lalu keluarganya.\n\nSelama perjalanannya, Jin bertemu dengan berbagai sekutu dan musuh yang membentuk takdirnya. Pertarungan sengit dan konflik batin menguji kemampuannya dalam mempertahankan keadilan dan mengatasi godaan kekuasaan, sementara ia berusaha menjaga keseimbangan antara dunia manusia dan kutukan yang mengancam kehancuran dunia tersebut.",
+   "total_chapters": 97,
+   "missing_chapters": [],
+   "latest": {
+    "n": 97,
+    "u": "?ch=97",
+    "d": "2026-12-15"
+   },
+   "last3": [
+    {
+     "n": 95,
+     "u": "?ch=95",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 96,
+     "u": "?ch=96",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 97,
+     "u": "?ch=97",
      "d": "2026-12-15"
     }
    ],
