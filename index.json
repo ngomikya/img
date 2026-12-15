@@ -1,5 +1,5 @@
 {
- "total": 352,
+ "total": 353,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -18059,6 +18059,55 @@
     {
      "n": 116,
      "u": "?ch=116",
+     "d": "2026-12-15"
+    }
+   ],
+   "upd": "2026-12-15"
+  },
+  {
+   "slug": "pick-up",
+   "title": "Pick Me Up",
+   "folder": "komik",
+   "komikup_slug": "pick-me-up",
+   "mangaupdates": {
+    "series_id": 59049915845,
+    "title": "Pick Me Up!",
+    "matched_title": "Pick Me Up",
+    "url": "https://www.mangaupdates.com/series/r4ksmo5/pick-me-up",
+    "type": "Manhwa",
+    "year": "2022"
+   },
+   "cover": "https://thumbnail.komiku.org/uploads/manga/pick-me-up/manga_thumbnail-Pick-Me-Up-1.png",
+   "alt_title": "Ambil Aku",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Comedy",
+    "Fantasy",
+    "Fight"
+   ],
+   "synopsis": "Pick Me Up mengisahkan tentang kisah cinta dan perjuangan seorang pemuda yang berusaha menemukan jati dirinya di tengah tekanan sosial dan harapan keluarga. Di perjalanan hidupnya, ia bertemu dengan berbagai karakter yang mengubah pandangannya tentang cinta dan kehidupan.\n\nDalam perjalanan tersebut, dia menghadapi konflik internal dan eksternal yang menguji keteguhan hatinya. Komik ini menyuguhkan cerita yang menyentuh hati dan penuh dengan momen inspiratif yang cocok untuk generasi muda yang sedang mencari arah hidup.",
+   "total_chapters": 231,
+   "missing_chapters": [],
+   "latest": {
+    "n": 231,
+    "u": "?ch=231",
+    "d": "2026-12-15"
+   },
+   "last3": [
+    {
+     "n": 229,
+     "u": "?ch=229",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 230,
+     "u": "?ch=230",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 231,
+     "u": "?ch=231",
      "d": "2026-12-15"
     }
    ],
