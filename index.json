@@ -1,5 +1,5 @@
 {
- "total": 196,
+ "total": 197,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -9935,6 +9935,54 @@
     {
      "n": 32,
      "u": "?ch=32",
+     "d": "2026-12-15"
+    }
+   ],
+   "upd": "2026-12-15"
+  },
+  {
+   "slug": "exclusive-tower-guide",
+   "title": "My Exclusive Tower Guide",
+   "folder": "komik",
+   "komikup_slug": "my-exclusive-tower-guide",
+   "mangaupdates": {
+    "series_id": 21549918470,
+    "title": "My Very Own Tower Strategy Guide",
+    "matched_title": "My Exclusive Tower Guide",
+    "url": "https://www.mangaupdates.com/series/9we9jie/my-very-own-tower-strategy-guide",
+    "type": "Manhwa",
+    "year": "2024"
+   },
+   "cover": "https://thumbnail.komiku.org/uploads/manga/my-exclusive-tower-guide/manga_thumbnail-Head-My-Exclusive-Tower-Guide.jpg",
+   "alt_title": "Panduan Eksklusif Menara Pribadiku",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy",
+    "Shounen"
+   ],
+   "synopsis": "Komik ini mengisahkan perjalanan seorang protagonis muda yang mendapatkan kesempatan langka untuk mengelola sebuah menara mewah milik keluarga kaya. Dalam prosesnya, dia menghadapi berbagai tantangan mulai dari menghadapi pesaing bisnis hingga merajut hubungan dengan penghuni menara yang beragam latar belakang. Perjuangannya tidak hanya tentang mempertahankan posisi tapi juga menggali potensi dirinya sendiri.\n\nSeiring waktu, protagonis belajar mengatasi kesalahpahaman dan konflik internal yang muncul dalam hiruk pikuk menara. Hubungan personal dan profesionalnya diuji, namun ia terus berusaha membuktikan bahwa dengan tekad dan kecerdikan, seseorang bisa menciptakan perubahan positif yang berkelanjutan. Komik ini menampilkan perpaduan antara drama, intrik, dan pengembangan karakter yang menarik untuk diikuti.",
+   "total_chapters": 149,
+   "missing_chapters": [],
+   "latest": {
+    "n": 149,
+    "u": "?ch=149",
+    "d": "2026-12-15"
+   },
+   "last3": [
+    {
+     "n": 147,
+     "u": "?ch=147",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 148,
+     "u": "?ch=148",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 149,
+     "u": "?ch=149",
      "d": "2026-12-15"
     }
    ],
