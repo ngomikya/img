@@ -1,5 +1,5 @@
 {
- "total": 328,
+ "total": 329,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -16321,6 +16321,57 @@
     {
      "n": 146,
      "u": "?ch=146",
+     "d": "2026-12-15"
+    }
+   ],
+   "upd": "2026-12-15"
+  },
+  {
+   "slug": "dragon-girlfriend-has-returned",
+   "title": "My Dragon Girlfriend Has Returned",
+   "folder": "komik",
+   "komikup_slug": "my-dragon-girlfriend-has-returned",
+   "mangaupdates": {
+    "series_id": 54958324204,
+    "title": "My Girlfriend Returned as a Dragon",
+    "matched_title": "My Dragon Girlfriend Has Returned",
+    "url": "https://www.mangaupdates.com/series/p8wrmcs/my-girlfriend-returned-as-a-dragon",
+    "type": "Manhwa",
+    "year": "2026"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/09/30/20260930030012_cbba24b6c615932c_c19d81d6.webp",
+   "alt_title": "Pacar Nagaku Telah Kembali",
+   "genres": [
+    "Action",
+    "Comedy",
+    "Drama",
+    "Ecchi",
+    "Fantasy",
+    "Romance",
+    "Webtoons"
+   ],
+   "synopsis": "Setelah lama berpisah, seorang pemuda dikejutkan oleh kemunculan kembali mantan kekasihnya yang ternyata bukan manusia biasa. Sang gadis menyimpan identitas sebagai naga, makhluk dari dunia lain yang pernah meninggalkan kehidupan manusia demi melindungi orang-orang yang ia sayangi. Kepulangannya membawa kembali perasaan lama sekaligus masalah yang belum terselesaikan.\n\nDi tengah usaha memahami perubahan sang kekasih dan rahasia dunia naga, keduanya harus menghadapi ancaman yang mengikuti kepulangannya. Hubungan mereka diuji oleh perbedaan dunia, kenangan masa lalu, serta pilihan sulit antara hidup bersama atau mengorbankan kebahagiaan demi keselamatan banyak pihak.",
+   "total_chapters": 18,
+   "missing_chapters": [],
+   "latest": {
+    "n": 18,
+    "u": "?ch=18",
+    "d": "2026-12-15"
+   },
+   "last3": [
+    {
+     "n": 16,
+     "u": "?ch=16",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 17,
+     "u": "?ch=17",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 18,
+     "u": "?ch=18",
      "d": "2026-12-15"
     }
    ],
