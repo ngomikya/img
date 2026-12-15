@@ -1,5 +1,5 @@
 {
- "total": 248,
+ "total": 249,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -12467,6 +12467,54 @@
     {
      "n": 11,
      "u": "?ch=11",
+     "d": "2026-12-15"
+    }
+   ],
+   "upd": "2026-12-15"
+  },
+  {
+   "slug": "monopolizing-all-opportunities",
+   "title": "Monopolizing All Opportunities",
+   "folder": "komik",
+   "komikup_slug": "monopolizing-all-opportunities",
+   "mangaupdates": {
+    "series_id": 69311629573,
+    "title": "Fortune's Chosen One",
+    "matched_title": "Monopolizing All Opportunities",
+    "url": "https://www.mangaupdates.com/series/vuacrnp/fortune-s-chosen-one",
+    "type": "Manhwa",
+    "year": "2025"
+   },
+   "cover": "https://thumbnail.komiku.org/img/upload/monopolizing_all_opportunities/img_693153a8ee38a7.54002167.jpg",
+   "alt_title": "Memonopoli Semua Peluang",
+   "genres": [
+    "Action",
+    "Fantasy",
+    "Martial Arts",
+    "Shounen"
+   ],
+   "synopsis": "Cerita ini mengikuti perjalanan hidup seorang tokoh utama yang gigih dalam mengejar impian dan peluang tanpa henti. Ia menghadapi berbagai tantangan dan persaingan dalam dunia yang penuh dengan dinamika dan ketidakpastian. Perjuangannya untuk menguasai semua kesempatan menjadikannya sosok yang penuh strategi dan inspirasi bagi orang-orang di sekitarnya. \n\nSeiring waktu, ia juga belajar mengenai arti penting kerja sama dan kejujuran dalam meraih kesuksesan. Kisah ini menggambarkan perubahan dan perkembangan karakter utama dalam menghadapi berbagai konflik internal dan eksternal yang membentuknya menjadi pribadi yang kuat dan dewasa.",
+   "total_chapters": 72,
+   "missing_chapters": [],
+   "latest": {
+    "n": 71,
+    "u": "?ch=71",
+    "d": "2026-12-15"
+   },
+   "last3": [
+    {
+     "n": 69,
+     "u": "?ch=69",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 70,
+     "u": "?ch=70",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 71,
+     "u": "?ch=71",
      "d": "2026-12-15"
     }
    ],
