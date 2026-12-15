@@ -1,5 +1,5 @@
 {
- "total": 260,
+ "total": 261,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -13042,6 +13042,53 @@
     {
      "n": 91,
      "u": "?ch=91",
+     "d": "2026-12-15"
+    }
+   ],
+   "upd": "2026-12-15"
+  },
+  {
+   "slug": "ochinai-yogore-wo-boku",
+   "title": "Ochinai Yogore wo Boku wa Nanto Yobeba Yokatta noka",
+   "folder": "komik",
+   "komikup_slug": "ochinai-yogore-wo-boku-wa-nanto-yobeba-yokatta-noka",
+   "mangaupdates": {
+    "series_id": 46967055,
+    "title": "Ochinai Yogore wo Boku wa Nanto Yobeba Yokatta noka",
+    "matched_title": "Ochinai Yogore wo Boku wa Nanto Yobeba Yokatta noka",
+    "url": "https://www.mangaupdates.com/series/00ryo0f/ochinai-yogore-wo-boku-wa-nanto-yobeba-yokatta-noka",
+    "type": "Manga",
+    "year": "2025"
+   },
+   "cover": "https://thumbnail.komiku.org/img/upload/ochinai_yogore_wo_boku_wa_nanto_yobeba_yokatta_noka/img_68550d33be4eb6.03091812.jpg",
+   "alt_title": "Bagaimana Sebenarnya Aku Harus Menyebut Noda yang Tak Terhapus Ini",
+   "genres": [
+    "Comedy",
+    "Romance",
+    "Slice of Life"
+   ],
+   "synopsis": "Komik ini mengikuti perjalanan seorang tokoh utama yang bergulat dengan masa lalunya yang kelam dan noda batin yang sulit dihilangkan. Dalam prosesnya, ia menemukan berbagai konflik emosional dan menemukan cara untuk menerima serta menghadapi luka tersebut agar bisa melangkah maju. \n\nSeiring cerita berkembang, tokoh utama bertemu dengan berbagai karakter yang membantu atau malah menambah beban emosionalnya. Melalui hubungan ini, ia belajar arti penerimaan diri dan menemukan kekuatan dalam kerapuhan, membuka jalan untuk penyembuhan yang sejati.",
+   "total_chapters": 23,
+   "missing_chapters": [],
+   "latest": {
+    "n": 23,
+    "u": "?ch=23",
+    "d": "2026-12-15"
+   },
+   "last3": [
+    {
+     "n": 21,
+     "u": "?ch=21",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 22,
+     "u": "?ch=22",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 23,
+     "u": "?ch=23",
      "d": "2026-12-15"
     }
    ],
