@@ -1,5 +1,5 @@
 {
- "total": 269,
+ "total": 270,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -13481,6 +13481,53 @@
     {
      "n": 40,
      "u": "?ch=40",
+     "d": "2026-12-15"
+    }
+   ],
+   "upd": "2026-12-15"
+  },
+  {
+   "slug": "knight-king-who-returned",
+   "title": "The Knight King Who Returned with a God",
+   "folder": "komik",
+   "komikup_slug": "the-knight-king-who-returned-with-a-god",
+   "mangaupdates": {
+    "series_id": 61777034741,
+    "title": "The Knight King Who Returned With a God",
+    "matched_title": "The Knight King Who Returned With a God",
+    "url": "https://www.mangaupdates.com/series/sdog92t/the-knight-king-who-returned-with-a-god",
+    "type": "Manhwa",
+    "year": "2023"
+   },
+   "cover": "https://thumbnail.komiku.org/uploads/manga/the-knight-king-who-returned-with-a-god/manga_thumbnail-Head-The-Knight-King-Who-Returned-with-a-God.jpg",
+   "alt_title": "Raja Ksatria yang Kembali Bersama Dewa",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy"
+   ],
+   "synopsis": "Setelah kematiannya di medan perang, seorang ksatria legendaris terbangun kembali di dunia yang sama dengan kekuatan baru yang diberikan oleh seorang dewa. Dengan kemampuan yang melebihi batas manusia biasa, ia bertekad untuk melindungi kerajaannya dari ancaman kegelapan yang mulai menggerogoti perdamaian yang telah lama terjaga.\n\nNamun, kebangkitannya ini tidak diterima dengan baik oleh para bangsawan dan rivalnya yang melihatnya sebagai ancaman. Dalam perjuangannya, ksatria ini harus menghadapi intrik politik serta musuh-musuh kuat yang ingin menguasai dunia yang penuh dengan sihir dan misteri itu. Perjalanannya menjadi simbol harapan dan kekuatan bagi rakyat yang tertindas.",
+   "total_chapters": 189,
+   "missing_chapters": [],
+   "latest": {
+    "n": 187,
+    "u": "?ch=187",
+    "d": "2026-12-15"
+   },
+   "last3": [
+    {
+     "n": 185,
+     "u": "?ch=185",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 186,
+     "u": "?ch=186",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 187,
+     "u": "?ch=187",
      "d": "2026-12-15"
     }
    ],
