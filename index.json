@@ -1,5 +1,5 @@
 {
- "total": 267,
+ "total": 268,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -13385,6 +13385,54 @@
     {
      "n": 64,
      "u": "?ch=64",
+     "d": "2026-12-15"
+    }
+   ],
+   "upd": "2026-12-15"
+  },
+  {
+   "slug": "dark-light-martial-emperor",
+   "title": "Dark and Light Martial Emperor",
+   "folder": "komik",
+   "komikup_slug": "dark-and-light-martial-emperor",
+   "mangaupdates": {
+    "series_id": 30092046865,
+    "title": "Black and White Martial Emperor",
+    "matched_title": "Dark and Light Martial Emperor",
+    "url": "https://www.mangaupdates.com/series/dto0zyp/black-and-white-martial-emperor",
+    "type": "Manhwa",
+    "year": "2024"
+   },
+   "cover": "https://thumbnail.komiku.org/uploads/manga/dark-and-light-martial-emperor/manga_thumbnail-Head-Dark-and-Light-Martial-Emperor.jpg",
+   "alt_title": "Kaisar Seni Bela Diri Gelap dan Terang",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Martial Arts",
+    "Shounen"
+   ],
+   "synopsis": "Komik ini mengisahkan perjalanan seorang pemuda berbakat yang hidup di dunia di mana seni bela diri menjadi kunci kekuatan dan pengaruh. Dengan tekad kuat dan jiwa yang gigih, dia berusaha menguasai teknik-teknik legendaris dari dua sisi yang bertentangan yaitu kegelapan dan cahaya, demi membalas dendam sekaligus menyelamatkan orang-orang tercinta. Pergulatan batin dan pertarungan sengit membawa sang pahlawan pada sebuah pencarian makna sejati kekuatan dan keadilan dalam dunia yang keras.\n\nSepanjang kisah, dia bertemu dengan berbagai musuh dan sekutu yang menantang kepercayaannya akan arti kekuatan. Dalam proses itu, dirinya tidak hanya belajar tentang teknik bertarung, tapi juga filosofi yang mengikat keseimbangan antara sisi gelap dan terang dalam diri seseorang. Komik ini menampilkan kisah penuh aksi, emosi, dan perkembangan karakter yang relevan bagi pembaca muda yang menantang norma dan berjuang atas mimpinya.",
+   "total_chapters": 79,
+   "missing_chapters": [],
+   "latest": {
+    "n": 79,
+    "u": "?ch=79",
+    "d": "2026-12-15"
+   },
+   "last3": [
+    {
+     "n": 77,
+     "u": "?ch=77",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 78,
+     "u": "?ch=78",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 79,
+     "u": "?ch=79",
      "d": "2026-12-15"
     }
    ],
