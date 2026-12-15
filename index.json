@@ -1,5 +1,5 @@
 {
- "total": 286,
+ "total": 287,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -14294,6 +14294,54 @@
     {
      "n": 63,
      "u": "?ch=63",
+     "d": "2026-12-15"
+    }
+   ],
+   "upd": "2026-12-15"
+  },
+  {
+   "slug": "marriage-suspiciously-demure",
+   "title": "Marriage with a Suspiciously Demure Husband",
+   "folder": "komik",
+   "komikup_slug": "marriage-with-a-suspiciously-demure-husband",
+   "mangaupdates": {
+    "series_id": 31150499907,
+    "title": "Marriage With a Suspiciously Demure Husband",
+    "matched_title": "Marriage With a Suspiciously Demure Husband",
+    "url": "https://www.mangaupdates.com/series/eb67bk3/marriage-with-a-suspiciously-demure-husband",
+    "type": "Manhwa",
+    "year": "2026"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/08/10/20260810153013_51756b4cf2592938_67f284db.jpg",
+   "alt_title": "Pernikahan dengan Suami yang Mencurigakan namun Pendiam",
+   "genres": [
+    "Drama",
+    "Fantasy",
+    "Romance",
+    "Shoujo"
+   ],
+   "synopsis": "Nara, akuntan keluarga pedagang yang selalu realistis, tiba-tiba dijodohkan dengan Raka, bangsawan baru yang kelewat sopan dan pendiam. Di balik senyumnya yang kalem, Nara menangkap hal-hal kecil yang janggal seperti bekas luka, refleks waspada, dan jaringan kenalan yang terlalu luas untuk orang biasa. Ia berniat menjaga jarak sambil mengungkap siapa sebenarnya suaminya, tetapi perlahan menyadari ada tangan tak terlihat yang melindungi keluarganya dari balik layar.\nSaat ancaman pada usaha keluarganya memuncak, Nara dan Raka sepakat membuka sebagian topeng. Mereka menjadikan status pasangan sebagai tameng sekaligus tiket masuk ke lingkaran orang berpengaruh, membongkar arus dagang gelap yang merusak kota. Di tengah rutinitas rumah yang hangat dan misi malam yang menegangkan, keduanya belajar berbagi rahasia dan batas aman. Namun ketika identitas asli Raka mendekati permukaan, Nara harus memilih antara menuntaskan kebenaran atau menjaga rasa yang mulai tumbuh menjadi cinta.",
+   "total_chapters": 38,
+   "missing_chapters": [],
+   "latest": {
+    "n": 38,
+    "u": "?ch=38",
+    "d": "2026-12-15"
+   },
+   "last3": [
+    {
+     "n": 36,
+     "u": "?ch=36",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 37,
+     "u": "?ch=37",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 38,
+     "u": "?ch=38",
      "d": "2026-12-15"
     }
    ],
