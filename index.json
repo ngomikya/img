@@ -1,5 +1,5 @@
 {
- "total": 262,
+ "total": 263,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -13140,6 +13140,54 @@
     {
      "n": 181,
      "u": "?ch=181",
+     "d": "2026-12-15"
+    }
+   ],
+   "upd": "2026-12-15"
+  },
+  {
+   "slug": "return-sword-god-rank",
+   "title": "Return of the Sword God-Rank Civil Servant",
+   "folder": "komik",
+   "komikup_slug": "return-of-the-sword-god-rank-civil-servant",
+   "mangaupdates": {
+    "series_id": 53098533196,
+    "title": "The Civil Servant of the Sword Returns",
+    "matched_title": "Return of the Sword God-Rank Civil Servant",
+    "url": "https://www.mangaupdates.com/series/oe5hufg/the-civil-servant-of-the-sword-returns",
+    "type": "Manhwa",
+    "year": "2024"
+   },
+   "cover": "https://thumbnail.komiku.org/uploads/manga/return-of-the-sword-god-rank-civil-servant/manga_thumbnail-A2-Return-of-the-Sword-God-Rank-Civil-Servant.jpg",
+   "alt_title": "Kembalinya Dewa Pedang - Pegawai Negeri Sipil Unggul",
+   "genres": [
+    "Action",
+    "Drama",
+    "Fantasy",
+    "Shounen"
+   ],
+   "synopsis": "Komik ini mengikuti perjalanan seorang pria yang dulunya merupakan seorang pendekar pedang legendaris. Setelah memasuki dunia pemerintahan sebagai pegawai negeri sipil, ia berusaha menyembunyikan identitas aslinya namun tetap mempertahankan kekuatan serta kebijaksanaan yang ia miliki untuk menghadapi berbagai ancaman. Cerita berkembang saat ia harus melawan musuh-musuh kuat yang berusaha mengganggu kedamaian di sekitarnya, menunjukkan bahwa kekuatan bukan hanya berasal dari senjata, tapi juga dari karakter dan kecerdasan.\n\nDalam perjalanannya, sang protagonis menghadapi berbagai konflik baik dari dalam birokrasi maupun dari luar yang mengancam keharmonisan masyarakat. Melalui keahliannya yang luar biasa serta strategi yang matang, ia tidak hanya mempertahankan martabatnya sebagai pegawai negeri yang berintegritas, tetapi juga menginspirasi orang lain untuk memperjuangkan kebaikan bersama dalam dunia yang penuh tantangan ini.",
+   "total_chapters": 99,
+   "missing_chapters": [],
+   "latest": {
+    "n": 99,
+    "u": "?ch=99",
+    "d": "2026-12-15"
+   },
+   "last3": [
+    {
+     "n": 97,
+     "u": "?ch=97",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 98,
+     "u": "?ch=98",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 99,
+     "u": "?ch=99",
      "d": "2026-12-15"
     }
    ],
