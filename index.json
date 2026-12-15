@@ -1,5 +1,5 @@
 {
- "total": 209,
+ "total": 210,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -10563,6 +10563,54 @@
     {
      "n": 13,
      "u": "?ch=13",
+     "d": "2026-12-15"
+    }
+   ],
+   "upd": "2026-12-15"
+  },
+  {
+   "slug": "re-not-couple",
+   "title": "We're Not a Couple!",
+   "folder": "komik",
+   "komikup_slug": "were-not-a-couple",
+   "mangaupdates": {
+    "series_id": 21198583735,
+    "title": "We're Not a Couple!",
+    "matched_title": "We're Not a Couple!",
+    "url": "https://www.mangaupdates.com/series/9ql37w7/we-re-not-a-couple",
+    "type": "Manhwa",
+    "year": "2026"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/08/13/20260813003037_1d4dbe4ad3370319_f8da8244.jpg",
+   "alt_title": "Kami Bukan Pasangan!",
+   "genres": [
+    "Comedy",
+    "Drama",
+    "Romance",
+    "School life"
+   ],
+   "synopsis": "Di mata semua orang, mereka tampak lengket seperti pasangan. Namun setiap kali diusik, keduanya kompak berkata hal yang sama: kami bukan pasangan. Berawal dari kebersamaan yang kebetulan dan saling bantu dalam keseharian, batasan mulai kabur. Obrolan larut malam, pulang bareng, hingga saling jaga rahasia memicu gosip yang tak kunjung reda, memaksa mereka menyusun aturan agar tidak salah paham.\n\nSeiring waktu, aturan itu justru diuji oleh cemburu yang samar, prioritas yang bentrok, dan hadirnya orang ketiga yang terlalu perhatian. Di persimpangan antara nyaman tanpa label dan jujur pada perasaan, mereka harus memilih: terus menyangkal demi aman, atau mengakui sesuatu yang sejak awal sudah terasa jelas.",
+   "total_chapters": 24,
+   "missing_chapters": [],
+   "latest": {
+    "n": 24,
+    "u": "?ch=24",
+    "d": "2026-12-15"
+   },
+   "last3": [
+    {
+     "n": 22,
+     "u": "?ch=22",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 23,
+     "u": "?ch=23",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 24,
+     "u": "?ch=24",
      "d": "2026-12-15"
     }
    ],
