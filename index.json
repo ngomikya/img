@@ -1,5 +1,5 @@
 {
- "total": 201,
+ "total": 202,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -10175,6 +10175,56 @@
     {
      "n": 133,
      "u": "?ch=133",
+     "d": "2026-12-15"
+    }
+   ],
+   "upd": "2026-12-15"
+  },
+  {
+   "slug": "devious-son-heaven",
+   "title": "Devious Son Of Heaven",
+   "folder": "komik",
+   "komikup_slug": "devious-son-of-heaven",
+   "mangaupdates": {
+    "series_id": 75982640984,
+    "title": "Villain Cultivator's Secret Return",
+    "matched_title": "Devious Son of Heaven",
+    "url": "https://www.mangaupdates.com/series/ywm3p08/villain-cultivator-s-secret-return",
+    "type": "Manhua",
+    "year": "2023"
+   },
+   "cover": "https://thumbnail.komiku.org/uploads/manga/devious-son-of-heaven/manga_thumbnail-Head-Devious-Son-Of-Heaven.jpg",
+   "alt_title": "Anak Licik dari Surga",
+   "genres": [
+    "Action",
+    "Drama",
+    "Fantasy",
+    "Historical",
+    "Martial Arts",
+    "Shounen"
+   ],
+   "synopsis": "Komik ini mengisahkan perjalanan seorang pemuda yang memiliki kecerdasan dan ketangguhan luar biasa di dunia yang penuh intrik dan persaingan. Ia harus menghadapi berbagai konflik keluarga dan kekuasaan dengan strategi yang cermat untuk melindungi orang-orang terdekatnya dan membangun masa depan yang lebih baik.\n\nDalam perjalanannya, sang tokoh utama tidak hanya berjuang mempertahankan haknya, tetapi juga menggali rahasia-rahasia kelam dari masa lalu yang mengubah jalannya kehidupan. Kisah ini menyuguhkan perpaduan antara aksi, politik, dan drama yang membuat pembaca terus terpikat hingga bab terakhir.",
+   "total_chapters": 221,
+   "missing_chapters": [],
+   "latest": {
+    "n": 221,
+    "u": "?ch=221",
+    "d": "2026-12-15"
+   },
+   "last3": [
+    {
+     "n": 219,
+     "u": "?ch=219",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 220,
+     "u": "?ch=220",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 221,
+     "u": "?ch=221",
      "d": "2026-12-15"
     }
    ],
