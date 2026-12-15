@@ -1,5 +1,5 @@
 {
- "total": 159,
+ "total": 160,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -7935,6 +7935,54 @@
     {
      "n": 547,
      "u": "?ch=547",
+     "d": "2026-12-15"
+    }
+   ],
+   "upd": "2026-12-15"
+  },
+  {
+   "slug": "black-haired-us-army",
+   "title": "Black-Haired US Army General",
+   "folder": "komik",
+   "komikup_slug": "black-haired-us-army-general",
+   "mangaupdates": {
+    "series_id": 68046018376,
+    "title": "Black-Haired US Army General",
+    "matched_title": "Black-Haired US Army General",
+    "url": "https://www.mangaupdates.com/series/v9cubt4/black-haired-us-army-general",
+    "type": "Manhwa",
+    "year": "2026"
+   },
+   "cover": "https://thumbnail.komiku.org/img/upload/black-haired_us_army_general/img_6992e27cc19f38.97033964.png",
+   "alt_title": "Jenderal Pasukan Darat Berambut Hitam",
+   "genres": [
+    "Action",
+    "Drama",
+    "Fantasy",
+    "Historical"
+   ],
+   "synopsis": "Cerita ini mengikuti perjalanan seorang jenderal Angkatan Darat Amerika Serikat yang berambut hitam, yang menghadapi berbagai konflik internal maupun eksternal dalam menjalankan tugas militernya. Ia harus menyeimbangkan antara strategi perang yang cerdas dengan nilai-nilai kemanusiaan yang dipegangnya, sehingga menjadi sosok pemimpin yang menginspirasi di tengah kekacauan.\n\nDalam menghadapi dilema moral dan tekanan politik, jenderal ini juga berusaha menjaga hubungan dengan bawahannya dan melindungi warga sipil yang terdampak perang. Kisah ini menyoroti perjuangan seorang pemimpin dalam mempertahankan integritas dan idealismenya di tengah kerasnya dunia militer modern.",
+   "total_chapters": 63,
+   "missing_chapters": [],
+   "latest": {
+    "n": 63,
+    "u": "?ch=63",
+    "d": "2026-12-15"
+   },
+   "last3": [
+    {
+     "n": 61,
+     "u": "?ch=61",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 62,
+     "u": "?ch=62",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 63,
+     "u": "?ch=63",
      "d": "2026-12-15"
     }
    ],
