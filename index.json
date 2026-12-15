@@ -1,5 +1,5 @@
 {
- "total": 221,
+ "total": 222,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -11149,6 +11149,53 @@
     {
      "n": 14.1,
      "u": "?ch=14.1",
+     "d": "2026-12-15"
+    }
+   ],
+   "upd": "2026-12-15"
+  },
+  {
+   "slug": "utsurou-kanojo-tachi",
+   "title": "Utsurou Kanojo-tachi",
+   "folder": "komik",
+   "komikup_slug": "utsurou-kanojo-tachi",
+   "mangaupdates": {
+    "series_id": 6106176909,
+    "title": "Utsurou Kanojo-tachi",
+    "matched_title": "Utsurou Kanojo-tachi",
+    "url": "https://www.mangaupdates.com/series/2szgk99/utsurou-kanojo-tachi",
+    "type": "Manga",
+    "year": "2026"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/11/29/20261129014555_ece7a28fe0eaa1fa_11afcd28.webp",
+   "alt_title": "Gadis-Gadis yang Berubah",
+   "genres": [
+    "Romance",
+    "School life",
+    "Shounen"
+   ],
+   "synopsis": "Belum ada isi.\n\nBelum ada isi.",
+   "total_chapters": 7,
+   "missing_chapters": [],
+   "latest": {
+    "n": 7,
+    "u": "?ch=7",
+    "d": "2026-12-15"
+   },
+   "last3": [
+    {
+     "n": 5,
+     "u": "?ch=5",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 6,
+     "u": "?ch=6",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 7,
+     "u": "?ch=7",
      "d": "2026-12-15"
     }
    ],
