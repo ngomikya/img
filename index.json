@@ -1,5 +1,5 @@
 {
- "total": 264,
+ "total": 265,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -13238,6 +13238,54 @@
     {
      "n": 81,
      "u": "?ch=81",
+     "d": "2026-12-15"
+    }
+   ],
+   "upd": "2026-12-15"
+  },
+  {
+   "slug": "te-ni-ireta-saimin",
+   "title": "Te ni Ireta Saimin Appli de Yume no Harem Seikatsu o Okuritai",
+   "folder": "komik",
+   "komikup_slug": "te-ni-ireta-saimin-appli-de-yume-no-harem-seikatsu-o-okuritai",
+   "mangaupdates": {
+    "series_id": 32036260262,
+    "title": "I Want to Live the Harem Life of My Dreams With the Hypnosis App I Got",
+    "matched_title": "Te ni Ireta Saimin Appli de Yume no Harem Seikatsu o Okuritai",
+    "url": "https://www.mangaupdates.com/series/eptk8me/i-want-to-live-the-harem-life-of-my-dreams-with-the-hypnosis-app-i-got",
+    "type": "Manga",
+    "year": "2024"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/05/13/20260513171648_a3e8bdd713486290_912a430f.webp",
+   "alt_title": "Dengan Aplikasi Hipnosis yang Kuperoleh, Aku Ingin Menjalani Kehidupan Harem Impian",
+   "genres": [
+    "Comedy",
+    "Ecchi",
+    "Harem",
+    "Mature"
+   ],
+   "synopsis": "Seorang mahasiswa biasa tanpa banyak pengalaman romansa tiba-tiba menemukan aplikasi hipnosis misterius di ponselnya. Godaan untuk mengubah nasib membuatnya mulai bereksperimen, menimbulkan situasi kocak, keakraban yang serba canggung, dan perhatian yang tak disangka-sangka. Di balik fantasi yang menggiurkan, ia mendapati bahwa tiap langkah membawa konsekuensi yang tak mudah ditarik kembali.\nSemakin dalam ia terlibat, batas antara keinginan pribadi dan kenyataan kian kabur. Rasa bersalah, dinamika pertemanan, hingga risiko kehilangan dirinya sendiri menjadi tantangan nyata. Pada akhirnya, ia harus memilih: mengejar fantasi instan atau membangun koneksi yang tulus dengan cara yang bertanggung jawab. Karya ini menyajikan komedi dewasa sekaligus refleksi tentang batas, otonomi, dan pilihan hidup.",
+   "total_chapters": 23,
+   "missing_chapters": [],
+   "latest": {
+    "n": 23,
+    "u": "?ch=23",
+    "d": "2026-12-15"
+   },
+   "last3": [
+    {
+     "n": 21,
+     "u": "?ch=21",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 22,
+     "u": "?ch=22",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 23,
+     "u": "?ch=23",
      "d": "2026-12-15"
     }
    ],
