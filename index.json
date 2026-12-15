@@ -1,5 +1,5 @@
 {
- "total": 300,
+ "total": 301,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -14963,6 +14963,52 @@
     {
      "n": 38,
      "u": "?ch=38",
+     "d": "2026-12-15"
+    }
+   ],
+   "upd": "2026-12-15"
+  },
+  {
+   "slug": "corporate-underdog-who-does",
+   "title": "The Corporate Underdog Who Does Everything Right",
+   "folder": "komik",
+   "komikup_slug": "the-corporate-underdog-who-does-everything-right",
+   "mangaupdates": {
+    "series_id": 30247508948,
+    "title": "A Corporate Underling Who Excels at Work",
+    "matched_title": "The Corporate Underdog Who Does Everything Right",
+    "url": "https://www.mangaupdates.com/series/dw8l39w/a-corporate-underling-who-excels-at-work",
+    "type": "Manhwa",
+    "year": "2025"
+   },
+   "cover": "https://thumbnail.komiku.org/img/upload/the_corporate_underdog_who_does_everything_right/img_68333bfd9c7026.15348075.jpg",
+   "alt_title": "Pekerja Keras Korporat yang Selalu Melakukan Segala Sesuatu dengan Benar",
+   "genres": [
+    "Drama",
+    "Seinen"
+   ],
+   "synopsis": "Cerita ini mengikuti perjalanan seorang karyawan yang sering diremehkan di dunia korporat. Meski dianggap underdog, dia selalu menjalankan tugas dan tanggung jawabnya dengan penuh dedikasi dan integritas, membuktikan bahwa kerja keras dan ketekunan adalah kunci kesuksesan.\n\nDalam menghadapi berbagai tantangan dan rintangan di kantornya, tokoh utama ini menunjukkan sikap positif dan solusi kreatif yang mampu mengubah pandangan rekan-rekannya. Kisah ini menginspirasi pembaca untuk tidak hanya fokus pada hasil, tetapi juga pada proses dan nilai-nilai yang dijunjung tinggi di dalam lingkungan kerja.",
+   "total_chapters": 93,
+   "missing_chapters": [],
+   "latest": {
+    "n": 93,
+    "u": "?ch=93",
+    "d": "2026-12-15"
+   },
+   "last3": [
+    {
+     "n": 91,
+     "u": "?ch=91",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 92,
+     "u": "?ch=92",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 93,
+     "u": "?ch=93",
      "d": "2026-12-15"
     }
    ],
