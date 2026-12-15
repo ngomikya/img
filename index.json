@@ -1,5 +1,5 @@
 {
- "total": 258,
+ "total": 259,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -12952,6 +12952,51 @@
     {
      "n": 4,
      "u": "?ch=4",
+     "d": "2026-12-15"
+    }
+   ],
+   "upd": "2026-12-15"
+  },
+  {
+   "slug": "necromancer-becoming-god",
+   "title": "Necromancer: Becoming A God Starting With Skeleton Clone",
+   "folder": "komik",
+   "komikup_slug": "necromancer-becoming-a-god-starting-with-skeleton-clone",
+   "mangaupdates": {
+    "series_id": 59065954368,
+    "title": "Becoming Necromancer God Through a Skeleton Clone",
+    "matched_title": "Necromancer: Becoming a God Starting with Skeleton Clone",
+    "url": "https://www.mangaupdates.com/series/r4uce2o/becoming-necromancer-god-through-a-skeleton-clone",
+    "type": "Manhua",
+    "year": "2026"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/05/29/20260529214515_1ab47a5c014e8bf0_572a0870.jpg",
+   "alt_title": "Nekromancer: Menjadi Dewa Dimulai dari Klon Tengkorak",
+   "genres": [
+    "Action"
+   ],
+   "synopsis": "Di dunia bersistem level, seorang pemuda terbangun sebagai nekromancer dengan skill langka bernama Klon Tengkorak. Setiap klon bisa bertarung, mengumpulkan jarahan, dan mengirim balik pengalaman ke tubuh asli. Ia memanfaatkan jaringan klon sebagai mata-mata, pasukan tempur, dan laboratorium berjalan untuk meneliti sihir kematian. Dari dungeon pemula hingga kota guild, ia menaikkan tier tulang belulangnya menjadi prajurit, pemanah, dan penyihir undead yang bergerak sinkron.\nSeiring legiunnya membengkak, namanya memicu kepanikan gereja suci dan para bangsawan yang menganggap nekromansi tabu. Diburu tanpa henti, ia memilih jalur ekstrem untuk berevolusi menuju lich sambil memburu fragmen otoritas dewa kematian. Intrik politik, raid lintas faksi, dan perang informasi lewat klon menjadi senjata utamanya. Tujuannya jelas, bukan hanya bertahan hidup, tetapi menabrak batas sistem dan merebut kursi keilahian.",
+   "total_chapters": 33,
+   "missing_chapters": [],
+   "latest": {
+    "n": 33,
+    "u": "?ch=33",
+    "d": "2026-12-15"
+   },
+   "last3": [
+    {
+     "n": 31,
+     "u": "?ch=31",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 32,
+     "u": "?ch=32",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 33,
+     "u": "?ch=33",
      "d": "2026-12-15"
     }
    ],
