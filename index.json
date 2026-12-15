@@ -1,5 +1,5 @@
 {
- "total": 163,
+ "total": 164,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -8126,6 +8126,55 @@
     {
      "n": 36,
      "u": "?ch=36",
+     "d": "2026-12-15"
+    }
+   ],
+   "upd": "2026-12-15"
+  },
+  {
+   "slug": "baby-dragon-only-wants",
+   "title": "The Baby Dragon Only Wants To Live Alone With The Princess",
+   "folder": "komik",
+   "komikup_slug": "the-baby-dragon-only-wants-to-live-alone-with-the-princess",
+   "mangaupdates": {
+    "series_id": 60519264842,
+    "title": "The Baby Dragon Only Wants to Live Alone With the Princess",
+    "matched_title": "The Baby Dragon Only Wants to Live Alone With the Princess",
+    "url": "https://www.mangaupdates.com/series/rsvlvm2/the-baby-dragon-only-wants-to-live-alone-with-the-princess",
+    "type": "Manhwa",
+    "year": "2026"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/11/29/20261129013025_025297f19c7fb507_5bc7eb64.webp",
+   "alt_title": "Naga Bayi Hanya Ingin Hidup Berdua dengan Sang Putri",
+   "genres": [
+    "Comedy",
+    "Fantasy",
+    "Josei",
+    "Romance",
+    "Shoujo"
+   ],
+   "synopsis": "Seekor naga kecil terlahir dengan satu keinginan sederhana, yaitu menjalani kehidupan tenang bersama sang putri yang telah menjadi sosok penting baginya. Namun, dunia tempat mereka tinggal tidak pernah benar-benar damai. Istana, kerajaan lain, dan berbagai pihak yang mengincar kekuatan naga terus mengusik kehidupan mereka.\n\nDengan tubuh mungil, kemampuan yang belum sepenuhnya matang, dan tekad yang sangat besar, naga bayi itu berusaha melindungi sang putri dari berbagai ancaman. Di tengah petualangan, konflik kerajaan, dan hubungan yang semakin dekat, ia harus membuktikan bahwa keinginannya untuk hidup bersama sang putri bukan sekadar impian polos, melainkan alasan kuat untuk menghadapi seluruh dunia.",
+   "total_chapters": 24,
+   "missing_chapters": [],
+   "latest": {
+    "n": 24,
+    "u": "?ch=24",
+    "d": "2026-12-15"
+   },
+   "last3": [
+    {
+     "n": 22,
+     "u": "?ch=22",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 23,
+     "u": "?ch=23",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 24,
+     "u": "?ch=24",
      "d": "2026-12-15"
     }
    ],
