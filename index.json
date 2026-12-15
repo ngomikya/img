@@ -1,5 +1,5 @@
 {
- "total": 294,
+ "total": 295,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -14677,6 +14677,54 @@
     {
      "n": 17,
      "u": "?ch=17",
+     "d": "2026-12-15"
+    }
+   ],
+   "upd": "2026-12-15"
+  },
+  {
+   "slug": "mayonaka-heart-tune",
+   "title": "Mayonaka Heart Tune",
+   "folder": "komik",
+   "komikup_slug": "mayonaka-heart-tune",
+   "mangaupdates": {
+    "series_id": 71662917900,
+    "title": "Mayonaka Heart Tune",
+    "matched_title": "Mayonaka Heart Tune",
+    "url": "https://www.mangaupdates.com/series/wx691cc/mayonaka-heart-tune",
+    "type": "Manga",
+    "year": "2023"
+   },
+   "cover": "https://thumbnail.komiku.org/uploads/manga/mayonaka-heart-tune/manga_thumbnail-Head-Mayonaka-Heart-Tune.jpg",
+   "alt_title": "Nada Hati Tengah Malam",
+   "genres": [
+    "Comedy",
+    "Harem",
+    "Romance",
+    "Shounen"
+   ],
+   "synopsis": "Mayonaka Heart Tune mengisahkan tentang seorang remaja bernama Haru yang menemukan kekuatan khusus saat tengah malam. Dia mampu mendengar irama hati orang-orang di sekitarnya, yang membantunya memahami perasaan orang lain dengan lebih dalam dan memecahkan masalah yang sulit diungkapkan lewat kata-kata. Namun, kemampuan ini juga membawa tantangan tersendiri karena tidak semua irama hati mudah ditangkap atau diterima.\n\nDalam perjalanan ceritanya, Haru bertemu dengan berbagai tokoh yang memiliki kisah hidup penuh liku. Dia belajar untuk tidak hanya mendengarkan, tetapi juga memahami dan menerima perbedaan perasaan setiap orang. Mayonaka Heart Tune menunjukkan bagaimana empati dan keberanian menghadapi rahasia hati dapat menguatkan hubungan antar manusia dan mengubah hidup Haru serta orang di sekitarnya.",
+   "total_chapters": 140,
+   "missing_chapters": [],
+   "latest": {
+    "n": 140,
+    "u": "?ch=140",
+    "d": "2026-12-15"
+   },
+   "last3": [
+    {
+     "n": 138,
+     "u": "?ch=138",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 139,
+     "u": "?ch=139",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 140,
+     "u": "?ch=140",
      "d": "2026-12-15"
     }
    ],
