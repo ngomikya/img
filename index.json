@@ -1,5 +1,5 @@
 {
- "total": 311,
+ "total": 312,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -15503,6 +15503,53 @@
     {
      "n": 470,
      "u": "?ch=470",
+     "d": "2026-12-15"
+    }
+   ],
+   "upd": "2026-12-15"
+  },
+  {
+   "slug": "nito-no-taidana-isekai",
+   "title": "Nito no Taidana Isekai Shoukougun",
+   "folder": "komik",
+   "komikup_slug": "nito-no-taidana-isekai-shoukougun",
+   "mangaupdates": {
+    "series_id": 59605195130,
+    "title": "Nito no Taidana Isekai Shoukougun: Saijaku Shoku \"Healer\" nano ni Saikyou wa Cheat desu ka?",
+    "matched_title": "Nito no Taidana Isekai Shoukougun",
+    "url": "https://www.mangaupdates.com/series/rdre6wq/nito-no-taidana-isekai-shoukougun-saijaku-shoku-healer-nano-ni-saikyou-wa-cheat-desu-ka",
+    "type": "Manga",
+    "year": "2019"
+   },
+   "cover": "https://thumbnail.komiku.org/uploads/manga/nito-no-taidana-isekai-shoukougun/manga_thumbnail-Manga-Nito-no-Taidana-Isekai-Shoukougun.jpg",
+   "alt_title": "Sindrom Dunia Lain Nito yang Santai",
+   "genres": [
+    "Action",
+    "Fantasy",
+    "Isekai"
+   ],
+   "synopsis": "Nito terlempar ke dunia lain yang penuh dengan sihir dan makhluk aneh. Meski situasinya sulit dan banyak rintangan, Nito memilih untuk tetap tenang dan menikmati petualangannya tanpa terburu-buru, menggunakan kecerdasannya untuk mengatasi masalah yang dia hadapi. \n\nDalam perjalanannya, Nito bertemu dengan berbagai karakter unik dan menghadapi tantangan yang menguji ketenangannya. Dengan pendekatan yang santai tapi efektif, dia berhasil menavigasi dunia baru tersebut sambil menjaga keseimbangan antara kesenangan dan tanggung jawab.",
+   "total_chapters": 79,
+   "missing_chapters": [],
+   "latest": {
+    "n": 44,
+    "u": "?ch=44",
+    "d": "2026-12-15"
+   },
+   "last3": [
+    {
+     "n": 42,
+     "u": "?ch=42",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 43,
+     "u": "?ch=43",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 44,
+     "u": "?ch=44",
      "d": "2026-12-15"
     }
    ],
