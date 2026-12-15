@@ -1,5 +1,5 @@
 {
- "total": 212,
+ "total": 213,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -10708,6 +10708,54 @@
     {
      "n": 54,
      "u": "?ch=54",
+     "d": "2026-12-15"
+    }
+   ],
+   "upd": "2026-12-15"
+  },
+  {
+   "slug": "rojiura-de-hirotta-onnanoko",
+   "title": "Rojiura de Hirotta Onnanoko ga Bad End-go no Otome Game no Heroine Datta Ken",
+   "folder": "komik",
+   "komikup_slug": "rojiura-de-hirotta-onnanoko-ga-bad-end-go-no-otome-game-no-heroine-datta-ken",
+   "mangaupdates": {
+    "series_id": 72034485489,
+    "title": "Rojiura de Hirotta Onnanoko ga Bad End-go no Otome Game no Heroine Datta Ken",
+    "matched_title": "Rojiura de Hirotta Onnanoko ga Bad End-go no Otome Game no Heroine Datta Ken",
+    "url": "https://www.mangaupdates.com/series/x3bh0q9/rojiura-de-hirotta-onnanoko-ga-bad-end-go-no-otome-game-no-heroine-datta-ken",
+    "type": "Manga",
+    "year": "2025"
+   },
+   "cover": "https://thumbnail.komiku.org/img/upload/rojiura_de_hirotta_onnanoko_ga_bad_end-go_no_otome_game_no_heroine_datta_ken/img_691ee6089c8511.88968637.png",
+   "alt_title": "Gadis yang Diadopsi di Lorong Belakang Ternyata Tokoh Wanita dalam Game Otome Bad End",
+   "genres": [
+    "Action",
+    "Fantasy",
+    "Romance",
+    "Shounen"
+   ],
+   "synopsis": "Cerita ini berkisah tentang seorang gadis muda yang ditemukan dan diadopsi di lorong belakang kota oleh seorang pria baik hati. Tanpa disadari, gadis tersebut merupakan karakter utama dalam sebuah game otome dengan akhir buruk yang sering dianggap gagal. Namun, setelah diangkat ke dunia nyata, ia berusaha mengubah nasibnya yang biasanya berujung tragis di dalam game.\n\nDalam perjuangannya menghindari ending buruk, gadis itu mulai mengekplorasi dunia di sekitarnya dan berusaha membangun hubungan yang lebih sehat dengan para karakter yang dulu menjadi lawannya. Perjalanan ini bukan hanya soal merubah takdir, tapi juga menemukan jati diri dan arti sebenarnya dari cinta dan pengampunan di dunia nyata yang penuh tantangan.",
+   "total_chapters": 14,
+   "missing_chapters": [],
+   "latest": {
+    "n": 13.1,
+    "u": "?ch=13.1",
+    "d": "2026-12-15"
+   },
+   "last3": [
+    {
+     "n": 12.1,
+     "u": "?ch=12.1",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 12.2,
+     "u": "?ch=12.2",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 13.1,
+     "u": "?ch=13.1",
      "d": "2026-12-15"
     }
    ],
