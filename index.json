@@ -1,5 +1,5 @@
 {
- "total": 312,
+ "total": 313,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -15550,6 +15550,51 @@
     {
      "n": 44,
      "u": "?ch=44",
+     "d": "2026-12-15"
+    }
+   ],
+   "upd": "2026-12-15"
+  },
+  {
+   "slug": "sovereign-hundred-blades-heir",
+   "title": "Sovereign Of A Hundred Blades: Heir To The Strongest Style",
+   "folder": "komik",
+   "komikup_slug": "sovereign-of-a-hundred-blades-heir-to-the-strongest-style",
+   "mangaupdates": {
+    "series_id": 60423257736,
+    "title": "Hyakuha no Hasha ~Saikyou no Ryuuha o Tsugu Mono~",
+    "matched_title": "Sovereign of a Hundred Blades: Heir to the Strongest Style",
+    "url": "https://www.mangaupdates.com/series/rrag420/hyakuha-no-hasha-saikyou-no-ryuuha-o-tsugu-mono",
+    "type": "Manga",
+    "year": "2026"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/05/14/20260514134527_6d83258cc7f436be_e1016bdd.webp",
+   "alt_title": "Penguasa Seratus Pedang: Pewaris Gaya Terkuat",
+   "genres": [
+    "Action"
+   ],
+   "synopsis": "Raka, anak pandai besi yang tumbuh di pinggir kota benteng, tanpa sengaja mewarisi Inti Gaya Seratus Pedang, warisan hidup yang tersimpan dalam sebuah lambang kuno. Ketika ordo pemburu bernama Langit Berbilah membakar bengkelnya untuk merebut rahasia itu, memori sang Sovereign bangkit dalam pikirannya dan menawarkan satu jalan: kuasai seratus bentuk yang lahir dari memahami beragam aliran. Setiap duel membuka resonansi baru, menggabungkan potongan teknik yang ia pelajari dari lawan dan menjadikannya lebih dari sekadar peniru. Perjalanan Raka dimulai dari arena jalanan sampai dojo tertutup, ditemani sebuah pedang tak bernama yang berubah mengikuti gaya pemiliknya.\n\nDi turnamen Puncak Gaya, Raka bertemu Liora, ahli tombak yang jadi rival sekaligus rekan, dan bersama-sama mereka membongkar konspirasi yang dipimpin Kanselir Baja untuk memonopoli seni pedang dunia. Sementara faksi-faksi klasik menolak inovasi, Raka meramu bentuk terlarang, memicu kontroversi yang mengancam mencoret namanya dari sejarah. Saat Arsip Mata Baja, pustaka senjata hidup yang bisa menelan semua gaya, mulai bangkit, pilihan Raka mengerucut antara menjadi penguasa baru atau membebaskan ilmu pedang agar tumbuh di tangan banyak orang. Dengan build-up intens dan duel yang sinematik, nasib seratus pedang ditentukan di Katedral Gelombang Baja.",
+   "total_chapters": 18,
+   "missing_chapters": [],
+   "latest": {
+    "n": 18,
+    "u": "?ch=18",
+    "d": "2026-12-15"
+   },
+   "last3": [
+    {
+     "n": 16,
+     "u": "?ch=16",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 17,
+     "u": "?ch=17",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 18,
+     "u": "?ch=18",
      "d": "2026-12-15"
     }
    ],
