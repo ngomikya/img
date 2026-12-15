@@ -1,5 +1,5 @@
 {
- "total": 256,
+ "total": 257,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -12852,6 +12852,54 @@
     {
      "n": 156,
      "u": "?ch=156",
+     "d": "2026-12-15"
+    }
+   ],
+   "upd": "2026-12-15"
+  },
+  {
+   "slug": "jinsei-gyakuten-uwaki-sare",
+   "title": "Jinsei Gyakuten Uwaki Sare, Enzai o Kiserareta Ore ga, Gakuen Ichi no Bishoujo ni Natsukareru",
+   "folder": "komik",
+   "komikup_slug": "jinsei-gyakuten-uwaki-sare-enzai-o-kiserareta-ore-ga-gakuen-ichi-no-bishoujo-ni-natsukareru",
+   "mangaupdates": {
+    "series_id": 11635355549,
+    "title": "Jinsei Gyakuten: Uwaki Sare, Enzai o Kiserareta Ore ga, Gakuen Ichi no Bishoujo ni Natsukareru",
+    "matched_title": "Jinsei Gyakuten - Uwaki Sare, Enzai o Kiserareta Ore ga, Gakuen Ichi no Bishoujo ni Natsukareru",
+    "url": "https://www.mangaupdates.com/series/5cfe1st/jinsei-gyakuten-uwaki-sare-enzai-o-kiserareta-ore-ga-gakuen-ichi-no-bishoujo-ni-natsukareru",
+    "type": "Manga",
+    "year": "2025"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/04/15/20260415164533_3e382e1ba07c0a31_6172af9a.webp",
+   "alt_title": "Hidup Berbalik: Usai Diselingkuhi dan Difitnah, Aku Disukai Gadis Tercantik di Sekolah",
+   "genres": [
+    "Drama",
+    "Psychological",
+    "Romance",
+    "School life"
+   ],
+   "synopsis": "Seorang siswa SMA yang dikenal pendiam mendadak jadi pusat gosip setelah pacarnya selingkuh dan menimpakan semua kesalahan kepadanya. Reputasinya runtuh dalam semalam, teman menjauh, dan ia nyaris putus asa. Di saat terendah itu, muncul gadis tercantik di sekolah yang diam-diam mengamatinya. Tidak sekadar membela, ia menawarkan bantuan untuk membersihkan nama sang tokoh utama sembari menunjukkan perhatian yang tulus.\nKeduanya lalu bekerja sama mengurai fitnah, mengumpulkan bukti, dan menghadapi tekanan sosial yang intens. Di tengah strategi cerdas, obrolan larut malam, dan momen canggung nan manis, tumbuhlah kepercayaan yang perlahan mengobati luka lama. Ini adalah romansa sekolah yang hangat dengan bumbu komedi, tentang bangkit dari keterpurukan, menata batasan sehat, dan berani membuka hati lagi.",
+   "total_chapters": 23,
+   "missing_chapters": [],
+   "latest": {
+    "n": 13.2,
+    "u": "?ch=13.2",
+    "d": "2026-12-15"
+   },
+   "last3": [
+    {
+     "n": 12.2,
+     "u": "?ch=12.2",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 13.1,
+     "u": "?ch=13.1",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 13.2,
+     "u": "?ch=13.2",
      "d": "2026-12-15"
     }
    ],
