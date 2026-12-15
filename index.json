@@ -1,5 +1,5 @@
 {
- "total": 237,
+ "total": 238,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -11927,6 +11927,54 @@
     {
      "n": 30,
      "u": "?ch=30",
+     "d": "2026-12-15"
+    }
+   ],
+   "upd": "2026-12-15"
+  },
+  {
+   "slug": "three-genius-siblings-wudang",
+   "title": "The Three Genius Siblings Of Wudang",
+   "folder": "komik",
+   "komikup_slug": "the-three-genius-siblings-of-wudang",
+   "mangaupdates": {
+    "series_id": 77274282561,
+    "title": "The Three Genius Siblings Founded the Wudang Sect While Playing Around",
+    "matched_title": "The Three Genius Siblings of Wudang",
+    "url": "https://www.mangaupdates.com/series/zhz420x/the-three-genius-siblings-founded-the-wudang-sect-while-playing-around",
+    "type": "Manhwa",
+    "year": "2026"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/12/11/20261211154509_bcb711c886287fc1_661ec252.png",
+   "alt_title": "Tiga Saudara Jenius Wudang",
+   "genres": [
+    "Action",
+    "Fantasy",
+    "Martial Arts",
+    "Murim"
+   ],
+   "synopsis": "Di Gunung Wudang, tiga bersaudara yang dikenal karena bakat luar biasa mereka tumbuh sebagai murid yang diharapkan mampu mengangkat nama perguruan. Masing-masing memiliki kepribadian, cara bertarung, dan ambisi yang berbeda, tetapi ketiganya harus belajar bekerja sama ketika berbagai konflik mulai mengusik kedamaian dunia persilatan.\n\nDi tengah latihan keras, persaingan antarklan, dan ancaman dari pihak yang menyimpan dendam terhadap Wudang, ketiga saudara ini perlahan memahami bahwa kejeniusannya saja tidak cukup untuk menghadapi musuh. Mereka harus membuktikan kemampuan, menjaga ikatan keluarga, serta mengungkap rahasia yang dapat mengubah masa depan perguruan mereka.",
+   "total_chapters": 6,
+   "missing_chapters": [],
+   "latest": {
+    "n": 6,
+    "u": "?ch=6",
+    "d": "2026-12-15"
+   },
+   "last3": [
+    {
+     "n": 4,
+     "u": "?ch=4",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 5,
+     "u": "?ch=5",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 6,
+     "u": "?ch=6",
      "d": "2026-12-15"
     }
    ],
