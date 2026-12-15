@@ -1,5 +1,5 @@
 {
- "total": 245,
+ "total": 246,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -12320,6 +12320,54 @@
     {
      "n": 85,
      "u": "?ch=85",
+     "d": "2026-12-15"
+    }
+   ],
+   "upd": "2026-12-15"
+  },
+  {
+   "slug": "sword-undying",
+   "title": "Sword of The Undying",
+   "folder": "komik",
+   "komikup_slug": "sword-of-the-undying",
+   "mangaupdates": {
+    "series_id": 66460548432,
+    "title": "The Necromancer of the Renowned Swordmaster Family",
+    "matched_title": "Sword of the Undying",
+    "url": "https://www.mangaupdates.com/series/uj4w7dc/the-necromancer-of-the-renowned-swordmaster-family",
+    "type": "Manhwa",
+    "year": "2026"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/05/13/20260513170026_d20e99a8ed909b87_f9e3da5a.webp",
+   "alt_title": "Pedang Sang Abadi",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy",
+    "Magic"
+   ],
+   "synopsis": "Kiran, seorang kurir jalanan di kota pelabuhan Nevara, mendapati hidupnya berubah ketika sebuah pedang kuno memilihnya sebagai tuan baru. Pedang itu menolak mati dan menolak melepaskannya. Setiap kali Kiran tewas, ia bangkit kembali, tetapi sebagian memorinya terhapus. Dalam perburuan relik yang brutal oleh korporasi, geng pelabuhan, dan sebuah kultus yang memuja kematian, Kiran bergabung dengan kru penyiar radio bawah tanah untuk mengungkap asal-usul pedang yang tampaknya punya kehendak sendiri.\nMakin dalam Kiran menyelam ke arsip terlarang, ia menemukan jejak pemilik pertama pedang, seorang pembunuh raja yang dihapus dari sejarah. Kebenaran yang muncul terasa tidak nyaman. Energi pedang ternyata menukar satu nyawa dengan nyawa lain. Untuk memutus siklus ini, Kiran harus memilih antara mempertahankan hidup tanpa henti atau memecahkan pedang yang memberinya kesempatan kedua, sekalipun artinya melepaskan identitas yang selama ini ia coba jaga.",
+   "total_chapters": 38,
+   "missing_chapters": [],
+   "latest": {
+    "n": 38,
+    "u": "?ch=38",
+    "d": "2026-12-15"
+   },
+   "last3": [
+    {
+     "n": 36,
+     "u": "?ch=36",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 37,
+     "u": "?ch=37",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 38,
+     "u": "?ch=38",
      "d": "2026-12-15"
     }
    ],
