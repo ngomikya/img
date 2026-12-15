@@ -1,5 +1,5 @@
 {
- "total": 216,
+ "total": 217,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -10905,6 +10905,54 @@
     {
      "n": 97,
      "u": "?ch=97",
+     "d": "2026-12-15"
+    }
+   ],
+   "upd": "2026-12-15"
+  },
+  {
+   "slug": "second-life-ranker",
+   "title": "Second Life Ranker",
+   "folder": "komik",
+   "komikup_slug": "ranker-who-lives-a-second-time",
+   "mangaupdates": {
+    "series_id": 34373027975,
+    "title": "Second Life Ranker",
+    "matched_title": "Second Life Ranker",
+    "url": "https://www.mangaupdates.com/series/fsgta4n/second-life-ranker",
+    "type": "Manhwa",
+    "year": "2019"
+   },
+   "cover": "https://thumbnail.komiku.org/uploads/manga/ranker-who-lives-a-second-time/manga_thumbnail-Manhwa-Second-Life-Ranker.jpg",
+   "alt_title": "Ranking Kehidupan Kedua",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy",
+    "Game"
+   ],
+   "synopsis": "Cerita ini mengikuti Yeon-woo yang menemukan jam tangan misterius milik saudaranya yang sudah meninggal, yang membawanya ke dunia lain berisikan menara berbahaya dan penuh tantangan. Di dunia baru ini, Yeon-woo harus menggunakan kecerdikan dan keterampilannya untuk naik peringkat dan mengungkap rahasia di balik kematian saudaranya.   \n\nPerjalanan Yeon-woo tidak hanya tentang bertahan hidup, tetapi juga mencari keadilan dan membalas dendam. Dengan bantuan sekutu-sekutu yang ia temui, ia mempelajari kemampuan baru dan menghadapi musuh-musuh kuat yang menguji tekad dan keberaniannya.",
+   "total_chapters": 239,
+   "missing_chapters": [],
+   "latest": {
+    "n": 239,
+    "u": "?ch=239",
+    "d": "2026-12-15"
+   },
+   "last3": [
+    {
+     "n": 237,
+     "u": "?ch=237",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 238,
+     "u": "?ch=238",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 239,
+     "u": "?ch=239",
      "d": "2026-12-15"
     }
    ],
