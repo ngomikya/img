@@ -1,5 +1,5 @@
 {
- "total": 168,
+ "total": 169,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -8368,6 +8368,55 @@
     {
      "n": 124,
      "u": "?ch=124",
+     "d": "2026-12-15"
+    }
+   ],
+   "upd": "2026-12-15"
+  },
+  {
+   "slug": "reincarnation-suicidal-battle",
+   "title": "Reincarnation of the Suicidal Battle God",
+   "folder": "komik",
+   "komikup_slug": "reincarnation-of-the-suicidal-battle-god",
+   "mangaupdates": {
+    "series_id": 3796218942,
+    "title": "Doom Breaker",
+    "matched_title": "Reincarnation of the Suicidal Battle God",
+    "url": "https://www.mangaupdates.com/series/1qs65a6/doom-breaker",
+    "type": "Manhwa",
+    "year": "2021"
+   },
+   "cover": "https://thumbnail.komiku.org/uploads/manga/reincarnation-of-the-suicidal-battle-god/manga_thumbnail-Manwha-Reincarnation-of-the-Suicidal-Battle-God.png",
+   "alt_title": "Reinkarnasi Dewa Pertempuran yang Bunuh Diri",
+   "genres": [
+    "Action",
+    "Fantasy",
+    "Reincarnation",
+    "Shounen",
+    "Supernatural"
+   ],
+   "synopsis": "Cerita ini mengikuti perjalanan seorang pendekar yang telah mengenal kematian berkali-kali dan memilih untuk bunuh diri demi menghindari penderitaan dunia. Namun, ia mendapatkan kesempatan kedua untuk hidup kembali di dunia baru dengan kekuatan yang jauh lebih hebat dan pengetahuan mendalam tentang seni bertarung. Dalam hidup barunya, dia bertekad untuk mengubah nasib dan membuktikan bahwa kematian bukanlah akhir, melainkan awal dari perjalanan yang sesungguhnya.\n\nDi dunia barunya ini, sang protagonis menghadapi berbagai tantangan, mulai dari musuh yang kuat hingga intrik politik yang kompleks. Dengan kemampuan yang unik dan tekad baja, dia berupaya mengatasi rintangan demi rintangan sambil menggali misteri besar yang mengikat kehidupannya sebelumnya dan dunia yang baru ini. Cerita ini menghadirkan perpaduan aksi, strategi, dan perkembangan karakter yang kuat dalam menghadapi takdir yang kelam.",
+   "total_chapters": 112,
+   "missing_chapters": [],
+   "latest": {
+    "n": 112,
+    "u": "?ch=112",
+    "d": "2026-12-15"
+   },
+   "last3": [
+    {
+     "n": 110,
+     "u": "?ch=110",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 111,
+     "u": "?ch=111",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 112,
+     "u": "?ch=112",
      "d": "2026-12-15"
     }
    ],
