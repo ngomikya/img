@@ -1,5 +1,5 @@
 {
- "total": 182,
+ "total": 183,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -9260,6 +9260,55 @@
     {
      "n": 100,
      "u": "?ch=100",
+     "d": "2026-12-15"
+    }
+   ],
+   "upd": "2026-12-15"
+  },
+  {
+   "slug": "rank-boukensha-de-aru",
+   "title": "S Rank Boukensha de aru Ore no Musume-tachi wa Juudo no Father Con deshita",
+   "folder": "komik",
+   "komikup_slug": "s-rank-boukensha-de-aru-ore-no-musume-tachi-wa-juudo-no-father-con-deshita",
+   "mangaupdates": {
+    "series_id": 31304077950,
+    "title": "S-Rank Boukensha de Aru Ore no Musume-tachi wa Juudo no Fathercon deshita",
+    "matched_title": "S Rank Boukensha de aru Ore no Musume-tachi wa Juudo no Father Con deshita",
+    "url": "https://www.mangaupdates.com/series/edpn14u/s-rank-boukensha-de-aru-ore-no-musume-tachi-wa-juudo-no-fathercon-deshita",
+    "type": "Manga",
+    "year": "2020"
+   },
+   "cover": "https://thumbnail.komiku.org/uploads/manga/s-rank-boukensha-de-aru-ore-no-musume-tachi-wa-juudo-no-father-con-deshita/manga_thumbnail-Manga-S-Rank-Boukensha-de-aru-Ore-no-Musume-tachi-wa-Juudo-no-Father-Con-deshita.jpg",
+   "alt_title": "Anak-Anakku yang Merupakan Petualang S Rank Ternyata Sangat Menyukai Ayahnya",
+   "genres": [
+    "Adventure",
+    "Comedy",
+    "Fantasy",
+    "Harem",
+    "Shounen"
+   ],
+   "synopsis": "Cerita ini mengisahkan seorang petualang dengan peringkat S yang dikenal sangat kuat dan berpengalaman dalam dunia fantasi petualangan. Di balik kekuatannya, ia adalah seorang ayah dari beberapa anak yang tanpa disangka penuh kasih dan selalu menunjukkan rasa sayang yang besar kepadanya. Anak-anaknya bukan hanya berbakat dalam bertarung, tetapi juga sangat mengidolakan ayah mereka secara berlebihan.\n\nSeiring waktu berjalan, hubungan keluarga mereka menjadi tema utama, menunjukkan bagaimana ayah dan anak bisa saling mendukung meskipun mereka menghadapi berbagai tantangan berbahaya. Dengan latar dunia petualangan yang menegangkan, kisah ini menampilkan sisi lain dari seorang petualang hebat sebagai sosok ayah yang sangat dicintai oleh anak-anaknya hingga membawa elemen humor dan kehangatan di tengah perjuangan mereka.",
+   "total_chapters": 64,
+   "missing_chapters": [],
+   "latest": {
+    "n": 63,
+    "u": "?ch=63",
+    "d": "2026-12-15"
+   },
+   "last3": [
+    {
+     "n": 61,
+     "u": "?ch=61",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 62,
+     "u": "?ch=62",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 63,
+     "u": "?ch=63",
      "d": "2026-12-15"
     }
    ],
