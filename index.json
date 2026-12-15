@@ -1,5 +1,5 @@
 {
- "total": 187,
+ "total": 188,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -9500,6 +9500,58 @@
     {
      "n": 17,
      "u": "?ch=17",
+     "d": "2026-12-15"
+    }
+   ],
+   "upd": "2026-12-15"
+  },
+  {
+   "slug": "fullmetal-alchemist",
+   "title": "Fullmetal Alchemist",
+   "folder": "komik",
+   "komikup_slug": "fullmetal-alchemist",
+   "mangaupdates": {
+    "series_id": 19001585632,
+    "title": "Hagane no Renkinjutsushi",
+    "matched_title": "Fullmetal Alchemist",
+    "url": "https://www.mangaupdates.com/series/8q91xb4/hagane-no-renkinjutsushi",
+    "type": "Manga",
+    "year": "2001"
+   },
+   "cover": "https://thumbnail.komiku.org/uploads/manga/fullmetal-alchemist/manga_thumbnail-Fullmetal-Alchemist-1.jpg",
+   "alt_title": "Alkemis Baja Penuh",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Comedy",
+    "Drama",
+    "Fantasy",
+    "Military",
+    "Shounen",
+    "Supernatural"
+   ],
+   "synopsis": "Fullmetal Alchemist bercerita tentang dua saudara, Edward dan Alphonse Elric, yang menggunakan alkimia dalam usaha mereka untuk mengembalikan tubuh yang hilang setelah percobaan alkimia terlarang. Namun, percobaan itu membawa mereka ke perjalanan berbahaya penuh konflik dan penemuan tentang kekuatan alkimia yang sebenarnya. Mereka berjuang untuk menemukan Batu Bertuah, yang dipercaya dapat mengembalikan keadaan seperti semula, sambil menghadapi musuh dan misteri yang mengancam dunia mereka.\n\nDalam petualangan mereka, Edward menjadi negara alkemis termuda dan bergabung dengan militer untuk mendapatkan akses yang lebih besar terhadap sumber daya dan informasi. Sementara itu, Alphonse, yang jiwa tubuhnya terikat pada sebuah armor, berusaha mencari cara untuk mengembalikan tubuhnya. Bersama, mereka menghadapi berbagai pihak mulai dari pelaku kekuatan gelap sampai rahasia kelam kerajaan, dan melalui perjalanan ini, mereka belajar tentang pengorbanan, ikatan keluarga, dan arti sejati kekuatan.",
+   "total_chapters": 113,
+   "missing_chapters": [],
+   "latest": {
+    "n": 108.5,
+    "u": "?ch=108.5",
+    "d": "2026-12-15"
+   },
+   "last3": [
+    {
+     "n": 107,
+     "u": "?ch=107",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 108,
+     "u": "?ch=108",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 108.5,
+     "u": "?ch=108.5",
      "d": "2026-12-15"
     }
    ],
