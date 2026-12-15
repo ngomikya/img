@@ -1,5 +1,5 @@
 {
- "total": 333,
+ "total": 334,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -16818,6 +16818,63 @@
     {
      "n": 8,
      "u": "?ch=8",
+     "d": "2026-12-15"
+    }
+   ],
+   "upd": "2026-12-15"
+  },
+  {
+   "slug": "world-extinction-war",
+   "title": "World Extinction War",
+   "folder": "komik",
+   "komikup_slug": "world-extinction-war",
+   "mangaupdates": {
+    "series_id": 73103317218,
+    "title": "Battle for the World's End",
+    "matched_title": "World Extinction War",
+    "url": "https://www.mangaupdates.com/series/xkztski/battle-for-the-world-s-end",
+    "type": "Manhwa",
+    "year": "2026"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/09/17/20260917014515_5a02cd4c24702240_1e24258f.webp",
+   "alt_title": "Perang Kepunahan Dunia",
+   "genres": [
+    "Action",
+    "Fantasy",
+    "Fight",
+    "Fighting",
+    "Historical",
+    "Manhwa",
+    "Martial Art",
+    "Martial Arts",
+    "Murim",
+    "Mythology",
+    "Super Power",
+    "Supernatural",
+    "Survival"
+   ],
+   "synopsis": "Dunia berada di ambang kehancuran setelah munculnya ancaman besar yang mampu memusnahkan peradaban dalam waktu singkat. Di tengah kekacauan, sekelompok penyintas dengan latar belakang berbeda dipaksa bekerja sama untuk mencari sumber bencana sekaligus melindungi umat manusia dari kepunahan total.\n\nPerjalanan mereka dipenuhi konflik, pengkhianatan, dan keputusan sulit yang menguji batas kemanusiaan. Saat rahasia tentang perang tersebut mulai terungkap, mereka harus menentukan apakah dunia masih layak diselamatkan atau justru perlu dibangun ulang dari awal.",
+   "total_chapters": 21,
+   "missing_chapters": [],
+   "latest": {
+    "n": 21,
+    "u": "?ch=21",
+    "d": "2026-12-15"
+   },
+   "last3": [
+    {
+     "n": 19,
+     "u": "?ch=19",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 20,
+     "u": "?ch=20",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 21,
+     "u": "?ch=21",
      "d": "2026-12-15"
     }
    ],
