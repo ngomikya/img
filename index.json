@@ -1,5 +1,5 @@
 {
- "total": 169,
+ "total": 170,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -8417,6 +8417,53 @@
     {
      "n": 112,
      "u": "?ch=112",
+     "d": "2026-12-15"
+    }
+   ],
+   "upd": "2026-12-15"
+  },
+  {
+   "slug": "slime-saint",
+   "title": "Slime Saint",
+   "folder": "komik",
+   "komikup_slug": "slime-saint",
+   "mangaupdates": {
+    "series_id": 43682301922,
+    "title": "Slime Seijo",
+    "matched_title": "Slime Saint",
+    "url": "https://www.mangaupdates.com/series/k2fbbvm/slime-seijo",
+    "type": "Manga",
+    "year": "2023"
+   },
+   "cover": "https://thumbnail.komiku.org/uploads/manga/slime-saint/manga_thumbnail-Head-Slime-Saint.jpg",
+   "alt_title": "Santo Slime",
+   "genres": [
+    "Comedy",
+    "Fantasy",
+    "Shounen"
+   ],
+   "synopsis": "Cerita ini mengikuti perjalanan seorang pria muda yang secara tak sengaja bereinkarnasi menjadi slime, makhluk yang biasanya dianggap lemah dan tidak berdaya. Dengan kemampuan unik dan tekad kuat, ia berusaha bangkit dan membuktikan bahwa meskipun tubuhnya sederhana, ia bisa menjadi sosok yang kuat dan dihormati di dunia fantasi yang penuh tantangan.\n\nSepanjang perjalanan, ia bertemu dengan berbagai karakter yang membantu dan menghalangi langkahnya. Melalui pengalaman dan pertarungan, karakter utama belajar arti persahabatan, keberanian, dan pentingnya menjaga prinsip di tengah chaos dunia baru yang ditempatinya tersebut.",
+   "total_chapters": 70,
+   "missing_chapters": [],
+   "latest": {
+    "n": 70,
+    "u": "?ch=70",
+    "d": "2026-12-15"
+   },
+   "last3": [
+    {
+     "n": 68,
+     "u": "?ch=68",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 69,
+     "u": "?ch=69",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 70,
+     "u": "?ch=70",
      "d": "2026-12-15"
     }
    ],
