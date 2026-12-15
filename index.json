@@ -1,5 +1,5 @@
 {
- "total": 197,
+ "total": 198,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -9983,6 +9983,54 @@
     {
      "n": 149,
      "u": "?ch=149",
+     "d": "2026-12-15"
+    }
+   ],
+   "upd": "2026-12-15"
+  },
+  {
+   "slug": "genius-hitter-hits-fastball",
+   "title": "Genius Hitter Hits Fastball",
+   "folder": "komik",
+   "komikup_slug": "genius-hitter-hits-fastball",
+   "mangaupdates": {
+    "series_id": 60679274534,
+    "title": "Genius Hitter Hits Fastball",
+    "matched_title": "Genius Hitter Hits Fastball",
+    "url": "https://www.mangaupdates.com/series/rvivfvq/genius-hitter-hits-fastball",
+    "type": "Manhwa",
+    "year": "2023"
+   },
+   "cover": "https://thumbnail.komiku.org/uploads/manga/genius-hitter-hits-fastball/manga_thumbnail-A2-Genius-Hitter-Hits-Fastball.jpg",
+   "alt_title": "Pemukul Jenius Memukul Bola Cepat",
+   "genres": [
+    "Drama",
+    "Romance",
+    "Shounen",
+    "Sports"
+   ],
+   "synopsis": "Cerita ini mengikuti perjalanan seorang pemuda jenius yang memiliki kemampuan luar biasa dalam memukul bola cepat di dunia bisbol. Dengan bakat alaminya dan kerja keras yang tak kenal lelah, dia berjuang untuk membuktikan dirinya di lapangan sekaligus menghadapi berbagai tantangan pribadi dan profesional. Konflik emosional dan persaingan sengit menjadi bagian dari perjalanan yang menguji ketangguhan mental serta fisiknya. Selain itu, dia juga belajar arti penting kerja sama tim dan strategi dalam menghadapi lawan yang semakin kompetitif tiap pertandingan. \n\nKeberhasilan dan kegagalannya mengajarkan dia banyak pelajaran hidup tentang kegigihan dan semangat pantang menyerah. Cerita ini tidak hanya menonjolkan aksi dan ketegangan pertandingan, tetapi juga menggali dinamika hubungan antar karakter yang mendukung evolusi sang protagonis menjadi sosok yang bukan hanya unggul secara teknis, tetapi juga matang secara emosional dan mental.",
+   "total_chapters": 149,
+   "missing_chapters": [],
+   "latest": {
+    "n": 148,
+    "u": "?ch=148",
+    "d": "2026-12-15"
+   },
+   "last3": [
+    {
+     "n": 146,
+     "u": "?ch=146",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 147,
+     "u": "?ch=147",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 148,
+     "u": "?ch=148",
      "d": "2026-12-15"
     }
    ],
