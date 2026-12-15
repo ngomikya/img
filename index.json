@@ -1,5 +1,5 @@
 {
- "total": 313,
+ "total": 314,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -15595,6 +15595,55 @@
     {
      "n": 18,
      "u": "?ch=18",
+     "d": "2026-12-15"
+    }
+   ],
+   "upd": "2026-12-15"
+  },
+  {
+   "slug": "arifureta-shokugyou-de-sekai",
+   "title": "Arifureta Shokugyou de Sekai Saikyou",
+   "folder": "komik",
+   "komikup_slug": "arifureta-shokugyou-de-sekai-saikyou",
+   "mangaupdates": {
+    "series_id": 44573196977,
+    "title": "Arifureta Shokugyou de Sekai Saikyou",
+    "matched_title": "Arifureta Shokugyou de Sekai Saikyou",
+    "url": "https://www.mangaupdates.com/series/kh5qawh/arifureta-shokugyou-de-sekai-saikyou",
+    "type": "Manga",
+    "year": "2016"
+   },
+   "cover": "https://thumbnail.komiku.org/uploads/manga/arifureta-shokugyou-de-sekai-saikyou/manga_thumbnail-Komik-Arifureta-Shokugyou-de-Sekai-Saikyou.jpg",
+   "alt_title": "Arifureta: Dari Profesi Biasa Menjadi Terkuat di Dunia",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy",
+    "Harem",
+    "Isekai"
+   ],
+   "synopsis": "Cerita ini mengikuti Hajime Nagumo, seorang siswa biasa yang secara misterius terjebak dalam dunia fantasi bersama teman-teman sekelasnya. Saat misi mereka berjalan buruk, Hajime terjatuh ke dalam jurang yang dalam dan berjuang mati-matian untuk bertahan hidup di dunia yang keras dan penuh bahaya ini. Dengan tekad dan kemampuan yang berkembang pesat, dia mulai berubah menjadi sosok yang sangat kuat dan tak terkalahkan.\n\nSelama perjalanannya, Hajime bertemu dengan berbagai karakter unik yang kemudian menjadi sekutu setianya. Bersama-sama, mereka menghadapi ancaman besar dan mengungkap rahasia di balik dunia baru ini. Kisah ini menggabungkan elemen aksi, petualangan, dan persahabatan dengan konflik yang mendalam serta perubahan diri yang signifikan.",
+   "total_chapters": 96,
+   "missing_chapters": [],
+   "latest": {
+    "n": 94,
+    "u": "?ch=94",
+    "d": "2026-12-15"
+   },
+   "last3": [
+    {
+     "n": 92,
+     "u": "?ch=92",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 93,
+     "u": "?ch=93",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 94,
+     "u": "?ch=94",
      "d": "2026-12-15"
     }
    ],
