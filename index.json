@@ -1,5 +1,5 @@
 {
- "total": 423,
+ "total": 424,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -21523,6 +21523,54 @@
     {
      "n": 23,
      "u": "?ch=23",
+     "d": "2026-12-16"
+    }
+   ],
+   "upd": "2026-12-16"
+  },
+  {
+   "slug": "tensei-shita-kuukan-mahoutsukai",
+   "title": "Tensei Shita Kuukan Mahoutsukai wa Shoutai Kakushite Medachitai!",
+   "folder": "komik",
+   "komikup_slug": "tensei-shita-kuukan-mahoutsukai-wa-shoutai-kakushite-medachitai",
+   "mangaupdates": {
+    "series_id": 34811467934,
+    "title": "Tensei shita Kuukan Mahoutsukai wa Shoutai Kakushite Medachitai!",
+    "matched_title": "Tensei shita Kuukan Mahoutsukai wa Shoutai Kakushite Medachitai!",
+    "url": "https://www.mangaupdates.com/series/fzpukke/tensei-shita-kuukan-mahoutsukai-wa-shoutai-kakushite-medachitai",
+    "type": "Manga",
+    "year": "2025"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/07/21/20260721121557_94cf157eb9db418d_79ee397b.webp",
+   "alt_title": "Penyihir Ruang Reinkarnasi Menyembunyikan Identitas tapi Ingin Menonjol",
+   "genres": [
+    "Action",
+    "Fantasy",
+    "Harem",
+    "Isekai"
+   ],
+   "synopsis": "Setelah mati di dunia lama, sang protagonis terlahir kembali di negeri fantasi dengan talenta langka dalam sihir ruang. Ia menyadari kemampuannya bisa mengundang bahaya, jadi ia menyembunyikan identitas di balik topeng dan nama samaran. Di siang hari ia tampil low profile sebagai murid dan petualang pemula, tetapi diam diam ia menolong orang, membabat dungeon, dan memecahkan krisis dengan trik teleportasi, penyimpanan dimensi, sampai pemindahan massal yang mustahil.\n\nSemakin ia berusaha tidak ketahuan, semakin besar rumor tentang sosok misterius sang penyihir ruang. Ia harus menyeimbangkan kehidupan normal, menjaga teman dekat, dan menghadapi pihak kerajaan serta sekte gelap yang mengincar kekuatannya. Di tengah turnamen, misi guild, dan intrik kota, ia merancang alat ruang, membangun basis rahasia di kantong dimensi, dan menentukan apakah waktunya tampil ke publik atau terus bermain kucing kucingan sambil diam diam tetap menjadi pusat perhatian.",
+   "total_chapters": 19,
+   "missing_chapters": [],
+   "latest": {
+    "n": 17,
+    "u": "?ch=17",
+    "d": "2026-12-16"
+   },
+   "last3": [
+    {
+     "n": 15,
+     "u": "?ch=15",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 16,
+     "u": "?ch=16",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 17,
+     "u": "?ch=17",
      "d": "2026-12-16"
     }
    ],
