@@ -1,5 +1,5 @@
 {
- "total": 586,
+ "total": 587,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -29899,6 +29899,55 @@
     {
      "n": 133,
      "u": "?ch=133",
+     "d": "2026-12-16"
+    }
+   ],
+   "upd": "2026-12-16"
+  },
+  {
+   "slug": "unmei-wa-yaku-ni",
+   "title": "Unmei wa Yaku ni Tatanai",
+   "folder": "komik",
+   "komikup_slug": "unmei-wa-yaku-ni-tatanai",
+   "mangaupdates": {
+    "series_id": 58406303853,
+    "title": "Unmei wa Yaku ni Tatanai",
+    "matched_title": "Unmei wa Yaku ni Tatanai",
+    "url": "https://www.mangaupdates.com/series/qtxlsh9/unmei-wa-yaku-ni-tatanai",
+    "type": "Manga",
+    "year": "2026"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/08/25/20260825163008_a431d902d24715a2_93e320a5.webp",
+   "alt_title": "Takdir Itu Tidak Berguna",
+   "genres": [
+    "Romance",
+    "Seinen",
+    "Slice of Life",
+    "Supernatural",
+    "Yuri"
+   ],
+   "synopsis": "Rin, siswi yang tumbuh besar dengan ramalan dan tes kecocokan, selalu percaya kalau hidupnya akan diatur oleh “takdir.” Di tahun ajaran baru, sekolahnya heboh dengan aplikasi ramalan yang mengurutkan pasangan paling cocok di tiap kelas. Hasilnya bikin kaget: Rin dipasangkan nol persen dengan Kaito, ketua kelas yang sinis pada konsep jodoh. Meski begitu, mereka justru dipaksa kerja bareng untuk proyek festival budaya, dan setiap pertemuan mematahkan satu per satu “kepastian” yang selama ini Rin pegang.\n\nSaat proyek makin besar, tekanan dari teman, ekspektasi keluarga, dan godaan untuk mengikuti hasil ramalan bikin semuanya runyam. Di momen krusial, Rin sadar kalau keputusan yang benar bukan datang dari bintang, tapi dari dirinya sendiri. Kaito, yang selama ini anti-takdir, membantu Rin melihat bahwa “nasib” cuma jadi alasan saat kita takut salah. Puncaknya, mereka menantang sistem ramalan di depan seluruh sekolah dan memilih berjalan bersama berdasarkan pilihan, bukan prediksi.",
+   "total_chapters": 3,
+   "missing_chapters": [],
+   "latest": {
+    "n": 3,
+    "u": "?ch=3",
+    "d": "2026-12-16"
+   },
+   "last3": [
+    {
+     "n": 1,
+     "u": "?ch=1",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 2,
+     "u": "?ch=2",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 3,
+     "u": "?ch=3",
      "d": "2026-12-16"
     }
    ],
