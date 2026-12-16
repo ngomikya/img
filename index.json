@@ -1,5 +1,5 @@
 {
- "total": 381,
+ "total": 382,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -19459,6 +19459,56 @@
     {
      "n": 44,
      "u": "?ch=44",
+     "d": "2026-12-16"
+    }
+   ],
+   "upd": "2026-12-16"
+  },
+  {
+   "slug": "legend-star-general",
+   "title": "Legend of Star General",
+   "folder": "komik",
+   "komikup_slug": "legend-of-star-general",
+   "mangaupdates": {
+    "series_id": 44610765703,
+    "title": "Legend of Star General",
+    "matched_title": "Legend of Star General",
+    "url": "https://www.mangaupdates.com/series/khs3j47/legend-of-star-general",
+    "type": "Manhua",
+    "year": "2021"
+   },
+   "cover": "https://thumbnail.komiku.org/uploads/manga/legend-of-star-general/manga_thumbnail-Manhua-Legend-of-Star-General.jpg",
+   "alt_title": "Legenda Jenderal Bintang",
+   "genres": [
+    "Action",
+    "Drama",
+    "Mecha",
+    "School life",
+    "Sci-fi",
+    "Shounen"
+   ],
+   "synopsis": "Dalam dunia di mana kekuatan dan kehormatan adalah segalanya, seorang pemuda bernama Arka menemukan dirinya ditakdirkan menjadi Jenderal Bintang yang legendaris. Ia memimpin pasukannya melintasi medan perang yang berbahaya demi melindungi kerajaan dan rakyatnya dari ancaman gelap yang terus membayangi. Sepanjang perjalanan, Arka harus menghadapi musuh yang kuat sekaligus mengatasi konflik batin yang membentuk dirinya menjadi seorang pemimpin sejati.\n\nSementara itu, ikatan persahabatan dan pengkhianatan menguji tekad Arka serta para sahabatnya. Dengan strategi jitu dan keberanian yang tak tergoyahkan, ia berjuang untuk membuktikan bahwa legenda tak hanya tercipta dari kekuatan, tapi juga dari hati yang tulus dan semangat yang berkobar. Kisah ini menggambarkan perjalanan transformasi seorang pahlawan dari seorang biasa menjadi simbol harapan bagi seluruh negeri.",
+   "total_chapters": 421,
+   "missing_chapters": [],
+   "latest": {
+    "n": 414,
+    "u": "?ch=414",
+    "d": "2026-12-16"
+   },
+   "last3": [
+    {
+     "n": 412,
+     "u": "?ch=412",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 413,
+     "u": "?ch=413",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 414,
+     "u": "?ch=414",
      "d": "2026-12-16"
     }
    ],
