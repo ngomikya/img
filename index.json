@@ -1,5 +1,5 @@
 {
- "total": 433,
+ "total": 434,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -22006,6 +22006,53 @@
     {
      "n": 45,
      "u": "?ch=45",
+     "d": "2026-12-16"
+    }
+   ],
+   "upd": "2026-12-16"
+  },
+  {
+   "slug": "golden-handed-baby-fixes",
+   "title": "The Golden-Handed Baby Fixes Everything!",
+   "folder": "komik",
+   "komikup_slug": "the-golden-handed-baby-fixes-everything",
+   "mangaupdates": {
+    "series_id": 71956283292,
+    "title": "The Golden-Handed Baby Fixes Everything!",
+    "matched_title": "The Golden-Handed Baby Fixes Everything!",
+    "url": "https://www.mangaupdates.com/series/x20wvj0/the-golden-handed-baby-fixes-everything",
+    "type": "Manhwa",
+    "year": "2026"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/11/23/20261123064508_b095182fbdec74ed_5a10c64d.webp",
+   "alt_title": "Bayi Bertangan Emas Memperbaiki Segalanya!",
+   "genres": [
+    "Fantasy",
+    "Romance",
+    "Shoujo"
+   ],
+   "synopsis": "Seorang bayi dengan kemampuan luar biasa terlahir di tengah keluarga yang sedang berada dalam kondisi sulit. Meski belum mampu berbicara atau berjalan dengan sempurna, sentuhannya dapat memperbaiki benda rusak, memulihkan keadaan, dan perlahan mengubah nasib orang-orang di sekitarnya. Keberadaannya pun mulai membawa harapan baru bagi keluarga yang sebelumnya nyaris kehilangan arah.\n\nNamun, kemampuan unik tersebut tidak hanya menarik perhatian orang-orang baik. Berbagai masalah keluarga, konflik sosial, dan pihak yang ingin memanfaatkan kekuatannya mulai bermunculan. Dengan kepolosan seorang bayi dan dukungan orang-orang terdekatnya, ia berusaha memperbaiki lebih dari sekadar benda, termasuk hubungan, kehidupan, dan masa depan keluarganya.",
+   "total_chapters": 23,
+   "missing_chapters": [],
+   "latest": {
+    "n": 23,
+    "u": "?ch=23",
+    "d": "2026-12-16"
+   },
+   "last3": [
+    {
+     "n": 21,
+     "u": "?ch=21",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 22,
+     "u": "?ch=22",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 23,
+     "u": "?ch=23",
      "d": "2026-12-16"
     }
    ],
