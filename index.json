@@ -1,5 +1,5 @@
 {
- "total": 591,
+ "total": 592,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -30137,6 +30137,54 @@
     {
      "n": 72,
      "u": "?ch=72",
+     "d": "2026-12-16"
+    }
+   ],
+   "upd": "2026-12-16"
+  },
+  {
+   "slug": "necromancer-familys-young-heir",
+   "title": "The Necromancer Family’s Young Heir",
+   "folder": "komik",
+   "komikup_slug": "the-necromancer-familys-young-heir",
+   "mangaupdates": {
+    "series_id": 58757512750,
+    "title": "The Necromancer Family's Young Heir",
+    "matched_title": "The Necromancer Family’s Young Heir",
+    "url": "https://www.mangaupdates.com/series/qzqpezy/the-necromancer-family-s-young-heir",
+    "type": "Manhwa",
+    "year": "2025"
+   },
+   "cover": "https://thumbnail.komiku.org/uploads/manga/the-necromancer-familys-young-heir/manga_thumbnail-A2-The-Necromancer-Familys-Young-Heir.jpg",
+   "alt_title": "Keluarga Nekromancer dan Pewaris Muda",
+   "genres": [
+    "Action",
+    "Drama",
+    "Fantasy",
+    "Seinen"
+   ],
+   "synopsis": "Cerita ini mengikuti perjalanan seorang pemuda yang merupakan pewaris tunggal dari keluarga Nekromancer yang sangat berpengaruh. Di dunia di mana kekuatan sihir dan politik saling berkelindan, ia harus belajar menguasai kemampuan nekromansinya yang luar biasa agar dapat melindungi keluarganya dari ancaman yang terus berkembang. \n\nSembari menghadapi berbagai tantangan, ia juga berusaha memahami arti sejati dari kekuatan dan tanggung jawab. Dalam prosesnya, ia tidak hanya bertarung dengan musuh, tetapi juga menemukan siapa dirinya sebenarnya dan nilai penting dari ikatan keluarga.",
+   "total_chapters": 96,
+   "missing_chapters": [],
+   "latest": {
+    "n": 96,
+    "u": "?ch=96",
+    "d": "2026-12-16"
+   },
+   "last3": [
+    {
+     "n": 94,
+     "u": "?ch=94",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 95,
+     "u": "?ch=95",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 96,
+     "u": "?ch=96",
      "d": "2026-12-16"
     }
    ],
