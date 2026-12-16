@@ -1,5 +1,5 @@
 {
- "total": 485,
+ "total": 486,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -24826,6 +24826,52 @@
     {
      "n": 40.2,
      "u": "?ch=40.2",
+     "d": "2026-12-16"
+    }
+   ],
+   "upd": "2026-12-16"
+  },
+  {
+   "slug": "chanto-suki-tte-ieru",
+   "title": "Chanto Suki tte Ieru Ko Musou",
+   "folder": "komik",
+   "komikup_slug": "chanto-suki-tte-ieru-ko-musou",
+   "mangaupdates": {
+    "series_id": 5379268586,
+    "title": "Chanto Suki tte Ieru Ko Musou",
+    "matched_title": "Chanto Suki tte Ieru Ko Musou",
+    "url": "https://www.mangaupdates.com/series/2gyoe7e/chanto-suki-tte-ieru-ko-musou",
+    "type": "Manga",
+    "year": "2025"
+   },
+   "cover": "https://thumbnail.komiku.org/img/upload/chanto_suki_tte_ieru_ko_musou/img_6909e0ebb465c3.74850349.jpg",
+   "alt_title": "Cewek yang Bisa Bilang Aku Suka dengan Tegas",
+   "genres": [
+    "Comedy",
+    "Romance"
+   ],
+   "synopsis": "Komik ini menceritakan kisah seorang gadis yang berbeda dari teman-teman sebayanya karena keberaniannya mengungkapkan perasaan dengan jujur dan lugas. Dia tidak ragu mengatakan 'Aku suka kamu' kepada orang yang disukainya, meskipun itu membuat suasana menjadi canggung dan menarik perhatian di lingkungan sosialnya.\n\nNamun, keberaniannya itu membawa dinamika unik dalam hubungan asmara dan pertemanan di sekitarnya. Melalui berbagai interaksi, pembaca diajak menyelami bagaimana kejujuran dan ketegasan dalam menyatakan perasaan bisa menjadi awal dari perubahan dan pemahaman yang lebih dalam tentang cinta dan persahabatan.",
+   "total_chapters": 15,
+   "missing_chapters": [],
+   "latest": {
+    "n": 14,
+    "u": "?ch=14",
+    "d": "2026-12-16"
+   },
+   "last3": [
+    {
+     "n": 12,
+     "u": "?ch=12",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 13,
+     "u": "?ch=13",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 14,
+     "u": "?ch=14",
      "d": "2026-12-16"
     }
    ],
