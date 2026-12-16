@@ -1,5 +1,5 @@
 {
- "total": 558,
+ "total": 559,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -28530,6 +28530,54 @@
     {
      "n": 8.6,
      "u": "?ch=8.6",
+     "d": "2026-12-16"
+    }
+   ],
+   "upd": "2026-12-16"
+  },
+  {
+   "slug": "academic-system-making-date",
+   "title": "My Academic System Is Making Me Date?!",
+   "folder": "komik",
+   "komikup_slug": "my-academic-system-is-making-me-date",
+   "mangaupdates": {
+    "series_id": 73666998250,
+    "title": "My Academic System Is Making Me Date?!",
+    "matched_title": "My Academic System Is Making Me Date?!",
+    "url": "https://www.mangaupdates.com/series/xubffmy/my-academic-system-is-making-me-date",
+    "type": "Manhua",
+    "year": "2026"
+   },
+   "cover": "https://thumbnail.komiku.to/new/img/images/2026/05/25/20260525233036_fd29bc94a9fe76da_99017851.webp",
+   "alt_title": "Sistem Akademik Ini Menyuruhku Pacaran?!",
+   "genres": [
+    "Comedy",
+    "Romance",
+    "Shoujo",
+    "Slice of Life"
+   ],
+   "synopsis": "Raka, mahasiswa tahun kedua yang perfeksionis, tiba-tiba kebagian sebuah sistem misterius yang menilai IPK berdasarkan misi sosial dan kencan. Untuk menghindari drop out, ia harus menyelesaikan tugas absurd seperti kencan studi, membangun komunikasi sehat, hingga memperluas jaringan pertemanan. Dalam kepanikan menghadapi deadline, Raka memilih Alya, teman sekelas yang cerdas tapi dikenal antiromantis, sebagai partner kontrak dengan aturan tegas agar semuanya tetap profesional.\nSeiring level misi naik, batas profesional makin kabur. Presentasi berdua jadi intim, notifikasi sistem makin invasif, dan pilihan kecil berdampak pada ranking kelas serta hubungan pertemanan. Raka dan Alya mulai mempertanyakan apa arti pencapaian jika dikendalikan algoritma. Saat sebuah bug mengacaukan misi besar menjelang ujian tengah semester, mereka harus memutuskan untuk melawan sistem atau mempercayai perasaan yang perlahan tumbuh.",
+   "total_chapters": 43,
+   "missing_chapters": [],
+   "latest": {
+    "n": 42,
+    "u": "?ch=42",
+    "d": "2026-12-16"
+   },
+   "last3": [
+    {
+     "n": 40,
+     "u": "?ch=40",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 41,
+     "u": "?ch=41",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 42,
+     "u": "?ch=42",
      "d": "2026-12-16"
     }
    ],
