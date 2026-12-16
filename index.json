@@ -1,5 +1,5 @@
 {
- "total": 505,
+ "total": 506,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -25874,6 +25874,54 @@
     {
      "n": 35,
      "u": "?ch=35",
+     "d": "2026-12-16"
+    }
+   ],
+   "upd": "2026-12-16"
+  },
+  {
+   "slug": "max-level-player",
+   "title": "Max Level Player",
+   "folder": "komik",
+   "komikup_slug": "max-level-player",
+   "mangaupdates": {
+    "series_id": 27169556296,
+    "title": "The Maxed-out Player",
+    "matched_title": "Max Level Player",
+    "url": "https://www.mangaupdates.com/series/chc1vt4/the-maxed-out-player",
+    "type": "Manhwa",
+    "year": "2023"
+   },
+   "cover": "https://thumbnail.komiku.org/uploads/manga/max-level-player/manga_thumbnail-Head-Max-Level-Player.jpg",
+   "alt_title": "Pemain Level Maksimal",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Comedy",
+    "Fantasy"
+   ],
+   "synopsis": "Cerita ini mengikuti petualangan seorang gamer yang tiba-tiba terjebak dalam dunia game virtual reality yang penuh tantangan dan musuh kuat. Dengan berbagai kemampuan unik yang dimilikinya, dia berusaha untuk bertahan hidup dan mengalahkan berbagai rintangan demi mencapai puncak kekuatan. \n\nSepanjang perjalanan, dia bertemu dengan banyak karakter menarik serta menghadapi konflik yang menguji kecerdikan dan kegigihannya. Kisah ini mengangkat tema persahabatan, perjuangan, dan pertumbuhan pribadi dalam dunia game yang kompleks dan memikat.",
+   "total_chapters": 120,
+   "missing_chapters": [],
+   "latest": {
+    "n": 120,
+    "u": "?ch=120",
+    "d": "2026-12-16"
+   },
+   "last3": [
+    {
+     "n": 118,
+     "u": "?ch=118",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 119,
+     "u": "?ch=119",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 120,
+     "u": "?ch=120",
      "d": "2026-12-16"
     }
    ],
