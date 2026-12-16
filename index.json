@@ -1,5 +1,5 @@
 {
- "total": 431,
+ "total": 432,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -21908,6 +21908,55 @@
     {
      "n": 57,
      "u": "?ch=57",
+     "d": "2026-12-16"
+    }
+   ],
+   "upd": "2026-12-16"
+  },
+  {
+   "slug": "star-ginseng-store",
+   "title": "Star Ginseng Store",
+   "folder": "komik",
+   "komikup_slug": "star-ginseng-store",
+   "mangaupdates": {
+    "series_id": 53045778865,
+    "title": "Byeorisamsyap",
+    "matched_title": "Star Ginseng Store",
+    "url": "https://www.mangaupdates.com/series/oda34xd/byeorisamsyap",
+    "type": "Manhwa",
+    "year": "2019"
+   },
+   "cover": "https://thumbnail.komiku.org/img/upload/star_ginseng_store/img_682a5c5c7d8168.38179242.jpg",
+   "alt_title": "Toko Ginseng Bintang",
+   "genres": [
+    "Comedy",
+    "Drama",
+    "Romance",
+    "School life",
+    "Slice of Life"
+   ],
+   "synopsis": "Menceritakan tentang seorang pemuda yang menemukan sebuah toko ginseng misterius di tengah kota yang penuh dengan kehidupan luar biasa. Setiap ginseng yang dijual di toko ini tidak hanya memiliki khasiat penyembuhan tetapi juga kekuatan magis yang dapat mengubah takdir para pembelinya.\n\nSeiring waktu, sang pemuda mulai memahami rahasia di balik toko tersebut serta kisah para pelanggan yang memiliki keinginan dan masalah mendalam. Dengan bantuan ginseng ajaib, ia terlibat dalam berbagai petualangan yang menguji keberanian dan kebijaksanaannya untuk menemukan arti sebenarnya dari harapan dan persahabatan.",
+   "total_chapters": 226,
+   "missing_chapters": [],
+   "latest": {
+    "n": 226,
+    "u": "?ch=226",
+    "d": "2026-12-16"
+   },
+   "last3": [
+    {
+     "n": 224,
+     "u": "?ch=224",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 225,
+     "u": "?ch=225",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 226,
+     "u": "?ch=226",
      "d": "2026-12-16"
     }
    ],
