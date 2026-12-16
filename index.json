@@ -1,5 +1,5 @@
 {
- "total": 367,
+ "total": 368,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -18783,6 +18783,54 @@
     {
      "n": 452,
      "u": "?ch=452",
+     "d": "2026-12-16"
+    }
+   ],
+   "upd": "2026-12-16"
+  },
+  {
+   "slug": "solo-leveling-ragnarok",
+   "title": "Solo Leveling: Ragnarok",
+   "folder": "komik",
+   "komikup_slug": "alone-leveling-ragnarok",
+   "mangaupdates": {
+    "series_id": 47955563021,
+    "title": "Solo Leveling: Ragnarok",
+    "matched_title": "Solo Leveling: Ragnarok",
+    "url": "https://www.mangaupdates.com/series/m13i58t/solo-leveling-ragnarok",
+    "type": "Manhwa",
+    "year": "2024"
+   },
+   "cover": "https://thumbnail.komiku.org/uploads/manga/alone-leveling-ragnarok/manga_thumbnail-A2-Alone-Leveling-Ragnarok.jpg",
+   "alt_title": "Pendakian Solo ke Ragnarok",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy",
+    "Shounen"
+   ],
+   "synopsis": "Di dunia di mana gerbang menuju dunia lain muncul secara tiba-tiba dan memunculkan makhluk berbahaya, Sung Jinwoo adalah pemburu level terendah yang hampir kehilangan segalanya. Setelah mengalami sebuah kejadian misterius di dalam sebuah dungeon, ia mendapatkan kemampuan unik yang memberinya kekuatan luar biasa secara diam-diam. Dengan kemampuan barunya, Jinwoo mulai menaklukkan dungeon demi dungeon yang dulu tidak bisa ia masuki.\n\nSeiring waktu, ia berubah menjadi pemburu terkuat yang dikenal, menghadapi ancaman yang lebih besar dari dunia manusia maupun monster. Perjalanan ini membawanya pada konflik besar yang akan menentukan nasib bumi dan menguji seberapa jauh ia bisa melangkah untuk melindungi orang atau dunia yang dicintainya.",
+   "total_chapters": 78,
+   "missing_chapters": [],
+   "latest": {
+    "n": 76,
+    "u": "?ch=76",
+    "d": "2026-12-16"
+   },
+   "last3": [
+    {
+     "n": 74,
+     "u": "?ch=74",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 75,
+     "u": "?ch=75",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 76,
+     "u": "?ch=76",
      "d": "2026-12-16"
     }
    ],
