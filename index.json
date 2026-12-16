@@ -1,5 +1,5 @@
 {
- "total": 472,
+ "total": 473,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -24206,6 +24206,52 @@
     {
      "n": 255,
      "u": "?ch=255",
+     "d": "2026-12-16"
+    }
+   ],
+   "upd": "2026-12-16"
+  },
+  {
+   "slug": "ve-already-become-god",
+   "title": "I've Already Become a God, and Now You're Telling Me Monsters Exist?",
+   "folder": "komik",
+   "komikup_slug": "ive-already-become-a-god-and-now-youre-telling-me-monsters-exist",
+   "mangaupdates": {
+    "series_id": 48206837574,
+    "title": "I've Already Become a God, and Now You're Telling Me Monsters Exist?",
+    "matched_title": "I've Already Become a God, and Now You're Telling Me Monsters Exist?",
+    "url": "https://www.mangaupdates.com/series/m593txi/i-ve-already-become-a-god-and-now-you-re-telling-me-monsters-exist",
+    "type": "Manhua",
+    "year": "2026"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/12/05/20261205093008_3b1e1b15457dcacf_38861c94.jpg",
+   "alt_title": "Aku Sudah Menjadi Dewa, Sekarang Kalian Bilang Monster Itu Ada?",
+   "genres": [
+    "Action",
+    "Fantasy"
+   ],
+   "synopsis": "Setelah melewati perjalanan panjang dan mencapai tingkat kekuatan yang membuatnya layak disebut dewa, sang tokoh utama mengira dunia sudah tidak mungkin memberinya kejutan. Namun, keyakinan itu berubah ketika ia mengetahui bahwa monster, makhluk aneh, dan berbagai fenomena di luar nalar ternyata benar-benar ada di sekitarnya.\n\nDengan kekuatan besar dan sikap yang cenderung santai, ia mulai menghadapi dunia yang jauh lebih misterius daripada perkiraannya. Di tengah kemunculan monster dan rahasia yang perlahan terbongkar, sang tokoh utama harus mencari tahu hubungan antara kekuatannya, dunia modern, dan ancaman yang selama ini tersembunyi dari manusia biasa.",
+   "total_chapters": 3,
+   "missing_chapters": [],
+   "latest": {
+    "n": 3,
+    "u": "?ch=3",
+    "d": "2026-12-16"
+   },
+   "last3": [
+    {
+     "n": 1,
+     "u": "?ch=1",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 2,
+     "u": "?ch=2",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 3,
+     "u": "?ch=3",
      "d": "2026-12-16"
     }
    ],
