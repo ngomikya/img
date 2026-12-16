@@ -1,5 +1,5 @@
 {
- "total": 497,
+ "total": 498,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -25406,6 +25406,53 @@
     {
      "n": 6,
      "u": "?ch=6",
+     "d": "2026-12-16"
+    }
+   ],
+   "upd": "2026-12-16"
+  },
+  {
+   "slug": "child-actor-world-star",
+   "title": "From Child Actor to World Star!",
+   "folder": "komik",
+   "komikup_slug": "from-child-actor-to-world-star",
+   "mangaupdates": {
+    "series_id": 22030677608,
+    "title": "From Child Actor to World Star!",
+    "matched_title": "From Child Actor to World Star!",
+    "url": "https://www.mangaupdates.com/series/a4chvmw/from-child-actor-to-world-star",
+    "type": "Manhwa",
+    "year": "2026"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/07/21/20260721220024_05b2a1ce87cf59b1_dd01ff7b.webp",
+   "alt_title": "Dari Aktor Cilik Menjadi Bintang Dunia!",
+   "genres": [
+    "Drama",
+    "School life",
+    "Seinen"
+   ],
+   "synopsis": "Sejak kecil, ia dikenal sebagai talenta mungil yang selalu mencuri perhatian kamera. Kini beranjak dewasa, ia ingin lepas dari label lucu dan membuktikan diri sebagai aktor serius. Audisi yang kejam, citra publik yang dikurasi agensi, hingga komentar warganet yang tak henti menguji mentalnya. Dengan tim kecil yang percaya, ia menata ulang teknik, mempelajari bahasa baru, dan mengambil peran yang berisiko untuk meruntuhkan stereotip.\n\nKetika kesempatan lintas negara datang, sorotan global membawa ritme hidup yang gila, rumor yang memanas, dan budaya kerja yang berbeda-beda. Di tengah badai popularitas, ia belajar menetapkan batas, berdamai dengan masa kecil, dan memilih proyek yang sejalan dengan nilai pribadi. Perjalanan menuju panggung penghargaan dunia bukan hanya soal menang, tetapi tentang menjadi seniman yang bertanggung jawab dan menginspirasi banyak orang.",
+   "total_chapters": 40,
+   "missing_chapters": [],
+   "latest": {
+    "n": 41,
+    "u": "?ch=41",
+    "d": "2026-12-16"
+   },
+   "last3": [
+    {
+     "n": 39,
+     "u": "?ch=39",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 40,
+     "u": "?ch=40",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 41,
+     "u": "?ch=41",
      "d": "2026-12-16"
     }
    ],
