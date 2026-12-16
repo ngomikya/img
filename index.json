@@ -1,5 +1,5 @@
 {
- "total": 404,
+ "total": 405,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -20583,6 +20583,52 @@
     {
      "n": 24,
      "u": "?ch=24",
+     "d": "2026-12-16"
+    }
+   ],
+   "upd": "2026-12-16"
+  },
+  {
+   "slug": "regressor-instruction-manual",
+   "title": "Regressor Instruction Manual",
+   "folder": "komik",
+   "komikup_slug": "regressor-instruction-manual",
+   "mangaupdates": {
+    "series_id": 17058241528,
+    "title": "How to Use a Returner",
+    "matched_title": "Regressor Instruction Manual",
+    "url": "https://www.mangaupdates.com/series/7u41beg/how-to-use-a-returner",
+    "type": "Manhwa",
+    "year": "2021"
+   },
+   "cover": "https://thumbnail.komiku.org/img/upload/regressor_instruction_manual/img_6836b800c496e6.90314079.jpg",
+   "alt_title": "Panduan Manual Regressor",
+   "genres": [
+    "Action",
+    "Adventure"
+   ],
+   "synopsis": "Cerita ini mengikuti perjalanan seorang pria yang tiba-tiba kembali ke masa lalu setelah sebuah peristiwa tragis. Dengan pengetahuan dari masa depan, dia berusaha mengubah nasibnya dan orang-orang di sekitarnya, sambil menghadapi berbagai rintangan yang semakin menantang. Setiap keputusan yang dibuatnya akan menentukan jalan hidup yang baru dan tak terduga.\n\nDi tengah perjalanannya, dia menemukan rahasia terselubung tentang dunianya yang sesungguhnya. Melalui kejutan dan pengkhianatan, protagonis belajar arti sesungguhnya dari kekuatan dan tanggung jawab, serta bagaimana masa lalu dan masa depan saling terhubung dalam sebuah siklus yang rumit namun penuh harapan.",
+   "total_chapters": 216,
+   "missing_chapters": [],
+   "latest": {
+    "n": 216,
+    "u": "?ch=216",
+    "d": "2026-12-16"
+   },
+   "last3": [
+    {
+     "n": 214,
+     "u": "?ch=214",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 215,
+     "u": "?ch=215",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 216,
+     "u": "?ch=216",
      "d": "2026-12-16"
     }
    ],
