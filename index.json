@@ -1,5 +1,5 @@
 {
- "total": 532,
+ "total": 533,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -27287,6 +27287,54 @@
     {
      "n": 59,
      "u": "?ch=59",
+     "d": "2026-12-16"
+    }
+   ],
+   "upd": "2026-12-16"
+  },
+  {
+   "slug": "emperor-annoyed-maid",
+   "title": "The Emperor Is Annoyed by the Maid",
+   "folder": "komik",
+   "komikup_slug": "the-emperor-is-annoyed-by-the-maid",
+   "mangaupdates": {
+    "series_id": 6355051919,
+    "title": "His Majesty Is Vexed by His Handmaiden",
+    "matched_title": "The Emperor Is Annoyed by the Maid",
+    "url": "https://www.mangaupdates.com/series/2x3mtfz/his-majesty-is-vexed-by-his-handmaiden",
+    "type": "Manhwa",
+    "year": "2026"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/11/01/20261101181552_a22ce34dd078d888_538eceeb.webp",
+   "alt_title": "Sang Kaisar Kesal pada Dayang",
+   "genres": [
+    "Drama",
+    "Fantasy",
+    "Romance",
+    "Shoujo"
+   ],
+   "synopsis": "Seorang kaisar yang terbiasa memegang kendali atas istana mendapati rutinitasnya terusik oleh seorang dayang yang sama sekali tidak takut kepadanya. Sikapnya yang blak-blakan, ceroboh, tetapi tulus membuat sang kaisar merasa terganggu sekaligus penasaran. Setiap pertemuan mereka selalu berakhir dengan kekacauan kecil yang perlahan mengubah suasana istana.\n\nDi balik hubungan penuh adu mulut itu, muncul perhatian yang tidak mudah disembunyikan. Sang kaisar mulai melihat sisi berbeda dari dayang tersebut, sementara sang dayang menyadari bahwa sosok penguasa yang terlihat dingin ternyata menyimpan tekanan dan kesepian. Ketika intrik kerajaan mulai mengancam keduanya, mereka harus menentukan apakah hubungan mereka hanya sebatas konflik lucu atau berkembang menjadi sesuatu yang lebih serius.",
+   "total_chapters": 64,
+   "missing_chapters": [],
+   "latest": {
+    "n": 64,
+    "u": "?ch=64",
+    "d": "2026-12-16"
+   },
+   "last3": [
+    {
+     "n": 62,
+     "u": "?ch=62",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 63,
+     "u": "?ch=63",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 64,
+     "u": "?ch=64",
      "d": "2026-12-16"
     }
    ],
