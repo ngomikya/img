@@ -1,5 +1,5 @@
 {
- "total": 517,
+ "total": 518,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -26457,6 +26457,56 @@
     {
      "n": 39,
      "u": "?ch=39",
+     "d": "2026-12-16"
+    }
+   ],
+   "upd": "2026-12-16"
+  },
+  {
+   "slug": "shachou-sake-hoshi",
+   "title": "Shachou to Sake to Hoshi",
+   "folder": "komik",
+   "komikup_slug": "shachou-to-sake-to-hoshi",
+   "mangaupdates": {
+    "series_id": 30639573679,
+    "title": "Shachou to Sake to Hoshi",
+    "matched_title": "Shachou to Sake to Hoshi",
+    "url": "https://www.mangaupdates.com/series/e2q0ecv/shachou-to-sake-to-hoshi",
+    "type": "Manga",
+    "year": "2025"
+   },
+   "cover": "https://thumbnail.komiku.org/img/upload/shachou_to_sake_to_hoshi/img_684bcfdbd6a924.26316495.png",
+   "alt_title": "Bos, Alkohol, dan Bintang",
+   "genres": [
+    "Adult",
+    "Comedy",
+    "Ecchi",
+    "Romance",
+    "Seinen",
+    "Slice of Life"
+   ],
+   "synopsis": "Cerita ini mengikuti kehidupan seorang bos yang menjalankan sebuah bar kecil di daerah yang tenang. Ia dikenal sebagai sosok yang serius namun penuh perhatian terhadap para pelanggan dan stafnya. Suatu hari, sebuah kejadian tak terduga membawa seorang pelanggan misterius ke bar tersebut, yang kemudian mengubah dinamika tempat itu menjadi penuh warna dan cerita menarik. \n\nSeiring berjalannya waktu, hubungan antara bos dan pelanggan mulai berkembang menjadi sesuatu yang lebih dalam. Melalui momen-momen sederhana di bar yang penuh kehangatan, mereka mulai saling memahami dan menemukan makna baru dalam kehidupan sehari-hari yang sibuk. Kisah ini menggambarkan bagaimana persahabatan dan cinta dapat tumbuh dari sebuah tempat yang penuh dengan alkohol dan bintang-bintang di langit malam.",
+   "total_chapters": 82,
+   "missing_chapters": [],
+   "latest": {
+    "n": 80,
+    "u": "?ch=80",
+    "d": "2026-12-16"
+   },
+   "last3": [
+    {
+     "n": 78,
+     "u": "?ch=78",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 79,
+     "u": "?ch=79",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 80,
+     "u": "?ch=80",
      "d": "2026-12-16"
     }
    ],
