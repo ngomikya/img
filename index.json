@@ -1,5 +1,5 @@
 {
- "total": 439,
+ "total": 440,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -22296,6 +22296,49 @@
     {
      "n": 64,
      "u": "?ch=64",
+     "d": "2026-12-16"
+    }
+   ],
+   "upd": "2026-12-16"
+  },
+  {
+   "slug": "leadale-no-daichi-nite",
+   "title": "Leadale no Daichi nite",
+   "folder": "komik",
+   "komikup_slug": "leadale-no-daichi-nite",
+   "mangaupdates": {
+    "series_id": 14811010048,
+    "title": "Leadale no Daichi nite",
+    "matched_title": "Leadale no Daichi nite",
+    "url": "https://www.mangaupdates.com/series/6sy3chs/leadale-no-daichi-nite",
+    "type": "Manga",
+    "year": "2019"
+   },
+   "cover": "https://thumbnail.komiku.org/uploads/manga/leadale-no-daichi-nite/manga_thumbnail-Manga-Leadale-no-Daichi-nite.jpg",
+   "alt_title": "Di Tanah Leadale",
+   "genres": [],
+   "synopsis": "Cerita ini mengikuti kehidupan Cayna, seorang gadis yang menjalani hidupnya dalam dunia game virtual bernama Leadale. Setelah kecelakaan tragis yang membuatnya koma selama bertahun-tahun, Cayna tiba-tiba terbangun dalam dunia Leadale sebagai karakternya sendiri. Ia menemukan dirinya berada di sebuah desa terpencil di dunia fantasi yang penuh dengan misteri dan keajaiban. \n\nSelama perjalanan barunya, Cayna berusaha memahami keadaan di dunia baru tersebut dan mencari cara untuk beradaptasi. Ia bertemu dengan berbagai makhluk ajaib dan karakter unik yang membantunya mengungkap rahasia di balik dunianya sekaligus menyelami kisah masa lalunya. Perjalanan spiritual dan petualangan yang ia jalani membawanya pada penemuan penting tentang dirinya dan dunia Leadale.",
+   "total_chapters": 25,
+   "missing_chapters": [],
+   "latest": {
+    "n": 22,
+    "u": "?ch=22",
+    "d": "2026-12-16"
+   },
+   "last3": [
+    {
+     "n": 20,
+     "u": "?ch=20",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 21,
+     "u": "?ch=21",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 22,
+     "u": "?ch=22",
      "d": "2026-12-16"
     }
    ],
