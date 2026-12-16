@@ -1,5 +1,5 @@
 {
- "total": 383,
+ "total": 384,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -19559,6 +19559,52 @@
     {
      "n": 9,
      "u": "?ch=9",
+     "d": "2026-12-16"
+    }
+   ],
+   "upd": "2026-12-16"
+  },
+  {
+   "slug": "domestication-divine-beasts",
+   "title": "Domestication of Divine Beasts at the Beginning",
+   "folder": "komik",
+   "komikup_slug": "domestication-of-divine-beasts-at-the-beginning",
+   "mangaupdates": {
+    "series_id": 1323679255,
+    "title": "Alien Tribes Invasion: Tame Epic Beast at Start",
+    "matched_title": "Domestication of Divine Beasts at the Beginning",
+    "url": "https://www.mangaupdates.com/series/0lw31g7/alien-tribes-invasion-tame-epic-beast-at-start",
+    "type": "Manhua",
+    "year": "2024"
+   },
+   "cover": "https://thumbnail.komiku.org/img/upload/domestication_of_divine/img_682ef5aec0dc46.15061064.png",
+   "alt_title": "Pendewaan Binatang Sakti di Awal Mula",
+   "genres": [
+    "Action",
+    "Adventure"
+   ],
+   "synopsis": "Di dunia yang dihuni oleh makhluk suci dan binatang legendaris, seorang pemuda biasa mendapati dirinya terpilih untuk menjinakkan makhluk-makhluk ilahi demi menjaga keseimbangan alam. Perlahan, ia belajar memahami kekuatan dan tanggung jawab besar yang datang bersama binatang mistis yang dijinakkannya. Pertemuan dengan berbagai karakter dari berbagai latar belakang membuka jalan bagi petualangan serta pertarungan epik yang menguji keberanian dan tekadnya. Seiring waktu, sang pemuda tidak hanya menguasai kekuatan yang belum pernah ada sebelumnya, tetapi juga mengungkap misteri kuno terkait asal usul binatang suci tersebut.\n\nPerjalanan penuh liku ini membawa sang pahlawan muda melintasi wilayah yang penuh bahaya dan rahasia lama yang tersembunyi di balik sejarah dunia mereka. Banyak pihak yang ingin memanfaatkan kekuatan binatang suci untuk kepentingan pribadi, sehingga pemuda tersebut harus berjuang tidak hanya untuk dirinya sendiri tapi juga untuk kelangsungan dunia. Di tengah tantangan dan konflik yang semakin intens, ia menemukan arti sejati dari keberanian dan pengorbanan demi menjaga keharmonisan dunia yang dia cintai.",
+   "total_chapters": 97,
+   "missing_chapters": [],
+   "latest": {
+    "n": 97,
+    "u": "?ch=97",
+    "d": "2026-12-16"
+   },
+   "last3": [
+    {
+     "n": 95,
+     "u": "?ch=95",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 96,
+     "u": "?ch=96",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 97,
+     "u": "?ch=97",
      "d": "2026-12-16"
     }
    ],
