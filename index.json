@@ -1,5 +1,5 @@
 {
- "total": 562,
+ "total": 563,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -28726,6 +28726,55 @@
     {
      "n": 200,
      "u": "?ch=200",
+     "d": "2026-12-16"
+    }
+   ],
+   "upd": "2026-12-16"
+  },
+  {
+   "slug": "bungou-stray-dogs",
+   "title": "Bungou Stray Dogs",
+   "folder": "komik",
+   "komikup_slug": "bungou-stray-dogs",
+   "mangaupdates": {
+    "series_id": 34850283553,
+    "title": "Bungou Stray Dogs",
+    "matched_title": "Bungou Stray Dogs",
+    "url": "https://www.mangaupdates.com/series/g0cyiw1/bungou-stray-dogs",
+    "type": "Manga",
+    "year": "2012"
+   },
+   "cover": "https://thumbnail.komiku.org/uploads/manga/bungou-stray-dogs/manga_thumbnail-Manga-Bungou-Stray-Dogs.jpg",
+   "alt_title": "Anjing Liar Bungou",
+   "genres": [
+    "Action",
+    "Drama",
+    "Mystery",
+    "Seinen",
+    "Supernatural"
+   ],
+   "synopsis": "Bungou Stray Dogs mengikuti kisah seorang pemuda bernama Atsushi Nakajima yang dikeluarkan dari panti asuhan dan menemukan dirinya terjebak dalam dunia agen dengan kemampuan khusus. Dia bergabung dengan sebuah badan detektif swasta yang anggotanya semua memiliki kekuatan supernatural dan menggunakan kelebihan mereka untuk menyelesaikan berbagai kasus berbahaya di kota Yokohama.\n\nSeiring berjalannya waktu, Atsushi dan rekan-rekannya harus menghadapi kelompok kriminal kuat yang berusaha menguasai kota dengan kemampuan luar biasa mereka. Kisah ini menggambarkan perjuangan antara kebaikan dan kejahatan dengan latar belakang dunia modern yang penuh misteri, di mana setiap karakter memiliki latar belakang dan motivasi yang kompleks.",
+   "total_chapters": 93,
+   "missing_chapters": [],
+   "latest": {
+    "n": 87,
+    "u": "?ch=87",
+    "d": "2026-12-16"
+   },
+   "last3": [
+    {
+     "n": 85,
+     "u": "?ch=85",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 86,
+     "u": "?ch=86",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 87,
+     "u": "?ch=87",
      "d": "2026-12-16"
     }
    ],
