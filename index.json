@@ -1,5 +1,5 @@
 {
- "total": 373,
+ "total": 374,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -19075,6 +19075,54 @@
     {
      "n": 55,
      "u": "?ch=55",
+     "d": "2026-12-16"
+    }
+   ],
+   "upd": "2026-12-16"
+  },
+  {
+   "slug": "scandal-maker-has-returned",
+   "title": "The Scandal Maker Has Returned",
+   "folder": "komik",
+   "komikup_slug": "the-scandal-maker-has-returned",
+   "mangaupdates": {
+    "series_id": 22073367238,
+    "title": "The Scandal Maker Has Returned",
+    "matched_title": "The Scandal Maker Has Returned",
+    "url": "https://www.mangaupdates.com/series/a51wv5y/the-scandal-maker-has-returned",
+    "type": "Manhwa",
+    "year": "2026"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/06/13/20260613151622_27c678516414cf77_67bed8fa.jpg",
+   "alt_title": "Pembuat Skandal Telah Kembali",
+   "genres": [
+    "Drama",
+    "Fantasy",
+    "Josei",
+    "Romance"
+   ],
+   "synopsis": "Dulu, Nara Jang dikenal sebagai Scandal Maker, otak di balik gosip viral yang bisa mengangkat atau menghancurkan karier siapa pun. Setelah satu kebakaran besar yang menelan dirinya sendiri, Nara menghilang dari radar. Tiga tahun berlalu, ia kembali karena satu alasan sederhana namun mendesak: menyelamatkan adiknya yang nyaris dijadikan kambing hitam oleh agensi raksasa. Nara menerima tawaran untuk membersihkan departemen PR sekaligus melindungi bintang andalan agensi, Eden, idola top yang kariernya pernah ia manfaatkan. Kembalinya Nara mengguncang ekosistem media yang kini dikuasai algoritma, buzzer, dan kontrak bayangan.\nDi balik panggung yang gemerlap, Nara harus menavigasi dendam lama, tekanan publik, serta strategi kotor kompetitor. Kerja sama yang terpaksa dengan Eden pelan-pelan berubah jadi aliansi taktis saat mereka membongkar jaringan fitnah yang terhubung ke skandal Nara di masa lalu. Setiap langkah membawa risiko cancel baru dan taruhan reputasi. Ketika kebenaran menuntut harga yang lebih mahal dari sekadar trending, Nara dipaksa memilih antara formula viral yang dulu membuatnya berjaya atau integritas yang bisa membebaskan banyak pihak, termasuk dirinya sendiri.",
+   "total_chapters": 38,
+   "missing_chapters": [],
+   "latest": {
+    "n": 39,
+    "u": "?ch=39",
+    "d": "2026-12-16"
+   },
+   "last3": [
+    {
+     "n": 37,
+     "u": "?ch=37",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 38,
+     "u": "?ch=38",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 39,
+     "u": "?ch=39",
      "d": "2026-12-16"
     }
    ],
