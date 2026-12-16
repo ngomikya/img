@@ -1,5 +1,5 @@
 {
- "total": 542,
+ "total": 543,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -27761,6 +27761,54 @@
     {
      "n": 11,
      "u": "?ch=11",
+     "d": "2026-12-16"
+    }
+   ],
+   "upd": "2026-12-16"
+  },
+  {
+   "slug": "witch-paitan",
+   "title": "The Witch of Paitan",
+   "folder": "komik",
+   "komikup_slug": "the-witch-of-paitan",
+   "mangaupdates": {
+    "series_id": 11328796339,
+    "title": "The Witch of Paitan",
+    "matched_title": "The Witch of Paitan",
+    "url": "https://www.mangaupdates.com/series/57cvf77/the-witch-of-paitan",
+    "type": "Manhwa",
+    "year": "2026"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/11/29/20261129014519_b452f2f387ab7fa1_a35fdb1e.webp",
+   "alt_title": "Penyihir Paitan",
+   "genres": [
+    "Drama",
+    "Fantasy",
+    "Josei",
+    "Romance"
+   ],
+   "synopsis": "Belum ada isi.",
+   "total_chapters": 17,
+   "missing_chapters": [],
+   "latest": {
+    "n": 21,
+    "u": "?ch=21",
+    "d": "2026-12-16"
+   },
+   "last3": [
+    {
+     "n": 19,
+     "u": "?ch=19",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 20,
+     "u": "?ch=20",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 21,
+     "u": "?ch=21",
      "d": "2026-12-16"
     }
    ],
