@@ -1,5 +1,5 @@
 {
- "total": 432,
+ "total": 433,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -21957,6 +21957,55 @@
     {
      "n": 226,
      "u": "?ch=226",
+     "d": "2026-12-16"
+    }
+   ],
+   "upd": "2026-12-16"
+  },
+  {
+   "slug": "veteran-player-needed-apocalypse",
+   "title": "A Veteran Player Is Needed In The Apocalypse",
+   "folder": "komik",
+   "komikup_slug": "a-veteran-player-is-needed-in-the-apocalypse",
+   "mangaupdates": {
+    "series_id": 47228840529,
+    "title": "The Apocalypse Needs a Pro",
+    "matched_title": "A Veteran Player Is Needed in the Apocalypse",
+    "url": "https://www.mangaupdates.com/series/lp2tykx/the-apocalypse-needs-a-pro",
+    "type": "Manhwa",
+    "year": "2026"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/06/30/20260630233007_04139acfb36d6525_4a2b843e.webp",
+   "alt_title": "Seorang Pemain Veteran Dibutuhkan di Tengah Kiamat",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy"
+   ],
+   "synopsis": "Ketika dunia tiba-tiba dipenuhi panel status, quest acak, dan monster yang respawn, seorang mantan pemain profesional gim survival menyadari bahwa kiamat ini berbicara dalam bahasa yang sudah ia kuasai. Dengan refleks seorang raid leader, ia menyusun build dari nol, membaca pola serangan seperti frame data, dan mengubah ketakutan massa menjadi strategi yang terukur.\nDi tengah kelangkaan sumber daya dan perebutan wilayah antar faksi, ia membentuk party berisi orang-orang biasa dengan potensi gacha-level. Mereka menaklukkan boss event, menyeimbangkan sinergi skill, serta menghadapi dilema yang tidak ada di tutorial. Di balik semua itu, ada misteri tentang kenapa sistem dunia ini meniru mekanik gim lamanya, dan siapa yang sebenarnya menulis patch note dari kiamat ini.",
+   "total_chapters": 44,
+   "missing_chapters": [
+    6
+   ],
+   "latest": {
+    "n": 45,
+    "u": "?ch=45",
+    "d": "2026-12-16"
+   },
+   "last3": [
+    {
+     "n": 43,
+     "u": "?ch=43",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 44,
+     "u": "?ch=44",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 45,
+     "u": "?ch=45",
      "d": "2026-12-16"
     }
    ],
