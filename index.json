@@ -1,5 +1,5 @@
 {
- "total": 487,
+ "total": 488,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -24921,6 +24921,54 @@
     {
      "n": 37,
      "u": "?ch=37",
+     "d": "2026-12-16"
+    }
+   ],
+   "upd": "2026-12-16"
+  },
+  {
+   "slug": "serpent-paradise",
+   "title": "The Serpent of Paradise",
+   "folder": "komik",
+   "komikup_slug": "the-serpent-of-paradise",
+   "mangaupdates": {
+    "series_id": 57664705682,
+    "title": "The Serpent of Paradise",
+    "matched_title": "The Serpent of Paradise",
+    "url": "https://www.mangaupdates.com/series/qho2ro2/the-serpent-of-paradise",
+    "type": "Manhwa",
+    "year": "2026"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/09/06/20260906003103_5d7147aa49f23607_4c84d0a9.png",
+   "alt_title": "Ular Surga",
+   "genres": [
+    "Drama",
+    "Fantasy",
+    "Josei",
+    "Romance"
+   ],
+   "synopsis": "Di sebuah kerajaan yang dibangun di atas reruntuhan taman suci, legenda tentang Ular Surga kembali hidup setelah seorang gadis muda menemukan sisik misterius di dekat mata air terlarang. Sejak saat itu, ia mulai melihat kilasan masa lalu dan mendengar bisikan makhluk kuno yang dipercaya pernah membawa kehancuran bagi umat manusia.\n\nBersama seorang penjaga kerajaan yang menyimpan rahasia kelam, gadis itu berusaha mengungkap kebenaran di balik legenda tersebut. Namun, semakin dekat mereka pada sumber kutukan, semakin kabur batas antara keselamatan, pengkhianatan, dan godaan untuk memperoleh kekuatan tanpa batas.",
+   "total_chapters": 35,
+   "missing_chapters": [],
+   "latest": {
+    "n": 35,
+    "u": "?ch=35",
+    "d": "2026-12-16"
+   },
+   "last3": [
+    {
+     "n": 33,
+     "u": "?ch=33",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 34,
+     "u": "?ch=34",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 35,
+     "u": "?ch=35",
      "d": "2026-12-16"
     }
    ],
