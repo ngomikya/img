@@ -1,5 +1,5 @@
 {
- "total": 384,
+ "total": 385,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -19605,6 +19605,56 @@
     {
      "n": 97,
      "u": "?ch=97",
+     "d": "2026-12-16"
+    }
+   ],
+   "upd": "2026-12-16"
+  },
+  {
+   "slug": "even-supreme-one-has",
+   "title": "Even the Supreme One Has Never Been a Dad Before",
+   "folder": "komik",
+   "komikup_slug": "even-the-supreme-one-has-never-been-a-dad-before",
+   "mangaupdates": {
+    "series_id": 8345970460,
+    "title": "The Almighty Baby Steps",
+    "matched_title": "Even the Supreme One Has Never Been a Dad Before",
+    "url": "https://www.mangaupdates.com/series/3u0z40s/the-almighty-baby-steps",
+    "type": "Manhwa",
+    "year": "2025"
+   },
+   "cover": "https://thumbnail.komiku.org/img/upload/even_the_supreme_one_has_never_been_a_dad_before/img_690c4c35b4f0b0.41914499.jpg",
+   "alt_title": "Bahkan Yang Maha Tinggi Pun Belum Pernah Jadi Ayah Sebelumnya",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy",
+    "Shoujo"
+   ],
+   "synopsis": "Cerita ini mengikuti perjalanan seorang dewa tertinggi yang tiba-tiba harus menghadapi peran baru sebagai ayah. Meski merasa asing dan belum siap, ia berusaha keras memahami dan melindungi anaknya di dunia yang penuh tantangan. Selama proses itu, ia tidak hanya belajar tentang tanggung jawab tetapi juga tentang arti cinta dan keluarga.\n\nDalam usaha mencari keseimbangan antara kekuasaannya dan kehidupan sebagai orang tua, sang dewa menghadapi berbagai ujian yang menguji keteguhan hati dan kebijaksanaannya. Perjalanan ini mengungkap sisi kemanusiaan dalam diri sosok yang selama ini dipuja dan ditakuti, memperlihatkan bagaimana cinta dapat mengubah segalanya.",
+   "total_chapters": 51,
+   "missing_chapters": [
+    35
+   ],
+   "latest": {
+    "n": 51,
+    "u": "?ch=51",
+    "d": "2026-12-16"
+   },
+   "last3": [
+    {
+     "n": 49,
+     "u": "?ch=49",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 50,
+     "u": "?ch=50",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 51,
+     "u": "?ch=51",
      "d": "2026-12-16"
     }
    ],
