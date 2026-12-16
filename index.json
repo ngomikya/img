@@ -1,5 +1,5 @@
 {
- "total": 420,
+ "total": 421,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -21374,6 +21374,58 @@
     {
      "n": 66,
      "u": "?ch=66",
+     "d": "2026-12-16"
+    }
+   ],
+   "upd": "2026-12-16"
+  },
+  {
+   "slug": "mitsuba-monogatari-noroi-no",
+   "title": "Mitsuba Monogatari: Noroi no Shoujo to Shi no Rondo",
+   "folder": "komik",
+   "komikup_slug": "mitsuba-monogatari-noroi-no-shoujo-to-shi-no-rondo",
+   "mangaupdates": {
+    "series_id": 47123300692,
+    "title": "Mitsuba no Monogatari",
+    "matched_title": "Mitsuba Monogatari - Noroi no Shoujo to Shi no Rondo",
+    "url": "https://www.mangaupdates.com/series/lnbzvis/mitsuba-no-monogatari",
+    "type": "Manga",
+    "year": "2022"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/09/07/20260907200105_2419850790ab7dd1_5f4b88fc.webp",
+   "alt_title": "Kisah Mitsuba: Gadis Terkutuk dan Rondo Kematian",
+   "genres": [
+    "Drama",
+    "Ecchi",
+    "Fantasy",
+    "Gore",
+    "Isekai",
+    "Magic",
+    "Military",
+    "Shounen"
+   ],
+   "synopsis": "Mitsuba adalah seorang gadis yang hidup di tengah dunia kelam, tempat kutukan dan kematian menjadi bagian dari keseharian. Sejak kecil, ia membawa kekuatan misterius yang membuat orang-orang di sekitarnya takut sekaligus menjauhinya. Di balik sikapnya yang pendiam, Mitsuba menyimpan keinginan sederhana untuk memahami asal-usul kutukan tersebut dan menemukan tempat yang bisa ia sebut rumah.\n\nPerjalanan Mitsuba berubah ketika ia terseret ke dalam rangkaian peristiwa tragis yang mempertemukannya dengan rahasia lama, sosok-sosok berbahaya, dan jejak kematian yang terus mengikutinya. Sambil berusaha mengendalikan kekuatannya, ia harus menentukan apakah kutukan itu merupakan takdir yang harus diterima atau rantai yang masih bisa diputus. Cerita ini memadukan fantasi gelap, misteri, dan drama emosional dengan nuansa gotik yang kuat.",
+   "total_chapters": 13,
+   "missing_chapters": [],
+   "latest": {
+    "n": 13,
+    "u": "?ch=13",
+    "d": "2026-12-16"
+   },
+   "last3": [
+    {
+     "n": 11,
+     "u": "?ch=11",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 12,
+     "u": "?ch=12",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 13,
+     "u": "?ch=13",
      "d": "2026-12-16"
     }
    ],
