@@ -1,5 +1,5 @@
 {
- "total": 406,
+ "total": 407,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -20677,6 +20677,54 @@
     {
      "n": 66,
      "u": "?ch=66",
+     "d": "2026-12-16"
+    }
+   ],
+   "upd": "2026-12-16"
+  },
+  {
+   "slug": "talent-swallowing-magician",
+   "title": "Talent-Swallowing Magician",
+   "folder": "komik",
+   "komikup_slug": "talent-swallowing-magician",
+   "mangaupdates": {
+    "series_id": 58524655910,
+    "title": "Demon Devourer",
+    "matched_title": "Talent-Swallowing Magician",
+    "url": "https://www.mangaupdates.com/series/qvw2hie/demon-devourer",
+    "type": "Manhwa",
+    "year": "2021"
+   },
+   "cover": "https://thumbnail.komiku.org/uploads/manga/talent-swallowing-magician/manga_thumbnail-Manhwa-Talent-Swallowing-Magician.jpg",
+   "alt_title": "Penyihir yang Menelan Bakat",
+   "genres": [
+    "Action",
+    "Fantasy",
+    "Magic",
+    "Shounen"
+   ],
+   "synopsis": "Talent-Swallowing Magician mengikuti kisah seorang penyihir muda yang memiliki kemampuan unik untuk menyerap dan menguasai berbagai bakat dari orang lain hanya dengan menelannya. Dalam perjalanannya, ia menghadapi berbagai tantangan yang menguji kekuatannya serta moralitas dari kemampuannya tersebut. \n\nDengan setiap bakat yang ia serap, sang penyihir harus belajar bagaimana menggunakan kekuatannya dengan bijak agar tidak menyakiti orang lain dan tetap menjaga integritas serta tujuan pribadinya. Cerita ini menggambarkan perjalanan pertumbuhan dan pengorbanan yang ia jalani demi mencapai impian dan melindungi orang-orang yang disayanginya.",
+   "total_chapters": 156,
+   "missing_chapters": [],
+   "latest": {
+    "n": 155,
+    "u": "?ch=155",
+    "d": "2026-12-16"
+   },
+   "last3": [
+    {
+     "n": 153,
+     "u": "?ch=153",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 154,
+     "u": "?ch=154",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 155,
+     "u": "?ch=155",
      "d": "2026-12-16"
     }
    ],
