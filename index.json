@@ -1,5 +1,5 @@
 {
- "total": 377,
+ "total": 378,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -19265,6 +19265,54 @@
     {
      "n": 809,
      "u": "?ch=809",
+     "d": "2026-12-16"
+    }
+   ],
+   "upd": "2026-12-16"
+  },
+  {
+   "slug": "supreme-academy-genius",
+   "title": "Supreme Academy Genius",
+   "folder": "komik",
+   "komikup_slug": "supreme-academy-genius",
+   "mangaupdates": {
+    "series_id": 31726740417,
+    "title": "I Became a Genius at the Academy in a World Where Magic Reigns Supreme",
+    "matched_title": "Supreme Academy Genius",
+    "url": "https://www.mangaupdates.com/series/ekpa5kx/i-became-a-genius-at-the-academy-in-a-world-where-magic-reigns-supreme",
+    "type": "Manhua",
+    "year": "2025"
+   },
+   "cover": "https://thumbnail.komiku.org/img/upload/supreme_academy_genius/img_692175a65a31a3.74387047.png",
+   "alt_title": "Akademi Jenius Unggul",
+   "genres": [
+    "Action",
+    "Drama",
+    "Fantasy",
+    "Shounen"
+   ],
+   "synopsis": "Di Akademi Jenius Unggul, siswa-siswi berbakat dari berbagai bidang ilmu berkumpul untuk mengasah kemampuan mereka dan bersaing dalam lingkungan penuh tantangan. Tokoh utama, seorang remaja luar biasa dengan kemampuan nyaris sempurna, harus menyesuaikan diri dan menghadapi tekanan serta intrik di antara para jenius lain.\n\nSelain bersaing dalam lomba-lomba intelektual, sang tokoh juga mengungkap berbagai rahasia kelam di balik akademi yang tampak sempurna. Perjalanan ini membawa perubahan besar dalam cara mereka memandang kemenangan, persahabatan, dan arti sebenar kecerdasan sejati.",
+   "total_chapters": 116,
+   "missing_chapters": [],
+   "latest": {
+    "n": 116,
+    "u": "?ch=116",
+    "d": "2026-12-16"
+   },
+   "last3": [
+    {
+     "n": 114,
+     "u": "?ch=114",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 115,
+     "u": "?ch=115",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 116,
+     "u": "?ch=116",
      "d": "2026-12-16"
     }
    ],
