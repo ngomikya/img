@@ -1,5 +1,5 @@
 {
- "total": 402,
+ "total": 403,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -20481,6 +20481,59 @@
     {
      "n": 372.2,
      "u": "?ch=372.2",
+     "d": "2026-12-16"
+    }
+   ],
+   "upd": "2026-12-16"
+  },
+  {
+   "slug": "perks-being-villainess",
+   "title": "The Perks of Being a Villainess",
+   "folder": "komik",
+   "komikup_slug": "the-perks-of-being-a-villainess",
+   "mangaupdates": {
+    "series_id": 1698974437,
+    "title": "The Perks of Being a Villainess",
+    "matched_title": "The Perks of Being a Villainess",
+    "url": "https://www.mangaupdates.com/series/0s3ix2d/the-perks-of-being-a-villainess",
+    "type": "Manhwa",
+    "year": "2022"
+   },
+   "cover": "https://thumbnail.komiku.org/img/upload/the_perks_of_being_a_villainess/img_6836b8fe61b2d8.29658442.png",
+   "alt_title": "Keuntungan Menjadi Tokoh Antagonis",
+   "genres": [
+    "Comedy",
+    "Fantasy",
+    "Historical",
+    "Isekai",
+    "Josei",
+    "Magic",
+    "Reincarnation",
+    "Romance",
+    "Villainess"
+   ],
+   "synopsis": "Diceritakan tentang seorang gadis yang tiba-tiba terlahir kembali sebagai tokoh antagonis dalam sebuah novel yang pernah dibacanya. Berbekal pengetahuan tentang cerita aslinya, ia berusaha mengubah takdir dan nasibnya yang suram dengan cara yang lebih cerdas dan strategis.\n\nDalam perjalanan hidup barunya, ia menghadapi berbagai tantangan termasuk intrik dan konflik dengan tokoh utama serta karakter lainnya. Namun, dengan sikap yang positif dan kemampuan adaptasi yang tinggi, ia mulai menata ulang jalan ceritanya sambil menemukan makna sejati dari keberadaannya sebagai sosok antagonis.",
+   "total_chapters": 112,
+   "missing_chapters": [],
+   "latest": {
+    "n": 112,
+    "u": "?ch=112",
+    "d": "2026-12-16"
+   },
+   "last3": [
+    {
+     "n": 110,
+     "u": "?ch=110",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 111,
+     "u": "?ch=111",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 112,
+     "u": "?ch=112",
      "d": "2026-12-16"
     }
    ],
