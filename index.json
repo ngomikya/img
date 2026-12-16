@@ -1,5 +1,5 @@
 {
- "total": 366,
+ "total": 367,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -18735,6 +18735,54 @@
     {
      "n": 110,
      "u": "?ch=110",
+     "d": "2026-12-16"
+    }
+   ],
+   "upd": "2026-12-16"
+  },
+  {
+   "slug": "kanojo-okarishimasu",
+   "title": "Kanojo Okarishimasu",
+   "folder": "komik",
+   "komikup_slug": "kanojo-okarishimasu",
+   "mangaupdates": {
+    "series_id": 21192936031,
+    "title": "Kanojo, Okarishimasu",
+    "matched_title": "Kanojo, Okarishimasu",
+    "url": "https://www.mangaupdates.com/series/9qhq63j/kanojo-okarishimasu",
+    "type": "Manga",
+    "year": "2017"
+   },
+   "cover": "https://thumbnail.komiku.org/uploads/manga/kanojo-okarishimasu/manga_thumbnail-Manga-Kanojo-Okarishimasu.jpg",
+   "alt_title": "Pacar Sewaanku",
+   "genres": [
+    "Comedy",
+    "Romance",
+    "School life",
+    "Shounen"
+   ],
+   "synopsis": "Kanojo Okarishimasu menceritakan kisah Kazuya Kinoshita yang baru saja putus cinta dan merasa sedih. Untuk mengobati kesepiannya, ia mencoba menyewa pacar melalui aplikasi khusus yang menawarkan layanan penyewaan pasangan. Di sana, ia bertemu dengan Chizuru Mizuhara, seorang gadis cantik dan pintar yang ternyata lebih dari sekadar pacar sewaan biasa.\n\nSeiring waktu, hubungan antara Kazuya dan Chizuru berkembang lebih dalam dari sekadar kontrak sementara. Mereka menghadapi berbagai tantangan, termasuk rasa cemburu, kesalahpahaman, dan perasaan yang semakin kuat. Komik ini menggambarkan perjalanan mereka menemukan arti cinta sejati dan makna hubungan yang sesungguhnya di tengah dunia modern yang serba digital.",
+   "total_chapters": 454,
+   "missing_chapters": [],
+   "latest": {
+    "n": 452,
+    "u": "?ch=452",
+    "d": "2026-12-16"
+   },
+   "last3": [
+    {
+     "n": 450,
+     "u": "?ch=450",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 451,
+     "u": "?ch=451",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 452,
+     "u": "?ch=452",
      "d": "2026-12-16"
     }
    ],
