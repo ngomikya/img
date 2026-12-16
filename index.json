@@ -1,5 +1,5 @@
 {
- "total": 388,
+ "total": 389,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -19801,6 +19801,53 @@
     {
      "n": 12,
      "u": "?ch=12",
+     "d": "2026-12-16"
+    }
+   ],
+   "upd": "2026-12-16"
+  },
+  {
+   "slug": "eyes",
+   "title": "In Her Eyes",
+   "folder": "komik",
+   "komikup_slug": "in-her-eyes",
+   "mangaupdates": {
+    "series_id": 50494476971,
+    "title": "In Her Eyes",
+    "matched_title": "In Her Eyes",
+    "url": "https://www.mangaupdates.com/series/n733vsb/in-her-eyes",
+    "type": "Manhwa",
+    "year": "2026"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/12/09/20261209144546_269d7e29dc5a33ca_5bbaad99.png",
+   "alt_title": "Di Matanya",
+   "genres": [
+    "Comedy",
+    "Drama",
+    "Romance"
+   ],
+   "synopsis": "Belum ada isi.\n\nBelum ada isi.",
+   "total_chapters": 4,
+   "missing_chapters": [],
+   "latest": {
+    "n": 4,
+    "u": "?ch=4",
+    "d": "2026-12-16"
+   },
+   "last3": [
+    {
+     "n": 2,
+     "u": "?ch=2",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 3,
+     "u": "?ch=3",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 4,
+     "u": "?ch=4",
      "d": "2026-12-16"
     }
    ],
