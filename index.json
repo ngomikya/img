@@ -1,5 +1,5 @@
 {
- "total": 495,
+ "total": 496,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -25309,6 +25309,53 @@
     {
      "n": 25,
      "u": "?ch=25",
+     "d": "2026-12-16"
+    }
+   ],
+   "upd": "2026-12-16"
+  },
+  {
+   "slug": "baddest-villainess-back",
+   "title": "The Baddest Villainess Is Back",
+   "folder": "komik",
+   "komikup_slug": "the-baddest-villainess-is-back",
+   "mangaupdates": {
+    "series_id": 62862732505,
+    "title": "The Baddest Villainess Is Back",
+    "matched_title": "The Baddest Villainess Is Back",
+    "url": "https://www.mangaupdates.com/series/svmuiu1/the-baddest-villainess-is-back",
+    "type": "Manhwa",
+    "year": "2026"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/08/05/20260805071505_75b2192a65ff473c_db34b812.webp",
+   "alt_title": "Villainess Tersebengis Telah Kembali",
+   "genres": [
+    "Fantasy",
+    "Romance",
+    "Shoujo"
+   ],
+   "synopsis": "Dihukum sebagai biang kekacauan kerajaan, sang villainess membuka mata tiga tahun sebelum kejatuhannya. Dengan memori penuh pengkhianatan, ia menata ulang langkah: memutus pertunangan beracun, membangun jaringan informasi bawah tanah, dan memancing musuh ke jebakan yang ia atur sendiri. Ia tidak lagi mengejar pengakuan, melainkan kendali total atas nasibnya.\nNamun setiap bendera bahaya yang ia ubah justru menyingkap dalang yang lebih licik. Ketika intrik istana memanas, ia harus menyeimbangkan reputasi kejamnya dengan nurani yang diam-diam tumbuh. Antara menuntaskan dendam atau menulis ulang citra dirinya, ia memilih jalan yang paling sulit: menjadi badai yang melindungi sekaligus mengguncang, dan memastikan akhir cerita kali ini miliknya sendiri.",
+   "total_chapters": 34,
+   "missing_chapters": [],
+   "latest": {
+    "n": 35,
+    "u": "?ch=35",
+    "d": "2026-12-16"
+   },
+   "last3": [
+    {
+     "n": 33,
+     "u": "?ch=33",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 34,
+     "u": "?ch=34",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 35,
+     "u": "?ch=35",
      "d": "2026-12-16"
     }
    ],
