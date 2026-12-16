@@ -1,5 +1,5 @@
 {
- "total": 387,
+ "total": 388,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -19753,6 +19753,54 @@
     {
      "n": 164,
      "u": "?ch=164",
+     "d": "2026-12-16"
+    }
+   ],
+   "upd": "2026-12-16"
+  },
+  {
+   "slug": "karetsu-na-seijo-sama",
+   "title": "Karetsu na Seijo-sama",
+   "folder": "komik",
+   "komikup_slug": "karetsu-na-seijo-sama",
+   "mangaupdates": {
+    "series_id": 28292812562,
+    "title": "Karetsu na Seijo-sama",
+    "matched_title": "Karetsu na Seijo-sama",
+    "url": "https://www.mangaupdates.com/series/czwt5w2/karetsu-na-seijo-sama",
+    "type": "Manga",
+    "year": "2024"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/12/09/20261209144539_ab3356a1caf0b8fb_8ef1c791.webp",
+   "alt_title": "Sang Santa yang Garang",
+   "genres": [
+    "Action",
+    "Drama",
+    "Fantasy",
+    "Isekai"
+   ],
+   "synopsis": "Belum ada isi.\n\nBelum ada isi.",
+   "total_chapters": 12,
+   "missing_chapters": [],
+   "latest": {
+    "n": 12,
+    "u": "?ch=12",
+    "d": "2026-12-16"
+   },
+   "last3": [
+    {
+     "n": 10,
+     "u": "?ch=10",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 11,
+     "u": "?ch=11",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 12,
+     "u": "?ch=12",
      "d": "2026-12-16"
     }
    ],
