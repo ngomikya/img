@@ -1,5 +1,5 @@
 {
- "total": 417,
+ "total": 418,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -21224,6 +21224,56 @@
     {
      "n": 23,
      "u": "?ch=23",
+     "d": "2026-12-16"
+    }
+   ],
+   "upd": "2026-12-16"
+  },
+  {
+   "slug": "infinite-mage",
+   "title": "Infinite Mage",
+   "folder": "komik",
+   "komikup_slug": "infinite-mage",
+   "mangaupdates": {
+    "series_id": 32357730076,
+    "title": "The Infinite Mage",
+    "matched_title": "Infinite Mage",
+    "url": "https://www.mangaupdates.com/series/ev4ygbg/the-infinite-mage",
+    "type": "Manhwa",
+    "year": "2022"
+   },
+   "cover": "https://thumbnail.komiku.org/uploads/manga/infinite-mage/manga_thumbnail-Mage-1.png",
+   "alt_title": "Mago Tanpa Batas",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Drama",
+    "Fantasy",
+    "Shounen",
+    "Supernatural"
+   ],
+   "synopsis": "Infinite Mage mengikuti perjalanan seorang pemuda bernama Ardyn yang secara tidak sengaja mendapatkan kekuatan sihir yang tak terbatas setelah menemukan artefak kuno. Dengan kemampuan barunya, dia harus belajar mengendalikan sihir tersebut sambil menghadapi berbagai ancaman yang ingin merebut kekuatannya.\n\nDalam usahanya menjaga keseimbangan dunia, Ardyn bertemu dengan sekutu dan musuh yang memperumit perjalanan hidupnya. Ia harus mengatasi konflik batin dan bahaya luar agar tidak kehilangan kendali atas kekuatannya yang luar biasa itu.",
+   "total_chapters": 198,
+   "missing_chapters": [],
+   "latest": {
+    "n": 198,
+    "u": "?ch=198",
+    "d": "2026-12-16"
+   },
+   "last3": [
+    {
+     "n": 196,
+     "u": "?ch=196",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 197,
+     "u": "?ch=197",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 198,
+     "u": "?ch=198",
      "d": "2026-12-16"
     }
    ],
