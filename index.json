@@ -1,5 +1,5 @@
 {
- "total": 374,
+ "total": 375,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -19123,6 +19123,53 @@
     {
      "n": 39,
      "u": "?ch=39",
+     "d": "2026-12-16"
+    }
+   ],
+   "upd": "2026-12-16"
+  },
+  {
+   "slug": "peach-heart",
+   "title": "Peach Heart",
+   "folder": "komik",
+   "komikup_slug": "peach-heart",
+   "mangaupdates": {
+    "series_id": 47813754950,
+    "title": "Peach Heart",
+    "matched_title": "Peach Heart",
+    "url": "https://www.mangaupdates.com/series/lyr2pfq/peach-heart",
+    "type": "Manhwa",
+    "year": "2026"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/11/03/20261103134511_b53341da0015c685_fc94a176.jpg",
+   "alt_title": "Hati Persik",
+   "genres": [
+    "Romance",
+    "School life",
+    "Shoujo"
+   ],
+   "synopsis": "Informasi terverifikasi mengenai jalan cerita komik Peach Heart belum tersedia, sehingga detail tokoh, konflik, dan perkembangan ceritanya belum dapat dijelaskan secara akurat.\n\nData tentang genre, latar cerita, serta hubungan antarkarakter juga belum ditemukan. Sinopsis lengkap akan memerlukan referensi resmi atau informasi tambahan mengenai karya ini.",
+   "total_chapters": 24,
+   "missing_chapters": [],
+   "latest": {
+    "n": 24,
+    "u": "?ch=24",
+    "d": "2026-12-16"
+   },
+   "last3": [
+    {
+     "n": 22,
+     "u": "?ch=22",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 23,
+     "u": "?ch=23",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 24,
+     "u": "?ch=24",
      "d": "2026-12-16"
     }
    ],
