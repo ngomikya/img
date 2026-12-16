@@ -1,5 +1,5 @@
 {
- "total": 571,
+ "total": 572,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -29162,6 +29162,53 @@
     {
      "n": 59,
      "u": "?ch=59",
+     "d": "2026-12-16"
+    }
+   ],
+   "upd": "2026-12-16"
+  },
+  {
+   "slug": "first-penguin-requiem",
+   "title": "First Penguin Requiem",
+   "folder": "komik",
+   "komikup_slug": "first-penguin-requiem",
+   "mangaupdates": {
+    "series_id": 68947047557,
+    "title": "First Penguin Requiem",
+    "matched_title": "First Penguin Requiem",
+    "url": "https://www.mangaupdates.com/series/vo9aidh/first-penguin-requiem",
+    "type": "Manga",
+    "year": "2026"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/12/05/20261205091511_47362306ab4ce04c_a1471ba9.png",
+   "alt_title": "Requiem Penguin Pertama",
+   "genres": [
+    "Horror",
+    "Mystery",
+    "Seinen"
+   ],
+   "synopsis": "Belum ada isi.\n\nBelum ada isi.",
+   "total_chapters": 4,
+   "missing_chapters": [],
+   "latest": {
+    "n": 4,
+    "u": "?ch=4",
+    "d": "2026-12-16"
+   },
+   "last3": [
+    {
+     "n": 2,
+     "u": "?ch=2",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 3,
+     "u": "?ch=3",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 4,
+     "u": "?ch=4",
      "d": "2026-12-16"
     }
    ],
