@@ -1,5 +1,5 @@
 {
- "total": 513,
+ "total": 514,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -26264,6 +26264,54 @@
     {
      "n": 76,
      "u": "?ch=76",
+     "d": "2026-12-16"
+    }
+   ],
+   "upd": "2026-12-16"
+  },
+  {
+   "slug": "mob-shisai-dakedo-kono",
+   "title": "Mob Shisai Dakedo, Kono Sekai ga Otome Game dato Kizuita node Heroine wo Ikusei Shimasu",
+   "folder": "komik",
+   "komikup_slug": "mob-shisai-dakedo-kono-sekai-ga-otome-game-dato-kizuita-node-heroine-wo-ikusei-shimasu",
+   "mangaupdates": {
+    "series_id": 74950694809,
+    "title": "Mob Shisai dakedo, Kono Sekai ga Otome Game dato Kizuita node Heroine o Ikusei Shimasu",
+    "matched_title": "Mob Shisai dakedo, Kono Sekai ga Otome Game dato Kizuita node Heroine wo Ikusei Shimasu",
+    "url": "https://www.mangaupdates.com/series/yfjpi8p/mob-shisai-dakedo-kono-sekai-ga-otome-game-dato-kizuita-node-heroine-o-ikusei-shimasu",
+    "type": "Manga",
+    "year": "2025"
+   },
+   "cover": "https://thumbnail.komiku.org/img/upload/mob_shisai_dakedo__kono_sekai_ga_otome_game_dato_kizuita_node_heroine_wo_ikusei_shimasu/img_68bffb00083b65.21964466.jpg",
+   "alt_title": "Aku Menjadi Pembunuh Tapi Tiba-tiba Menyadari Dunia Ini Adalah Otome Game Jadi Aku Membina Sang Tokoh Wanita",
+   "genres": [
+    "Comedy",
+    "Fantasy",
+    "Isekai",
+    "Romance"
+   ],
+   "synopsis": "Cerita ini mengikuti seorang pria yang bereinkarnasi ke dalam dunia otome game yang ia kenal sebagai dunia yang penuh dengan pilihan dan strategi romantis. Menyadari dirinya terlahir kembali sebagai pembunuh bayaran yang berbahaya, ia memutuskan untuk mengubah nasib sekaligus jalan cerita dengan melatih sang heroine agar mampu menghadapi bahaya dan tantangan yang ada. Dengan visi dan pengetahuan sebelumnya, ia membimbing sang heroine supaya bisa mengendalikan takdirnya dan mengalahkan musuh yang mengancam dunia mereka.\n\nSepanjang perjalanan, mereka menghadapi berbagai konflik dan rintangan yang memaksa mereka merangkai strategi cerdas serta membangun kepercayaan satu sama lain. Proses pembinaan sang heroine tidak hanya meningkatkan kekuatannya, tetapi juga membantu karakter utama menyadari nilai keberanian, persahabatan, serta cinta yang tulus dalam dunia yang penuh intrik ini.",
+   "total_chapters": 15,
+   "missing_chapters": [],
+   "latest": {
+    "n": 15,
+    "u": "?ch=15",
+    "d": "2026-12-16"
+   },
+   "last3": [
+    {
+     "n": 13,
+     "u": "?ch=13",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 14,
+     "u": "?ch=14",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 15,
+     "u": "?ch=15",
      "d": "2026-12-16"
     }
    ],
