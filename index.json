@@ -1,5 +1,5 @@
 {
- "total": 507,
+ "total": 508,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -25971,6 +25971,54 @@
     {
      "n": 40,
      "u": "?ch=40",
+     "d": "2026-12-16"
+    }
+   ],
+   "upd": "2026-12-16"
+  },
+  {
+   "slug": "aching",
+   "title": "Aching",
+   "folder": "komik",
+   "komikup_slug": "aching",
+   "mangaupdates": {
+    "series_id": 18903624023,
+    "title": "Aching",
+    "matched_title": "Aching",
+    "url": "https://www.mangaupdates.com/series/8omq9nb/aching",
+    "type": "Manhwa",
+    "year": "2026"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/05/04/20260504223053_8c6ff6543fd498fa_5dbd9a31.webp",
+   "alt_title": "Perih",
+   "genres": [
+    "Drama",
+    "Romance",
+    "School",
+    "School life"
+   ],
+   "synopsis": "Nara, mahasiswi desain grafis yang lahir dengan empati fisik, bisa merasakan nyeri orang lain setiap kali bersentuhan. Untuk bertahan, ia menuangkan denyut itu menjadi mural bernuansa merah yang pelan-pelan viral. Pertemuannya dengan Raka, seorang barista yang menyimpan luka keluarga, membuka mata Nara pada pola sakit yang beredar di sudut-sudut kota dan mengubah muralnya menjadi ruang aman tempat orang menaruh kisah tanpa harus bicara panjang.\nKetika perhatian publik datang, sebuah startup kesehatan menawarkan proyek peta nyeri kota yang tampak mulia namun menyimpan agenda komersial. Rasa perih Nara makin menggerogoti, hubungannya dengan Raka renggang, dan komunitas mural diancam pembongkaran. Nara harus memilih antara menjual kisah-kisah yang ia jaga atau menolak eksploitasi dan membangun ritus kolektif untuk merawat diri, hingga akhirnya ia berdamai dengan rasa yang dulu menakutinya.",
+   "total_chapters": 38,
+   "missing_chapters": [],
+   "latest": {
+    "n": 38,
+    "u": "?ch=38",
+    "d": "2026-12-16"
+   },
+   "last3": [
+    {
+     "n": 36,
+     "u": "?ch=36",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 37,
+     "u": "?ch=37",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 38,
+     "u": "?ch=38",
      "d": "2026-12-16"
     }
    ],
