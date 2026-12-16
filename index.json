@@ -1,5 +1,5 @@
 {
- "total": 519,
+ "total": 520,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -26555,6 +26555,57 @@
     {
      "n": 145,
      "u": "?ch=145",
+     "d": "2026-12-16"
+    }
+   ],
+   "upd": "2026-12-16"
+  },
+  {
+   "slug": "kichiku-eiyuu",
+   "title": "Kichiku Eiyuu",
+   "folder": "komik",
+   "komikup_slug": "kichiku-eiyuu",
+   "mangaupdates": {
+    "series_id": 60235855691,
+    "title": "Kichiku Eiyuu",
+    "matched_title": "Kichiku Eiyuu",
+    "url": "https://www.mangaupdates.com/series/ro6vfpn/kichiku-eiyuu",
+    "type": "Manga",
+    "year": "2021"
+   },
+   "cover": "https://thumbnail.komiku.org/uploads/manga/kichiku-eiyuu/manga_thumbnail-Kichiku-Eiyuu-1.jpg",
+   "alt_title": "Pahlawan Brutal",
+   "genres": [
+    "Adult",
+    "Ecchi",
+    "Fantasy",
+    "Harem",
+    "Mature",
+    "Romance",
+    "Shounen"
+   ],
+   "synopsis": "Kichiku Eiyuu mengikuti kisah seorang pahlawan legendaris di sebuah negeri fantasi yang dikenal karena kekejaman serta kekuatannya yang luar biasa. Dalam perjalanan yang penuh konflik dan pengkhianatan, pahlawan ini menghadapi berbagai musuh yang mencoba menggulingkan kekuasaannya sekaligus mempertahankan kehormatan dan cita-cita yang ia pegang teguh. Cerita ini mengisahkan bagaimana sang pahlawan berjuang menaklukkan musuh sekaligus menghadapi dilema moral yang mendalam.\n\nSeiring berjalannya cerita, ketegangan meningkat dan konflik memuncak dengan penampilan karakter-karakter baru yang memperumit dinamika kekuasaan. Komik ini mengeksplorasi tema kekerasan, loyalitas, dan harga diri melalui berbagai pertempuran yang intens dan perkembangan karakter yang mendalam, menyajikan narasi yang kompleks dan penuh kejutan hingga akhir cerita.",
+   "total_chapters": 125,
+   "missing_chapters": [],
+   "latest": {
+    "n": 121,
+    "u": "?ch=121",
+    "d": "2026-12-16"
+   },
+   "last3": [
+    {
+     "n": 119,
+     "u": "?ch=119",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 120,
+     "u": "?ch=120",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 121,
+     "u": "?ch=121",
      "d": "2026-12-16"
     }
    ],
