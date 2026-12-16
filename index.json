@@ -1,5 +1,5 @@
 {
- "total": 474,
+ "total": 475,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -24299,6 +24299,54 @@
     {
      "n": 28,
      "u": "?ch=28",
+     "d": "2026-12-16"
+    }
+   ],
+   "upd": "2026-12-16"
+  },
+  {
+   "slug": "indomitable-martial-king",
+   "title": "The Indomitable Martial King",
+   "folder": "komik",
+   "komikup_slug": "the-indomitable-martial-king",
+   "mangaupdates": {
+    "series_id": 55536067196,
+    "title": "The Reincarnated King of Fists",
+    "matched_title": "The Indomitable Martial King",
+    "url": "https://www.mangaupdates.com/series/pigqnp8/the-reincarnated-king-of-fists",
+    "type": "Manhwa",
+    "year": "2024"
+   },
+   "cover": "https://thumbnail.komiku.org/uploads/manga/the-indomitable-martial-king/manga_thumbnail-Head-The-Indomitable-Martial-King.jpg",
+   "alt_title": "Raja Bela Diri yang Tak Terkalahkan",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy",
+    "Martial Arts"
+   ],
+   "synopsis": "Komik ini mengisahkan perjalanan seorang pendekar muda yang bertekad menjadi raja bela diri terkuat di dunia. Dengan tekad baja dan semangat pantang menyerah, ia melintasi berbagai medan pertempuran yang menantang sambil terus menggali potensi tersembunyi dalam dirinya. Di tengah pertarungan dan intrik yang tak terhindarkan, ia menjalin persahabatan serta mengungkap rahasia kelam masa lalunya yang menjadi kunci kekuatan sejatinya. \n\nCerita terus berkembang seiring sang protagonis menghadapi lawan-lawan tangguh dan rintangan yang menguji kekuatan fisik sekaligus mentalnya. Dalam perjalanannya, ia juga mempelajari nilai-nilai penting seperti kejujuran, keberanian, dan rasa hormat terhadap sesama, yang membentuknya bukan hanya sebagai petarung hebat namun juga sebagai pribadi yang bijaksana. Komik ini menyajikan perpaduan aksi seru dan drama emosional yang relevan bagi pembaca masa kini.",
+   "total_chapters": 164,
+   "missing_chapters": [],
+   "latest": {
+    "n": 164,
+    "u": "?ch=164",
+    "d": "2026-12-16"
+   },
+   "last3": [
+    {
+     "n": 162,
+     "u": "?ch=162",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 163,
+     "u": "?ch=163",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 164,
+     "u": "?ch=164",
      "d": "2026-12-16"
     }
    ],
