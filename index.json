@@ -1,5 +1,5 @@
 {
- "total": 368,
+ "total": 369,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -18831,6 +18831,54 @@
     {
      "n": 76,
      "u": "?ch=76",
+     "d": "2026-12-16"
+    }
+   ],
+   "upd": "2026-12-16"
+  },
+  {
+   "slug": "godeokchun-food-truck",
+   "title": "Godeokchun's Food Truck",
+   "folder": "komik",
+   "komikup_slug": "godeokchuns-food-truck",
+   "mangaupdates": {
+    "series_id": 68704207140,
+    "title": "Godeokchun's Food Truck",
+    "matched_title": "Godeokchun's Food Truck",
+    "url": "https://www.mangaupdates.com/series/vk8plic/godeokchun-s-food-truck",
+    "type": "Manhwa",
+    "year": "2025"
+   },
+   "cover": "https://thumbnail.komiku.org/img/upload/godeokchun_s_food_truck/img_6927ff8a0f9984.85228294.jpg",
+   "alt_title": "Truk Makanan Godeokchun",
+   "genres": [
+    "Comedy",
+    "Harem",
+    "Romance",
+    "Shounen"
+   ],
+   "synopsis": "Godeokchun adalah seorang koki muda yang memutuskan untuk meninggalkan pekerjaannya di restoran mewah demi membuka truk makanan keliling. Dengan tekad keras dan resep keluarga yang unik, ia berkeliling kota menawarkan hidangan lezat yang berhasil menarik perhatian banyak pelanggan. Perjalanan ini mengajarkan Godeokchun tentang arti kerja keras, persahabatan, dan mengejar mimpi tanpa menyerah.\n\nSelama perjalanannya, Godeokchun menghadapi berbagai tantangan seperti persaingan bisnis dari restoran besar dan kesulitan menyesuaikan diri dengan dinamika baru di jalanan. Namun, berkat dukungan teman-teman barunya dan keuletan dalam berinovasi, ia berhasil menjadikan truk makanannya sebagai tempat yang terkenal dan dicintai oleh masyarakat luas.",
+   "total_chapters": 59,
+   "missing_chapters": [],
+   "latest": {
+    "n": 59,
+    "u": "?ch=59",
+    "d": "2026-12-16"
+   },
+   "last3": [
+    {
+     "n": 57,
+     "u": "?ch=57",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 58,
+     "u": "?ch=58",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 59,
+     "u": "?ch=59",
      "d": "2026-12-16"
     }
    ],
