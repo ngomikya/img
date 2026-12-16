@@ -1,5 +1,5 @@
 {
- "total": 441,
+ "total": 442,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -22387,6 +22387,54 @@
     {
      "n": 19,
      "u": "?ch=19",
+     "d": "2026-12-16"
+    }
+   ],
+   "upd": "2026-12-16"
+  },
+  {
+   "slug": "tonikaku-kawaii",
+   "title": "Tonikaku Kawaii",
+   "folder": "komik",
+   "komikup_slug": "tonikaku-kawaii",
+   "mangaupdates": {
+    "series_id": 37088343287,
+    "title": "Tonikaku Kawaii",
+    "matched_title": "Tonikaku Kawaii",
+    "url": "https://www.mangaupdates.com/series/h1dfwtz/tonikaku-kawaii",
+    "type": "Manga",
+    "year": "2018"
+   },
+   "cover": "https://thumbnail.komiku.org/uploads/manga/tonikaku-kawaii/manga_thumbnail-Komik-Tonikaku-Cawaii.jpg",
+   "alt_title": "Tonikaku Cinta",
+   "genres": [
+    "Comedy",
+    "Romance",
+    "Shounen",
+    "Slice of Life"
+   ],
+   "synopsis": "Tonikaku Kawaii mengisahkan tentang Nasa Yuzaki yang kehidupan sekolah dan akademiknya biasa saja hingga sebuah pertemuan dengan seorang gadis misterius mengubah seluruh pandangannya tentang cinta. Setelah sebuah insiden kecelakaan, gadis tersebut meminta Nasa untuk menikahinya, dan kisah mereka berlanjut dalam perjalanan membangun rumah tangga di usia muda.\n\nCerita ini menyoroti dinamika sehari-hari pasangan yang baru menikah, dari menghadapi kehidupan rumah tangga, menjaga hubungan tetap hangat, hingga menghadapi berbagai tantangan lucu dan manis yang datang tanpa diduga. Tonikaku Kawaii menghadirkan nuansa romantis yang ringan dengan sentuhan humor yang membuat pembaca ikut merasakan manis dan hangatnya cinta sejati.",
+   "total_chapters": 316,
+   "missing_chapters": [],
+   "latest": {
+    "n": 300,
+    "u": "?ch=300",
+    "d": "2026-12-16"
+   },
+   "last3": [
+    {
+     "n": 298,
+     "u": "?ch=298",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 299,
+     "u": "?ch=299",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 300,
+     "u": "?ch=300",
      "d": "2026-12-16"
     }
    ],
