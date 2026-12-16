@@ -1,5 +1,5 @@
 {
- "total": 561,
+ "total": 562,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -28677,6 +28677,55 @@
     {
      "n": 424,
      "u": "?ch=424",
+     "d": "2026-12-16"
+    }
+   ],
+   "upd": "2026-12-16"
+  },
+  {
+   "slug": "real-daughter-almighty-boss",
+   "title": "The Real Daughter, She Is an Almighty Boss",
+   "folder": "komik",
+   "komikup_slug": "the-real-daughter-she-is-an-almighty-boss",
+   "mangaupdates": {
+    "series_id": 61184463740,
+    "title": "The True Heiress Is an All-Powerful Bigshot",
+    "matched_title": "The Real Daughter, She Is an Almighty Boss",
+    "url": "https://www.mangaupdates.com/series/s3vned8/the-true-heiress-is-an-all-powerful-bigshot",
+    "type": "Manhua",
+    "year": "2022"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/04/30/20260430144539_a7ae8996f58ad5a6_34326a27.jpg",
+   "alt_title": "Putri Kandung Sejati, Dia Adalah Bos Serba Bisa",
+   "genres": [
+    "Drama",
+    "Fantasy",
+    "Harem",
+    "Josei",
+    "Romance"
+   ],
+   "synopsis": "Setelah tertukar sejak lahir dan hidup jauh dari gemerlap kota, sang putri kandung akhirnya kembali ke pelukan keluarga konglomerat. Semua orang mengira ia polos dan tertinggal, apalagi jika dibandingkan dengan putri yang selama ini menempati posisinya. Namun di balik sikapnya yang kalem, ia menyimpan daftar kemampuan yang nyaris tidak ada habisnya. Dari ilmu pengobatan hingga sains, dari kompetisi akademik sampai dunia balap dan hacking, ia melangkah dengan santai sambil membalikkan keadaan.\nPertemuannya dengan seorang pria muda yang terlihat santun namun jelas bertingkat tinggi membuka jalan kolaborasi yang tidak terduga. Saat intrik keluarga, persaingan bisnis, dan rahasia masa lalu mulai terkuak, sang putri kandung menunjukkan kelasnya. Ia bukan hanya merebut kembali identitas, melainkan membangun takhta atas nama dirinya sendiri, seraya mengungkap dalang di balik skandal pertukaran bayi yang mengubah hidup banyak orang.",
+   "total_chapters": 200,
+   "missing_chapters": [],
+   "latest": {
+    "n": 200,
+    "u": "?ch=200",
+    "d": "2026-12-16"
+   },
+   "last3": [
+    {
+     "n": 198,
+     "u": "?ch=198",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 199,
+     "u": "?ch=199",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 200,
+     "u": "?ch=200",
      "d": "2026-12-16"
     }
    ],
