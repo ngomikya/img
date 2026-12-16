@@ -1,5 +1,5 @@
 {
- "total": 379,
+ "total": 380,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -19361,6 +19361,57 @@
     {
      "n": 7,
      "u": "?ch=7",
+     "d": "2026-12-16"
+    }
+   ],
+   "upd": "2026-12-16"
+  },
+  {
+   "slug": "kurotsuki-no-yaergnacht",
+   "title": "Kurotsuki no Yaergnacht",
+   "folder": "komik",
+   "komikup_slug": "kurotsuki-no-yaergnacht",
+   "mangaupdates": {
+    "series_id": 43868100779,
+    "title": "Kurotsuki no Yaergnacht",
+    "matched_title": "Kurotsuki no Yaergnacht",
+    "url": "https://www.mangaupdates.com/series/k5hxn6z/kurotsuki-no-yaergnacht",
+    "type": "Manga",
+    "year": "2025"
+   },
+   "cover": "https://thumbnail.komiku.org/img/upload/kurotsuki_no_yaergnacht/img_6888874f439468.91698111.jpg",
+   "alt_title": "Kurotsuki pada Malam Musim Dingin",
+   "genres": [
+    "Action",
+    "Ecchi",
+    "Fantasy",
+    "Mature",
+    "Romance",
+    "Shounen",
+    "Supernatural"
+   ],
+   "synopsis": "Cerita ini berputar di sekitar Kurotsuki, seorang pemuda yang hidup dalam dunia yang dipenuhi misteri dan kegelapan. Ia memiliki kemampuan khusus yang membedakannya dari orang biasa dan memaksanya untuk menghadapi berbagai konflik yang memengaruhi nasib banyak orang. Dalam perjalanannya, Kurotsuki menemukan rahasia tersembunyi tentang asal-usulnya dan dunia yang ia huni, termasuk ancaman yang bisa mengubah segalanya.\n\nSementara itu, Kurotsuki berusaha menjaga hubungan dengan orang-orang terdekatnya sambil menantang kekuatan gelap yang mencoba menguasai dunia. Perjalanan ini mengajarkan arti pengorbanan dan keberanian dalam menghadapi ketidakpastian, sekaligus memperlihatkan betapa pentingnya menjaga harapan di tengah kegelapan yang menyelimuti dunia mereka.",
+   "total_chapters": 72,
+   "missing_chapters": [],
+   "latest": {
+    "n": 70,
+    "u": "?ch=70",
+    "d": "2026-12-16"
+   },
+   "last3": [
+    {
+     "n": 68,
+     "u": "?ch=68",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 69,
+     "u": "?ch=69",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 70,
+     "u": "?ch=70",
      "d": "2026-12-16"
     }
    ],
