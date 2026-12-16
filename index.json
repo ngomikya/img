@@ -1,5 +1,5 @@
 {
- "total": 451,
+ "total": 452,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -22934,6 +22934,54 @@
     {
      "n": 180,
      "u": "?ch=180",
+     "d": "2026-12-16"
+    }
+   ],
+   "upd": "2026-12-16"
+  },
+  {
+   "slug": "became-hatchling",
+   "title": "I Became a Hatchling",
+   "folder": "komik",
+   "komikup_slug": "i-became-a-hatchling",
+   "mangaupdates": {
+    "series_id": 543166557,
+    "title": "Reborn as a Hatchling",
+    "matched_title": "I Became a Hatchling",
+    "url": "https://www.mangaupdates.com/series/08zdxzx/reborn-as-a-hatchling",
+    "type": "Manhwa",
+    "year": "2026"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/05/05/20260505120018_57a501099e5c89a5_c03461f5.webp",
+   "alt_title": "Aku Menjadi Anak Baru Menetas",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Comedy",
+    "Romance"
+   ],
+   "synopsis": "Bangun dari kegelapan, sang tokoh utama mendapati dirinya keluar dari cangkang sebagai makhluk kecil yang baru menetas. Tanpa bahasa, tanpa perlindungan, ia mengandalkan insting, sisa ingatan kehidupan sebelumnya, dan kecerdikan untuk bertahan. Hutan penuh predator, manusia pemburu, dan monster kelaparan memaksanya belajar merayap, bersembunyi, serta menggunakan kemampuan alami yang pelan-pelan bangkit, dari napas panas hingga sisik yang mengeras.\nSaat tumbuh, ia menyadari asal-usulnya tidak biasa dan menarik perhatian pihak yang salah. Di tengah kejar-kejaran guild, sekte, dan monster yang lebih besar, ia merajut pertemanan tak terduga, memberi dirinya nama, dan menyusun tujuan: mengungkap kenapa ia dilahirkan kembali sebagai hatchling dan memilih masa depan yang tidak ditentukan takdir. Perjalanan ini memadukan momen lucu khas bayi baru menetas dengan pertarungan intens dan pilihan moral yang menentukan spesies mana yang akan ia sebut “keluarga.”",
+   "total_chapters": 14,
+   "missing_chapters": [],
+   "latest": {
+    "n": 14,
+    "u": "?ch=14",
+    "d": "2026-12-16"
+   },
+   "last3": [
+    {
+     "n": 12,
+     "u": "?ch=12",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 13,
+     "u": "?ch=13",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 14,
+     "u": "?ch=14",
      "d": "2026-12-16"
     }
    ],
