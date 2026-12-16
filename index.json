@@ -1,5 +1,5 @@
 {
- "total": 397,
+ "total": 398,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -20237,6 +20237,54 @@
     {
      "n": 60.1,
      "u": "?ch=60.1",
+     "d": "2026-12-16"
+    }
+   ],
+   "upd": "2026-12-16"
+  },
+  {
+   "slug": "shiotaiou-no-sato-san",
+   "title": "Shiotaiou no Sato-san ga Ore ni dake Amai",
+   "folder": "komik",
+   "komikup_slug": "shiotaiou-no-sato-san-ga-ore-ni-dake-amai",
+   "mangaupdates": {
+    "series_id": 40760164107,
+    "title": "Shiotaiou no Sato-san ga Ore ni dake Amai",
+    "matched_title": "Shiotaiou no Sato-san ga Ore ni dake Amai",
+    "url": "https://www.mangaupdates.com/series/iq3jrwr/shiotaiou-no-sato-san-ga-ore-ni-dake-amai",
+    "type": "Manga",
+    "year": "2020"
+   },
+   "cover": "https://thumbnail.komiku.org/uploads/manga/shiotaiou-no-sato-san-ga-ore-ni-dake-amai/manga_thumbnail-Manga-Shiotaiou-no-Sato-san-ga-Ore-ni-dake-Amai.jpg",
+   "alt_title": "Sato-san Pemimpin Tim Menembak yang Manis Hanya untuk Aku",
+   "genres": [
+    "Comedy",
+    "Romance",
+    "School life",
+    "Shounen"
+   ],
+   "synopsis": "Cerita ini mengikuti kehidupan seorang siswa SMA yang merasa berbeda ketika Sato-san, kapten tim menembak di sekolahnya, menunjukkan sikap dan perhatian yang sangat manis hanya kepadanya. Meskipun dikenal garang dan tegas di mata orang lain, Sato-san memperlakukan sang tokoh utama dengan kelembutan yang membuatnya merasa istimewa. Mereka mulai membangun hubungan yang unik di tengah tekanan kompetisi dan aktivitas sekolah.\n\nSeiring waktu, mereka menghadapi tantangan dalam menjaga keseimbangan antara prestasi akademik, kegiatan ekstrakurikuler, dan perasaan yang tumbuh di antara mereka. Hubungan yang awalnya terkesan aneh bagi teman-teman sekelas berubah menjadi kisah hangat tentang kepercayaan dan dukungan, yang membuat keduanya semakin dekat dan saling memahami satu sama lain.",
+   "total_chapters": 100,
+   "missing_chapters": [],
+   "latest": {
+    "n": 99,
+    "u": "?ch=99",
+    "d": "2026-12-16"
+   },
+   "last3": [
+    {
+     "n": 97,
+     "u": "?ch=97",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 98,
+     "u": "?ch=98",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 99,
+     "u": "?ch=99",
      "d": "2026-12-16"
     }
    ],
