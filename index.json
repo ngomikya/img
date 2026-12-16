@@ -1,5 +1,5 @@
 {
- "total": 483,
+ "total": 484,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -24731,6 +24731,53 @@
     {
      "n": 13,
      "u": "?ch=13",
+     "d": "2026-12-16"
+    }
+   ],
+   "upd": "2026-12-16"
+  },
+  {
+   "slug": "ruined-world-mistaken-game",
+   "title": "The Ruined World Was Mistaken for a Game",
+   "folder": "komik",
+   "komikup_slug": "the-ruined-world-was-mistaken-for-a-game",
+   "mangaupdates": {
+    "series_id": 77208338447,
+    "title": "The World Is a Game",
+    "matched_title": "The Ruined World Was Mistaken for a Game",
+    "url": "https://www.mangaupdates.com/series/zgvun7z/the-world-is-a-game",
+    "type": "Manhwa",
+    "year": "2026"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/07/08/20260708150014_4f94ae4177fe088f_4631b976.webp",
+   "alt_title": "Dunia yang Hancur Disangka Game",
+   "genres": [
+    "Action",
+    "Fantasy",
+    "Shounen"
+   ],
+   "synopsis": "Seorang pemain yang terlalu terbiasa dengan meta dan min-max mendadak terbangun di sebuah kota pasca-kiamat yang penuh reruntuhan, jaring anomali, dan misi yang muncul seperti notifikasi. Mengira semuanya hanyalah simulasi, ia memperlakukan lingkungan sekitar layaknya tutorial panjang: mengincar loot, membuka skill tree, dan memicu event besar tanpa melihat dampaknya pada para penyintas yang ia kira sekadar NPC.\nSaat luka, takut, dan duka di hadapannya terbukti nyata, persepsi itu runtuh. Ia harus merapikan kekacauan yang terlanjur ia buat dengan membangun tim, menegosiasikan aliansi rapuh di antara faksi yang saling curiga, serta membongkar sumber sistem yang menggamifikasi tragedi dunia. Setiap keputusan mengubah tingkat kesulitan dan nasib kota, memaksanya belajar bahwa tidak ada tombol reset untuk kesalahan yang menyangkut hidup orang lain.",
+   "total_chapters": 37,
+   "missing_chapters": [],
+   "latest": {
+    "n": 37,
+    "u": "?ch=37",
+    "d": "2026-12-16"
+   },
+   "last3": [
+    {
+     "n": 35,
+     "u": "?ch=35",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 36,
+     "u": "?ch=36",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 37,
+     "u": "?ch=37",
      "d": "2026-12-16"
     }
    ],
