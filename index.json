@@ -1,5 +1,5 @@
 {
- "total": 585,
+ "total": 586,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -29848,6 +29848,57 @@
     {
      "n": 21,
      "u": "?ch=21",
+     "d": "2026-12-16"
+    }
+   ],
+   "upd": "2026-12-16"
+  },
+  {
+   "slug": "death-march-kara-hajimaru",
+   "title": "Death March kara Hajimaru Isekai Kyousoukyoku",
+   "folder": "komik",
+   "komikup_slug": "death-march-kara-hajimaru-isekai-kyousoukyoku",
+   "mangaupdates": {
+    "series_id": 766110044,
+    "title": "Death March kara Hajimaru Isekai Kyousoukyoku",
+    "matched_title": "Death March kara Hajimaru Isekai Kyousoukyoku",
+    "url": "https://www.mangaupdates.com/series/0co4eak/death-march-kara-hajimaru-isekai-kyousoukyoku",
+    "type": "Manga",
+    "year": "2014"
+   },
+   "cover": "https://thumbnail.komiku.org/uploads/manga/death-march-kara-hajimaru-isekai-kyousoukyoku/manga_thumbnail-Manga-Death-March-kara-Hajimaru-Isekai-Kyousoukyoku.jpg",
+   "alt_title": "Perjalanan Kematian ke Dunia Lain",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Drama",
+    "Fantasy",
+    "Harem",
+    "Isekai",
+    "Shounen"
+   ],
+   "synopsis": "Ichiro Suzuki adalah seorang programmer yang tiba-tiba terseret ke dunia lain yang penuh dengan petualangan dan makhluk fantasi. Dalam dunia baru ini, ia menggunakan kemampuan uniknya yang kuat untuk bertahan hidup dan menjelajahi berbagai wilayah yang penuh tantangan. \n\nSambil mencari cara untuk kembali ke dunia asalnya, Ichiro membangun kekuatan dan relasi dengan berbagai karakter yang ditemuinya. Petualangan serta pertempuran seru dan strategi membuat perjalanan ini semakin menarik dan penuh kejutan.",
+   "total_chapters": 148,
+   "missing_chapters": [],
+   "latest": {
+    "n": 133,
+    "u": "?ch=133",
+    "d": "2026-12-16"
+   },
+   "last3": [
+    {
+     "n": 131,
+     "u": "?ch=131",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 132,
+     "u": "?ch=132",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 133,
+     "u": "?ch=133",
      "d": "2026-12-16"
     }
    ],
