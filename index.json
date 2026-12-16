@@ -1,5 +1,5 @@
 {
- "total": 458,
+ "total": 459,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -23526,6 +23526,54 @@
     {
      "n": 118,
      "u": "?ch=118",
+     "d": "2026-12-16"
+    }
+   ],
+   "upd": "2026-12-16"
+  },
+  {
+   "slug": "teto-egen",
+   "title": "Teto X Egen",
+   "folder": "komik",
+   "komikup_slug": "teto-x-egen",
+   "mangaupdates": {
+    "series_id": 75026650485,
+    "title": "Teto X Egen",
+    "matched_title": "Teto X Egen",
+    "url": "https://www.mangaupdates.com/series/ygsxi0l/teto-x-egen",
+    "type": "Manhwa",
+    "year": "2026"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/06/13/20260613153035_57411679d656db3e_0262edc0.webp",
+   "alt_title": "Teto X Egen",
+   "genres": [
+    "Drama",
+    "Romance",
+    "Shoujo",
+    "Slice of Life"
+   ],
+   "synopsis": "Di megapolis berkabut neon, Teto adalah kurir lepas sekaligus peretas jalanan yang hidup dari satu misi ke misi berikutnya. Saat sebuah pengiriman gagal, ia menemukan modul enkripsi misterius yang mempertemukannya dengan Egen, eksperimen biotek bermemori terfragmentasi yang diburu korporasi keamanan. Aktivasi modul memunculkan protokol X, ikatan sinkron yang menyatukan keduanya dan membuka akses ke jaringan bayangan kota. Kekuatannya besar, tetapi ikatan itu juga memancarkan jejak yang mengundang pemburu, drone, dan algoritma predator.\n\nDikejar dari atap ke terowongan data, Teto dan Egen bergabung dengan kolektif bawah tanah demi mengurai potongan memori yang tersembunyi dalam X. Fragmen itu mengungkap asal Egen sebagai inti proyek kontrol massa yang disamarkan sebagai inovasi kesehatan publik. Seiring kepercayaan tumbuh, X menuntut harga yang berat: salah satu harus menjadi jangkar agar yang lain bebas. Teto mempertaruhkan identitas digitalnya untuk menayangkan kebenaran, memicu kerusuhan informasi. Keputusan mereka mengguncang tatanan kota dan membuka jalan baru yang penuh risiko, namun memberi harapan bagi mereka yang menolak dikendalikan.",
+   "total_chapters": 32,
+   "missing_chapters": [],
+   "latest": {
+    "n": 32,
+    "u": "?ch=32",
+    "d": "2026-12-16"
+   },
+   "last3": [
+    {
+     "n": 30,
+     "u": "?ch=30",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 31,
+     "u": "?ch=31",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 32,
+     "u": "?ch=32",
      "d": "2026-12-16"
     }
    ],
