@@ -1,5 +1,5 @@
 {
- "total": 414,
+ "total": 415,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -21075,6 +21075,55 @@
     {
      "n": 30,
      "u": "?ch=30",
+     "d": "2026-12-16"
+    }
+   ],
+   "upd": "2026-12-16"
+  },
+  {
+   "slug": "centuria",
+   "title": "Centuria",
+   "folder": "komik",
+   "komikup_slug": "centuria",
+   "mangaupdates": {
+    "series_id": 46289455519,
+    "title": "Centuria",
+    "matched_title": "Centuria",
+    "url": "https://www.mangaupdates.com/series/l9jjogv/centuria",
+    "type": "Manga",
+    "year": "2024"
+   },
+   "cover": "https://thumbnail.komiku.org/uploads/manga/centuria/manga_thumbnail-A2-Centuria.jpg",
+   "alt_title": "Centuria",
+   "genres": [
+    "Action",
+    "Drama",
+    "Fantasy",
+    "Shounen",
+    "Tragedy"
+   ],
+   "synopsis": "Cerita Centuria mengisahkan seorang pemuda yang menjalani petualangan epik untuk menemukan kekuatan tersembunyi di dalam dirinya. Dalam perjalanannya, ia bertemu dengan berbagai karakter yang membantunya melewati tantangan dan rintangan yang menguji keberaniannya. \n\nTidak hanya tentang perjuangan fisik, Centuria juga menggali kisah persahabatan, pengorbanan, dan perjuangan melawan kegelapan yang mengancam dunia. Setiap bab membuka lapisan baru yang memperkaya cerita hingga klimaks yang penuh kejutan.",
+   "total_chapters": 109,
+   "missing_chapters": [],
+   "latest": {
+    "n": 109,
+    "u": "?ch=109",
+    "d": "2026-12-16"
+   },
+   "last3": [
+    {
+     "n": 107,
+     "u": "?ch=107",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 108,
+     "u": "?ch=108",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 109,
+     "u": "?ch=109",
      "d": "2026-12-16"
     }
    ],
