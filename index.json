@@ -1,5 +1,5 @@
 {
- "total": 555,
+ "total": 556,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -28386,6 +28386,55 @@
     {
      "n": 16,
      "u": "?ch=16",
+     "d": "2026-12-16"
+    }
+   ],
+   "upd": "2026-12-16"
+  },
+  {
+   "slug": "strange-effective-villainess",
+   "title": "A Strange But Effective Villainess Life",
+   "folder": "komik",
+   "komikup_slug": "a-strange-but-effective-villainess-life",
+   "mangaupdates": {
+    "series_id": 42211116309,
+    "title": "The Villainess Makes Amends",
+    "matched_title": "A Strange but Effective Villainess Life",
+    "url": "https://www.mangaupdates.com/series/je3epsl/the-villainess-makes-amends",
+    "type": "Manhwa",
+    "year": "2024"
+   },
+   "cover": "https://thumbnail.komiku.org/img/upload/a_strange_but_effective_villainess_life/img_682d64a69b4d70.09118256.jpg",
+   "alt_title": "Kehidupan Villainess yang Aneh tapi Efektif",
+   "genres": [
+    "Drama",
+    "Fantasy",
+    "Magic",
+    "Romance",
+    "Villainess"
+   ],
+   "synopsis": "Cerita ini mengikuti perjalanan seorang villainess yang memiliki cara unik dalam menghadapi berbagai masalah yang muncul di sekitarnya. Meski berperan sebagai antagonis, dia justru menunjukkan sisi cerdas dan inovatif dalam menyelesaikan konflik dengan metode yang tidak lazim namun sangat berhasil. Dalam setiap tindakan yang ia ambil, ia berusaha mengubah takdirnya dan membuktikan bahwa menjadi villainess tidak selalu identik dengan keburukan.\n\nSeiring berjalannya waktu, sang villainess menghadapi intrik dan drama dalam lingkungan aristokrasi yang kompleks. Namun dengan strategi dan kecerdikannya, ia mampu mengatasi berbagai tantangan termasuk persaingan dan pengkhianatan tanpa kehilangan jati dirinya. Kisah ini menawarkan sudut pandang baru yang menyegarkan tentang peran tokoh antagonis yang penuh warna dan kedalaman emosi.",
+   "total_chapters": 71,
+   "missing_chapters": [],
+   "latest": {
+    "n": 71,
+    "u": "?ch=71",
+    "d": "2026-12-16"
+   },
+   "last3": [
+    {
+     "n": 69,
+     "u": "?ch=69",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 70,
+     "u": "?ch=70",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 71,
+     "u": "?ch=71",
      "d": "2026-12-16"
     }
    ],
