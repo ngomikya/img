@@ -1,5 +1,5 @@
 {
- "total": 550,
+ "total": 551,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -28145,6 +28145,54 @@
     {
      "n": 300,
      "u": "?ch=300",
+     "d": "2026-12-16"
+    }
+   ],
+   "upd": "2026-12-16"
+  },
+  {
+   "slug": "osoraku-kanojo-wa-ore",
+   "title": "Osoraku Kanojo wa Ore no Aniki wo Neratteru",
+   "folder": "komik",
+   "komikup_slug": "osoraku-kanojo-wa-ore-no-aniki-wo-neratteru",
+   "mangaupdates": {
+    "series_id": 15059957929,
+    "title": "Osoraku Kanojo wa Ore no Aniki o Neratteru",
+    "matched_title": "Osoraku Kanojo wa Ore no Aniki wo Neratteru",
+    "url": "https://www.mangaupdates.com/series/6x2b5wp/osoraku-kanojo-wa-ore-no-aniki-o-neratteru",
+    "type": "Manga",
+    "year": "2025"
+   },
+   "cover": "https://thumbnail.komiku.org/img/upload/osoraku_kanojo_wa_ore_no_aniki_wo_neratteru/img_683415ad05d809.83826735.jpg",
+   "alt_title": "Pacar Temanku Naksir Kakakku",
+   "genres": [
+    "Comedy",
+    "Romance",
+    "School life",
+    "Slice of Life"
+   ],
+   "synopsis": "Cerita ini berpusat pada hubungan rumit antara seorang pria muda dan pacar kakaknya yang diam-diam menyimpan perasaan. Ketika situasi mulai memanas, konflik dan dilema emosional membuat mereka harus menghadapi batasan antara keluarga dan cinta. Lebih dari sekadar kisah asmara, manga ini mengeksplorasi dinamika keluarga dan kejujuran hati.\n\nSeiring berjalannya waktu, protagonis berusaha memahami perasaan pacar kakaknya sekaligus menjaga hubungan dengan sang kakak. Ketegangan yang muncul menguji kedewasaan mereka dalam mengambil keputusan yang tepat. Setiap bab membawa pembaca menyelami pergolakan batin dan usaha untuk menemukan jalan terbaik bagi semua pihak.",
+   "total_chapters": 79,
+   "missing_chapters": [],
+   "latest": {
+    "n": 41.5,
+    "u": "?ch=41.5",
+    "d": "2026-12-16"
+   },
+   "last3": [
+    {
+     "n": 40.5,
+     "u": "?ch=40.5",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 41,
+     "u": "?ch=41",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 41.5,
+     "u": "?ch=41.5",
      "d": "2026-12-16"
     }
    ],
