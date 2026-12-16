@@ -1,5 +1,5 @@
 {
- "total": 360,
+ "total": 361,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -18443,6 +18443,60 @@
     {
      "n": 216.2,
      "u": "?ch=216.2",
+     "d": "2026-12-16"
+    }
+   ],
+   "upd": "2026-12-16"
+  },
+  {
+   "slug": "mob-kousei-no-ore",
+   "title": "Mob Kousei no Ore Demo Boukensha ni Nareba Riajuu ni Naremasuka?",
+   "folder": "komik",
+   "komikup_slug": "mob-kousei-no-ore-demo-boukensha-ni-nareba-riajuu-ni-naremasuka",
+   "mangaupdates": {
+    "series_id": 68647398278,
+    "title": "Mob Kousei no Ore Demo Boukensha ni Nareba Riajuu ni Naremasuka?",
+    "matched_title": "Mob Kousei no Ore Demo Boukensha ni Nareba Riajuu ni Naremasuka?",
+    "url": "https://www.mangaupdates.com/series/vjavzie/mob-kousei-no-ore-demo-boukensha-ni-nareba-riajuu-ni-naremasuka",
+    "type": "Manga",
+    "year": "2021"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/06/13/20260613150047_8489a7650903e1b5_84926db0.jpg",
+   "alt_title": "Meski Hanya Siswa SMA Biasa, Kalau Jadi Petualang, Bisa Jadi Populer?",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Comedy",
+    "Demons",
+    "Fantasy",
+    "Harem",
+    "Magic",
+    "Monsters",
+    "Seinen",
+    "Supernatural"
+   ],
+   "synopsis": "Seorang siswa SMA yang selalu dianggap “mob” memutuskan mengubah nasibnya: ia mendaftar sebagai petualang. Dengan motivasi sederhana ingin punya hidup yang lebih seru dan akhirnya jadi “riajuu”, ia menyeimbangkan dua dunia yang kontras, sekolah di pagi hari dan penjelajahan dungeon seusai kelas. Awalnya ia hanya mengandalkan kerja keras dan sedikit keberanian, namun perlahan bakat tersembunyinya kebuka, dari refleks yang tajam sampai insting taktis yang bikin tim kecilnya selamat dari situasi genting.\nPerjalanan yang tadinya cuma demi pengakuan sosial berubah jadi quest menemukan jati diri. Di guild, ia bertemu rekan setim yang unik, saingan yang kompetitif, dan senior yang tidak ragu menguji mental. Naik peringkat, menghadapi monster yang makin berbahaya, serta sorotan publik bikin ekspektasi naik. Di balik semua hype, ia belajar bahwa jadi “riajuu” bukan sekadar populer, melainkan berani bertanggung jawab, jujur dengan perasaan, dan tetap teguh saat kenyataan tidak seindah fantasi.",
+   "total_chapters": 26,
+   "missing_chapters": [],
+   "latest": {
+    "n": 26,
+    "u": "?ch=26",
+    "d": "2026-12-16"
+   },
+   "last3": [
+    {
+     "n": 24,
+     "u": "?ch=24",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 25,
+     "u": "?ch=25",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 26,
+     "u": "?ch=26",
      "d": "2026-12-16"
     }
    ],
