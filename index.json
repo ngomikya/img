@@ -1,5 +1,5 @@
 {
- "total": 465,
+ "total": 466,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -23871,6 +23871,53 @@
     {
      "n": 84,
      "u": "?ch=84",
+     "d": "2026-12-16"
+    }
+   ],
+   "upd": "2026-12-16"
+  },
+  {
+   "slug": "man-who-vowed-revenge",
+   "title": "The Man Who Vowed Revenge on His Demon Wife",
+   "folder": "komik",
+   "komikup_slug": "the-man-who-vowed-revenge-on-his-demon-wife",
+   "mangaupdates": {
+    "series_id": 3605565067,
+    "title": "Ossan, Oniyome e no Fukushuu o Chikau",
+    "matched_title": "The Man Who Vowed Revenge on His Demon Wife",
+    "url": "https://www.mangaupdates.com/series/1nmnrt7/ossan-oniyome-e-no-fukushuu-o-chikau",
+    "type": "Manga",
+    "year": "2026"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/08/06/20260806161513_ee16926bb5eba6f7_393d0a57.jpg",
+   "alt_title": "Pria yang Bersumpah Balas Dendam pada Istri Iblisnya",
+   "genres": [
+    "Drama",
+    "Fantasy",
+    "Seinen"
+   ],
+   "synopsis": "Kael menikahi Liraya, iblis yang menyamar sebagai manusia, demi menghentikan perang rahasia antar kultus. Malam saat perjanjian disahkan, Liraya mengkhianati Kael dan menghancurkan desanya, meninggalkan Kael hidup-hidup dengan tanda kontrak di jantungnya. Tersulut amarah, Kael bersumpah membalas dan mulai memburu mantan istrinya dengan mempelajari sihir terlarang, menembus pasar gelap artefak, hingga menginjakkan kaki ke pengadilan neraka. Dalam perjalanannya, ia bekerja sama dengan Mira, seorang eksorsis yang mengawasi agar ia tidak hancur oleh kekuatannya sendiri.\n\nSemakin dekat pada Liraya, Kael menemukan lubang besar pada narasi pengkhianatan itu. Jejak ritual menunjukkan bahwa Liraya sedang memutuskan rantai kontrak yang lebih tua dan menggunakan Kael sebagai jangkar untuk menahan penguasa abis bangkit. Dilema pun memuncak ketika kebenaran membuka luka lama: dendam yang ia pelihara mungkin menelan dunia, sementara cinta yang tersisa bisa jadi kunci membebaskan banyak jiwa. Kael harus memilih antara menuntaskan balas atau merombak takdir yang telah ia ikat dengan darahnya sendiri.",
+   "total_chapters": 19,
+   "missing_chapters": [],
+   "latest": {
+    "n": 19,
+    "u": "?ch=19",
+    "d": "2026-12-16"
+   },
+   "last3": [
+    {
+     "n": 17,
+     "u": "?ch=17",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 18,
+     "u": "?ch=18",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 19,
+     "u": "?ch=19",
      "d": "2026-12-16"
     }
    ],
