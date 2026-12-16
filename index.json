@@ -1,5 +1,5 @@
 {
- "total": 533,
+ "total": 534,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -27335,6 +27335,53 @@
     {
      "n": 64,
      "u": "?ch=64",
+     "d": "2026-12-16"
+    }
+   ],
+   "upd": "2026-12-16"
+  },
+  {
+   "slug": "genius-prismatic-mage",
+   "title": "Genius Prismatic Mage",
+   "folder": "komik",
+   "komikup_slug": "genius-prismatic-mage",
+   "mangaupdates": {
+    "series_id": 9177102622,
+    "title": "The Genius Prismatic Mage",
+    "matched_title": "Genius Prismatic Mage",
+    "url": "https://www.mangaupdates.com/series/47rt5pa/the-genius-prismatic-mage",
+    "type": "Manhwa",
+    "year": "2025"
+   },
+   "cover": "https://thumbnail.komiku.org/uploads/manga/genius-prismatic-mage/manga_thumbnail-A2-Genius-Prismatic-Mage.jpg",
+   "alt_title": "Mago Prismatic Jenius",
+   "genres": [
+    "Action",
+    "Fantasy",
+    "Shounen"
+   ],
+   "synopsis": "Kisah ini berfokus pada seorang penyihir muda yang memiliki kemampuan luar biasa untuk mengendalikan berbagai jenis sihir warna-warni yang disebut sihir prisma. Dalam perjalanannya, ia harus menghadapi berbagai tantangan dan musuh yang ingin memanfaatkan kekuatannya untuk tujuan jahat. Sambil terus mengasah kemampuannya, ia juga belajar makna sejati dari kekuatan dan tanggung jawab.\n\nSelain itu, cerita juga menggambarkan dinamika hubungan antara tokoh utama dengan teman-temannya dan rival-rivalnya yang perlahan berubah seiring waktu. Konflik dan petualangan yang mereka alami membuat karakter utama semakin dewasa dan memahami arti persahabatan, pengorbanan, serta perjuangan menemukan jati diri dalam dunia yang penuh dengan sihir dan bahaya.",
+   "total_chapters": 105,
+   "missing_chapters": [],
+   "latest": {
+    "n": 105,
+    "u": "?ch=105",
+    "d": "2026-12-16"
+   },
+   "last3": [
+    {
+     "n": 103,
+     "u": "?ch=103",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 104,
+     "u": "?ch=104",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 105,
+     "u": "?ch=105",
      "d": "2026-12-16"
     }
    ],
