@@ -1,5 +1,5 @@
 {
- "total": 370,
+ "total": 371,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -18931,6 +18931,55 @@
     {
      "n": 59,
      "u": "?ch=59",
+     "d": "2026-12-16"
+    }
+   ],
+   "upd": "2026-12-16"
+  },
+  {
+   "slug": "simulated-path-immortality",
+   "title": "My Simulated Path to Immortality",
+   "folder": "komik",
+   "komikup_slug": "my-simulated-path-to-immortality",
+   "mangaupdates": {
+    "series_id": 26340446339,
+    "title": "My Virtual Immortal Path",
+    "matched_title": "My Simulated Path to Immortality",
+    "url": "https://www.mangaupdates.com/series/c3mf6gz/my-virtual-immortal-path",
+    "type": "Manhua",
+    "year": "2025"
+   },
+   "cover": "https://thumbnail.komiku.org/img/upload/my_simulated_path_to_immortality/img_69218147138982.15559427.jpg",
+   "alt_title": "Jalur Simulasi Menuju Keabadian",
+   "genres": [
+    "Action",
+    "Drama",
+    "Fantasy",
+    "Martial Arts",
+    "Shounen"
+   ],
+   "synopsis": "Cerita ini mengikuti perjalanan seorang pemuda yang terjebak dalam dunia simulasi di mana ia harus menemukan cara untuk mencapai keabadian. Dalam perjalanan tersebut, ia menghadapi berbagai tantangan dan rintangan yang menguji kekuatan mental dan fisiknya, serta memaksa dirinya untuk memahami arti sebenarnya dari hidup abadi.\n\nSambil mengasah keterampilan dan membentuk aliansi, tokoh utama menggali rahasia dunia simulasi yang penuh misteri dan bahaya. Ia berusaha mengungkap konspirasi tersembunyi yang mengendalikan sistem tersebut dan mencari jalan untuk melampaui batasan yang menghalangi pencapaian keabadian sejati.",
+   "total_chapters": 107,
+   "missing_chapters": [],
+   "latest": {
+    "n": 106,
+    "u": "?ch=106",
+    "d": "2026-12-16"
+   },
+   "last3": [
+    {
+     "n": 104,
+     "u": "?ch=104",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 105,
+     "u": "?ch=105",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 106,
+     "u": "?ch=106",
      "d": "2026-12-16"
     }
    ],
