@@ -1,5 +1,5 @@
 {
- "total": 419,
+ "total": 420,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -21324,6 +21324,56 @@
     {
      "n": 125,
      "u": "?ch=125",
+     "d": "2026-12-16"
+    }
+   ],
+   "upd": "2026-12-16"
+  },
+  {
+   "slug": "became-first-prince-legend",
+   "title": "I Became the First Prince: Legend of Sword's Song",
+   "folder": "komik",
+   "komikup_slug": "i-became-the-first-prince",
+   "mangaupdates": {
+    "series_id": 47231027345,
+    "title": "Became the Lout First Prince",
+    "matched_title": "I Became the First Prince: Legend of Sword's Song",
+    "url": "https://www.mangaupdates.com/series/lp44txt/became-the-lout-first-prince",
+    "type": "Manhwa",
+    "year": "2026"
+   },
+   "cover": "https://thumbnail.komiku.org/img/upload/i_became_the_first_prince__legend_of_sword_s_song/img_69859d0b3e16e5.48491002.jpg",
+   "alt_title": "Aku Menjadi Pangeran Pertama: Legenda Lagu Pedang",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy",
+    "Knight",
+    "Magic",
+    "Regression"
+   ],
+   "synopsis": "Cerita ini mengisahkan tentang seorang pemuda yang secara tak terduga dipilih menjadi pangeran pertama di tengah kekacauan politik dan konflik antara kerajaan. Dengan kemampuan pedang yang luar biasa dan tekad yang kuat, ia harus belajar menavigasi intrik istana serta menghadapi musuh-musuh yang mengancam kedamaian negeri.\n\nSelama perjalanan, ia bertemu dengan berbagai sekutu dan lawan yang menguji kesetiaan dan keberanian dirinya. Selain menghadapi peperangan, ia juga harus mengungkap misteri warisan legenda lagu pedang yang diyakini memiliki kekuatan legendaris yang mampu mengubah arah takdir kerajaan.",
+   "total_chapters": 67,
+   "missing_chapters": [],
+   "latest": {
+    "n": 66,
+    "u": "?ch=66",
+    "d": "2026-12-16"
+   },
+   "last3": [
+    {
+     "n": 64,
+     "u": "?ch=64",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 65,
+     "u": "?ch=65",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 66,
+     "u": "?ch=66",
      "d": "2026-12-16"
     }
    ],
