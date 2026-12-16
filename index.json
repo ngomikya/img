@@ -1,5 +1,5 @@
 {
- "total": 444,
+ "total": 445,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -22530,6 +22530,55 @@
     {
      "n": 6,
      "u": "?ch=6",
+     "d": "2026-12-16"
+    }
+   ],
+   "upd": "2026-12-16"
+  },
+  {
+   "slug": "little-sprout-who-bloomed",
+   "title": "The Little Sprout Who Bloomed in the Villainous Duke's Family",
+   "folder": "komik",
+   "komikup_slug": "the-little-sprout-who-bloomed-in-the-villainous-dukes-family",
+   "mangaupdates": {
+    "series_id": 43777969847,
+    "title": "The Baby Sprout Blooming in the Villainous Duke's Family",
+    "matched_title": "The Little Sprout Who Bloomed in the Villainous Duke's Family",
+    "url": "https://www.mangaupdates.com/series/k409tpz/the-baby-sprout-blooming-in-the-villainous-duke-s-family",
+    "type": "Manhwa",
+    "year": "2026"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/09/06/20260906003115_d58ef08b0a6f0911_ed7c30f9.webp",
+   "alt_title": "Tunas Kecil yang Mekar di Keluarga Adipati Jahat",
+   "genres": [
+    "Adventure",
+    "Drama",
+    "Fantasy",
+    "Romance",
+    "Shoujo"
+   ],
+   "synopsis": "Seorang gadis kecil tiba-tiba terlahir kembali di dalam keluarga adipati yang dikenal kejam dan ditakuti seluruh kerajaan. Alih-alih menjadi bagian dari keluarga hangat seperti dalam mimpinya, ia justru harus hidup di tengah para tokoh yang kelak akan dicap sebagai penjahat. Dengan tubuh mungil dan ingatan samar tentang masa depan, ia berusaha mengubah nasib keluarganya sebelum tragedi besar terjadi.\n\nKehadiran sang gadis perlahan membawa perubahan tak terduga. Sikap polos, perhatian tulus, dan keberaniannya membuat hati anggota keluarga adipati yang dingin mulai melunak. Namun, ancaman politik, rahasia kelam, dan takdir buruk terus mendekat. Di tengah konflik tersebut, ia harus membuktikan bahwa bahkan keluarga yang dianggap jahat pun masih bisa menemukan kehangatan dan kesempatan untuk memulai kembali.",
+   "total_chapters": 32,
+   "missing_chapters": [],
+   "latest": {
+    "n": 32,
+    "u": "?ch=32",
+    "d": "2026-12-16"
+   },
+   "last3": [
+    {
+     "n": 30,
+     "u": "?ch=30",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 31,
+     "u": "?ch=31",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 32,
+     "u": "?ch=32",
      "d": "2026-12-16"
     }
    ],
