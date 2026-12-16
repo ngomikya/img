@@ -1,5 +1,5 @@
 {
- "total": 524,
+ "total": 525,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -26894,6 +26894,54 @@
     {
      "n": 16,
      "u": "?ch=16",
+     "d": "2026-12-16"
+    }
+   ],
+   "upd": "2026-12-16"
+  },
+  {
+   "slug": "ougon-no-keikenchi",
+   "title": "Ougon no Keikenchi",
+   "folder": "komik",
+   "komikup_slug": "ougon-no-keikenchi",
+   "mangaupdates": {
+    "series_id": 58560912178,
+    "title": "Ougon no Keikenchi",
+    "matched_title": "Ougon no Keikenchi",
+    "url": "https://www.mangaupdates.com/series/qwhnl0y/ougon-no-keikenchi",
+    "type": "Manga",
+    "year": "2023"
+   },
+   "cover": "https://thumbnail.komiku.org/uploads/manga/ougon-no-keikenchi/manga_thumbnail-Head-Ougon-no-Keikenchi.jpg",
+   "alt_title": "Pengalaman Emas",
+   "genres": [
+    "Action",
+    "Comedy",
+    "Fantasy",
+    "Sci-fi"
+   ],
+   "synopsis": "Ougon no Keikenchi mengisahkan perjalanan seorang pemuda yang terjebak dalam dunia yang penuh tantangan setelah mendapatkan sebuah benda misterius berharga. Dalam usahanya untuk memahami kekuatan benda tersebut sekaligus melindungi orang-orang terdekatnya, ia menghadapi berbagai rintangan yang menguji keberanian dan kecerdasannya.\n\nSeiring waktu, tokoh utama mulai menyadari bahwa benda berharga itu tidak hanya membawa keuntungan material, tetapi juga mengubah cara pandangnya tentang nilai kehidupan dan makna keberanian. Dengan latar belakang dunia yang penuh intrik dan konflik, perjalanan ini menjadi pengalaman berharga yang membentuk karakter dan masa depannya.",
+   "total_chapters": 24,
+   "missing_chapters": [],
+   "latest": {
+    "n": 24,
+    "u": "?ch=24",
+    "d": "2026-12-16"
+   },
+   "last3": [
+    {
+     "n": 22,
+     "u": "?ch=22",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 23,
+     "u": "?ch=23",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 24,
+     "u": "?ch=24",
      "d": "2026-12-16"
     }
    ],
