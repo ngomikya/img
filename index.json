@@ -1,5 +1,5 @@
 {
- "total": 552,
+ "total": 553,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -28240,6 +28240,55 @@
     {
      "n": 35,
      "u": "?ch=35",
+     "d": "2026-12-16"
+    }
+   ],
+   "upd": "2026-12-16"
+  },
+  {
+   "slug": "do-best-regret",
+   "title": "Do Your Best And Regret",
+   "folder": "komik",
+   "komikup_slug": "do-your-best-and-regret",
+   "mangaupdates": {
+    "series_id": 1222293488,
+    "title": "Make Sure You Regret It",
+    "matched_title": "Do Your Best and Regret",
+    "url": "https://www.mangaupdates.com/series/0k7pzow/make-sure-you-regret-it",
+    "type": "Manhwa",
+    "year": "2025"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/11/01/20261101181600_8c4db9909b96e877_37c6af40.webp",
+   "alt_title": "Lakukan yang Terbaik, Lalu Menyesal",
+   "genres": [
+    "Drama",
+    "Fantasy",
+    "Josei",
+    "Romance",
+    "Shoujo"
+   ],
+   "synopsis": "Belum ada isi.\n\nBelum ada isi.",
+   "total_chapters": 50,
+   "missing_chapters": [],
+   "latest": {
+    "n": 52,
+    "u": "?ch=52",
+    "d": "2026-12-16"
+   },
+   "last3": [
+    {
+     "n": 50,
+     "u": "?ch=50",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 51,
+     "u": "?ch=51",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 52,
+     "u": "?ch=52",
      "d": "2026-12-16"
     }
    ],
