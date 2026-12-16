@@ -1,5 +1,5 @@
 {
- "total": 522,
+ "total": 523,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -26799,6 +26799,53 @@
     {
      "n": 9.2,
      "u": "?ch=9.2",
+     "d": "2026-12-16"
+    }
+   ],
+   "upd": "2026-12-16"
+  },
+  {
+   "slug": "immortal-genius-spearman",
+   "title": "The Immortal Genius Spearman",
+   "folder": "komik",
+   "komikup_slug": "the-immortal-genius-spearman",
+   "mangaupdates": {
+    "series_id": 51692807646,
+    "title": "Jukji Anneun Cheonjae Changjabi",
+    "matched_title": "The Immortal Genius Spearman",
+    "url": "https://www.mangaupdates.com/series/nqwk9ni/jukji-anneun-cheonjae-changjabi",
+    "type": "Manhwa",
+    "year": "2026"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/06/14/20260614064510_bc8d6aacea8d48e5_3d70bc08.webp",
+   "alt_title": "Jenius Tombak Abadi",
+   "genres": [
+    "Action",
+    "Fantasy",
+    "Revenge"
+   ],
+   "synopsis": "Ia pernah menjadi legenda di seratus pertempuran. Ketika semua musuh mati, ia tetap hidup. Kutuk keabadian menjadikannya saksi zaman sekaligus tahanan waktu. Ia adalah spearman paling jenius, tetapi kemenangan tanpa akhir justru terasa hampa. Untuk menguji kembali arti bertarung, ia menyamar sebagai pemula di ibu kota kekaisaran yang rapuh. Dengan nama baru dan tombak yang dibungkus kain, ia mendaftar ke akademi militer yang dipenuhi ambisi, politik, dan rahasia.\nDi tengah ujian brutal dan intrik bangsawan, ia membentuk regu kecil beranggotakan bakat-bakat terlupakan. Ia memilih mengajari mereka cara berpikir, bukan sekadar cara menang. Namun jejak teknik tombaknya terlalu khas; sekte kuno yang memburu sumber keabadian mulai bergerak. Kota dilanda serangkaian insiden, dari turnamen yang disabotase hingga dungeon pecah di jantung ibu kota. Saat identitasnya terancam, ia harus memutuskan: tetap bersembunyi, atau kembali menjadi legenda yang mengguncang dunia untuk menghentikan bencana yang ia tahu akan datang.",
+   "total_chapters": 39,
+   "missing_chapters": [],
+   "latest": {
+    "n": 39,
+    "u": "?ch=39",
+    "d": "2026-12-16"
+   },
+   "last3": [
+    {
+     "n": 37,
+     "u": "?ch=37",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 38,
+     "u": "?ch=38",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 39,
+     "u": "?ch=39",
      "d": "2026-12-16"
     }
    ],
