@@ -1,5 +1,5 @@
 {
- "total": 463,
+ "total": 464,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -23772,6 +23772,54 @@
     {
      "n": 30,
      "u": "?ch=30",
+     "d": "2026-12-16"
+    }
+   ],
+   "upd": "2026-12-16"
+  },
+  {
+   "slug": "isekai-tensei-slum-machi",
+   "title": "Isekai Tensei Slum Machi kara no Nariagari – Saishuya Ryou wo shite Gohan Tabete Slow Life surun da",
+   "folder": "komik",
+   "komikup_slug": "isekai-tensei-slum-machi-kara-no-nariagari-saishuya-ryou-wo-shite-gohan-tabete-slow-life-surun-da",
+   "mangaupdates": {
+    "series_id": 15662347016,
+    "title": "Isekai Tensei Slum-gai kara no Nariagari: Saishu ya Ryou o Shite Gohan Tabete Slow Life Surunda",
+    "matched_title": "Isekai Tensei Slum Machi kara no Nariagari - Saishuya Ryou wo shite Gohan Tabete Slow Life surun da",
+    "url": "https://www.mangaupdates.com/series/770ygaw/isekai-tensei-slum-gai-kara-no-nariagari-saishu-ya-ryou-o-shite-gohan-tabete-slow-life-surunda",
+    "type": "Manga",
+    "year": "2023"
+   },
+   "cover": "https://thumbnail.komiku.org/img/upload/isekai_tensei_slum_machi_kara_no_nariagari/img_684bcf2f21e142.09553412.jpg",
+   "alt_title": "Kebangkitan dari Lingkungan Kumuh di Dunia Lain: Menjadi Pemilik Toko dan Menikmati Kehidupan Santai dengan Makan Enak",
+   "genres": [
+    "Action",
+    "Drama",
+    "Fantasy",
+    "Slice of Life"
+   ],
+   "synopsis": "Seorang pria yang terlahir kembali di dunia lain memulai kehidupan baru dari nol. Ia memutuskan untuk meninggalkan kehidupan penuh tekanan dan memilih untuk hidup lebih tenang dengan menjalankan usaha kecil sebagai pemilik toko. Dengan tekad kuat, ia perlahan membangun kehidupan baru yang damai dan memuaskan, sambil menikmati makanan lezat setiap hari.\n\nDalam perjalanannya, ia menghadapi berbagai tantangan yang menguji semangat dan ketabahannya. Namun, berkat usaha keras dan sikap rendah hati, ia berhasil menanggulangi kesulitan tersebut dan menemukan kebahagiaan dalam kehidupan sederhana yang ia jalani. Kisah ini menggambarkan betapa pentingnya kesabaran dan kerja keras untuk meraih kehidupan yang diidamkan, meskipun berasal dari latar belakang yang sederhana.",
+   "total_chapters": 13,
+   "missing_chapters": [],
+   "latest": {
+    "n": 13,
+    "u": "?ch=13",
+    "d": "2026-12-16"
+   },
+   "last3": [
+    {
+     "n": 11,
+     "u": "?ch=11",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 12,
+     "u": "?ch=12",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 13,
+     "u": "?ch=13",
      "d": "2026-12-16"
     }
    ],
