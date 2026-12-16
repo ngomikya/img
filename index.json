@@ -1,5 +1,5 @@
 {
- "total": 518,
+ "total": 519,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -26507,6 +26507,54 @@
     {
      "n": 80,
      "u": "?ch=80",
+     "d": "2026-12-16"
+    }
+   ],
+   "upd": "2026-12-16"
+  },
+  {
+   "slug": "spy-family",
+   "title": "Spy X Family",
+   "folder": "komik",
+   "komikup_slug": "spy-x-family",
+   "mangaupdates": {
+    "series_id": 67814124606,
+    "title": "Spy x Family",
+    "matched_title": "Spy x Family",
+    "url": "https://www.mangaupdates.com/series/v5is1fi/spy-x-family",
+    "type": "Manga",
+    "year": "2019"
+   },
+   "cover": "https://thumbnail.komiku.org/uploads/manga/spy-x-family/manga_thumbnail-Komik-Spy-X-Family.jpg",
+   "alt_title": "Keluarga Mata-mata",
+   "genres": [
+    "Action",
+    "Comedy",
+    "Romance",
+    "Shounen"
+   ],
+   "synopsis": "Spy X Family mengikuti kisah seorang mata-mata ulung dengan kode nama Twilight yang harus menyelidiki sebuah misi penting demi perdamaian dunia. Untuk menyelesaikan tugasnya, ia harus membangun sebuah keluarga palsu dengan mengadopsi seorang anak perempuan yang memiliki kemampuan telepati dan menikahi seorang pembunuh bayaran rahasia, tanpa mengetahui identitas asli satu sama lain.\n\nSeiring mereka menjalani kehidupan keluarga yang unik, berbagai kejadian lucu dan menegangkan pun terjadi. Cerita ini menyuguhkan perpaduan menarik antara aksi, komedi, dan drama keluarga, yang menunjukkan bagaimana setiap anggota keluarga belajar saling memahami dan melindungi satu sama lain meskipun dilatarbelakangi rahasia besar.",
+   "total_chapters": 180,
+   "missing_chapters": [],
+   "latest": {
+    "n": 145,
+    "u": "?ch=145",
+    "d": "2026-12-16"
+   },
+   "last3": [
+    {
+     "n": 143,
+     "u": "?ch=143",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 144,
+     "u": "?ch=144",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 145,
+     "u": "?ch=145",
      "d": "2026-12-16"
     }
    ],
