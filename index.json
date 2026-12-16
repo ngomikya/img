@@ -1,5 +1,5 @@
 {
- "total": 578,
+ "total": 579,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -29508,6 +29508,54 @@
     {
      "n": 150,
      "u": "?ch=150",
+     "d": "2026-12-16"
+    }
+   ],
+   "upd": "2026-12-16"
+  },
+  {
+   "slug": "kurai-anoko-shitai-koto",
+   "title": "Kurai Anoko to Shitai koto",
+   "folder": "komik",
+   "komikup_slug": "kurai-anoko-to-shitai-koto",
+   "mangaupdates": {
+    "series_id": 44008672556,
+    "title": "Kurai Anoko to Shitai koto",
+    "matched_title": "Kurai Anoko to Shitai koto",
+    "url": "https://www.mangaupdates.com/series/k7tml2k/kurai-anoko-to-shitai-koto",
+    "type": "Manga",
+    "year": "2021"
+   },
+   "cover": "https://thumbnail.komiku.org/uploads/manga/kurai-anoko-to-shitai-koto/manga_thumbnail-Kurai-Anoko-to-Shitai-koto-1.jpg",
+   "alt_title": "Gadis Suram dan Keinginan yang Ingin Terpenuhi",
+   "genres": [
+    "Comedy",
+    "Romance",
+    "School life",
+    "Shounen"
+   ],
+   "synopsis": "Kurai Anoko to Shitai Koto mengikuti kisah seorang gadis bernama Kurai yang menghadapi rasa kesepian dan ketidakpastian dalam hidupnya. Dalam pencariannya untuk menemukan arti kebahagiaan, ia bertemu dengan seseorang yang mampu membangkitkan perubahan positif dan membuka pelbagai potensi yang tersembunyi di dalam dirinya. Mereka bersama-sama melewati berbagai tantangan yang menguji perasaan dan keteguhan hati.\n\nKetika hubungan mereka semakin mendalam, Kurai mulai menyadari apa yang benar-benar dia inginkan dalam hidupnya dan bagaimana menghadapi masa lalu yang membayangi hari-harinya. Komik ini menyajikan cerita tentang pertumbuhan pribadi dan pentingnya keberanian untuk berubah demi mencapai kebahagiaan sejati.",
+   "total_chapters": 117,
+   "missing_chapters": [],
+   "latest": {
+    "n": 109,
+    "u": "?ch=109",
+    "d": "2026-12-16"
+   },
+   "last3": [
+    {
+     "n": 107,
+     "u": "?ch=107",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 108,
+     "u": "?ch=108",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 109,
+     "u": "?ch=109",
      "d": "2026-12-16"
     }
    ],
