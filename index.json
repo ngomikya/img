@@ -1,5 +1,5 @@
 {
- "total": 570,
+ "total": 571,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -29115,6 +29115,53 @@
     {
      "n": 83,
      "u": "?ch=83",
+     "d": "2026-12-16"
+    }
+   ],
+   "upd": "2026-12-16"
+  },
+  {
+   "slug": "return-devourer",
+   "title": "Return of the Devourer",
+   "folder": "komik",
+   "komikup_slug": "return-of-the-devourer",
+   "mangaupdates": {
+    "series_id": 9966721797,
+    "title": "The Glutton: Devourer of Kings",
+    "matched_title": "Return of the Devourer",
+    "url": "https://www.mangaupdates.com/series/4ktxfr9/the-glutton-devourer-of-kings",
+    "type": "Manhua",
+    "year": "2025"
+   },
+   "cover": "https://thumbnail.komiku.org/img/upload/return_of_the_devourer/img_695b39b6f0d8f9.73172883.webp",
+   "alt_title": "Kembalinya Sang Pemakan",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy"
+   ],
+   "synopsis": "Di dunia yang penuh dengan makhluk luar biasa dan ancaman yang terus bermunculan, seorang pria bernama Kael kembali setelah sekian lama hilang. Ia dikenal sebagai Pemakan, makhluk yang memiliki kemampuan luar biasa untuk mengalahkan musuh melalui kekuatan memakan energi lawan. Kembalinya Kael membawa harapan baru bagi dunia yang mulai dilanda kekacauan dan serangan bertubi tubi dari makhluk kegelapan.\n\nNamun, tidak semua orang menyambut baik kepulangan Kael. Berbagai konflik muncul baik dari musuh lama maupun pihak yang tidak ingin kekuatan Kael bangkit kembali. Dalam perjuangannya, Kael harus menghadapi dilema antara menggunakan kekuatannya untuk menyelamatkan dunia atau mempertahankan kemanusiaannya yang sudah lama hampir hilang. Perjalanan ini tidak hanya menguji kekuatan fisiknya, tetapi juga ketangguhan mental dan nilai nilai kemanusiaan yang ia pegang teguh.",
+   "total_chapters": 60,
+   "missing_chapters": [],
+   "latest": {
+    "n": 59,
+    "u": "?ch=59",
+    "d": "2026-12-16"
+   },
+   "last3": [
+    {
+     "n": 57,
+     "u": "?ch=57",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 58,
+     "u": "?ch=58",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 59,
+     "u": "?ch=59",
      "d": "2026-12-16"
     }
    ],
