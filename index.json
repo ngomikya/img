@@ -1,5 +1,5 @@
 {
- "total": 358,
+ "total": 359,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -18346,6 +18346,54 @@
     {
      "n": 238,
      "u": "?ch=238",
+     "d": "2026-12-16"
+    }
+   ],
+   "upd": "2026-12-16"
+  },
+  {
+   "slug": "aldo-no-isekai-tensei",
+   "title": "Aldo no Isekai Tensei",
+   "folder": "komik",
+   "komikup_slug": "aldo-no-isekai-tensei",
+   "mangaupdates": {
+    "series_id": 15470150829,
+    "title": "Aldo no Isekai Tensei",
+    "matched_title": "Aldo no Isekai Tensei",
+    "url": "https://www.mangaupdates.com/series/73uj0rx/aldo-no-isekai-tensei",
+    "type": "Manga",
+    "year": "2025"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/04/15/20260415153107_a0d0809d548daf4d_b6d0d1cc.webp",
+   "alt_title": "Aldo: Reinkarnasi di Dunia Lain",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Isekai",
+    "Romance"
+   ],
+   "synopsis": "Aldo, karyawan QA yang kelelahan, tiba-tiba terbangun di dunia fantasi yang terasa seperti build game belum final. Alih-alih gelar Pahlawan, ia memperoleh skill bernama Patch Note yang memungkinkannya memperbaiki glitch, menambal exploit, dan menyesuaikan aturan kecil dunia dengan harga yang tidak murah, yaitu ingatan masa lalunya. Bersama Neri, peri penunjuk jalan yang lahir dari log sistem, Aldo menjelajahi desa-desa yang retak oleh bug ekonomi, dungeon yang rawan crash, hingga kota yang terjebak time loop.\n\nSemakin dalam ia memperbaiki, semakin jelas bahwa dunia ini bukan sekadar game, melainkan ekosistem yang dipelihara admin misterius yang memperjualbelikan nasib. Setiap patch yang ia rilis mengubah meta politik dan memicu perlawanan dari faksi yang diuntungkan oleh celah aturan. Aldo harus memilih antara menstabilkan sistem agar semua orang aman atau merombak fondasinya demi kebebasan, sambil menjaga tim anomali yang kini memercayainya sebagai lead yang tidak akan kabur dari bug terakhir.",
+   "total_chapters": 6,
+   "missing_chapters": [],
+   "latest": {
+    "n": 6,
+    "u": "?ch=6",
+    "d": "2026-12-16"
+   },
+   "last3": [
+    {
+     "n": 4,
+     "u": "?ch=4",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 5,
+     "u": "?ch=5",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 6,
+     "u": "?ch=6",
      "d": "2026-12-16"
     }
    ],
