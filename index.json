@@ -1,5 +1,5 @@
 {
- "total": 421,
+ "total": 422,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -21426,6 +21426,55 @@
     {
      "n": 13,
      "u": "?ch=13",
+     "d": "2026-12-16"
+    }
+   ],
+   "upd": "2026-12-16"
+  },
+  {
+   "slug": "gift-lvl-9999-unlimited",
+   "title": "My Gift LVL 9999 Unlimited Gacha",
+   "folder": "komik",
+   "komikup_slug": "my-gift-lvl-9999-unlimited-gacha",
+   "mangaupdates": {
+    "series_id": 39845325740,
+    "title": "Shinjiteita Nakama-tachi ni Dungeon Okuchi de Korosarekaketa ga Gift \"Mugen Gacha\" de Level 9999 no Nakama-tachi o Te ni Irete Moto Party Member to Sekai ni Fukushuu & \"Zamaa!\" Shimasu!",
+    "matched_title": "My Gift LVL 9999 Unlimited Gacha",
+    "url": "https://www.mangaupdates.com/series/iayvm3w/shinjiteita-nakama-tachi-ni-dungeon-okuchi-de-korosarekaketa-ga-gift-mugen-gacha-de-level-9999-no-nakama-tachi-o-te-ni-irete-moto-party-member-to-sekai-ni-fukushuu-zamaa-shimasu",
+    "type": "Manga",
+    "year": "2021"
+   },
+   "cover": "https://thumbnail.komiku.org/uploads/manga/my-gift-lvl-9999-unlimited-gacha/manga_thumbnail-Manga-My-Gift-LVL-9999-Unlimited-Gacha.jpg",
+   "alt_title": "Hadiah Saya Level Seribu Sembilan Ratus Sembilan Puluh Sembilan Gacha Tanpa Batas",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy",
+    "Harem",
+    "Shounen"
+   ],
+   "synopsis": "Di dunia di mana permainan gacha menentukan nasib seseorang, seorang remaja bernama Arka mendapati dirinya mendapatkan hadiah level maksimal dari sistem gacha tanpa batas. Dengan hadiah yang luar biasa ini, ia bisa mengakses berbagai kemampuan dan item langka yang tidak pernah dimiliki orang lain sebelumnya. Namun, kekuatan besar tersebut juga menarik perhatian kelompok misterius yang ingin mengendalikannya demi keuntungan mereka sendiri.\n\nArka harus belajar mengendalikan kekuatannya sekaligus memecahkan misteri di balik asal usul hadiah level tertingginya. Perjalanan seru ini membawanya bertemu dengan berbagai karakter unik dan menghadapi tantangan besar, yang tidak hanya menguji kemampuannya, tetapi juga tekad dan moralnya sebagai pemenang sejati dunia gacha.",
+   "total_chapters": 222,
+   "missing_chapters": [],
+   "latest": {
+    "n": 222,
+    "u": "?ch=222",
+    "d": "2026-12-16"
+   },
+   "last3": [
+    {
+     "n": 220,
+     "u": "?ch=220",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 221,
+     "u": "?ch=221",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 222,
+     "u": "?ch=222",
      "d": "2026-12-16"
     }
    ],
