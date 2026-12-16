@@ -1,5 +1,5 @@
 {
- "total": 511,
+ "total": 512,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -26163,6 +26163,58 @@
     {
      "n": 64,
      "u": "?ch=64",
+     "d": "2026-12-16"
+    }
+   ],
+   "upd": "2026-12-16"
+  },
+  {
+   "slug": "shall-master-family",
+   "title": "I Shall Master This Family!",
+   "folder": "komik",
+   "komikup_slug": "i-shall-master-this-family",
+   "mangaupdates": {
+    "series_id": 59678448845,
+    "title": "I Shall Master This Family",
+    "matched_title": "I Shall Master This Family",
+    "url": "https://www.mangaupdates.com/series/rez09u5/i-shall-master-this-family",
+    "type": "Manhwa",
+    "year": "2021"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/05/24/20260524183034_db391418f7794fb2_2348ad8d.jpg",
+   "alt_title": "Aku Akan Menjadi Kepala Keluarga Ini!",
+   "genres": [
+    "Drama",
+    "Fantasy",
+    "Historical",
+    "Isekai",
+    "Reincarnation",
+    "Romance",
+    "Shoujo",
+    "Time Travel"
+   ],
+   "synopsis": "Firentia lahir sebagai putri tidak sah dari keluarga bangsawan Lombardi. Setelah serangkaian tragedi dan pengkhianatan, ia mengalami kesempatan kedua dengan kembali ke masa kecilnya. Berbekal memori masa depan dan naluri bisnis yang tajam, Firentia menargetkan posisi kepala keluarga agar bisa menyelamatkan nama Lombardi dari kehancuran total.\nDi tengah intrik suksesi, ia membangun jaringan, menggeliat di pasar, dan menjalin aliansi kunci dengan sosok pangeran yang kelak mengguncang politik kerajaan. Setiap langkah adalah catur panjang: menundukkan saudara yang ambisius, mengamankan aset, dan menaikkan reputasi keluarga. Tujuannya jelas, caranya cerdas, dan kali ini Firentia bermain untuk menang.",
+   "total_chapters": 244,
+   "missing_chapters": [],
+   "latest": {
+    "n": 244,
+    "u": "?ch=244",
+    "d": "2026-12-16"
+   },
+   "last3": [
+    {
+     "n": 242,
+     "u": "?ch=242",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 243,
+     "u": "?ch=243",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 244,
+     "u": "?ch=244",
      "d": "2026-12-16"
     }
    ],
