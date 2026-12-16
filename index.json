@@ -1,5 +1,5 @@
 {
- "total": 575,
+ "total": 576,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -29359,6 +29359,54 @@
     {
      "n": 118,
      "u": "?ch=118",
+     "d": "2026-12-16"
+    }
+   ],
+   "upd": "2026-12-16"
+  },
+  {
+   "slug": "kanojo-no-tomodachi",
+   "title": "Kanojo no Tomodachi",
+   "folder": "komik",
+   "komikup_slug": "kanojo-no-tomodachi",
+   "mangaupdates": {
+    "series_id": 70654636669,
+    "title": "Kanojo no Tomodachi",
+    "matched_title": "Kanojo no Tomodachi",
+    "url": "https://www.mangaupdates.com/series/wghy2kd/kanojo-no-tomodachi",
+    "type": "Manga",
+    "year": "2005"
+   },
+   "cover": "https://thumbnail.komiku.org/uploads/manga/kanojo-no-tomodachi/manga_thumbnail-Manga-Kanojo-no-Tomodachi.jpg",
+   "alt_title": "Sahabat Perempuan",
+   "genres": [
+    "Adult",
+    "Drama",
+    "Ecchi",
+    "Romance"
+   ],
+   "synopsis": "Kisah ini mengisahkan tentang hubungan unik antara dua sahabat yang telah lama bersama sejak kecil. Mereka selalu berbagi cerita, tawa, dan dukungan satu sama lain hingga suatu hari muncul perasaan yang lebih dari sekadar persahabatan. Ketika batas antara cinta dan persahabatan mulai kabur, keduanya dihadapkan pada dilema yang menguji ikatan mereka.\n\nDalam perjalanan memahami perasaan baru tersebut, mereka harus menghadapi berbagai tantangan yang datang dari lingkungan sekitar dan juga konflik internal. Cerita ini menyajikan perjalanan emosional yang jujur dan penuh warna tentang bagaimana cinta dan persahabatan bisa saling melengkapi dan menimbulkan kebingungan sekaligus keindahan dalam hidup.",
+   "total_chapters": 144,
+   "missing_chapters": [],
+   "latest": {
+    "n": 141,
+    "u": "?ch=141",
+    "d": "2026-12-16"
+   },
+   "last3": [
+    {
+     "n": 139,
+     "u": "?ch=139",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 140,
+     "u": "?ch=140",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 141,
+     "u": "?ch=141",
      "d": "2026-12-16"
     }
    ],
