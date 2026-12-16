@@ -1,5 +1,5 @@
 {
- "total": 574,
+ "total": 575,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -29306,6 +29306,59 @@
     {
      "n": 19,
      "u": "?ch=19",
+     "d": "2026-12-16"
+    }
+   ],
+   "upd": "2026-12-16"
+  },
+  {
+   "slug": "koko-jidai-ni-gomandatta",
+   "title": "Koko Jidai ni Gomandatta Jou sama to no Dousei Seikatsu wa Igaito Igokochi ga Warukunai",
+   "folder": "komik",
+   "komikup_slug": "koko-jidai-ni-gomandatta-jou-sama-to-no-dousei-seikatsu-wa-igaito-igokochi-ga-warukunai",
+   "mangaupdates": {
+    "series_id": 69458257268,
+    "title": "Koko Jidai ni Gomandatta Jou sama to no Dousei Seikatsu wa Igaito Igokochi ga Warukunai",
+    "matched_title": "Koko Jidai ni Gomandatta Jou sama to no Dousei Seikatsu wa Igaito Igokochi ga Warukunai",
+    "url": "https://www.mangaupdates.com/series/vwpnib8/koko-jidai-ni-gomandatta-jou-sama-to-no-dousei-seikatsu-wa-igaito-igokochi-ga-warukunai",
+    "type": "Manga",
+    "year": "2024"
+   },
+   "cover": "https://thumbnail.komiku.org/img/upload/koko_jidai_ni_gomandatta_jou_sama_to_no_dousei_seikatsu_wa_igaito_igokochi_ga_warukunai/img_68397331766c09.54694638.jpg",
+   "alt_title": "Kehidupan Serumah dengan Suami yang Pernah Menjadi Raja Monyet di Masa Lalu Ternyata Cukup Nyaman",
+   "genres": [
+    "Comedy",
+    "Drama",
+    "Ecchi",
+    "Mystery",
+    "Psychological",
+    "Romance",
+    "School life",
+    "Seinen",
+    "Slice of Life"
+   ],
+   "synopsis": "Cerita ini mengikuti kehidupan sehari-hari seorang wanita yang secara tak terduga menjadi istri dari seorang pria yang dulunya merupakan Raja Monyet di zaman kuno. Meskipun latar belakang suaminya luar biasa dan penuh misteri, mereka menjalani kehidupan rumah tangga yang sederhana dan penuh kehangatan di era modern. \n\nWanita tersebut harus belajar menyesuaikan diri dengan sifat dan kebiasaan unik suaminya yang berasal dari masa lalu yang berbeda. Seiring waktu, mereka menemukan bahwa keberadaan satu sama lain membawa kenyamanan dan kebahagiaan yang tidak mereka duga sebelumnya, meskipun ada banyak perbedaan yang harus dihadapi.",
+   "total_chapters": 49,
+   "missing_chapters": [],
+   "latest": {
+    "n": 118,
+    "u": "?ch=118",
+    "d": "2026-12-16"
+   },
+   "last3": [
+    {
+     "n": 48,
+     "u": "?ch=48",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 49,
+     "u": "?ch=49",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 118,
+     "u": "?ch=118",
      "d": "2026-12-16"
     }
    ],
