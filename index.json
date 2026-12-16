@@ -1,5 +1,5 @@
 {
- "total": 523,
+ "total": 524,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -26846,6 +26846,54 @@
     {
      "n": 39,
      "u": "?ch=39",
+     "d": "2026-12-16"
+    }
+   ],
+   "upd": "2026-12-16"
+  },
+  {
+   "slug": "yami-ochi-rasu-bosu",
+   "title": "Yami-ochi Rasu Bosu Reijou No Osananajimi Ni Tensei Shita. Ore Ga Shindara Bad End Kakutei Na Node Saikyou Ni Natta Kedo, Mou Yami-ochi “yandere-ka” Shitemasen Ka?",
+   "folder": "komik",
+   "komikup_slug": "yami-ochi-rasu-bosu-reijou-no-osananajimi-ni-tensei-shita-ore-ga-shindara-bad-end-kakutei-na-node-saikyou-ni-natta-kedo-mou-yami-ochi-yandere-ka-shitemasen-ka",
+   "mangaupdates": {
+    "series_id": 40446420409,
+    "title": "Yamiochi Last Boss Reijou no Osananajimi ni Tensei Shita. Ore ga Shindara Bad End Kakutei nanode Saikyou ni Natta kedo, Mou Yamiochi \"Yandere-ka\" Shitemasen ka?",
+    "matched_title": "Yami-ochi Rasu Bosu Reijou no Osananajimi ni Tensei Shita. Ore ga Shindara Bad End Kakutei na node Saikyou ni Natta kedo, Mou Yami-ochi \"Yandere-ka\" Shitemasen ka?",
+    "url": "https://www.mangaupdates.com/series/ikwr5q1/yamiochi-last-boss-reijou-no-osananajimi-ni-tensei-shita-ore-ga-shindara-bad-end-kakutei-nanode-saikyou-ni-natta-kedo-mou-yamiochi-yandere-ka-shitemasen-ka",
+    "type": "Manga",
+    "year": "2025"
+   },
+   "cover": "https://thumbnail.komiku.org/img/upload/yami-ochi_rasu_bosu_reijou_no_osananajimi_ni_tensei_shita/img_68bff6b8c0a751.11811734.jpg",
+   "alt_title": "Terlahir Kembali sebagai Sahabat Masa Kecil Putri Bos Yami-ochi Rasu Setelah Aku Mati dengan Akhir Buruk Kini Aku Menjadi yang Terkuat Namun Apakah Aku Mulai Jadi Yandere",
+   "genres": [
+    "Action",
+    "Fantasy",
+    "Isekai",
+    "Romance"
+   ],
+   "synopsis": "Cerita ini mengikuti seorang pria yang terlahir kembali sebagai sahabat masa kecil dari seorang putri keluarga bos gelap Yami-ochi Rasu. Setelah kematiannya berakhir dengan akhir cerita yang tragis, ia memutuskan untuk menjadi yang terkuat demi menghindari masa depan suram tersebut. Namun kekuatannya yang luar biasa membuatnya sulit untuk menjaga sikap agar tidak berubah menjadi sosok yang berbahaya dan posesif.\n\nDalam perjalanannya, ia menghadapi berbagai rintangan dan intrik di dunia bawah yang penuh dengan konflik dan bahaya. Meski berusaha untuk tetap tenang dan menjaga hubungan baik dengan sang putri, ia kerap kali dipertanyakan apakah dirinya mulai kehilangan kendali dan berubah menjadi tipe 'yandere' yang obsesif. Cerita ini mengangkat tema kekuatan, persahabatan, dan bagaimana menghadapi takdir yang kelam dengan kondisi yang berubah drastis.",
+   "total_chapters": 16,
+   "missing_chapters": [],
+   "latest": {
+    "n": 16,
+    "u": "?ch=16",
+    "d": "2026-12-16"
+   },
+   "last3": [
+    {
+     "n": 14,
+     "u": "?ch=14",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 15,
+     "u": "?ch=15",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 16,
+     "u": "?ch=16",
      "d": "2026-12-16"
     }
    ],
