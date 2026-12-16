@@ -1,5 +1,5 @@
 {
- "total": 579,
+ "total": 580,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -29556,6 +29556,57 @@
     {
      "n": 109,
      "u": "?ch=109",
+     "d": "2026-12-16"
+    }
+   ],
+   "upd": "2026-12-16"
+  },
+  {
+   "slug": "megami-kekkon-shite-isekai",
+   "title": "Megami to Kekkon Shite Isekai de Shinkon Seikatsu",
+   "folder": "komik",
+   "komikup_slug": "megami-to-kekkon-shite-isekai-de-shinkon-seikatsu",
+   "mangaupdates": {
+    "series_id": 64726346829,
+    "title": "Megami to Kekkon Shite Isekai de Shinkon Seikatsu",
+    "matched_title": "Megami to Kekkon Shite Isekai de Shinkon Seikatsu",
+    "url": "https://www.mangaupdates.com/series/tqge8ul/megami-to-kekkon-shite-isekai-de-shinkon-seikatsu",
+    "type": "Manga",
+    "year": "2026"
+   },
+   "cover": "https://thumbnail.komiku.org/img/upload/megami_to_kekkon_shite_isekai_de_shinkon_seikatsu/img_698eda4e4d0dc1.81306318.jpg",
+   "alt_title": "Menikah dengan Dewi dan Memulai Kehidupan Baru di Dunia Lain",
+   "genres": [
+    "Comedy",
+    "Fantasy",
+    "Isekai",
+    "Magic",
+    "Reincarnation",
+    "Romance",
+    "Slice of Life"
+   ],
+   "synopsis": "Cerita mengikuti seorang pria yang secara tak terduga bereinkarnasi di dunia lain setelah pertemuannya dengan seorang dewi yang memutuskan menikah dengannya. Dalam dunia baru yang penuh dengan sihir dan makhluk fantastis, mereka memulai kehidupan bersama sambil menghadapi berbagai tantangan dan misteri yang menguji hubungan serta kekuatan mereka. \n\nSeiring waktu, pasangan ini membangun kehidupan rumah tangga yang hangat dan penuh kasih, sambil menjelajahi dunia baru yang mempesona. Mereka bertemu dengan tokoh-tokoh menarik dari berbagai latar belakang yang membantu menguatkan ikatan mereka dan membawa mereka pada perjalanan penuh petualangan dan penemuan diri.",
+   "total_chapters": 25,
+   "missing_chapters": [],
+   "latest": {
+    "n": 25,
+    "u": "?ch=25",
+    "d": "2026-12-16"
+   },
+   "last3": [
+    {
+     "n": 23,
+     "u": "?ch=23",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 24,
+     "u": "?ch=24",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 25,
+     "u": "?ch=25",
      "d": "2026-12-16"
     }
    ],
