@@ -1,5 +1,5 @@
 {
- "total": 409,
+ "total": 410,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -20822,6 +20822,60 @@
     {
      "n": 66,
      "u": "?ch=66",
+     "d": "2026-12-16"
+    }
+   ],
+   "upd": "2026-12-16"
+  },
+  {
+   "slug": "possessed-became-ghost-story",
+   "title": "I Was Possessed, but It Became a Ghost Story",
+   "folder": "komik",
+   "komikup_slug": "i-was-possessed-but-it-became-a-ghost-story",
+   "mangaupdates": {
+    "series_id": 21802822004,
+    "title": "My Possession Became a Ghost Story",
+    "matched_title": "I Was Possessed, but It Became a Ghost Story",
+    "url": "https://www.mangaupdates.com/series/a0ku54k/my-possession-became-a-ghost-story",
+    "type": "Manhwa",
+    "year": "2026"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/03/13/20260313050252_60b8f390c706b433_f4286986.webp",
+   "alt_title": "Aku Kerasukan, tapi Malah Jadi Cerita Hantu",
+   "genres": [
+    "Comedy",
+    "Drama",
+    "Fantasy",
+    "Historical",
+    "Horror",
+    "Josei",
+    "Mystery",
+    "Psychological",
+    "Reincarnation",
+    "Romance"
+   ],
+   "synopsis": "Setelah sebuah insiden aneh di malam hujan, Nara bangun dengan satu fakta baru yang bikin hidupnya jungkir balik. Ia kerasukan roh cerewet yang hobi bercerita dan lebih tertarik mengulas asal-usul gangguan gaib ketimbang menakut-nakuti siapa pun. Alih-alih hidup dalam teror, Nara justru jadi pendengar utama kisah para arwah yang nyangkut di sudut-sudut kota, lalu tanpa sadar merangkainya jadi catatan harian yang makin lama makin mirip antologi kisah hantu.\nSeiring kasus-kasus unik bermunculan, Nara dan si roh belajar menyeimbangkan dunia nyata dengan urusan akhirat. Dari legenda sekolah sampai apartemen yang angker karena masalah manusia, setiap pertemuan membuka rahasia kecil yang hangat sekaligus mencekam. Ketika muncul entitas yang ingin mengambil alih cerita dan tubuh Nara, keduanya harus menentukan batas, menguasai narasi, dan memilih apakah kisah ini akan berakhir atau justru berkembang jadi suara bagi yang tak terdengar.",
+   "total_chapters": 47,
+   "missing_chapters": [],
+   "latest": {
+    "n": 46,
+    "u": "?ch=46",
+    "d": "2026-12-16"
+   },
+   "last3": [
+    {
+     "n": 44,
+     "u": "?ch=44",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 45,
+     "u": "?ch=45",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 46,
+     "u": "?ch=46",
      "d": "2026-12-16"
     }
    ],
