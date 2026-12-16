@@ -1,5 +1,5 @@
 {
- "total": 400,
+ "total": 401,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -20382,6 +20382,57 @@
     {
      "n": 57,
      "u": "?ch=57",
+     "d": "2026-12-16"
+    }
+   ],
+   "upd": "2026-12-16"
+  },
+  {
+   "slug": "healing-life-through-camping",
+   "title": "Healing Life Through Camping in Another World",
+   "folder": "komik",
+   "komikup_slug": "healing-life-through-camping-in-another-world",
+   "mangaupdates": {
+    "series_id": 33058312529,
+    "title": "Peaceful Camping Life in Another World",
+    "matched_title": "Healing Life Through Camping in Another World",
+    "url": "https://www.mangaupdates.com/series/f6q2d75/peaceful-camping-life-in-another-world",
+    "type": "Manhwa",
+    "year": "2024"
+   },
+   "cover": "https://thumbnail.komiku.org/uploads/manga/healing-life-through-camping-in-another-world/manga_thumbnail-A2-Healing-Life-Through-Camping-in-Another-World.jpg",
+   "alt_title": "Menyembuhkan Hidup lewat Berkemah di Dunia Lain",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Comedy",
+    "Drama",
+    "Fantasy",
+    "Isekai",
+    "Slice of Life"
+   ],
+   "synopsis": "Cerita ini mengikuti petualangan seorang pemuda yang secara misterius terjebak di dunia lain yang penuh tantangan dan keajaiban. Untuk bertahan hidup dan menemukan jalan pulang, dia mulai mengeksplorasi alam sekitar sambil mempelajari seni berkemah yang menenangkan jiwa. Aktivitas berkemah ini tidak hanya memberinya ketenangan, tapi juga membantunya memperkuat hubungan dengan makhluk dan teman baru di dunia tersebut.\n\nSeiring berjalannya waktu, pemuda ini menemukan bahwa kehidupan sederhana di alam terbuka membawa banyak pelajaran tentang ketahanan dan kebahagiaan sejati. Kisahnya menggambarkan bagaimana perubahan perspektif dan kedamaian batin dapat terwujud melalui pengalaman berkemah yang penuh petualangan, sehingga menghadirkan inspirasi tentang cara menghadapi masalah dan menemukan arti kehidupan di dunia yang asing ini.",
+   "total_chapters": 124,
+   "missing_chapters": [],
+   "latest": {
+    "n": 124,
+    "u": "?ch=124",
+    "d": "2026-12-16"
+   },
+   "last3": [
+    {
+     "n": 122,
+     "u": "?ch=122",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 123,
+     "u": "?ch=123",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 124,
+     "u": "?ch=124",
      "d": "2026-12-16"
     }
    ],
