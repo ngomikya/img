@@ -1,5 +1,5 @@
 {
- "total": 521,
+ "total": 522,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -26751,6 +26751,54 @@
     {
      "n": 154,
      "u": "?ch=154",
+     "d": "2026-12-16"
+    }
+   ],
+   "upd": "2026-12-16"
+  },
+  {
+   "slug": "dokushin-kizoku-danjohi-99",
+   "title": "Dokushin Kizoku: Danjohi 1:99 Sekai no Akuyaku Reisoku",
+   "folder": "komik",
+   "komikup_slug": "dokushin-kizoku-danjohi-199-sekai-no-akuyaku-reisoku",
+   "mangaupdates": {
+    "series_id": 62768277401,
+    "title": "Dokushin Kizoku: Danjohi 1:99 Sekai no Akuyaku Reisoku",
+    "matched_title": "Dokushin Kizoku: Danjohi 1:99 Sekai no Akuyaku Reisoku",
+    "url": "https://www.mangaupdates.com/series/su2m0t5/dokushin-kizoku-danjohi-1-99-sekai-no-akuyaku-reisoku",
+    "type": "Manga",
+    "year": "2026"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/07/21/20260721120024_276903ecf49bac13_6cdc2ab9.jpg",
+   "alt_title": "-",
+   "genres": [
+    "Action",
+    "Comedy",
+    "Drama",
+    "Ecchi"
+   ],
+   "synopsis": "-",
+   "total_chapters": 17,
+   "missing_chapters": [],
+   "latest": {
+    "n": 9.2,
+    "u": "?ch=9.2",
+    "d": "2026-12-16"
+   },
+   "last3": [
+    {
+     "n": 8.2,
+     "u": "?ch=8.2",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 9.1,
+     "u": "?ch=9.1",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 9.2,
+     "u": "?ch=9.2",
      "d": "2026-12-16"
     }
    ],
