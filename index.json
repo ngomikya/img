@@ -1,5 +1,5 @@
 {
- "total": 448,
+ "total": 449,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -22790,6 +22790,53 @@
     {
      "n": 73,
      "u": "?ch=73",
+     "d": "2026-12-16"
+    }
+   ],
+   "upd": "2026-12-16"
+  },
+  {
+   "slug": "becoming-legendary-ace-employee",
+   "title": "Becoming a Legendary Ace Employee",
+   "folder": "komik",
+   "komikup_slug": "becoming-a-legendary-ace-employee",
+   "mangaupdates": {
+    "series_id": 40925080713,
+    "title": "Become a Legend as an All-Rounder",
+    "matched_title": "Becoming a Legendary Ace Employee",
+    "url": "https://www.mangaupdates.com/series/istqidl/become-a-legend-as-an-all-rounder",
+    "type": "Manhwa",
+    "year": "2023"
+   },
+   "cover": "https://thumbnail.komiku.org/uploads/manga/becoming-a-legendary-ace-employee/manga_thumbnail-Head-Becoming-a-Legendary-Ace-Employee.jpeg",
+   "alt_title": "Menjadi Karyawan Legendaris",
+   "genres": [
+    "Drama",
+    "Fantasy",
+    "Shounen"
+   ],
+   "synopsis": "Cerita ini mengikuti perjalanan seorang pemuda yang memulai kariernya di sebuah perusahaan besar dengan tekad kuat untuk menjadi karyawan terbaik. Dalam menghadapi berbagai tantangan dan persaingan di kantor, ia belajar pentingnya kerja sama, ketekunan, dan inovasi untuk mencapai kesuksesan sebagai pegawai legendaris.\n\nSeiring berjalannya waktu, ia tidak hanya mengembangkan kemampuan profesionalnya, tetapi juga membangun hubungan yang solid dengan rekan kerja dan atasan. Kisah ini menggambarkan bagaimana dedikasi dan semangat pantang menyerah dapat membawa seseorang dari posisi biasa menjadi sosok yang diakui dan dihormati dalam dunia kerja.",
+   "total_chapters": 168,
+   "missing_chapters": [],
+   "latest": {
+    "n": 168,
+    "u": "?ch=168",
+    "d": "2026-12-16"
+   },
+   "last3": [
+    {
+     "n": 166,
+     "u": "?ch=166",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 167,
+     "u": "?ch=167",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 168,
+     "u": "?ch=168",
      "d": "2026-12-16"
     }
    ],
