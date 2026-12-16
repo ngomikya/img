@@ -1,5 +1,5 @@
 {
- "total": 492,
+ "total": 493,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -25162,6 +25162,55 @@
     {
      "n": 10,
      "u": "?ch=10",
+     "d": "2026-12-16"
+    }
+   ],
+   "upd": "2026-12-16"
+  },
+  {
+   "slug": "houkago-no-idol-ni",
+   "title": "Houkago no Idol ni wa Himitsu ga aru",
+   "folder": "komik",
+   "komikup_slug": "houkago-no-idol-ni-wa-himitsu-ga-aru",
+   "mangaupdates": {
+    "series_id": 62234368639,
+    "title": "Houkago no Idol ni wa Himitsu ga Aru",
+    "matched_title": "Houkago no Idol ni wa Himitsu ga Aru",
+    "url": "https://www.mangaupdates.com/series/sl8qi67/houkago-no-idol-ni-wa-himitsu-ga-aru",
+    "type": "Manga",
+    "year": "2022"
+   },
+   "cover": "https://thumbnail.komiku.org/uploads/manga/houkago-no-idol-ni-wa-himitsu-ga-aru/manga_thumbnail-A2-Houkago-no-Idol-ni-wa-Himitsu-ga-aru.jpg",
+   "alt_title": "Rahasia di Balik Idola Seusai Sekolah",
+   "genres": [
+    "Comedy",
+    "Romance",
+    "School life",
+    "Seinen",
+    "Slice of Life"
+   ],
+   "synopsis": "Cerita ini mengikuti kehidupan seorang gadis SMA yang secara diam-diam menjadi idola populer di luar jam sekolah. Di balik senyum dan panggung yang gemerlap, dia menyimpan rahasia yang hanya diketahui oleh segelintir orang. Kehidupan ganda ini menuntutnya untuk menjaga identitasnya agar tidak terbongkar sekaligus menjalankan aktivitas sekolah dengan normal.\n\nUntuk melindungi privasinya, dia harus berhadapan dengan berbagai tantangan mulai dari tekanan sosial hingga keingintahuan teman-temannya di sekolah. Ketegangan dan dinamika yang muncul pun membuat kisah ini semakin menarik, menggambarkan sisi lain dari dunia idola yang jarang terekspos ke publik.",
+   "total_chapters": 89,
+   "missing_chapters": [],
+   "latest": {
+    "n": 92,
+    "u": "?ch=92",
+    "d": "2026-12-16"
+   },
+   "last3": [
+    {
+     "n": 90,
+     "u": "?ch=90",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 91,
+     "u": "?ch=91",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 92,
+     "u": "?ch=92",
      "d": "2026-12-16"
     }
    ],
