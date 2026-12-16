@@ -1,5 +1,5 @@
 {
- "total": 582,
+ "total": 583,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -29704,6 +29704,52 @@
     {
      "n": 56,
      "u": "?ch=56",
+     "d": "2026-12-16"
+    }
+   ],
+   "upd": "2026-12-16"
+  },
+  {
+   "slug": "god-killer",
+   "title": "God Killer",
+   "folder": "komik",
+   "komikup_slug": "god-killer",
+   "mangaupdates": {
+    "series_id": 12688372762,
+    "title": "The Jobless Guy Who Has Come to Slay",
+    "matched_title": "God Killer",
+    "url": "https://www.mangaupdates.com/series/5tubv2y/the-jobless-guy-who-has-come-to-slay",
+    "type": "Manhua",
+    "year": "2022"
+   },
+   "cover": "https://thumbnail.komiku.org/uploads/manga/god-killer/manga_thumbnail-Manhua-God-Killer.jpg",
+   "alt_title": "Pembunuh Dewa",
+   "genres": [
+    "Action",
+    "Adventure"
+   ],
+   "synopsis": "God Killer mengisahkan tentang seorang pemuda yang hidup di dunia di mana para dewa memegang kendali atas nasib manusia. Bertekad mengubah segala ketidakadilan yang dilakukan oleh para dewa, ia memulai perjalanan berbahaya untuk menantang kekuasaan mereka dan mengembalikan kebebasan bagi umat manusia. Dalam perjalanannya, ia menghadapi berbagai makhluk supernatural serta pengkhianatan yang menguji tekad dan keyakinannya.\n\nSembari terus berkembang dan memperoleh kekuatan baru, sang protagonis bertemu dengan sekutu-sekutu yang juga memiliki tujuan yang sama. Bersama-sama mereka berupaya membongkar rahasia tersembunyi di balik para dewa yang tampak tak terkalahkan. Cerita ini menggali tema tentang penentuan takdir, keberanian melawan penindasan, dan arti sebenarnya dari kekuatan sejati.",
+   "total_chapters": 232,
+   "missing_chapters": [],
+   "latest": {
+    "n": 234,
+    "u": "?ch=234",
+    "d": "2026-12-16"
+   },
+   "last3": [
+    {
+     "n": 232,
+     "u": "?ch=232",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 233,
+     "u": "?ch=233",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 234,
+     "u": "?ch=234",
      "d": "2026-12-16"
     }
    ],
