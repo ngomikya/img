@@ -1,5 +1,5 @@
 {
- "total": 581,
+ "total": 582,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -29656,6 +29656,54 @@
     {
      "n": 6,
      "u": "?ch=6",
+     "d": "2026-12-16"
+    }
+   ],
+   "upd": "2026-12-16"
+  },
+  {
+   "slug": "city-sin",
+   "title": "City of Sin",
+   "folder": "komik",
+   "komikup_slug": "city-of-sin",
+   "mangaupdates": {
+    "series_id": 52972750098,
+    "title": "Zui'e Zhi Cheng",
+    "matched_title": "City of Sin",
+    "url": "https://www.mangaupdates.com/series/oc2lvki/zui-e-zhi-cheng",
+    "type": "Manhua",
+    "year": "2025"
+   },
+   "cover": "https://thumbnail.komiku.org/img/upload/city_of_sin/img_6909e15677d686.05236495.png",
+   "alt_title": "Kota Dosa",
+   "genres": [
+    "Action",
+    "Drama",
+    "Fantasy",
+    "Shounen"
+   ],
+   "synopsis": "City of Sin menceritakan seorang pemuda bernama Arka yang terjebak di sebuah kota penuh dengan misteri dan kejahatan di mana moralitas seringkali abu-abu. Di kota ini, batas antara benar dan salah menjadi samar, memaksa Arka menghadapi berbagai keputusan sulit demi bertahan hidup dan mencari kebenaran di balik kegelapan kota tersebut. \n\nDalam perjalanannya, Arka bertemu dengan berbagai karakter unik yang memiliki latar belakang rumit dan konflik pribadi masing-masing. Bersama mereka, ia berusaha mengungkap rahasia besar yang tersembunyi, sambil beradaptasi dengan kehidupan di Kota Dosa yang keras dan penuh bahaya ini.",
+   "total_chapters": 56,
+   "missing_chapters": [],
+   "latest": {
+    "n": 56,
+    "u": "?ch=56",
+    "d": "2026-12-16"
+   },
+   "last3": [
+    {
+     "n": 54,
+     "u": "?ch=54",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 55,
+     "u": "?ch=55",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 56,
+     "u": "?ch=56",
      "d": "2026-12-16"
     }
    ],
