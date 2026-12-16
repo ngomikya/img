@@ -1,5 +1,5 @@
 {
- "total": 486,
+ "total": 487,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -24872,6 +24872,55 @@
     {
      "n": 14,
      "u": "?ch=14",
+     "d": "2026-12-16"
+    }
+   ],
+   "upd": "2026-12-16"
+  },
+  {
+   "slug": "marriage-protection-scandal",
+   "title": "Marriage Protection Scandal",
+   "folder": "komik",
+   "komikup_slug": "marriage-protection-scandal",
+   "mangaupdates": {
+    "series_id": 40873545863,
+    "title": "Marriage Under Wraps",
+    "matched_title": "Marriage Protection Scandal",
+    "url": "https://www.mangaupdates.com/series/irz1xtz/marriage-under-wraps",
+    "type": "Manhwa",
+    "year": "2026"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/05/24/20260524181534_99d2102e323c5a2e_7d9809fd.jpg",
+   "alt_title": "Skandal Perlindungan Pernikahan",
+   "genres": [
+    "Comedy",
+    "Drama",
+    "Fantasy",
+    "Josei",
+    "Romance"
+   ],
+   "synopsis": "Di kota tempat UU Perlindungan Pernikahan memberi celah hukum bagi pasangan untuk menolak bersaksi dan menahan guncangan korporat, Hana Pramudita, seorang paralegal idealis, mendapati dirinya terseret dalam krisis fintech terbesar tahun ini. Untuk menyelamatkan kliennya sekaligus menutup kebocoran data yang bisa menghancurkan ribuan nasabah, ia membuat kesepakatan berisiko dengan Arga Mahendra, CEO muda yang jadi sasaran media. Keduanya sepakat pada pernikahan kontrak yang mendadak viral demi memanfaatkan perlindungan hukum, sambil menyusun strategi di balik sorotan kamera.\nKetika lakon pasangan harmonis makin rumit, keduanya membongkar jaringan lobi gelap yang sengaja menunggangi regulasi, dari ruang rapat hingga ruang sidang. Skandal melebar ke masa lalu, membenturkan loyalitas dengan moral, dan memaksa Hana serta Arga memilih antara membiarkan sistem tetap kotor atau menukarnya dengan kebenaran yang bisa meruntuhkan karier, reputasi, bahkan hubungan yang mulai terasa nyata.",
+   "total_chapters": 35,
+   "missing_chapters": [],
+   "latest": {
+    "n": 37,
+    "u": "?ch=37",
+    "d": "2026-12-16"
+   },
+   "last3": [
+    {
+     "n": 35,
+     "u": "?ch=35",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 36,
+     "u": "?ch=36",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 37,
+     "u": "?ch=37",
      "d": "2026-12-16"
     }
    ],
