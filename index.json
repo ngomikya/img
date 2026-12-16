@@ -1,5 +1,5 @@
 {
- "total": 375,
+ "total": 376,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -19170,6 +19170,53 @@
     {
      "n": 24,
      "u": "?ch=24",
+     "d": "2026-12-16"
+    }
+   ],
+   "upd": "2026-12-16"
+  },
+  {
+   "slug": "magic-tower-problem-child",
+   "title": "The Magic Tower's Problem Child",
+   "folder": "komik",
+   "komikup_slug": "the-magic-towers-problem-child",
+   "mangaupdates": {
+    "series_id": 42430990104,
+    "title": "The White Tower's Rogue Mage",
+    "matched_title": "The Magic Tower's Problem Child",
+    "url": "https://www.mangaupdates.com/series/jhqbdi0/the-white-tower-s-rogue-mage",
+    "type": "Manhwa",
+    "year": "2025"
+   },
+   "cover": "https://thumbnail.komiku.org/img/upload/the_magic_tower_s/img_682c2791bdc974.13625931.jpg",
+   "alt_title": "Anak Nakal Menara Ajaib",
+   "genres": [
+    "Action",
+    "Drama",
+    "Fantasy"
+   ],
+   "synopsis": "Komik ini mengisahkan tentang seorang anak muda yang tidak biasa yang tinggal di sebuah menara ajaib yang penuh dengan misteri dan sihir. Ia dikenal sebagai anak nakal karena sering membuat kekacauan dengan kekuatan sihirnya yang belum terkendali. Meskipun begitu, ia memiliki hati yang baik dan selalu berusaha melindungi teman-temannya dari bahaya yang mengintai.\n\nPerjalanan sang anak menara membawa pembaca ke dunia magis yang penuh tantangan dan petualangan. Ia belajar tentang asal-usul kekuatan sihirnya serta menghadapi musuh-musuh yang ingin menguasai menara tersebut. Melalui perjalanan ini, ia tumbuh menjadi pribadi yang lebih dewasa dan memahami pentingnya tanggung jawab dan persahabatan.",
+   "total_chapters": 74,
+   "missing_chapters": [],
+   "latest": {
+    "n": 74,
+    "u": "?ch=74",
+    "d": "2026-12-16"
+   },
+   "last3": [
+    {
+     "n": 72,
+     "u": "?ch=72",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 73,
+     "u": "?ch=73",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 74,
+     "u": "?ch=74",
      "d": "2026-12-16"
     }
    ],
