@@ -1,5 +1,5 @@
 {
- "total": 563,
+ "total": 564,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -28775,6 +28775,58 @@
     {
      "n": 87,
      "u": "?ch=87",
+     "d": "2026-12-16"
+    }
+   ],
+   "upd": "2026-12-16"
+  },
+  {
+   "slug": "great-ruler",
+   "title": "The Great Ruler",
+   "folder": "komik",
+   "komikup_slug": "the-great-ruler",
+   "mangaupdates": {
+    "series_id": 19276910578,
+    "title": "The Great Ruler",
+    "matched_title": "The Great Ruler",
+    "url": "https://www.mangaupdates.com/series/8usz3ea/the-great-ruler",
+    "type": "Manhua",
+    "year": "2014"
+   },
+   "cover": "https://thumbnail.komiku.org/uploads/manga/the-great-ruler/manga_thumbnail-Komik-The-Great-Ruler.jpg",
+   "alt_title": "Penguasa Agung",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Comedy",
+    "Drama",
+    "Fantasy",
+    "Martial Arts",
+    "Romance",
+    "Shounen"
+   ],
+   "synopsis": "Cerita ini mengikuti perjalanan seorang pemuda bernama Mu Chen yang menemukan kekuatan luar biasa setelah bereinkarnasi ke dunia baru di mana kekuatan dan posisi sosial ditentukan oleh kemampuan bertarung. Dalam dunia yang penuh konflik dan persaingan ini, Mu Chen bertekad untuk menjadi penguasa tertinggi dengan menguasai seni bertarung dan memecahkan misteri di balik takdirnya. \n\nSeiring berjalannya waktu, Mu Chen menghadapi berbagai musuh yang kuat serta aliansi yang rumit, sambil terus mengasah kemampuan dan menjalin hubungan dengan sekutu dan saingan. Perjalanan ini bukan hanya tentang kekuatan fisik, tetapi juga pembelajaran dalam strategi, pengorbanan, dan pencarian jati diri yang sejati.",
+   "total_chapters": 454,
+   "missing_chapters": [],
+   "latest": {
+    "n": 429,
+    "u": "?ch=429",
+    "d": "2026-12-16"
+   },
+   "last3": [
+    {
+     "n": 427,
+     "u": "?ch=427",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 428,
+     "u": "?ch=428",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 429,
+     "u": "?ch=429",
      "d": "2026-12-16"
     }
    ],
