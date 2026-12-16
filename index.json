@@ -1,5 +1,5 @@
 {
- "total": 401,
+ "total": 402,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -20433,6 +20433,54 @@
     {
      "n": 124,
      "u": "?ch=124",
+     "d": "2026-12-16"
+    }
+   ],
+   "upd": "2026-12-16"
+  },
+  {
+   "slug": "blue-lock",
+   "title": "Blue Lock",
+   "folder": "komik",
+   "komikup_slug": "blue-lock",
+   "mangaupdates": {
+    "series_id": 42866050067,
+    "title": "Blue Lock",
+    "matched_title": "Blue Lock",
+    "url": "https://www.mangaupdates.com/series/joxc7wz/blue-lock",
+    "type": "Manga",
+    "year": "2018"
+   },
+   "cover": "https://thumbnail.komiku.org/uploads/manga/blue-lock/manga_thumbnail-Manga-Blue-Lock.jpg",
+   "alt_title": "Penjara Biru",
+   "genres": [
+    "Action",
+    "Drama",
+    "Shounen",
+    "Sports"
+   ],
+   "synopsis": "Blue Lock mengisahkan tentang program unik yang diselenggarakan Jepang untuk menemukan striker terbaik bagi tim nasional sepak bola mereka. Setelah kegagalan di Piala Dunia, ribuan pemain muda dikumpulkan di fasilitas khusus bernama Blue Lock agar mereka bisa bertarung mengasah kemampuan dan mencetak gol yang tak tertandingi. Fokus utama program ini adalah memupuk ego dan semangat individualisme agar pemain bukan hanya sekadar bagian tim, melainkan pencetak gol berdedikasi.\n\nCerita berpusat pada Yoichi Isagi, seorang pemain muda yang bergabung ke Blue Lock dengan harapan bisa menjadi striker terbaik dunia. Di dalam program yang penuh tekanan dan tantangan ini, dia harus menghadapi rival yang mempunyai tujuan sama dan melewati pelatihan keras demi mengukir prestasi tinggi dalam sepak bola. Blue Lock menggambarkan dinamika kompetitif, strategi, dan pengembangan karakter pemain di bawah tekanan yang intens.",
+   "total_chapters": 379,
+   "missing_chapters": [],
+   "latest": {
+    "n": 372.2,
+    "u": "?ch=372.2",
+    "d": "2026-12-16"
+   },
+   "last3": [
+    {
+     "n": 370.2,
+     "u": "?ch=370.2",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 371,
+     "u": "?ch=371",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 372.2,
+     "u": "?ch=372.2",
      "d": "2026-12-16"
     }
    ],
