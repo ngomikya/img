@@ -1,5 +1,5 @@
 {
- "total": 590,
+ "total": 591,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -30092,6 +30092,51 @@
     {
      "n": 30,
      "u": "?ch=30",
+     "d": "2026-12-16"
+    }
+   ],
+   "upd": "2026-12-16"
+  },
+  {
+   "slug": "cadet-becomes-prophet",
+   "title": "A Cadet Becomes A Prophet?!",
+   "folder": "komik",
+   "komikup_slug": "a-cadet-becomes-a-prophet",
+   "mangaupdates": {
+    "series_id": 54633802524,
+    "title": "A Cadet Becomes a Prophet?!",
+    "matched_title": "A Cadet Becomes a Prophet?!",
+    "url": "https://www.mangaupdates.com/series/p3jjzto/a-cadet-becomes-a-prophet",
+    "type": "Manhwa",
+    "year": "2025"
+   },
+   "cover": "https://thumbnail.komiku.org/img/upload/a_cadet_becomes_a_prophet__/img_686782099397f9.40254406.jpg",
+   "alt_title": "Seorang Kadet Menjadi Utusan??",
+   "genres": [
+    "Action"
+   ],
+   "synopsis": "Cerita ini mengikuti perjalanan seorang kadet muda yang dipanggil takdir menjadi seorang nabi. Dalam perjalanannya, dia menghadapi berbagai tantangan dan konflik baik dari dalam dirinya maupun lingkungan sekitar yang meragukan kemampuannya. Meski ragu, dia terus berusaha membuktikan bahwa takdirnya bukanlah kebetulan melainkan sebuah panggilan suci.\n\nSepanjang cerita, pembaca diajak menyelami bagaimana sang kadet mengembangkan kekuatan dan kebijaksanaannya, sambil membangun hubungan dengan teman seperjuangan dan menghadapi musuh yang berusaha menggagalkan misinya. Konflik batin serta serangan eksternal membuatnya semakin kuat dan yakin bahwa jalannya adalah untuk membawa perubahan yang lebih baik bagi komunitasnya.",
+   "total_chapters": 72,
+   "missing_chapters": [],
+   "latest": {
+    "n": 72,
+    "u": "?ch=72",
+    "d": "2026-12-16"
+   },
+   "last3": [
+    {
+     "n": 70,
+     "u": "?ch=70",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 71,
+     "u": "?ch=71",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 72,
+     "u": "?ch=72",
      "d": "2026-12-16"
     }
    ],
