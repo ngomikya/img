@@ -1,5 +1,5 @@
 {
- "total": 450,
+ "total": 451,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -22884,6 +22884,56 @@
     {
      "n": 85,
      "u": "?ch=85",
+     "d": "2026-12-16"
+    }
+   ],
+   "upd": "2026-12-16"
+  },
+  {
+   "slug": "hero-returns",
+   "title": "The Hero Returns",
+   "folder": "komik",
+   "komikup_slug": "the-hero-returns",
+   "mangaupdates": {
+    "series_id": 47868483967,
+    "title": "The Hero Returns",
+    "matched_title": "The Hero Returns",
+    "url": "https://www.mangaupdates.com/series/lznnqm7/the-hero-returns",
+    "type": "Manhwa",
+    "year": "2022"
+   },
+   "cover": "https://thumbnail.komiku.org/uploads/manga/the-hero-returns/manga_thumbnail-Manwha-The-Hero-Returns.png",
+   "alt_title": "Kembalinya Sang Pahlawan",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy",
+    "Martial Arts",
+    "Shounen",
+    "Supernatural"
+   ],
+   "synopsis": "Cerita ini berkisah tentang seorang pahlawan yang telah lama menghilang dari dunia. Setelah melalui berbagai cobaan dan tantangan, ia memutuskan untuk kembali demi melindungi kotanya dari ancaman besar yang mulai mengganggu ketenangan warga. Perjalanan sang pahlawan penuh dengan aksi dan perjuangan menemukan jati dirinya kembali.\n\nDalam prosesnya, ia bertemu dengan berbagai karakter yang membantunya memahami arti sejati dari kekuatan dan tanggung jawab. Kisah ini menyajikan perpaduan antara petualangan, persahabatan, serta pertumbuhan pribadi yang menginspirasi para pembaca untuk tidak menyerah dalam menghadapi kesulitan.",
+   "total_chapters": 179,
+   "missing_chapters": [],
+   "latest": {
+    "n": 180,
+    "u": "?ch=180",
+    "d": "2026-12-16"
+   },
+   "last3": [
+    {
+     "n": 178,
+     "u": "?ch=178",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 179,
+     "u": "?ch=179",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 180,
+     "u": "?ch=180",
      "d": "2026-12-16"
     }
    ],
