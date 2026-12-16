@@ -1,5 +1,5 @@
 {
- "total": 553,
+ "total": 554,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -28289,6 +28289,55 @@
     {
      "n": 52,
      "u": "?ch=52",
+     "d": "2026-12-16"
+    }
+   ],
+   "upd": "2026-12-16"
+  },
+  {
+   "slug": "demon-god",
+   "title": "The Demon God",
+   "folder": "komik",
+   "komikup_slug": "the-demon-god",
+   "mangaupdates": {
+    "series_id": 46052966922,
+    "title": "Masin",
+    "matched_title": "The Demon God",
+    "url": "https://www.mangaupdates.com/series/l5mqwp6/masin",
+    "type": "Manhwa",
+    "year": "2026"
+   },
+   "cover": "https://thumbnail.komiku.org/img/upload/the_demon_god/img_698196a9e1c3a6.61773438.jpg",
+   "alt_title": "Dewa Iblis",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy",
+    "Martial Arts",
+    "Murim"
+   ],
+   "synopsis": "Cerita ini mengikuti perjalanan seorang pahlawan muda yang dengan takdirnya bertarung melawan kekuatan jahat yang mengancam dunia. Dalam perjalanannya, dia harus menghadapi berbagai rintangan dan musuh kuat yang mencoba menghancurkan kehidupan di sekitarnya. Melalui kekuatan magis dan tekad yang kuat, ia berusaha untuk mengalahkan Dewa Iblis yang legendaris dan membawa kedamaian kembali.\n\nNamun, di balik pertempuran epik ini, terungkap rahasia kelam yang menghubungkan masa lalu sang pahlawan dengan Dewa Iblis itu sendiri. Konflik batin dan dilema moral memperdalam cerita, menantang sang pahlawan untuk tidak hanya bertarung demi kebaikan tetapi juga menemukan jati dirinya yang sebenarnya.",
+   "total_chapters": 60,
+   "missing_chapters": [],
+   "latest": {
+    "n": 60,
+    "u": "?ch=60",
+    "d": "2026-12-16"
+   },
+   "last3": [
+    {
+     "n": 58,
+     "u": "?ch=58",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 59,
+     "u": "?ch=59",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 60,
+     "u": "?ch=60",
      "d": "2026-12-16"
     }
    ],
