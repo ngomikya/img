@@ -1,5 +1,5 @@
 {
- "total": 413,
+ "total": 414,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -21027,6 +21027,54 @@
     {
      "n": 66,
      "u": "?ch=66",
+     "d": "2026-12-16"
+    }
+   ],
+   "upd": "2026-12-16"
+  },
+  {
+   "slug": "regressor-blind-saintess",
+   "title": "The Regressor and the Blind Saintess",
+   "folder": "komik",
+   "komikup_slug": "the-regressor-and-the-blind-saintess",
+   "mangaupdates": {
+    "series_id": 46963690334,
+    "title": "The Regressor and the Saintess",
+    "matched_title": "The Regressor and the Blind Saintess",
+    "url": "https://www.mangaupdates.com/series/lkoyvdq/the-regressor-and-the-saintess",
+    "type": "Manhwa",
+    "year": "2026"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/10/07/20261007174508_c12f5b0aab4623ab_babdebac.webp",
+   "alt_title": "Sang Regresor dan Santa Tunanetra",
+   "genres": [
+    "Action",
+    "Drama",
+    "Fantasy",
+    "Romance"
+   ],
+   "synopsis": "Setelah dunia hancur akibat perang, pengkhianatan, dan munculnya kekuatan misterius, seorang pejuang kembali ke masa lalu dengan ingatan lengkap tentang akhir tragis yang pernah ia alami. Bertekad mengubah takdir, ia mulai menyusun rencana untuk mencegah bencana sebelum semuanya terlambat. Namun, langkahnya berubah ketika ia bertemu seorang santa tunanetra yang dianggap lemah oleh banyak orang, padahal menyimpan peran penting dalam masa depan dunia.\n\nSang santa memiliki kemampuan suci yang belum sepenuhnya terbangun, sementara sang regresor harus menghadapi konsekuensi dari setiap perubahan yang ia buat. Di tengah ancaman sekte rahasia, monster, dan konflik politik, keduanya perlahan membangun kepercayaan. Perjalanan mereka bukan hanya tentang menyelamatkan dunia, tetapi juga tentang menemukan harapan, menghadapi luka masa lalu, dan membuktikan bahwa takdir tidak selalu berakhir seperti yang telah ditentukan.",
+   "total_chapters": 30,
+   "missing_chapters": [],
+   "latest": {
+    "n": 30,
+    "u": "?ch=30",
+    "d": "2026-12-16"
+   },
+   "last3": [
+    {
+     "n": 28,
+     "u": "?ch=28",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 29,
+     "u": "?ch=29",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 30,
+     "u": "?ch=30",
      "d": "2026-12-16"
     }
    ],
