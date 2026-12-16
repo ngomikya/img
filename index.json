@@ -1,5 +1,5 @@
 {
- "total": 382,
+ "total": 383,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -19509,6 +19509,56 @@
     {
      "n": 414,
      "u": "?ch=414",
+     "d": "2026-12-16"
+    }
+   ],
+   "upd": "2026-12-16"
+  },
+  {
+   "slug": "haitoku-onee-san-no",
+   "title": "Haitoku Onee-san no Yuuwaku ni Kimi wa Kateru ka?",
+   "folder": "komik",
+   "komikup_slug": "haitoku-onee-san-no-yuuwaku-ni-kimi-wa-kateru-ka",
+   "mangaupdates": {
+    "series_id": 26456173179,
+    "title": "Can You Resist the Temptations of an Immoral Onee-san?",
+    "matched_title": "Haitoku Onee-san no Yuuwaku ni Kimi wa Kateru ka?",
+    "url": "https://www.mangaupdates.com/series/c5jblvf/can-you-resist-the-temptations-of-an-immoral-onee-san",
+    "type": "Manga",
+    "year": "2026"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/11/24/20261124194549_0a5f4ef43842d434_1d917f97.webp",
+   "alt_title": "Bisakah Kamu Menahan Godaan Kakak Perempuan Terlarang?",
+   "genres": [
+    "Comedy",
+    "Ecchi",
+    "Romance",
+    "School life",
+    "Shounen",
+    "Slice of Life"
+   ],
+   "synopsis": "Komik ini berpusat pada seorang tokoh utama yang berada dalam situasi penuh godaan setelah bertemu dengan seorang kakak perempuan dewasa yang memikat dan sulit ditebak. Sikapnya yang berani, perhatian, serta cenderung menggoda membuat hubungan mereka berkembang dalam suasana yang intens dan serba ambigu.\n\nDi tengah tarik ulur perasaan dan batasan moral, tokoh utama harus menentukan apakah ia mampu mempertahankan kendali atau justru menyerah pada pesona sang kakak. Ceritanya menonjolkan konflik batin, ketegangan romantis, dan dinamika hubungan yang perlahan semakin rumit.",
+   "total_chapters": 9,
+   "missing_chapters": [],
+   "latest": {
+    "n": 9,
+    "u": "?ch=9",
+    "d": "2026-12-16"
+   },
+   "last3": [
+    {
+     "n": 7,
+     "u": "?ch=7",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 8,
+     "u": "?ch=8",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 9,
+     "u": "?ch=9",
      "d": "2026-12-16"
     }
    ],
