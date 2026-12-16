@@ -1,5 +1,5 @@
 {
- "total": 364,
+ "total": 365,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -18640,6 +18640,54 @@
     {
      "n": 200,
      "u": "?ch=200",
+     "d": "2026-12-16"
+    }
+   ],
+   "upd": "2026-12-16"
+  },
+  {
+   "slug": "sword-god-high-school",
+   "title": "Sword God High School: The Talentless Underachiever Becomes the Strongest",
+   "folder": "komik",
+   "komikup_slug": "sword-god-high-school-the-talentless-underachiever-becomes-the-strongest",
+   "mangaupdates": {
+    "series_id": 1406460414,
+    "title": "Toujin Haisukuuru ~Sainou Zero no Rettousei, Majin ni Miirare Saikyou e~",
+    "matched_title": "Sword God High School: The Talentless Underachiever Becomes the Strongest",
+    "url": "https://www.mangaupdates.com/series/0n9dbsu/toujin-haisukuuru-sainou-zero-no-rettousei-majin-ni-miirare-saikyou-e",
+    "type": "Manga",
+    "year": "2026"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/07/31/20260731170010_ccd868329d6d8303_61e75016.jpg",
+   "alt_title": "SMA Dewa Pedang: Si Tanpa Bakat Jadi yang Terkuat",
+   "genres": [
+    "Action",
+    "Demons",
+    "Fantasy",
+    "Supernatural"
+   ],
+   "synopsis": "Raka masuk ke SMA Dewa Pedang dengan skor aura pedang nol, langsung dicap underachiever dan ditempatkan di kelas remedial. Saat hampir menyerah, ia menemukan ruang latihan tertutup yang menyimpan arsip teknik kuno bernama Pedang Resonan, metode yang menjadi semakin efektif setiap kali penggunanya gagal. Dengan jadwal latihan gila, trial and error tanpa henti, dan strategi menyamarkan perkembangan, Raka perlahan membalikkan keadaan meski semua statistik menolaknya.\n\nKetika turnamen internal dimulai, teknik Raka meledak di saat krusial dan ia menumbangkan lawan yang mustahil. Kemenangan itu menarik perhatian Dewan Pedang serta faksi lama yang menyembunyikan rahasia tentang Arca Inti Pedang yang konon memengaruhi bakat siswa. Bersama Naya si peracik taktik, Dito sang pandai bilah, dan Lyra yang awalnya rival, Raka menantang senior elitis, membongkar konspirasi akademi, dan menentukan apakah menjadi yang terkuat berarti tunduk pada sistem atau justru merombaknya dari akar.",
+   "total_chapters": 32,
+   "missing_chapters": [],
+   "latest": {
+    "n": 31,
+    "u": "?ch=31",
+    "d": "2026-12-16"
+   },
+   "last3": [
+    {
+     "n": 29,
+     "u": "?ch=29",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 30,
+     "u": "?ch=30",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 31,
+     "u": "?ch=31",
      "d": "2026-12-16"
     }
    ],
