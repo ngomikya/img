@@ -1,5 +1,5 @@
 {
- "total": 392,
+ "total": 393,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -19997,6 +19997,53 @@
     {
      "n": 71,
      "u": "?ch=71",
+     "d": "2026-12-16"
+    }
+   ],
+   "upd": "2026-12-16"
+  },
+  {
+   "slug": "return-first-patriarch-strongest",
+   "title": "Return of the First Patriarch: The Strongest Reincarnates into His Descendant 1000 Years Later",
+   "folder": "komik",
+   "komikup_slug": "return-of-the-first-patriarch-the-strongest-reincarnates-into-his-descendant-1000-years-later",
+   "mangaupdates": {
+    "series_id": 28557278746,
+    "title": "Shodai-sama no Kikan ~Shijou Saikyou ga 1000-nen Go no Shison ni Tensei Suru~",
+    "matched_title": "Return of the First Patriarch: The Strongest Reincarnates into His Descendant 1000 Years Later",
+    "url": "https://www.mangaupdates.com/series/d4a9lay/shodai-sama-no-kikan-shijou-saikyou-ga-1000-nen-go-no-shison-ni-tensei-suru",
+    "type": "Manga",
+    "year": "2025"
+   },
+   "cover": "https://thumbnail.komiku.org/img/upload/return_of_the_first_patriarch/img_6992e33c4b2928.75017148.jpg",
+   "alt_title": "Kembalinya Leluhur Pertama: Sang Terkuat Bereinkarnasi ke Keturunannya 1000 Tahun Kemudian",
+   "genres": [
+    "Action",
+    "Drama",
+    "Fantasy"
+   ],
+   "synopsis": "Sang Leluhur Pertama, seorang pendekar terkuat di zamannya, mengalami kematian dan bereinkarnasi seribu tahun kemudian ke dalam tubuh keturunannya yang lemah dan tidak berdaya. Dengan ingatan dan kemampuan luar biasa yang dimilikinya, ia mulai membangun kembali kekuatannya dan mengungkap misteri di balik kehancuran klan keluarganya. \nDalam perjalanan tersebut, ia menghadapi berbagai musuh dan tantangan demi melindungi keturunannya dan mengubah takdir yang seolah telah dituliskan bagi dirinya. Kisah ini menyuguhkan perpaduan antara aksi seru dan perkembangan karakter yang memukau dari seorang pahlawan yang kembali untuk merebut kembali kejayaannya.",
+   "total_chapters": 69,
+   "missing_chapters": [],
+   "latest": {
+    "n": 69,
+    "u": "?ch=69",
+    "d": "2026-12-16"
+   },
+   "last3": [
+    {
+     "n": 67,
+     "u": "?ch=67",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 68,
+     "u": "?ch=68",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 69,
+     "u": "?ch=69",
      "d": "2026-12-16"
     }
    ],
