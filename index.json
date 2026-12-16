@@ -1,5 +1,5 @@
 {
- "total": 547,
+ "total": 548,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -28004,6 +28004,53 @@
     {
      "n": 7,
      "u": "?ch=7",
+     "d": "2026-12-16"
+    }
+   ],
+   "upd": "2026-12-16"
+  },
+  {
+   "slug": "surviving-villainous-younger",
+   "title": "Surviving as the Villainous Younger Sister",
+   "folder": "komik",
+   "komikup_slug": "surviving-as-the-villainous-younger-sister",
+   "mangaupdates": {
+    "series_id": 51544710174,
+    "title": "Surviving as the Villainous Younger Sister",
+    "matched_title": "Surviving as the Villainous Younger Sister",
+    "url": "https://www.mangaupdates.com/series/noge0wu/surviving-as-the-villainous-younger-sister",
+    "type": "Manhwa",
+    "year": "2025"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/10/27/20261027214553_c57c84a6e4ffd438_dddae9ea.webp",
+   "alt_title": "Bertahan Hidup sebagai Adik Perempuan Sang Penjahat",
+   "genres": [
+    "Fantasy",
+    "Romance",
+    "Shoujo"
+   ],
+   "synopsis": "Setelah terbangun di dunia novel, seorang perempuan menyadari bahwa dirinya telah menjadi adik perempuan dari tokoh antagonis yang terkenal kejam. Dalam alur cerita asli, keluarganya terlibat dalam berbagai tragedi dan sang kakak ditakdirkan sebagai penjahat utama. Karena itu, ia harus mencari cara agar tidak ikut terseret ke dalam akhir buruk yang sudah menantinya.\n\nDengan memanfaatkan pengetahuan tentang jalan cerita, ia berusaha mengubah hubungan keluarganya, menghindari bendera kematian, dan memahami sosok kakaknya yang ternyata tidak sesederhana reputasinya. Namun, setiap perubahan kecil justru membuat alur semakin sulit diprediksi. Di tengah intrik bangsawan, konflik keluarga, dan kemungkinan romansa, ia harus memilih antara terus bersembunyi atau melawan takdir secara langsung.",
+   "total_chapters": 28,
+   "missing_chapters": [],
+   "latest": {
+    "n": 28,
+    "u": "?ch=28",
+    "d": "2026-12-16"
+   },
+   "last3": [
+    {
+     "n": 26,
+     "u": "?ch=26",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 27,
+     "u": "?ch=27",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 28,
+     "u": "?ch=28",
      "d": "2026-12-16"
     }
    ],
