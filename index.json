@@ -1,5 +1,5 @@
 {
- "total": 484,
+ "total": 485,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -24778,6 +24778,54 @@
     {
      "n": 37,
      "u": "?ch=37",
+     "d": "2026-12-16"
+    }
+   ],
+   "upd": "2026-12-16"
+  },
+  {
+   "slug": "dungeon-ni-hisomu-yandere",
+   "title": "Dungeon ni Hisomu Yandere na Kanojo ni Ore wa Nando mo Korosareru",
+   "folder": "komik",
+   "komikup_slug": "dungeon-ni-hisomu-yandere-na-kanojo-ni-ore-wa-nando-mo-korosareru",
+   "mangaupdates": {
+    "series_id": 31585353714,
+    "title": "Dungeon ni Hisomu Yandere na Kanojo ni Ore wa Nandomo Korosareru",
+    "matched_title": "Dungeon ni Hisomu Yandere na Kanojo ni Ore wa Nando mo Korosareru",
+    "url": "https://www.mangaupdates.com/series/eid3qwi/dungeon-ni-hisomu-yandere-na-kanojo-ni-ore-wa-nandomo-korosareru",
+    "type": "Manga",
+    "year": "2023"
+   },
+   "cover": "https://thumbnail.komiku.org/uploads/manga/dungeon-ni-hisomu-yandere-na-kanojo-ni-ore-wa-nando-mo-korosareru/manga_thumbnail-Head-Dungeon-ni-Hisomu-Yandere-na-Kanojo-ni-Ore-wa-Nando-mo-Korosareru.jpg",
+   "alt_title": "Di Penjara Bawah Tanah dengan Pacar Yandere yang Diam-diam Membunuhku Berulang Kali",
+   "genres": [
+    "Action",
+    "Drama",
+    "Fantasy",
+    "Harem"
+   ],
+   "synopsis": "Cerita ini mengikuti petualangan seorang pria yang terjebak dalam sebuah penjara bawah tanah yang penuh bahaya, di mana pacarnya yang terlihat manis sebenarnya memiliki sisi yandere yang berbahaya. Meski terus-menerus menghadapi ancaman dari kekasihnya sendiri, dia tidak menyerah dan berusaha mencari cara untuk bertahan hidup dan keluar dari situasi mengerikan tersebut.\nDalam perjalanan tersebut, ia harus berhadapan dengan berbagai rintangan dan permainan psikologis yang dilakukan oleh pacarnya, yang selalu muncul untuk membunuhnya berulang kali. Namun, di balik kekejaman itu, ada kisah yang lebih dalam tentang cinta, pengorbanan, dan ketidakpastian yang mengguncang hati karakter utama.",
+   "total_chapters": 47,
+   "missing_chapters": [],
+   "latest": {
+    "n": 40.2,
+    "u": "?ch=40.2",
+    "d": "2026-12-16"
+   },
+   "last3": [
+    {
+     "n": 39,
+     "u": "?ch=39",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 40.1,
+     "u": "?ch=40.1",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 40.2,
+     "u": "?ch=40.2",
      "d": "2026-12-16"
     }
    ],
