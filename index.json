@@ -1,5 +1,5 @@
 {
- "total": 462,
+ "total": 463,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -23722,6 +23722,56 @@
     {
      "n": 23,
      "u": "?ch=23",
+     "d": "2026-12-16"
+    }
+   ],
+   "upd": "2026-12-16"
+  },
+  {
+   "slug": "atm-ojisan-isekai-de",
+   "title": "ATM Ojisan: Isekai de Mote-ki ga Tomaranai!",
+   "folder": "komik",
+   "komikup_slug": "atm-ojisan-isekai-de-mote-ki-ga-tomaranai",
+   "mangaupdates": {
+    "series_id": 15449841452,
+    "title": "ATM Ojisan - Isekai De Mote-ki Ga Tomaranai!",
+    "matched_title": "ATM Ojisan - Isekai De Mote-ki Ga Tomaranai!",
+    "url": "https://www.mangaupdates.com/series/73ifpyk/atm-ojisan-isekai-de-mote-ki-ga-tomaranai",
+    "type": "Manga",
+    "year": "2025"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/05/28/20260528181613_2ebde98cd99a7e51_8bef3fd0.jpg",
+   "alt_title": "Paman ATM: Di Isekai, Masa Populerku Tak Berhenti",
+   "genres": [
+    "Adventure",
+    "Ecchi",
+    "Fantasy",
+    "Harem",
+    "Romance",
+    "Shounen"
+   ],
+   "synopsis": "Seorang teknisi ATM paruh baya mendadak terpental ke dunia fantasi saat lembur. Alih-alih pedang atau sihir api, ia diberi skill unik bernama Arcane Transaction Magic, alias A.T.M., yang bisa mengonversi energi monster menjadi koin, voucher, hingga kontrak layanan. Di mata para petualang dan bangsawan, dia seperti mesin keberuntungan berjalan. Popularitasnya meledak, dari cewek-cewek guild sampai putri istana, semua berlomba mendekat demi akses ke “fasilitas” ekonomi miliknya.\nNamun cepat viral bukan berarti mudah. Sang paman sadar uang bukan solusi semua masalah. Dengan akal matang, humor bapak-bapak, dan prinsip keuangan sehat, ia membangun tim, menerapkan anggaran misi, serta sistem poin kepercayaan agar orang bergantung pada skill, bukan semata koin. Di tengah drama romansa, intrik dagang, dan ancaman kartel sihir, ia mengubah dunia isekai dari ekonomi asal-asalan menjadi ekosistem yang adil, sambil berjuang menjaga hati agar tidak kebobolan oleh popularitas yang tak ada remnya.",
+   "total_chapters": 30,
+   "missing_chapters": [],
+   "latest": {
+    "n": 30,
+    "u": "?ch=30",
+    "d": "2026-12-16"
+   },
+   "last3": [
+    {
+     "n": 28,
+     "u": "?ch=28",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 29,
+     "u": "?ch=29",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 30,
+     "u": "?ch=30",
      "d": "2026-12-16"
     }
    ],
