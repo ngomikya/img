@@ -1,5 +1,5 @@
 {
- "total": 565,
+ "total": 566,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -28876,6 +28876,52 @@
     {
      "n": 92,
      "u": "?ch=92",
+     "d": "2026-12-16"
+    }
+   ],
+   "upd": "2026-12-16"
+  },
+  {
+   "slug": "became-owner-poor-estate",
+   "title": "Became the Owner of a Poor Estate",
+   "folder": "komik",
+   "komikup_slug": "became-the-owner-of-a-poor-estate",
+   "mangaupdates": {
+    "series_id": 78133940720,
+    "title": "Reviving My Poor Estate",
+    "matched_title": "Became the Owner of a Poor Estate",
+    "url": "https://www.mangaupdates.com/series/zw6xii8/reviving-my-poor-estate",
+    "type": "Manhwa",
+    "year": "2026"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/07/31/20260731194523_6d195efefc746aab_df093104.jpg",
+   "alt_title": "Menjadi Pemilik Wilayah Miskin",
+   "genres": [
+    "Fantasy",
+    "Romance"
+   ],
+   "synopsis": "Seorang pemuda tiba-tiba terbangun di dunia fantasi sebagai pemilik sebuah wilayah terpencil yang nyaris bangkrut. Hutang menumpuk, ladang tandus, bandit merajalela, dan para warga sudah putus asa. Alih-alih kabur, ia memilih menata ulang segalanya: mengaudit pembukuan, mengganti sistem pajak, menanam varietas pangan tangguh, membangun irigasi sederhana, dan memulai kerja sama dagang kecil-kecilan. Langkah-langkah kecil tapi konsisten mulai menyalakan kembali harapan.\nNamun membangun tidak pernah semudah merencanakan. Korupsi bangsawan tetangga, musim dingin yang kejam, wabah ternak, hingga intrik para pedagang besar menguji setiap keputusan. Dengan strategi yang rapi, memanfaatkan ilmu praktis dan diplomasi yang cerdas, sang pemilik wilayah merangkul warga, melatih milisi lokal, dan memperkuat fondasi ekonomi. Tujuannya bukan sekadar bertahan, tetapi level up menjadi tanah yang makmur dan aman bagi semua penghuninya.",
+   "total_chapters": 24,
+   "missing_chapters": [],
+   "latest": {
+    "n": 24,
+    "u": "?ch=24",
+    "d": "2026-12-16"
+   },
+   "last3": [
+    {
+     "n": 22,
+     "u": "?ch=22",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 23,
+     "u": "?ch=23",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 24,
+     "u": "?ch=24",
      "d": "2026-12-16"
     }
    ],
