@@ -1,5 +1,5 @@
 {
- "total": 588,
+ "total": 589,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -29995,6 +29995,55 @@
     {
      "n": 81,
      "u": "?ch=81",
+     "d": "2026-12-16"
+    }
+   ],
+   "upd": "2026-12-16"
+  },
+  {
+   "slug": "bizarre-restaurant",
+   "title": "Bizarre Restaurant",
+   "folder": "komik",
+   "komikup_slug": "bizzare-restaurant",
+   "mangaupdates": {
+    "series_id": 39117982366,
+    "title": "Hero's Diner",
+    "matched_title": "Bizarre Restaurant",
+    "url": "https://www.mangaupdates.com/series/hyxu4da/hero-s-diner",
+    "type": "Manhwa",
+    "year": "2022"
+   },
+   "cover": "https://thumbnail.komiku.org/uploads/manga/bizzare-restaurant/manga_thumbnail-1-58.jpg",
+   "alt_title": "Restoran Aneh",
+   "genres": [
+    "Action",
+    "Cooking",
+    "Drama",
+    "Fantasy",
+    "Shounen"
+   ],
+   "synopsis": "Bizarre Restaurant mengisahkan seorang koki muda yang bekerja di sebuah restoran unik dengan menu yang tidak biasa dan pelanggan yang eksentrik. Setiap hidangan yang disajikan tidak hanya lezat tetapi juga memiliki cerita serta makna tersendiri yang memengaruhi hidup para pengunjungnya. \n\nDi tengah pengalaman memasak dan melayani tamu, sang koki menghadapi tantangan untuk memahami makna di balik setiap pesanan dan bagaimana makanan dapat mengubah sudut pandang orang tentang kehidupan. Perjalanan ini membawanya pada penemuan tentang dirinya dan arti sebenarnya dari sebuah restoran yang bukan sekadar tempat makan biasa.",
+   "total_chapters": 109,
+   "missing_chapters": [],
+   "latest": {
+    "n": 109,
+    "u": "?ch=109",
+    "d": "2026-12-16"
+   },
+   "last3": [
+    {
+     "n": 107,
+     "u": "?ch=107",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 108,
+     "u": "?ch=108",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 109,
+     "u": "?ch=109",
      "d": "2026-12-16"
     }
    ],
