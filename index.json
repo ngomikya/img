@@ -1,5 +1,5 @@
 {
- "total": 525,
+ "total": 526,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -26942,6 +26942,54 @@
     {
      "n": 24,
      "u": "?ch=24",
+     "d": "2026-12-16"
+    }
+   ],
+   "upd": "2026-12-16"
+  },
+  {
+   "slug": "touhou-chireikiden-hansoku",
+   "title": "Touhou Chireikiden ~ Hansoku Tantei Satori",
+   "folder": "komik",
+   "komikup_slug": "touhou-chireikiden-hansoku-tantei-satori",
+   "mangaupdates": {
+    "series_id": 53393250662,
+    "title": "Touhou Chireikiden ~ Hansoku Tantei Satori",
+    "matched_title": "Touhou Chireikiden ~ Hansoku Tantei Satori",
+    "url": "https://www.mangaupdates.com/series/oj0ynvq/touhou-chireikiden-hansoku-tantei-satori",
+    "type": "Manga",
+    "year": "2019"
+   },
+   "cover": "https://thumbnail.komiku.org/img/upload/touhou_chireikiden___hansoku_tantei_satori/img_695b20cd49ab01.50120044.jpg",
+   "alt_title": "Touhou Chireikiden Detektif Hansoku Satori",
+   "genres": [
+    "Drama",
+    "Fantasy",
+    "Mystery",
+    "Supernatural"
+   ],
+   "synopsis": "Cerita ini berpusat pada Satori Komeiji, seorang gadis dengan kemampuan unik untuk membaca pikiran orang lain. Ia bekerja sebagai detektif yang memecahkan berbagai kasus misterius yang terjadi di dunia Gensokyo. Dengan kemampuan psikisnya, Satori mampu mengungkap kebenaran yang tersembunyi di balik kebohongan dan teka-teki yang rumit.\n\nSelama petualangannya, Satori menghadapi berbagai musuh dan tantangan yang menguji kemampuannya. Meski sering menghadapi bahaya, ia tetap teguh dan menggunakan kecerdasan serta kemampuan istimewanya untuk menjaga kedamaian di dunia yang penuh dengan makhluk supernatural. Perjalanan ini juga memperlihatkan sisi emosional dan hubungan Satori dengan karakter lain di sekitarnya.",
+   "total_chapters": 61,
+   "missing_chapters": [],
+   "latest": {
+    "n": 56,
+    "u": "?ch=56",
+    "d": "2026-12-16"
+   },
+   "last3": [
+    {
+     "n": 54.2,
+     "u": "?ch=54.2",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 55,
+     "u": "?ch=55",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 56,
+     "u": "?ch=56",
      "d": "2026-12-16"
     }
    ],
