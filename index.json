@@ -1,5 +1,5 @@
 {
- "total": 554,
+ "total": 555,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -28338,6 +28338,54 @@
     {
      "n": 60,
      "u": "?ch=60",
+     "d": "2026-12-16"
+    }
+   ],
+   "upd": "2026-12-16"
+  },
+  {
+   "slug": "honey-trap-sharehouse",
+   "title": "Honey Trap Sharehouse",
+   "folder": "komik",
+   "komikup_slug": "honey-trap-sharehouse",
+   "mangaupdates": {
+    "series_id": 39789793651,
+    "title": "Honey Trap Share House",
+    "matched_title": "Honey Trap Sharehouse",
+    "url": "https://www.mangaupdates.com/series/ia1td9v/honey-trap-share-house",
+    "type": "Manga",
+    "year": "2021"
+   },
+   "cover": "https://thumbnail.komiku.org/uploads/manga/honey-trap-sharehouse/manga_thumbnail-Honey-Trap-Sharehouse-1.jpg",
+   "alt_title": "Rumah Berbagi Perangkap Manis",
+   "genres": [
+    "Action",
+    "Comedy",
+    "Romance",
+    "Shounen"
+   ],
+   "synopsis": "Cerita mengikuti lima pria yang tinggal bersama di sebuah rumah sewa unik bernama Honey Trap Sharehouse. Setiap dari mereka memiliki alasan dan latar belakang yang berbeda, namun semuanya saling mendukung satu sama lain melewati tantangan kehidupan sambil menjaga rahasia pribadi masing-masing. Mereka berbagi kebahagiaan, kesedihan, serta kejutan yang membuat ikatan mereka semakin kuat.\n\nSeiring waktu berlalu, hubungan antar penghuni semakin erat, menghadirkan berbagai dinamika emosional dan situasi lucu yang menghangatkan hati pembaca. Komik ini menggambarkan arti sebuah keluarga dari sudut pandang yang modern, mengangkat tema persahabatan, kepercayaan, dan penerimaan dalam kehidupan sehari-hari di kota besar.",
+   "total_chapters": 19,
+   "missing_chapters": [],
+   "latest": {
+    "n": 16,
+    "u": "?ch=16",
+    "d": "2026-12-16"
+   },
+   "last3": [
+    {
+     "n": 14.5,
+     "u": "?ch=14.5",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 15,
+     "u": "?ch=15",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 16,
+     "u": "?ch=16",
      "d": "2026-12-16"
     }
    ],
