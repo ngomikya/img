@@ -1,5 +1,5 @@
 {
- "total": 412,
+ "total": 413,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -20979,6 +20979,54 @@
     {
      "n": 111,
      "u": "?ch=111",
+     "d": "2026-12-16"
+    }
+   ],
+   "upd": "2026-12-16"
+  },
+  {
+   "slug": "became-rogue-first-prince",
+   "title": "I Became the Rogue First Prince",
+   "folder": "komik",
+   "komikup_slug": "i-became-the-rogue-first-prince",
+   "mangaupdates": {
+    "series_id": 47231027345,
+    "title": "Became the Lout First Prince",
+    "matched_title": "I Became the Rogue First Prince",
+    "url": "https://www.mangaupdates.com/series/lp44txt/became-the-lout-first-prince",
+    "type": "Manhwa",
+    "year": "2026"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/03/13/20260313211555_2fa2caa9548e744b_0e0f10db.webp",
+   "alt_title": "Aku Menjadi Pangeran Pertama Pembangkang",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy",
+    "Magic"
+   ],
+   "synopsis": "Seorang pria dari dunia modern terbangun dalam tubuh pangeran pertama yang terkenal pemboros, pemalas, dan biang onar. Di ambang dicoret dari garis suksesi, ia memilih tetap berperan sebagai pembangkang untuk menipu para lawan, sambil diam-diam membangun kekuatan. Dengan kepala dingin dan naluri oportunis, ia mengumpulkan informasi, mengasah kemampuan bertarung, dan memetakan jaringan kekuasaan yang dipenuhi korupsi.\nSaat faksi-faksi istana saling tikam dan ancaman invasi mendekat, sang pangeran memainkan strategi dua wajah. Siang hari ia tampil sebagai pewaris gagal, malamnya ia mengeksekusi operasi bayangan: membongkar skandal bangsawan, merebut simpati rakyat, dan mengamankan aset penting kerajaan. Langkahnya yang berani mengubah reputasi buruk menjadi senjata, menjadikannya pionir tak terduga dalam perebutan takhta.",
+   "total_chapters": 64,
+   "missing_chapters": [],
+   "latest": {
+    "n": 66,
+    "u": "?ch=66",
+    "d": "2026-12-16"
+   },
+   "last3": [
+    {
+     "n": 64,
+     "u": "?ch=64",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 65,
+     "u": "?ch=65",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 66,
+     "u": "?ch=66",
      "d": "2026-12-16"
     }
    ],
