@@ -1,5 +1,5 @@
 {
- "total": 587,
+ "total": 588,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -29948,6 +29948,53 @@
     {
      "n": 3,
      "u": "?ch=3",
+     "d": "2026-12-16"
+    }
+   ],
+   "upd": "2026-12-16"
+  },
+  {
+   "slug": "moralless-scandal",
+   "title": "Moralless Scandal",
+   "folder": "komik",
+   "komikup_slug": "moralless-scandal",
+   "mangaupdates": {
+    "series_id": 33016805460,
+    "title": "Moralless Scandal",
+    "matched_title": "Moralless Scandal",
+    "url": "https://www.mangaupdates.com/series/f61cq50/moralless-scandal",
+    "type": "Manhwa",
+    "year": "2025"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/11/29/20261129213015_d17a6cc732215b59_4e2bba5c.webp",
+   "alt_title": "Skandal Tanpa Moral",
+   "genres": [
+    "Drama",
+    "Fantasy",
+    "Romance"
+   ],
+   "synopsis": "Seorang individu dengan reputasi bersih mendadak terseret ke dalam skandal yang mengancam karier, hubungan, dan citra publiknya. Di balik kabar yang viral, terdapat rahasia lama serta permainan kepentingan yang membuat batas antara korban dan pelaku semakin sulit dibedakan.\n\nSaat berusaha mencari kebenaran, ia harus berhadapan dengan orang-orang yang punya agenda tersembunyi. Setiap petunjuk justru membuka masalah baru, memaksanya memilih antara mempertahankan nama baik atau mengungkap fakta yang dapat menghancurkan semua pihak.",
+   "total_chapters": 82,
+   "missing_chapters": [],
+   "latest": {
+    "n": 81,
+    "u": "?ch=81",
+    "d": "2026-12-16"
+   },
+   "last3": [
+    {
+     "n": 79,
+     "u": "?ch=79",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 80,
+     "u": "?ch=80",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 81,
+     "u": "?ch=81",
      "d": "2026-12-16"
     }
    ],
