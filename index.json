@@ -1,5 +1,5 @@
 {
- "total": 529,
+ "total": 530,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -27139,6 +27139,58 @@
     {
      "n": 23,
      "u": "?ch=23",
+     "d": "2026-12-16"
+    }
+   ],
+   "upd": "2026-12-16"
+  },
+  {
+   "slug": "mahoutsukai-no-yoru",
+   "title": "Mahoutsukai no Yoru",
+   "folder": "komik",
+   "komikup_slug": "mahoutsukai-no-yoru",
+   "mangaupdates": {
+    "series_id": 36322441876,
+    "title": "Mahoutsukai no Yoru",
+    "matched_title": "Mahoutsukai no Yoru",
+    "url": "https://www.mangaupdates.com/series/gopfzis/mahoutsukai-no-yoru",
+    "type": "Manga",
+    "year": "2026"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/11/23/20261123064533_04a8e1644a7f4c6b_d5feec29.webp",
+   "alt_title": "Malam Sang Penyihir",
+   "genres": [
+    "Action",
+    "Drama",
+    "Fantasy",
+    "Mystery",
+    "Romance",
+    "Seinen",
+    "Slice of Life",
+    "Supernatural"
+   ],
+   "synopsis": "Pada akhir era 1980-an, Soujuurou Shizuki pindah dari pedesaan ke Misaki dan mulai tinggal di sebuah rumah besar bersama Aoko Aozaki serta Alice Kuonji. Aoko adalah penyihir muda yang sedang mempelajari sihir, sementara Alice dikenal sebagai penyihir misterius yang menjaga rahasia besar. Kehidupan Soujuurou yang sebelumnya sederhana berubah setelah ia tanpa sengaja mengetahui keberadaan mereka dan dunia gaib yang tersembunyi di balik kehidupan kota.",
+   "total_chapters": 4,
+   "missing_chapters": [],
+   "latest": {
+    "n": 4,
+    "u": "?ch=4",
+    "d": "2026-12-16"
+   },
+   "last3": [
+    {
+     "n": 2,
+     "u": "?ch=2",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 3,
+     "u": "?ch=3",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 4,
+     "u": "?ch=4",
      "d": "2026-12-16"
     }
    ],
