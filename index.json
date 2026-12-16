@@ -1,5 +1,5 @@
 {
- "total": 434,
+ "total": 435,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -22053,6 +22053,55 @@
     {
      "n": 23,
      "u": "?ch=23",
+     "d": "2026-12-16"
+    }
+   ],
+   "upd": "2026-12-16"
+  },
+  {
+   "slug": "tsun-na-kanojo-no",
+   "title": "Tsun na Kanojo no Futomomo",
+   "folder": "komik",
+   "komikup_slug": "tsun-na-kanojo-no-futomomo",
+   "mangaupdates": {
+    "series_id": 11916685033,
+    "title": "Tsun na Kanojo no Futomomo",
+    "matched_title": "Tsun na Kanojo no Futomomo",
+    "url": "https://www.mangaupdates.com/series/5h2vx0p/tsun-na-kanojo-no-futomomo",
+    "type": "Manga",
+    "year": "2026"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/09/07/20260907200049_ef017bd0216fea8c_97562df5.jpg",
+   "alt_title": "Paha Pacar Tsundere",
+   "genres": [
+    "Comedy",
+    "Ecchi",
+    "Romance",
+    "Shounen",
+    "Slice of Life"
+   ],
+   "synopsis": "Seorang gadis yang dikenal jutek dan sulit mengakui perasaannya diam-diam memiliki sisi lembut yang hanya terlihat di depan orang terdekat. Sikapnya yang sering ketus membuat hubungan mereka penuh salah paham, tetapi tingkah kecil dan perhatian tersembunyinya justru menunjukkan bahwa ia tidak benar-benar cuek.\n\nDi tengah momen sehari-hari yang sederhana, kedekatan mereka perlahan berkembang menjadi hubungan yang manis dan menghibur. Fokus cerita berada pada pesona sang pacar tsundere, interaksi romantis yang canggung, serta daya tarik pahanya yang menjadi ciri khas utama karya ini.",
+   "total_chapters": 6,
+   "missing_chapters": [],
+   "latest": {
+    "n": 6,
+    "u": "?ch=6",
+    "d": "2026-12-16"
+   },
+   "last3": [
+    {
+     "n": 4,
+     "u": "?ch=4",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 5,
+     "u": "?ch=5",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 6,
+     "u": "?ch=6",
      "d": "2026-12-16"
     }
    ],
