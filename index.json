@@ -1,5 +1,5 @@
 {
- "total": 569,
+ "total": 570,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -29066,6 +29066,55 @@
     {
      "n": 26,
      "u": "?ch=26",
+     "d": "2026-12-16"
+    }
+   ],
+   "upd": "2026-12-16"
+  },
+  {
+   "slug": "villainous-sister-hides-wealth",
+   "title": "The Villainous Sister Hides Her Wealth",
+   "folder": "komik",
+   "komikup_slug": "the-villainous-sister-hides-her-wealth",
+   "mangaupdates": {
+    "series_id": 1246487286,
+    "title": "Why Yuria Hid Her Wealth",
+    "matched_title": "The Villainous Sister Hides Her Wealth",
+    "url": "https://www.mangaupdates.com/series/0km4jqu/why-yuria-hid-her-wealth",
+    "type": "Manhwa",
+    "year": "2024"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/11/29/20261129014608_5374721204f10e4a_5e777d0b.webp",
+   "alt_title": "Kakak Perempuan Penjahat Menyembunyikan Kekayaannya",
+   "genres": [
+    "Drama",
+    "Fantasy",
+    "Romance",
+    "Shoujo",
+    "Webtoons"
+   ],
+   "synopsis": "Setelah terbangun dalam tubuh seorang kakak perempuan yang dikenal sebagai penjahat dalam novel, ia menyadari bahwa hidupnya berada di ujung tanduk. Sang adik adalah tokoh utama yang dicintai semua orang, sementara dirinya ditakdirkan untuk dibenci dan berakhir tragis. Berbekal ingatan tentang alur cerita, ia memilih untuk tidak mencari perhatian. Ia justru menyembunyikan kekayaan, menjaga jarak dari keluarga, dan diam-diam menyiapkan jalan keluar.",
+   "total_chapters": 83,
+   "missing_chapters": [],
+   "latest": {
+    "n": 83,
+    "u": "?ch=83",
+    "d": "2026-12-16"
+   },
+   "last3": [
+    {
+     "n": 81,
+     "u": "?ch=81",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 82,
+     "u": "?ch=82",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 83,
+     "u": "?ch=83",
      "d": "2026-12-16"
     }
    ],
