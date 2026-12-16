@@ -1,5 +1,5 @@
 {
- "total": 559,
+ "total": 560,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -28578,6 +28578,54 @@
     {
      "n": 42,
      "u": "?ch=42",
+     "d": "2026-12-16"
+    }
+   ],
+   "upd": "2026-12-16"
+  },
+  {
+   "slug": "reiwa-no-dara-san",
+   "title": "Reiwa no Dara-san",
+   "folder": "komik",
+   "komikup_slug": "reiwa-no-dara-san",
+   "mangaupdates": {
+    "series_id": 48532075511,
+    "title": "Reiwa no Dara-san",
+    "matched_title": "Reiwa no Dara-san",
+    "url": "https://www.mangaupdates.com/series/mamqt4n/reiwa-no-dara-san",
+    "type": "Manga",
+    "year": "2022"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/04/03/20260403054533_128a89f0a6e00dce_43e23407.jpg",
+   "alt_title": "Si Malas di Era Reiwa",
+   "genres": [
+    "Comedy",
+    "Horror",
+    "Mystery",
+    "Slice of Life"
+   ],
+   "synopsis": "Dara-san adalah ikon santai yang hidup di tengah ritme cepat era Reiwa. Ia ahli menemukan jalan paling hemat tenaga untuk segala hal, dari kerja jarak jauh sampai bersosialisasi secukupnya. Setiap episode memperlihatkan trik-trik absurd tapi relatable untuk bertahan dari tuntutan produktivitas, budaya FOMO, dan banjir notifikasi, lengkap dengan komentar tajam soal hidup modern.\nSeiring bertemu orang-orang di sekitarnya seperti tetangga super rajin, atasan generasi lama, dan sahabat yang ambisius, Dara-san perlahan belajar menyeimbangkan rasa malas yang menenangkan dengan tanggung jawab yang tidak bisa di-skip. Tidak ada lompatan besar, hanya langkah kecil yang konsisten, diwarnai humor ringan dan momen hangat yang menunjukkan bahwa memilih istirahat juga bisa jadi bentuk keberanian.",
+   "total_chapters": 58,
+   "missing_chapters": [],
+   "latest": {
+    "n": 55,
+    "u": "?ch=55",
+    "d": "2026-12-16"
+   },
+   "last3": [
+    {
+     "n": 53,
+     "u": "?ch=53",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 54,
+     "u": "?ch=54",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 55,
+     "u": "?ch=55",
      "d": "2026-12-16"
     }
    ],
