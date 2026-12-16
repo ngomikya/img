@@ -1,5 +1,5 @@
 {
- "total": 430,
+ "total": 431,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -21862,6 +21862,52 @@
     {
      "n": 96,
      "u": "?ch=96",
+     "d": "2026-12-16"
+    }
+   ],
+   "upd": "2026-12-16"
+  },
+  {
+   "slug": "dangerous-newlyweds",
+   "title": "Dangerous Newlyweds",
+   "folder": "komik",
+   "komikup_slug": "dangerous-newlyweds",
+   "mangaupdates": {
+    "series_id": 204374672,
+    "title": "Dangerous Newlyweds",
+    "matched_title": "Dangerous Newlyweds",
+    "url": "https://www.mangaupdates.com/series/03dogi8/dangerous-newlyweds",
+    "type": "Manhwa",
+    "year": "2026"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/09/06/20260906003134_bee4d70efa5ed140_2ab0511d.png",
+   "alt_title": "Pengantin Baru yang Berbahaya",
+   "genres": [
+    "Josei",
+    "Romance"
+   ],
+   "synopsis": "Pernikahan yang seharusnya menjadi awal kehidupan bahagia justru membawa sepasang pengantin baru ke dalam situasi penuh rahasia dan kecurigaan. Di balik sikap romantis sang pasangan, tersimpan sisi berbahaya yang membuat hubungan mereka sulit dibedakan antara cinta, strategi, dan ancaman.\n\nSaat masa lalu mulai terungkap, keduanya dipaksa menghadapi konsekuensi dari keputusan yang telah mereka buat. Kepercayaan menjadi taruhan utama, sementara perasaan yang tumbuh perlahan membuat mereka semakin sulit untuk saling menjauh. Dalam rumah tangga yang tampak sempurna dari luar, setiap langkah bisa berujung pada konflik baru.",
+   "total_chapters": 57,
+   "missing_chapters": [],
+   "latest": {
+    "n": 57,
+    "u": "?ch=57",
+    "d": "2026-12-16"
+   },
+   "last3": [
+    {
+     "n": 55,
+     "u": "?ch=55",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 56,
+     "u": "?ch=56",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 57,
+     "u": "?ch=57",
      "d": "2026-12-16"
     }
    ],
