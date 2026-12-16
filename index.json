@@ -1,5 +1,5 @@
 {
- "total": 490,
+ "total": 491,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -25064,6 +25064,54 @@
     {
      "n": 21,
      "u": "?ch=21",
+     "d": "2026-12-16"
+    }
+   ],
+   "upd": "2026-12-16"
+  },
+  {
+   "slug": "reincarnated-divine-titles",
+   "title": "Reincarnated with Divine Titles",
+   "folder": "komik",
+   "komikup_slug": "reincarnated-with-divine-titles",
+   "mangaupdates": {
+    "series_id": 14826512117,
+    "title": "Title Unlocked: This Life, I Dominate the Game",
+    "matched_title": "Reincarnated With Divine Titles",
+    "url": "https://www.mangaupdates.com/series/6t7blyt/title-unlocked-this-life-i-dominate-the-game",
+    "type": "Manhua",
+    "year": "2026"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/09/06/20260906040009_1b8eea848c73d212_f1bf4e43.webp",
+   "alt_title": "Terlahir Kembali dengan Gelar Ilahi",
+   "genres": [
+    "Action",
+    "Drama",
+    "Fantasy",
+    "Game"
+   ],
+   "synopsis": "Setelah mengalami kematian yang tidak terduga, seorang tokoh utama terlahir kembali di dunia fantasi dengan kemampuan langka. Ia tidak hanya memperoleh kesempatan kedua dalam hidup, tetapi juga menerima berbagai gelar ilahi yang memberinya kekuatan, pengaruh, dan potensi jauh melampaui manusia biasa. Namun, kekuatan tersebut datang bersama misteri besar tentang asal-usulnya dan alasan para dewa memilihnya.",
+   "total_chapters": 38,
+   "missing_chapters": [],
+   "latest": {
+    "n": 38,
+    "u": "?ch=38",
+    "d": "2026-12-16"
+   },
+   "last3": [
+    {
+     "n": 36,
+     "u": "?ch=36",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 37,
+     "u": "?ch=37",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 38,
+     "u": "?ch=38",
      "d": "2026-12-16"
     }
    ],
