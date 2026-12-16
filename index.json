@@ -1,5 +1,5 @@
 {
- "total": 464,
+ "total": 465,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -23820,6 +23820,57 @@
     {
      "n": 13,
      "u": "?ch=13",
+     "d": "2026-12-16"
+    }
+   ],
+   "upd": "2026-12-16"
+  },
+  {
+   "slug": "r15-ja-dame-desu",
+   "title": "R15+ ja Dame desu ka?",
+   "folder": "komik",
+   "komikup_slug": "r15-ja-dame-desu-ka",
+   "mangaupdates": {
+    "series_id": 63159538351,
+    "title": "R15+ ja Dame desu ka?",
+    "matched_title": "R15+ ja Dame desu ka?",
+    "url": "https://www.mangaupdates.com/series/t0jk3ov/r15-ja-dame-desu-ka",
+    "type": "Manga",
+    "year": "2022"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/08/15/20260815223007_09603f231df32282_3967f602.webp",
+   "alt_title": "R15+ Tidak Boleh, ya?",
+   "genres": [
+    "Comedy",
+    "Ecchi",
+    "Harem",
+    "Romance",
+    "School life",
+    "Seinen",
+    "Slice of Life"
+   ],
+   "synopsis": "-\n-",
+   "total_chapters": 85,
+   "missing_chapters": [],
+   "latest": {
+    "n": 84,
+    "u": "?ch=84",
+    "d": "2026-12-16"
+   },
+   "last3": [
+    {
+     "n": 82,
+     "u": "?ch=82",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 83,
+     "u": "?ch=83",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 84,
+     "u": "?ch=84",
      "d": "2026-12-16"
     }
    ],
