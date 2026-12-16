@@ -1,5 +1,5 @@
 {
- "total": 416,
+ "total": 417,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -21177,6 +21177,53 @@
     {
      "n": 114,
      "u": "?ch=114",
+     "d": "2026-12-16"
+    }
+   ],
+   "upd": "2026-12-16"
+  },
+  {
+   "slug": "saying-going-become-favorite",
+   "title": "Are You Saying I'm Going to Become the Favorite Daughter-In-Law?",
+   "folder": "komik",
+   "komikup_slug": "are-you-saying-im-going-to-become-the-favorite-daughter-in-law",
+   "mangaupdates": {
+    "series_id": 62210957554,
+    "title": "Are You Saying I'm Going to Become the Favorite Daughter-in-Law?",
+    "matched_title": "Are You Saying I'm Going to Become the Favorite Daughter-in-Law?",
+    "url": "https://www.mangaupdates.com/series/skusq2a/are-you-saying-i-m-going-to-become-the-favorite-daughter-in-law",
+    "type": "Manhwa",
+    "year": "2026"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/11/29/20261129211546_0e7b9ad01716cbb4_b0361b61.webp",
+   "alt_title": "Jadi, Aku Akan Menjadi Menantu Kesayangan?",
+   "genres": [
+    "Fantasy",
+    "Romance",
+    "Shoujo"
+   ],
+   "synopsis": "Setelah mengalami perubahan tak terduga dalam hidupnya, seorang perempuan mendapati dirinya berada di tengah keluarga calon suami yang terkenal sulit didekati. Bukannya mendapat perlakuan dingin seperti yang ia bayangkan, ia justru perlahan menjadi sosok yang paling disayangi oleh keluarga tersebut. Perhatian berlebihan ini membuatnya bingung, apalagi hubungan dengan sang calon suami juga mulai berkembang di luar dugaan.\n\nDi tengah aturan keluarga, kesalahpahaman, dan rahasia masa lalu, ia berusaha memahami posisinya sebagai menantu baru. Dengan sikap hangat dan keberanian menghadapi masalah, ia mulai mengubah suasana rumah yang semula kaku menjadi lebih akrab. Namun, menjadi menantu kesayangan ternyata membawa tantangan tersendiri, terutama ketika perasaan cinta ikut terlibat.",
+   "total_chapters": 23,
+   "missing_chapters": [],
+   "latest": {
+    "n": 23,
+    "u": "?ch=23",
+    "d": "2026-12-16"
+   },
+   "last3": [
+    {
+     "n": 21,
+     "u": "?ch=21",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 22,
+     "u": "?ch=22",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 23,
+     "u": "?ch=23",
      "d": "2026-12-16"
     }
    ],
