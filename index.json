@@ -1,5 +1,5 @@
 {
- "total": 376,
+ "total": 377,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -19217,6 +19217,54 @@
     {
      "n": 74,
      "u": "?ch=74",
+     "d": "2026-12-16"
+    }
+   ],
+   "upd": "2026-12-16"
+  },
+  {
+   "slug": "against-gods",
+   "title": "Against the Gods",
+   "folder": "komik",
+   "komikup_slug": "against-the-gods",
+   "mangaupdates": {
+    "series_id": 43207990325,
+    "title": "Against the Gods",
+    "matched_title": "Against the Gods",
+    "url": "https://www.mangaupdates.com/series/jukx6ph/against-the-gods",
+    "type": "Manhua",
+    "year": "2019"
+   },
+   "cover": "https://thumbnail.komiku.org/uploads/manga/against-the-gods/manga_thumbnail-Komik-Against-the-Gods.jpg",
+   "alt_title": "Melawan Para Dewa",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy",
+    "Harem"
+   ],
+   "synopsis": "Cerita ini mengikuti perjalanan seorang pemuda bernama Yun Che yang secara tak terduga mendapatkan kekuatan luar biasa dari sebuah artefak legendaris. Dengan kekuatan barunya, Yun Che menghadapi berbagai tantangan dan musuh kuat dalam dunia yang dipenuhi dengan dewa dan makhluk mistis. Dia tidak hanya berjuang untuk bertahan hidup, tetapi juga untuk mengungkap rahasia besar di balik kekuatan yang ia miliki.\n\nDalam perjalanan panjangnya, Yun Che bertemu dengan sekutu-sekutu yang setia dan menjalani pelatihan keras untuk memperkuat dirinya. Setiap pertempuran membawanya lebih dekat pada kebenaran dan takdir yang menantinya. Kisah ini mengeksplorasi tema keberanian, persahabatan, dan takdir dalam dunia fantasi dengan latar belakang kekuatan dewa yang mengerikan.",
+   "total_chapters": 813,
+   "missing_chapters": [],
+   "latest": {
+    "n": 809,
+    "u": "?ch=809",
+    "d": "2026-12-16"
+   },
+   "last3": [
+    {
+     "n": 807,
+     "u": "?ch=807",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 808,
+     "u": "?ch=808",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 809,
+     "u": "?ch=809",
      "d": "2026-12-16"
     }
    ],
