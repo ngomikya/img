@@ -1,5 +1,5 @@
 {
- "total": 362,
+ "total": 363,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -18544,6 +18544,55 @@
     {
      "n": 40,
      "u": "?ch=40",
+     "d": "2026-12-16"
+    }
+   ],
+   "upd": "2026-12-16"
+  },
+  {
+   "slug": "disastrous-necromancer",
+   "title": "Disastrous Necromancer",
+   "folder": "komik",
+   "komikup_slug": "disastrous-necromancer",
+   "mangaupdates": {
+    "series_id": 27902891655,
+    "title": "Necromancer, the Ultimate Scourge!",
+    "matched_title": "Disastrous Necromancer",
+    "url": "https://www.mangaupdates.com/series/ctgnszr/necromancer-the-ultimate-scourge",
+    "type": "Manhua",
+    "year": "2023"
+   },
+   "cover": "https://thumbnail.komiku.org/uploads/manga/disastrous-necromancer/manga_thumbnail-Head-Disastrous-Necromancer.jpeg",
+   "alt_title": "Penyihir Nekromansi yang Menghancurkan",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy",
+    "Magic",
+    "Supernatural"
+   ],
+   "synopsis": "Disastrous Necromancer mengikuti kisah seorang nekromancer muda yang tanpa sengaja membangkitkan kekuatan gelap yang melebihi kendalinya. Berjuang untuk mengendalikan kemampuan barunya, ia harus menghadapi konsekuensi dari kekacauan yang ditimbulkannya pada dunia sekitar. Dalam prosesnya, ia menemukan bahwa kekuatan necromansi yang dikutuk ini juga membawa rahasia dan harapan yang tidak terduga.\nSementara itu, ancaman dari musuh-musuh yang ingin memanfaatkan kekuatannya semakin nyata. Dengan bantuan teman-teman baru dan tekad yang kuat, sang nekromancer berusaha untuk memperbaiki kesalahannya sekaligus melindungi dunia dari kehancuran yang lebih besar. Cerita ini menyoroti perjalanan pertumbuhan, pengorbanan, dan pencarian jati diri di tengah kekuatan luar biasa yang tersembunyi di dalam diri seseorang.",
+   "total_chapters": 328,
+   "missing_chapters": [],
+   "latest": {
+    "n": 329,
+    "u": "?ch=329",
+    "d": "2026-12-16"
+   },
+   "last3": [
+    {
+     "n": 327,
+     "u": "?ch=327",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 328,
+     "u": "?ch=328",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 329,
+     "u": "?ch=329",
      "d": "2026-12-16"
     }
    ],
