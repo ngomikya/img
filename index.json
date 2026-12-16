@@ -1,5 +1,5 @@
 {
- "total": 528,
+ "total": 529,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -27092,6 +27092,53 @@
     {
      "n": 168,
      "u": "?ch=168",
+     "d": "2026-12-16"
+    }
+   ],
+   "upd": "2026-12-16"
+  },
+  {
+   "slug": "shokubutsu-monster-musume-nikki",
+   "title": "Shokubutsu Monster Musume Nikki",
+   "folder": "komik",
+   "komikup_slug": "shokubutsu-monster-musume-nikki",
+   "mangaupdates": {
+    "series_id": 27588560541,
+    "title": "Shokubutsu Monster Musume Nikki ~Seijo datta Watashi ga Uragirareta Hate ni Alraune ni Tensei Shite Shimatta node, Kore kara wa Kougousei wo Shinagara Shizuka ni Shokubutsu Life wo Sugoshimasu~",
+    "matched_title": "Shokubutsu Monster Musume Nikki",
+    "url": "https://www.mangaupdates.com/series/co9iljx/shokubutsu-monster-musume-nikki-seijo-datta-watashi-ga-uragirareta-hate-ni-alraune-ni-tensei-shite-shimatta-node-kore-kara-wa-kougousei-wo-shinagara-shizuka-ni-shokubutsu-life-wo-sugoshimasu",
+    "type": "Manga",
+    "year": "2021"
+   },
+   "cover": "https://thumbnail.komiku.org/img/upload/shokubutsu_monster_musume_nikki/img_6864e5960d97d8.57789635.jpg",
+   "alt_title": "Catatan Harian Monster Tumbuhan",
+   "genres": [
+    "Action",
+    "Comedy",
+    "Fantasy"
+   ],
+   "synopsis": "Cerita mengikuti kehidupan seorang pemuda yang secara tak sengaja menjadi tuan rumah bagi berbagai jenis monster tumbuhan dengan kepribadian unik dan menarik. Interaksi sehari-hari mereka penuh dengan tantangan dan kejadian tak terduga yang menguji kesabaran serta pengertian satu sama lain. Pemuda ini belajar banyak tentang persahabatan dan tanggung jawab melalui pengalaman hidup bersama makhluk-makhluk luar biasa tersebut. \n\nSeiring waktu, mereka menghadapi berbagai masalah yang melibatkan dunia manusia dan monster tumbuhan, termasuk konflik internal dan ancaman dari luar yang mengancam kedamaian mereka. Kisah ini mengeksplorasi tema penting seperti perilaku sosial, toleransi, dan keberagaman dalam lingkungan yang unik dan penuh warna.",
+   "total_chapters": 26,
+   "missing_chapters": [],
+   "latest": {
+    "n": 23,
+    "u": "?ch=23",
+    "d": "2026-12-16"
+   },
+   "last3": [
+    {
+     "n": 21,
+     "u": "?ch=21",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 22,
+     "u": "?ch=22",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 23,
+     "u": "?ch=23",
      "d": "2026-12-16"
     }
    ],
