@@ -1,5 +1,5 @@
 {
- "total": 429,
+ "total": 430,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -21814,6 +21814,54 @@
     {
      "n": 145,
      "u": "?ch=145",
+     "d": "2026-12-16"
+    }
+   ],
+   "upd": "2026-12-16"
+  },
+  {
+   "slug": "emperor-solo-play",
+   "title": "Emperor Of Solo Play",
+   "folder": "komik",
+   "komikup_slug": "emperor-of-solo-play",
+   "mangaupdates": {
+    "series_id": 43390209989,
+    "title": "Emperor of Solo Play",
+    "matched_title": "Emperor of Solo Play",
+    "url": "https://www.mangaupdates.com/series/jxlesat/emperor-of-solo-play",
+    "type": "Manhwa",
+    "year": "2025"
+   },
+   "cover": "https://thumbnail.komiku.org/img/upload/emperor_of_solo_play/img_68333ab82ed836.97997459.jpg",
+   "alt_title": "Kaisar Petualangan Solo",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Drama",
+    "Fantasy"
+   ],
+   "synopsis": "Cerita ini mengikuti perjalanan seorang gamer yang terjebak dalam dunia game yang ia mainkan, tetapi dengan kekuatan dan strategi unik, ia berhasil menaklukkan berbagai tantangan yang ada. Meskipun awalnya dianggap remeh oleh pemain lain, kemampuan dan kecerdasannya membuatnya menjadi sosok yang tidak bisa diabaikan. Dalam perjalanan ini, ia harus menghadapi berbagai musuh mematikan dan menghadapi sistem dunia baru yang penuh misteri.\n\nSeiring berkembangnya cerita, sang protagonis mulai membangun aliansi dan memanfaatkan sumber daya yang ada untuk memperkuat dirinya. Konflik dan intrik semakin memanas saat ia menantang para penguasa dunia tersebut, menggabungkan kecerdikan serta kekuatan dari pengalaman di dunia nyata dan game. Kesetiaannya pada tujuan akhirnya mengubahnya dari pemain solo menjadi sosok legendaris yang dihormati banyak pihak.",
+   "total_chapters": 96,
+   "missing_chapters": [],
+   "latest": {
+    "n": 96,
+    "u": "?ch=96",
+    "d": "2026-12-16"
+   },
+   "last3": [
+    {
+     "n": 94,
+     "u": "?ch=94",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 95,
+     "u": "?ch=95",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 96,
+     "u": "?ch=96",
      "d": "2026-12-16"
     }
    ],
