@@ -1,5 +1,5 @@
 {
- "total": 386,
+ "total": 387,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -19705,6 +19705,54 @@
     {
      "n": 332,
      "u": "?ch=332",
+     "d": "2026-12-16"
+    }
+   ],
+   "upd": "2026-12-16"
+  },
+  {
+   "slug": "reincarnator",
+   "title": "Reincarnator",
+   "folder": "komik",
+   "komikup_slug": "312312-reincarnator",
+   "mangaupdates": {
+    "series_id": 59619220568,
+    "title": "Past Life Regressor",
+    "matched_title": "Reincarnator",
+    "url": "https://www.mangaupdates.com/series/rdzqt08/past-life-regressor",
+    "type": "Manhwa",
+    "year": "2019"
+   },
+   "cover": "https://thumbnail.komiku.org/uploads/manga/312312-reincarnator/manga_thumbnail-Head-Reincarnator.jpg",
+   "alt_title": "Reinkarnator",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy",
+    "Reincarnation"
+   ],
+   "synopsis": "Cerita ini mengikuti perjalanan seorang pria yang terlahir kembali setelah kematiannya di dunia yang penuh dengan kekuatan gaib dan bahaya yang mengintai. Dengan ingatan dari kehidupan sebelumnya, ia bertekad untuk membalas dendam dan mengubah nasibnya lewat berbagai tantangan dan pertarungan yang menegangkan.\n\nDalam perjalanannya, dia bertemu berbagai karakter dengan latar belakang dan motivasi berbeda yang membantunya mengungkap rahasia dunia serta kekuatan tersembunyi dalam dirinya. Setiap langkah membawa dia semakin dekat ke tujuan akhir sekaligus menguji tekad dan moralnya dalam menghadapi konflik yang lebih besar dari yang ia bayangkan.",
+   "total_chapters": 165,
+   "missing_chapters": [],
+   "latest": {
+    "n": 164,
+    "u": "?ch=164",
+    "d": "2026-12-16"
+   },
+   "last3": [
+    {
+     "n": 162,
+     "u": "?ch=162",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 163,
+     "u": "?ch=163",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 164,
+     "u": "?ch=164",
      "d": "2026-12-16"
     }
    ],
