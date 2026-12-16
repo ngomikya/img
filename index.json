@@ -1,5 +1,5 @@
 {
- "total": 438,
+ "total": 439,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -22247,6 +22247,55 @@
     {
      "n": 13,
      "u": "?ch=13",
+     "d": "2026-12-16"
+    }
+   ],
+   "upd": "2026-12-16"
+  },
+  {
+   "slug": "supreme-demon-swordmaster",
+   "title": "The Supreme Demon Swordmaster",
+   "folder": "komik",
+   "komikup_slug": "the-supreme-demon-swordmaster",
+   "mangaupdates": {
+    "series_id": 68043363862,
+    "title": "The Supreme Demon Swordmaster",
+    "matched_title": "The Supreme Demon Swordmaster",
+    "url": "https://www.mangaupdates.com/series/v9b9fkm/the-supreme-demon-swordmaster",
+    "type": "Manhwa",
+    "year": "2026"
+   },
+   "cover": "https://thumbnail.komiku.org/img/upload/the_supreme_demon_swordmaster/img_6968b86d0653e5.05048722.webp",
+   "alt_title": "Sang Pendekar Pedang Iblis Tertinggi",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Harem",
+    "Martial Arts",
+    "Murim"
+   ],
+   "synopsis": "Di sebuah dunia di mana kekuatan magis dan kemampuan bertarung menentukan nasib seseorang, seorang pemuda bernama Kai berjuang menemukan arti sebenarnya dari kekuatan sejati. Terlahir sebagai anak dari keluarga pendekar yang kuat, Kai harus menghadapi kenyataan pahit setelah keluarganya dihancurkan oleh organisasi jahat yang mengincar Pedang Iblis Tertinggi. Dengan tekad membara, Kai memulai perjalanan untuk menguasai pedang legendaris tersebut dan membalas dendam atas kehancuran keluarganya.\n\nSelama perjalanannya, Kai bertemu dengan berbagai sekutu yang unik serta musuh yang tak terduga yang menguji keberanian dan kemampuannya. Bersama mereka, Kai bukan hanya mengasah kemampuannya dalam bertarung, namun juga belajar tentang arti persahabatan dan pengorbanan. Namun ancaman yang semakin besar mengintai, memaksa Kai untuk bangkit menjadi pendekar sejati demi melindungi dunia dari kegelapan yang akan datang.",
+   "total_chapters": 64,
+   "missing_chapters": [],
+   "latest": {
+    "n": 64,
+    "u": "?ch=64",
+    "d": "2026-12-16"
+   },
+   "last3": [
+    {
+     "n": 62,
+     "u": "?ch=62",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 63,
+     "u": "?ch=63",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 64,
+     "u": "?ch=64",
      "d": "2026-12-16"
     }
    ],
