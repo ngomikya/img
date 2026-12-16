@@ -1,5 +1,5 @@
 {
- "total": 475,
+ "total": 476,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -24347,6 +24347,57 @@
     {
      "n": 164,
      "u": "?ch=164",
+     "d": "2026-12-16"
+    }
+   ],
+   "upd": "2026-12-16"
+  },
+  {
+   "slug": "apocalypse-ultimate-veteran",
+   "title": "The Apocalypse's Ultimate Veteran",
+   "folder": "komik",
+   "komikup_slug": "the-apocalypses-ultimate-veteran",
+   "mangaupdates": {
+    "series_id": 41183432747,
+    "title": "Veteran of the Apocalypse",
+    "matched_title": "The Apocalypse's Ultimate Veteran",
+    "url": "https://www.mangaupdates.com/series/ix3jw2z/veteran-of-the-apocalypse",
+    "type": "Manhwa",
+    "year": "2025"
+   },
+   "cover": "https://thumbnail.komiku.org/img/upload/the_apocalypse_s_ultimate_veteran/img_693d225d3e0e86.83317542.jpg",
+   "alt_title": "Veteran Utama di Akhir Zaman",
+   "genres": [
+    "Action",
+    "Adventure",
+    "apocalypse",
+    "Comedy",
+    "Fantasy",
+    "Supernatural",
+    "System"
+   ],
+   "synopsis": "Di dunia yang telah dihancurkan oleh bencana besar dan invasi makhluk dari dimensi lain, seorang pria yang dikenal sebagai Veteran Utama terus bertahan hidup. Dengan pengalaman dan keterampilan tempur yang luar biasa, dia berusaha melindungi kelompok kecil yang masih hidup sambil mencari cara untuk mengembalikan kedamaian di dunia yang kacau. \n\nDalam perjalanan yang penuh bahaya dan konflik, ia menghadapi berbagai musuh dan tantangan yang menguji ketangguhan fisik maupun mentalnya. Selain melawan ancaman eksternal, sang veteran juga harus berhadapan dengan perasaan kehilangan dan harapan yang terus ia pupuk demi masa depan umat manusia.",
+   "total_chapters": 67,
+   "missing_chapters": [],
+   "latest": {
+    "n": 66,
+    "u": "?ch=66",
+    "d": "2026-12-16"
+   },
+   "last3": [
+    {
+     "n": 64,
+     "u": "?ch=64",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 65,
+     "u": "?ch=65",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 66,
+     "u": "?ch=66",
      "d": "2026-12-16"
     }
    ],
