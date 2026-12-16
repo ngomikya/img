@@ -1,5 +1,5 @@
 {
- "total": 510,
+ "total": 511,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -26115,6 +26115,54 @@
     {
      "n": 112.5,
      "u": "?ch=112.5",
+     "d": "2026-12-16"
+    }
+   ],
+   "upd": "2026-12-16"
+  },
+  {
+   "slug": "class-hunter-who-heals",
+   "title": "The S-Class Hunter Who Heals Monsters",
+   "folder": "komik",
+   "komikup_slug": "the-s-class-hunter-who-heals-monsters",
+   "mangaupdates": {
+    "series_id": 11400583665,
+    "title": "The S-Class Hunter's Peaceful Life With Monsters",
+    "matched_title": "The S-Class Hunter Who Heals Monsters",
+    "url": "https://www.mangaupdates.com/series/58jm2nl/the-s-class-hunter-s-peaceful-life-with-monsters",
+    "type": "Manhwa",
+    "year": "2025"
+   },
+   "cover": "https://thumbnail.komiku.org/img/upload/the_s-class_hunter_who_heals_monsters/img_689b096a7851b9.70770994.jpg",
+   "alt_title": "Pemburu Kelas S yang Menyembuhkan Monster",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy",
+    "Shounen"
+   ],
+   "synopsis": "Cerita ini mengikuti seorang pemburu kelas S yang memiliki kemampuan unik untuk menyembuhkan monster, bukan hanya melawannya. Dengan kekuatan tersebut, dia berusaha mengubah persepsi bahwa monster hanya dapat menjadi musuh dan malah memanfaatkannya sebagai sekutu dalam pertempuran melawan ancaman yang jauh lebih besar.\n\nDalam perjalanannya, ia menghadapi berbagai konflik dan dilema moral saat mencoba menjembatani dunia manusia dan monster. Cerita ini menggabungkan aksi yang intens dengan refleksi mendalam tentang arti kekuatan dan kasih sayang dalam dunia yang penuh bahaya.",
+   "total_chapters": 64,
+   "missing_chapters": [],
+   "latest": {
+    "n": 64,
+    "u": "?ch=64",
+    "d": "2026-12-16"
+   },
+   "last3": [
+    {
+     "n": 62,
+     "u": "?ch=62",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 63,
+     "u": "?ch=63",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 64,
+     "u": "?ch=64",
      "d": "2026-12-16"
     }
    ],
