@@ -1,5 +1,5 @@
 {
- "total": 598,
+ "total": 599,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -30475,6 +30475,55 @@
     {
      "n": 16,
      "u": "?ch=16",
+     "d": "2026-12-16"
+    }
+   ],
+   "upd": "2026-12-16"
+  },
+  {
+   "slug": "behemoth-no-hanamuko",
+   "title": "Behemoth no Hanamuko",
+   "folder": "komik",
+   "komikup_slug": "behemoth-no-hanamuko",
+   "mangaupdates": {
+    "series_id": 9966523529,
+    "title": "Behemoth no Hanamuko",
+    "matched_title": "Behemoth no Hanamuko",
+    "url": "https://www.mangaupdates.com/series/4ktt6rt/behemoth-no-hanamuko",
+    "type": "Manga",
+    "year": "2025"
+   },
+   "cover": "https://thumbnail.komiku.org/img/upload/behemoth_no_hanamuko/img_687e02535ecf65.14833535.jpg",
+   "alt_title": "Bayaran dari Behemoth",
+   "genres": [
+    "Action",
+    "Ecchi",
+    "Fantasy",
+    "Romance",
+    "Shounen"
+   ],
+   "synopsis": "Behemoth no Hanamuko mengisahkan tentang seorang pria muda yang bekerja sebagai pengantar bunga untuk sebuah toko sederhana. Dalam perjalanannya, ia bertemu dengan berbagai karakter unik dan menghadapi tantangan yang menguji keberanian serta ketulusan hatinya. Cerita berkembang dengan nuansa fantasi yang kaya, di mana munculnya makhluk Behemoth membawa perubahan besar dalam hidupnya.\n\nSeiring waktu, pria itu mulai memahami makna sejati di balik pekerjaannya dan bagaimana setiap bunga yang ia antar memiliki cerita khusus. Konflik dan persahabatan dari berbagai tokoh memperkuat alur cerita hingga mencapai klimaks yang emosional dan penuh makna tentang keberanian, pengorbanan, dan harapan baru.",
+   "total_chapters": 11,
+   "missing_chapters": [],
+   "latest": {
+    "n": 10,
+    "u": "?ch=10",
+    "d": "2026-12-16"
+   },
+   "last3": [
+    {
+     "n": 8,
+     "u": "?ch=8",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 9,
+     "u": "?ch=9",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 10,
+     "u": "?ch=10",
      "d": "2026-12-16"
     }
    ],
