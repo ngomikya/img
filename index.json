@@ -1,5 +1,5 @@
 {
- "total": 473,
+ "total": 474,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -24252,6 +24252,53 @@
     {
      "n": 3,
      "u": "?ch=3",
+     "d": "2026-12-16"
+    }
+   ],
+   "upd": "2026-12-16"
+  },
+  {
+   "slug": "asha-borderlands",
+   "title": "Asha of the Borderlands",
+   "folder": "komik",
+   "komikup_slug": "asha-of-the-borderlands",
+   "mangaupdates": {
+    "series_id": 40332929926,
+    "title": "Asha of the Border",
+    "matched_title": "Asha of the Borderlands",
+    "url": "https://www.mangaupdates.com/series/ij16nwm/asha-of-the-border",
+    "type": "Manhwa",
+    "year": "2026"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/09/14/20260914221515_cda12d3bc1a804e6_115f2b5b.png",
+   "alt_title": "Asha dari Perbatasan",
+   "genres": [
+    "Fantasy",
+    "Josei",
+    "Romance"
+   ],
+   "synopsis": "Belum ada isi.\n\nBelum ada isi.",
+   "total_chapters": 28,
+   "missing_chapters": [],
+   "latest": {
+    "n": 28,
+    "u": "?ch=28",
+    "d": "2026-12-16"
+   },
+   "last3": [
+    {
+     "n": 26,
+     "u": "?ch=26",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 27,
+     "u": "?ch=27",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 28,
+     "u": "?ch=28",
      "d": "2026-12-16"
     }
    ],
