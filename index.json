@@ -1,5 +1,5 @@
 {
- "total": 540,
+ "total": 541,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -27666,6 +27666,54 @@
     {
      "n": 100,
      "u": "?ch=100",
+     "d": "2026-12-16"
+    }
+   ],
+   "upd": "2026-12-16"
+  },
+  {
+   "slug": "husband-definitely-paladin",
+   "title": "My Husband Was Definitely a Paladin",
+   "folder": "komik",
+   "komikup_slug": "my-husband-was-definitely-a-paladin",
+   "mangaupdates": {
+    "series_id": 47159081621,
+    "title": "My Husband Is Definitely a Paladin",
+    "matched_title": "My Husband Was Definitely a Paladin",
+    "url": "https://www.mangaupdates.com/series/lnxas9h/my-husband-is-definitely-a-paladin",
+    "type": "Manhwa",
+    "year": "2026"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/07/08/20260708150010_3cfc84edf6ad184a_469b6ad6.jpg",
+   "alt_title": "Suamiku Benar-Benar Seorang Paladin",
+   "genres": [
+    "Adventure",
+    "Fantasy",
+    "Josei",
+    "Romance"
+   ],
+   "synopsis": "Demi meredam konflik antara istana dan gereja, Lyria dinikahkan dengan Kael, paladin paling bersinar di negeri itu. Namun sejak malam pertama, hal-hal kecil terasa janggal. Sigil suci tidak bereaksi, luka Kael tidak pulih dengan doa, dan aura ilahi yang seharusnya menenangkan justru seperti teredam. Di tengah desas-desus bidah dan pemburuan kambing hitam oleh para petinggi, Lyria curiga ada sesuatu yang lebih gelap daripada sekadar rumor.\n\nAlih-alih kabur dari pernikahan kontrak, Lyria memilih menelusuri arsip terlarang, menawar relik tua, dan menyusup ke rapat rahasia ordo. Ia menemukan bahwa berkat Kael terkunci oleh kutukan kuno, sementara doktrin gereja telah dipelintir untuk menutupi skandal. Dengan kemampuan spiritual yang perlahan bangkit, Lyria merangkai aliansi bersama para kesatria yang tersisih. Bersama Kael, ia membongkar korupsi, memutus kutukan, dan membuktikan bahwa menjadi paladin bukan soal label, melainkan pilihan yang dipegang sampai akhir.",
+   "total_chapters": 43,
+   "missing_chapters": [],
+   "latest": {
+    "n": 43,
+    "u": "?ch=43",
+    "d": "2026-12-16"
+   },
+   "last3": [
+    {
+     "n": 41,
+     "u": "?ch=41",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 42,
+     "u": "?ch=42",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 43,
+     "u": "?ch=43",
      "d": "2026-12-16"
     }
    ],
