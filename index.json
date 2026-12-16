@@ -1,5 +1,5 @@
 {
- "total": 534,
+ "total": 535,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -27382,6 +27382,53 @@
     {
      "n": 105,
      "u": "?ch=105",
+     "d": "2026-12-16"
+    }
+   ],
+   "upd": "2026-12-16"
+  },
+  {
+   "slug": "breakers",
+   "title": "Breakers",
+   "folder": "komik",
+   "komikup_slug": "breakers",
+   "mangaupdates": {
+    "series_id": 51998753951,
+    "title": "Breakers",
+    "matched_title": "Breakers",
+    "url": "https://www.mangaupdates.com/series/nvyprbz/breakers",
+    "type": "Manhwa",
+    "year": "2025"
+   },
+   "cover": "https://thumbnail.komiku.org/img/upload/breakers/img_68c149caa60714.81207920.jpg",
+   "alt_title": "Penerobos",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy"
+   ],
+   "synopsis": "Breakers mengisahkan perjuangan sekelompok individu yang terjebak dalam sebuah dunia di mana kekuatan supranatural menjadi kunci pertarungan mereka. Tokoh utama harus menghadapi berbagai musuh kuat sambil menggali rahasia di balik asal-usul kekuatannya yang unik. Dalam perjalanan itu, mereka juga menemukan makna persahabatan dan pengorbanan yang mendalam.\n\nSelain konflik fisik, Breakers juga mengeksplorasi sisi psikologis para karakter saat mereka berusaha melawan ketakutan dan batasan diri. Perjuangan mereka tidak hanya tentang mengalahkan musuh, tetapi juga tentang menemukan jati diri dan tujuan hidup yang sejati dalam dunia yang penuh dengan bahaya dan intrik ini.",
+   "total_chapters": 120,
+   "missing_chapters": [],
+   "latest": {
+    "n": 120,
+    "u": "?ch=120",
+    "d": "2026-12-16"
+   },
+   "last3": [
+    {
+     "n": 118,
+     "u": "?ch=118",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 119,
+     "u": "?ch=119",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 120,
+     "u": "?ch=120",
      "d": "2026-12-16"
     }
    ],
