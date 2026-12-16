@@ -1,5 +1,5 @@
 {
- "total": 399,
+ "total": 400,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -20334,6 +20334,54 @@
     {
      "n": 21,
      "u": "?ch=21",
+     "d": "2026-12-16"
+    }
+   ],
+   "upd": "2026-12-16"
+  },
+  {
+   "slug": "futari-bus",
+   "title": "Futari Bus",
+   "folder": "komik",
+   "komikup_slug": "futari-bus",
+   "mangaupdates": {
+    "series_id": 59790756843,
+    "title": "Futari Bus",
+    "matched_title": "Futari Bus",
+    "url": "https://www.mangaupdates.com/series/rgtvf8r/futari-bus",
+    "type": "Manga",
+    "year": "2025"
+   },
+   "cover": "https://thumbnail.komiku.org/img/upload/futari_bus/img_690c504267e6b2.46764143.jpg",
+   "alt_title": "Dua Orang dalam Satu Bus",
+   "genres": [
+    "Comedy",
+    "Romance",
+    "School life",
+    "Shounen"
+   ],
+   "synopsis": "Futari Bus adalah kisah yang mengisahkan pertemuan tak terduga antara dua remaja yang duduk bersebelahan dalam perjalanan menggunakan bus harian mereka. Meskipun awalnya saling asing, mereka mulai membuka diri dan berbagi cerita tentang kehidupan, impian, dan tantangan yang mereka hadapi. Perjalanan yang awalnya hanya rutinitas berubah menjadi pengalaman penuh makna yang mengubah perspektif kedua tokoh utama.\n\nSeiring waktu, hubungan mereka semakin dekat dan membawa mereka pada pemahaman baru tentang pentingnya dukungan dalam menghadapi masa muda yang penuh warna. Komik ini menyajikan cerita ringan namun mendalam tentang persahabatan, pertumbuhan pribadi, dan bagaimana pertemuan sederhana bisa membawa perubahan besar dalam hidup seseorang.",
+   "total_chapters": 58,
+   "missing_chapters": [],
+   "latest": {
+    "n": 57,
+    "u": "?ch=57",
+    "d": "2026-12-16"
+   },
+   "last3": [
+    {
+     "n": 55,
+     "u": "?ch=55",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 56,
+     "u": "?ch=56",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 57,
+     "u": "?ch=57",
      "d": "2026-12-16"
     }
    ],
