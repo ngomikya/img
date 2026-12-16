@@ -1,5 +1,5 @@
 {
- "total": 527,
+ "total": 528,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -27039,6 +27039,59 @@
     {
      "n": 90,
      "u": "?ch=90",
+     "d": "2026-12-16"
+    }
+   ],
+   "upd": "2026-12-16"
+  },
+  {
+   "slug": "please-bully-miss-villainess",
+   "title": "Please Bully Me, Miss Villainess!",
+   "folder": "komik",
+   "komikup_slug": "please-bully-me-miss-villainess",
+   "mangaupdates": {
+    "series_id": 58993669186,
+    "title": "Please Bully Me, Miss Villainess!",
+    "matched_title": "Please Bully Me, Miss Villainess!",
+    "url": "https://www.mangaupdates.com/series/r3nb2gy/please-bully-me-miss-villainess",
+    "type": "Manhua",
+    "year": "2021"
+   },
+   "cover": "https://thumbnail.komiku.org/uploads/manga/please-bully-me-miss-villainess/manga_thumbnail-Manhua-Please-Bully-Me-Miss-Villainess.jpg",
+   "alt_title": "Tolong Bully Aku, Nona Penjahat!",
+   "genres": [
+    "Drama",
+    "Fantasy",
+    "Historical",
+    "Isekai",
+    "Magic",
+    "Reincarnation",
+    "Romance",
+    "School life",
+    "Shoujo Ai"
+   ],
+   "synopsis": "Cerita ini mengikuti kehidupan seorang gadis yang terlahir sebagai tokoh jahat dalam sebuah novel isekai. Dia berniat mengubah nasibnya yang biasanya berakhir tragis dengan menjadi sosok yang lebih ramah dan menghindari konflik. Namun, usahanya seringkali berakhir dengan situasi yang malah membuatnya semakin terlihat seperti penjahat di mata orang lain.\nDalam perjalanannya, ia bertemu dengan berbagai karakter yang membuatnya belajar tentang arti persahabatan dan penerimaan diri. Kisah ini menyoroti bagaimana perubahan perspektif dan sikap dapat mempengaruhi jalan hidup seseorang, bahkan dalam sebuah dunia fiksi yang penuh dengan drama dan intrik.",
+   "total_chapters": 167,
+   "missing_chapters": [],
+   "latest": {
+    "n": 168,
+    "u": "?ch=168",
+    "d": "2026-12-16"
+   },
+   "last3": [
+    {
+     "n": 166,
+     "u": "?ch=166",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 167,
+     "u": "?ch=167",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 168,
+     "u": "?ch=168",
      "d": "2026-12-16"
     }
    ],
