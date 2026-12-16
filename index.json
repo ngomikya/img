@@ -1,5 +1,5 @@
 {
- "total": 440,
+ "total": 441,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -22339,6 +22339,54 @@
     {
      "n": 22,
      "u": "?ch=22",
+     "d": "2026-12-16"
+    }
+   ],
+   "upd": "2026-12-16"
+  },
+  {
+   "slug": "douyara-ore-wa-imadoki",
+   "title": "Douyara Ore wa Imadoki Gal na Toshiue Osananajimi kara Gekiomo Kanjou wo Mukerareteiru Rashii",
+   "folder": "komik",
+   "komikup_slug": "douyara-ore-wa-imadoki-gal-na-toshiue-osananajimi-kara-gekiomo-kanjou-wo-mukerareteiru-rashii",
+   "mangaupdates": {
+    "series_id": 67017682234,
+    "title": "Douyara Ore wa Imadoki Gal na Toshiue Osananajimi kara Gekiomo Kanjou wo Mukerareteiru Rashii",
+    "matched_title": "Douyara Ore wa Imadoki Gal na Toshiue Osananajimi kara Gekiomo Kanjou wo Mukerareteiru Rashii",
+    "url": "https://www.mangaupdates.com/series/usclika/douyara-ore-wa-imadoki-gal-na-toshiue-osananajimi-kara-gekiomo-kanjou-wo-mukerareteiru-rashii",
+    "type": "Manga",
+    "year": "2024"
+   },
+   "cover": "https://thumbnail.komiku.org/img/upload/douyara_ore_wa_imadoki_gal_na_toshiue_osananajimi_kara_gekiomo/img_684fcd260281e8.54238811.jpg",
+   "alt_title": "Sepertinya Aku Jadi Gal Masa Kini yang Dapat Menghadapi Emosi Sahabat Cinta Lebih Tua",
+   "genres": [
+    "Comedy",
+    "Romance",
+    "School life",
+    "Seinen"
+   ],
+   "synopsis": "Cerita mengikuti kehidupan seorang gadis gal masa kini yang tampak berbeda dari teman masa kecilnya yang lebih tua. Meskipun mereka sudah lama saling mengenal, gadis tersebut mulai menyadari bahwa ada emosi kuat yang tersembunyi di dalam hubungan mereka yang selama ini tidak terlihat. Konflik batin dan perasaan yang mendalam mulai muncul ketika mereka mulai saling menghadapi realitas perasaan satu sama lain.\nDalam prosesnya, mereka harus belajar mengatasi perbedaan usia dan cara berpikir yang bertolak belakang. Kisah ini menggambarkan bagaimana dua pribadi dengan latar belakang berbeda dapat tumbuh dan memahami satu sama lain melalui perjuangan mengelola emosi dan kekacauan perasaan yang semakin intens di antara mereka.",
+   "total_chapters": 25,
+   "missing_chapters": [],
+   "latest": {
+    "n": 19,
+    "u": "?ch=19",
+    "d": "2026-12-16"
+   },
+   "last3": [
+    {
+     "n": 18,
+     "u": "?ch=18",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 18.5,
+     "u": "?ch=18.5",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 19,
+     "u": "?ch=19",
      "d": "2026-12-16"
     }
    ],
