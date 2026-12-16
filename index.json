@@ -1,5 +1,5 @@
 {
- "total": 477,
+ "total": 478,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -24445,6 +24445,54 @@
     {
      "n": 139,
      "u": "?ch=139",
+     "d": "2026-12-16"
+    }
+   ],
+   "upd": "2026-12-16"
+  },
+  {
+   "slug": "save-sunfish-princess",
+   "title": "Save the Sunfish Princess!",
+   "folder": "komik",
+   "komikup_slug": "save-the-sunfish-princess",
+   "mangaupdates": {
+    "series_id": 23988721798,
+    "title": "Save the Ocean Sunfish Princess!",
+    "matched_title": "Save the Sunfish Princess!",
+    "url": "https://www.mangaupdates.com/series/b0q9k7a/save-the-ocean-sunfish-princess",
+    "type": "Manhwa",
+    "year": "2026"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/11/29/20261129211540_65392d92056b9e43_916525b5.jpg",
+   "alt_title": "Selamatkan Putri Ikan Matahari!",
+   "genres": [
+    "Action",
+    "Comedy",
+    "Fantasy",
+    "Romance"
+   ],
+   "synopsis": "Di sebuah kerajaan bawah laut yang penuh keajaiban, Putri Ikan Matahari dikenal sebagai sosok ceria, tetapi menyimpan rahasia besar tentang asal-usul dan kekuatannya. Ketika sebuah ancaman misterius mulai mengacaukan keseimbangan lautan, sang putri menjadi sasaran utama pihak yang ingin merebut kekuasaan. Dalam situasi genting itu, seorang tokoh asing datang dan bertekad menyelamatkannya, meski hubungan mereka diawali oleh rasa curiga dan banyak kesalahpahaman.\n\nPerjalanan mereka membawa keduanya menyusuri wilayah laut yang belum pernah terjamah, menghadapi makhluk berbahaya, konflik antarkerajaan, serta kebenaran yang selama ini sengaja disembunyikan. Di tengah berbagai ujian, sang putri perlahan belajar mempercayai dirinya sendiri, sementara penyelamatnya harus memilih antara menjalankan misi atau melindungi seseorang yang mulai berarti baginya. Kisah ini memadukan petualangan fantasi, intrik kerajaan, dan romansa dengan kejutan yang terus berkembang.",
+   "total_chapters": 10,
+   "missing_chapters": [],
+   "latest": {
+    "n": 10,
+    "u": "?ch=10",
+    "d": "2026-12-16"
+   },
+   "last3": [
+    {
+     "n": 8,
+     "u": "?ch=8",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 9,
+     "u": "?ch=9",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 10,
+     "u": "?ch=10",
      "d": "2026-12-16"
     }
    ],
