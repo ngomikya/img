@@ -1,5 +1,5 @@
 {
- "total": 494,
+ "total": 495,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -25261,6 +25261,54 @@
     {
      "n": 19.2,
      "u": "?ch=19.2",
+     "d": "2026-12-16"
+    }
+   ],
+   "upd": "2026-12-16"
+  },
+  {
+   "slug": "immune-corruption-wield",
+   "title": "Immune to Corruption, I Wield a Cataclysmic Demon Sword",
+   "folder": "komik",
+   "komikup_slug": "immune-to-corruption-i-wield-a-cataclysmic-demon-sword",
+   "mangaupdates": {
+    "series_id": 76216764413,
+    "title": "The Corruption-Immune Hunter",
+    "matched_title": "Immune to Corruption, I Wield a Cataclysmic Demon Sword",
+    "url": "https://www.mangaupdates.com/series/z0hhrst/the-corruption-immune-hunter",
+    "type": "Manhwa",
+    "year": "2026"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/10/27/20261027213051_0c11240efdb3374d_eb431ece.webp",
+   "alt_title": "Kebal terhadap Korupsi, Aku Menggenggam Pedang Iblis Pembawa Bencana",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Comedy",
+    "Fantasy"
+   ],
+   "synopsis": "Di dunia yang dipenuhi energi korupsi, seorang pemuda menemukan dirinya memiliki kemampuan langka untuk menahan pengaruh kegelapan. Ketika manusia lain perlahan kehilangan akal dan berubah menjadi monster, ia justru mampu menggunakan kekuatan tersebut tanpa ikut tercemar. Takdirnya berubah setelah ia mendapatkan pedang iblis legendaris yang menyimpan daya penghancur luar biasa.\n\nBersama pedang yang dapat memicu bencana, ia harus menghadapi organisasi misterius, makhluk terkorupsi, dan para pengguna kekuatan gelap yang ingin merebut senjatanya. Setiap pertarungan memaksanya memilih antara memanfaatkan kekuatan pedang secara maksimal atau menjaga sisi kemanusiaannya. Dalam perjalanan itu, ia perlahan mengungkap rahasia asal-usul korupsi serta alasan dirinya menjadi satu-satunya orang yang kebal.",
+   "total_chapters": 24,
+   "missing_chapters": [],
+   "latest": {
+    "n": 25,
+    "u": "?ch=25",
+    "d": "2026-12-16"
+   },
+   "last3": [
+    {
+     "n": 23,
+     "u": "?ch=23",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 24,
+     "u": "?ch=24",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 25,
+     "u": "?ch=25",
      "d": "2026-12-16"
     }
    ],
