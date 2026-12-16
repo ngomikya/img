@@ -1,5 +1,5 @@
 {
- "total": 594,
+ "total": 595,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -30282,6 +30282,54 @@
     {
      "n": 121,
      "u": "?ch=121",
+     "d": "2026-12-16"
+    }
+   ],
+   "upd": "2026-12-16"
+  },
+  {
+   "slug": "yotte-hatsukoi-wa-shoumei",
+   "title": "Yotte, Hatsukoi wa Shoumei sareta. Delta to Gamma no Rigakubu Note",
+   "folder": "komik",
+   "komikup_slug": "yotte-hatsukoi-wa-shoumei-sareta-delta-to-gamma-no-rigakubu-note",
+   "mangaupdates": {
+    "series_id": 61210274457,
+    "title": "Yotte, Hatsukoi wa Shoumei Sareta.: Delta to Gamma no Rigakubu Note",
+    "matched_title": "Yotte, Hatsukoi wa Shoumei Sareta. - Delta to Gamma no Rigakubu Note",
+    "url": "https://www.mangaupdates.com/series/s4b0m1l/yotte-hatsukoi-wa-shoumei-sareta-delta-to-gamma-no-rigakubu-note",
+    "type": "Manga",
+    "year": "2026"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/05/04/20260504223026_92beffe066cd82a6_6682f57d.webp",
+   "alt_title": "Karena Itu, Cinta Pertama Terbukti: Catatan Fakultas Sains Delta dan Gamma",
+   "genres": [
+    "Comedy",
+    "Mystery",
+    "Psychological",
+    "Romance"
+   ],
+   "synopsis": "Delta dan Gamma, dua mahasiswa jenius di Fakultas Sains, menolak menjawab soal cinta dengan sekadar perasaan. Mereka menyusun hipotesis, merancang variabel, hingga mengukur detak jantung dan mikromimik dengan sensor buatan sendiri. Catatan eksperimen berubah menjadi jurnal harian yang tak sengaja merekam getaran hati, sementara perdebatan mereka tentang model, error, dan signifikansi jadi bumbu yang bikin kampus heboh.\nSaat proyek mereka masuk ke lomba penelitian dan perhatian senior bersaing, batas antara data objektif dan rasa makin kabur. Di tengah kekacauan festival kampus, audit etika, dan grafik yang tidak selalu sesuai teori, Delta dan Gamma harus memutuskan: terus bersembunyi di balik bukti statistik, atau mengakui teorema yang tidak bisa sepenuhnya dibuktikan di atas kertas. Pada akhirnya, mereka belajar bahwa beberapa hal hanya bisa tervalidasi jika kamu berani melangkah duluan.",
+   "total_chapters": 7,
+   "missing_chapters": [],
+   "latest": {
+    "n": 7,
+    "u": "?ch=7",
+    "d": "2026-12-16"
+   },
+   "last3": [
+    {
+     "n": 5,
+     "u": "?ch=5",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 6,
+     "u": "?ch=6",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 7,
+     "u": "?ch=7",
      "d": "2026-12-16"
     }
    ],
