@@ -1,5 +1,5 @@
 {
- "total": 424,
+ "total": 425,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -21571,6 +21571,54 @@
     {
      "n": 17,
      "u": "?ch=17",
+     "d": "2026-12-16"
+    }
+   ],
+   "upd": "2026-12-16"
+  },
+  {
+   "slug": "everyone-else-became-romance",
+   "title": "Everyone Else Became a Romance Fantasy Heroine, But I Became a Closet Monster",
+   "folder": "komik",
+   "komikup_slug": "everyone-else-became-a-romance-fantasy-heroine-but-i-became-a-closet-monster",
+   "mangaupdates": {
+    "series_id": 26790720931,
+    "title": "Your Closet Monster",
+    "matched_title": "Everyone Else Became a Romance Fantasy Heroine, but I Became a Closet Monster",
+    "url": "https://www.mangaupdates.com/series/cb2i4kj/your-closet-monster",
+    "type": "Manhwa",
+    "year": "2026"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/07/08/20260708143110_5a7eeac95e018a92_b6c6ecf1.jpg",
+   "alt_title": "Semua Orang Jadi Pemeran Utama Romansa Fantasi, Tapi Aku Malah Jadi Monster Lemari",
+   "genres": [
+    "Comedy",
+    "Drama",
+    "Fantasy",
+    "Shoujo"
+   ],
+   "synopsis": "Saat dunia tiba-tiba berubah seperti novel romansa fantasi, semua orang mendadak berperan sebagai heroine dengan bunga jatuh dari langit dan pangeran yang siap jatuh cinta. Sayangnya, aku tidak ikut undian keberuntungan itu. Aku bangun sebagai makhluk yang tinggal di dalam lemari asrama bangsawan, hanya bisa muncul saat pintu berderit terbuka. Dari balik gelap, aku menyaksikan skenario manis yang terlalu sempurna, sekaligus rahasia yang seharusnya tidak pernah terdengar. Ternyata, lemari ini terhubung ke lemari lain, seperti jaringan pintu yang membisikkan gosip dan kutukan yang merambat di balik gaun-gemerlap.\nBersama seorang villainess yang sebenarnya terlalu jujur dan seorang pengusir roh yang sinis namun penasaran, aku menandatangani kontrak aneh untuk melindungi sekolah dari fenomena glitch yang mengacaukan plot romansa. Setiap malam, kami menambal celah cerita yang bocor sambil mencari cara mengembalikanku jadi manusia. Namun semakin dalam kami menyelam, semakin jelas bahwa dunia ini berdiri di atas rute-rute yang dibuang. Jika ingin hidup, aku harus memilih: tetap menjadi monster lemari yang bebas keluar masuk kebenaran, atau merobek naskah utama dan menulis akhirku sendiri.",
+   "total_chapters": 28,
+   "missing_chapters": [],
+   "latest": {
+    "n": 28,
+    "u": "?ch=28",
+    "d": "2026-12-16"
+   },
+   "last3": [
+    {
+     "n": 26,
+     "u": "?ch=26",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 27,
+     "u": "?ch=27",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 28,
+     "u": "?ch=28",
      "d": "2026-12-16"
     }
    ],
