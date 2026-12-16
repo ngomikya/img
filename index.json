@@ -1,5 +1,5 @@
 {
- "total": 556,
+ "total": 557,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -28435,6 +28435,53 @@
     {
      "n": 71,
      "u": "?ch=71",
+     "d": "2026-12-16"
+    }
+   ],
+   "upd": "2026-12-16"
+  },
+  {
+   "slug": "cataclysm-hunter-have-exp",
+   "title": "Cataclysm Hunter: I Have an EXP System",
+   "folder": "komik",
+   "komikup_slug": "cataclysm-hunter-i-have-an-exp-system",
+   "mangaupdates": {
+    "series_id": 54599089820,
+    "title": "Cataclysm Hunter: I Have an Experience Points System",
+    "matched_title": "Cataclysm Hunter: I Have an EXP System",
+    "url": "https://www.mangaupdates.com/series/p2yvzbw/cataclysm-hunter-i-have-an-experience-points-system",
+    "type": "Manhua",
+    "year": "2026"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/05/22/20260522121539_1cbfd93c376488ff_b4d55a3f.webp",
+   "alt_title": "Pemburu Kataklisme: Aku Punya Sistem EXP",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy"
+   ],
+   "synopsis": "Ketika Kataklisme mengguncang dunia dan gerbang berisi monster terbuka di mana-mana, seorang penyintas tanpa nama besar tiba-tiba diberi akses ke Sistem EXP yang hanya bisa dilihat olehnya. Notifikasi melayang di udara, quest bermunculan, dan setiap kill memberi poin untuk membuka skill, memperkuat gear, serta meng-upgrade tubuhnya. Dari zona aman yang rapuh hingga pinggiran wilayah merah, ia belajar bahwa mekanik seperti combo, weak point, dan synergy antarskill dapat mengubah pertempuran putus asa menjadi kemenangan bersih.\nBerbekal sistem yang misterius, ia membentuk regu pemburu dan mulai menantang sarang-sarang bencana. Namun ketenaran menarik iri hati gilda besar dan memancing bos-bos cerdas yang mampu beradaptasi. Di balik semua itu, Sistem menyimpan harga tersembunyi yang menuntut pengorbanan setiap kali ia naik level. Ia harus memilih antara mengejar EXP tanpa batas atau melindungi manusia yang tersisa, sementara hitungan mundur menuju gelombang Kataklisme berikutnya terus berjalan.",
+   "total_chapters": 31,
+   "missing_chapters": [],
+   "latest": {
+    "n": 31,
+    "u": "?ch=31",
+    "d": "2026-12-16"
+   },
+   "last3": [
+    {
+     "n": 29,
+     "u": "?ch=29",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 30,
+     "u": "?ch=30",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 31,
+     "u": "?ch=31",
      "d": "2026-12-16"
     }
    ],
