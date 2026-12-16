@@ -1,5 +1,5 @@
 {
- "total": 595,
+ "total": 596,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -30330,6 +30330,53 @@
     {
      "n": 7,
      "u": "?ch=7",
+     "d": "2026-12-16"
+    }
+   ],
+   "upd": "2026-12-16"
+  },
+  {
+   "slug": "assassin-de-aru-ore",
+   "title": "Assassin de aru ore no Sutetasu ga Yuusha yori mo Akiraka ni Tsuyoi Nodaga",
+   "folder": "komik",
+   "komikup_slug": "assassin-de-aru-ore-no-sutetasu-ga-yuusha-yori-mo-akiraka-ni-tsuyoi-nodaga",
+   "mangaupdates": {
+    "series_id": 17379304167,
+    "title": "Assassin de aru ore no Sutetasu ga Yuusha yori mo Akiraka ni Tsuyoi Nodaga",
+    "matched_title": "Assassin de aru ore no Sutetasu ga Yuusha yori mo Akiraka ni Tsuyoi Nodaga",
+    "url": "https://www.mangaupdates.com/series/7zf6sx3/assassin-de-aru-ore-no-sutetasu-ga-yuusha-yori-mo-akiraka-ni-tsuyoi-nodaga",
+    "type": "Manga",
+    "year": "2018"
+   },
+   "cover": "https://thumbnail.komiku.org/uploads/manga/assassin-de-aru-ore-no-sutetasu-ga-yuusha-yori-mo-akiraka-ni-tsuyoi-nodaga/manga_thumbnail-Komik-Assassin-de-aru-ore-no-Sutetasu-ga-Yuusha-yori-mo-Akiraka-ni-Tsuyoi-Nodaga.jpg",
+   "alt_title": "Saya yang Berstatus Pembunuh, Jelas Lebih Kuat dari Pahlawan",
+   "genres": [
+    "Action",
+    "Fantasy",
+    "Isekai"
+   ],
+   "synopsis": "Dalam dunia di mana para pahlawan dipuja sebagai penyelamat umat manusia, seorang pria dengan status pembunuh menjalani kehidupannya yang tenang. Namun, siapa sangka bahwa kekuatannya jauh melampaui para pahlawan tersebut. Berbeda dengan pahlawan yang mengikuti aturan dan Norma yang ketat, protagonis ini menggunakan kekuatannya dengan caranya sendiri untuk melindungi yang lemah tanpa harus berbuat ribut atau mencari pengakuan.\n\nCerita ini mengikuti perjalanan protagonis yang menghadapi berbagai tantangan, pertempuran sengit, dan konspirasi di balik layar dunia para pahlawan. Dengan kekuatan luar biasa dan kecerdikan, dia membuktikan bahwa status bukanlah segalanya dan terkadang yang dianggap buruk bisa jadi lebih kuat dan berpengaruh daripada yang Dirayakan banyak orang.",
+   "total_chapters": 45,
+   "missing_chapters": [],
+   "latest": {
+    "n": 38,
+    "u": "?ch=38",
+    "d": "2026-12-16"
+   },
+   "last3": [
+    {
+     "n": 36,
+     "u": "?ch=36",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 37,
+     "u": "?ch=37",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 38,
+     "u": "?ch=38",
      "d": "2026-12-16"
     }
    ],
