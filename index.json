@@ -1,5 +1,5 @@
 {
- "total": 437,
+ "total": 438,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -22199,6 +22199,54 @@
     {
      "n": 11.1,
      "u": "?ch=11.1",
+     "d": "2026-12-16"
+    }
+   ],
+   "upd": "2026-12-16"
+  },
+  {
+   "slug": "doumo-butsuyoku-no-seijo",
+   "title": "Doumo, Butsuyoku no Seijo desu: Musou Skill \"Clear Houshuu\" de Seidai ni Kanchigai Saremashita",
+   "folder": "komik",
+   "komikup_slug": "doumo-butsuyoku-no-seijo-desu-musou-skill-clear-houshuu-de-seidai-ni-kanchigai-saremashita",
+   "mangaupdates": {
+    "series_id": 32126384455,
+    "title": "Doumo, Butsuyoku no Seijo desu ~Musou Skill \"Clear Houshuu\" de Seidai ni Kanchigai Saremashita~",
+    "matched_title": "Doumo, Butsuyoku no Seijo desu ~Musou Skill \"Clear Houshuu\" de Seidai ni Kanchigai Saremashita~",
+    "url": "https://www.mangaupdates.com/series/erb7ww7/doumo-butsuyoku-no-seijo-desu-musou-skill-clear-houshuu-de-seidai-ni-kanchigai-saremashita",
+    "type": "Manga",
+    "year": "2024"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/05/13/20260513164535_a24beb439352185a_1fe507ec.webp",
+   "alt_title": "Halo, Saya Saint yang Materialistis: Disalahpahami Besar-besaran karena Skill Tanpa Tanding Hadiah Clear",
+   "genres": [
+    "Adventure",
+    "Fantasy",
+    "Seinen",
+    "Slice of Life"
+   ],
+   "synopsis": "Seorang gadis ditunjuk sebagai saint di dunia fantasi dan tanpa tedeng aling-aling mengakui satu hal: dia sangat materialistis. Untungnya, dia punya skill langka bernama Hadiah Clear, yang otomatis memberi loot, uang, atau item langka setiap kali sebuah misi dianggap selesai. Dari mengusir monster kecil sampai menutup celah dungeon, semuanya dihitung sebagai clear oleh sistem misterius dunia ini. Hasilnya, dia banjir hadiah dan instan jadi kaya, sementara orang-orang di sekitarnya menyebutnya “suci” karena selalu muncul saat dibutuhkan.\n\nMasalahnya, motivasinya murni demi cuan dan koleksi item, sedangkan publik mengira dia pahlawan altruistik. Guild, gereja, dan istana berlomba memintanya menangani krisis, dan tiap aksinya malah memicu clear beruntun yang makin mempertebal auranya sebagai mukjizat berjalan. Di balik itu, ia min-max seperti gamer, menegosiasikan kontrak dan hak rampasan dengan kepala dingin. Namun seiring tumpukan loot dan pujian, intrik politik, ancaman musuh, serta potensi romansa mulai muncul, menguji batas antara niat pribadi dan dampak nyata perbuatannya.",
+   "total_chapters": 13,
+   "missing_chapters": [],
+   "latest": {
+    "n": 13,
+    "u": "?ch=13",
+    "d": "2026-12-16"
+   },
+   "last3": [
+    {
+     "n": 11,
+     "u": "?ch=11",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 12,
+     "u": "?ch=12",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 13,
+     "u": "?ch=13",
      "d": "2026-12-16"
     }
    ],
