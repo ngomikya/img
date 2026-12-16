@@ -1,5 +1,5 @@
 {
- "total": 530,
+ "total": 531,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -27191,6 +27191,54 @@
     {
      "n": 4,
      "u": "?ch=4",
+     "d": "2026-12-16"
+    }
+   ],
+   "upd": "2026-12-16"
+  },
+  {
+   "slug": "crown-prince-sells-medicine",
+   "title": "The Crown Prince That Sells Medicine",
+   "folder": "komik",
+   "komikup_slug": "the-crown-prince-that-sells-medicine",
+   "mangaupdates": {
+    "series_id": 64121948663,
+    "title": "The Apothecary Prince",
+    "matched_title": "The Crown Prince That Sells Medicine",
+    "url": "https://www.mangaupdates.com/series/tggjw8n/the-apothecary-prince",
+    "type": "Manhwa",
+    "year": "2023"
+   },
+   "cover": "https://thumbnail.komiku.org/uploads/manga/the-crown-prince-that-sells-medicine/manga_thumbnail-Head-The-Crown-Prince-That-Sells-Medicine.jpg",
+   "alt_title": "Pangeran Mahkota yang Menjual Obat",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Comedy",
+    "Fantasy"
+   ],
+   "synopsis": "Cerita ini mengisahkan seorang pangeran mahkota yang memutuskan untuk meninggalkan kehidupan istananya yang mewah demi menjual obat tradisional demi membantu rakyatnya yang membutuhkan. Berbekal ilmu pengobatan yang diwariskan secara turun-temurun, ia berkeliling dari desa ke desa, menghadapi berbagai tantangan dan konflik yang menguji tekadnya.\n\nPerjalanan sang pangeran tidak hanya mengubah pandangannya tentang dunia luar istana, tetapi juga membuka mata banyak orang tentang pentingnya pengobatan alami dan kepedulian sosial. Kisah ini menggambarkan perjuangan, pengorbanan, serta bagaimana kebaikan bisa menjadi sumber kekuatan terbesar dalam menghadapi kesulitan hidup.",
+   "total_chapters": 130,
+   "missing_chapters": [],
+   "latest": {
+    "n": 130,
+    "u": "?ch=130",
+    "d": "2026-12-16"
+   },
+   "last3": [
+    {
+     "n": 128,
+     "u": "?ch=128",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 129,
+     "u": "?ch=129",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 130,
+     "u": "?ch=130",
      "d": "2026-12-16"
     }
    ],
