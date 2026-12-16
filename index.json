@@ -1,5 +1,5 @@
 {
- "total": 560,
+ "total": 561,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -28626,6 +28626,57 @@
     {
      "n": 55,
      "u": "?ch=55",
+     "d": "2026-12-16"
+    }
+   ],
+   "upd": "2026-12-16"
+  },
+  {
+   "slug": "female-apprentices-all-big",
+   "title": "My Female Apprentices Are All Big Shots From the Future",
+   "folder": "komik",
+   "komikup_slug": "my-female-apprentices-are-all-big-shots-from-the-future",
+   "mangaupdates": {
+    "series_id": 60814537626,
+    "title": "My Female Apprentices Are All Future Big Shots",
+    "matched_title": "My Female Apprentices Are All Big Shots From the Future",
+    "url": "https://www.mangaupdates.com/series/rxrelju/my-female-apprentices-are-all-future-big-shots",
+    "type": "Manhua",
+    "year": "2021"
+   },
+   "cover": "https://thumbnail.komiku.org/uploads/manga/my-female-apprentices-are-all-big-shots-from-the-future/manga_thumbnail-Manhua-My-Female-Apprentices-Are-All-Big-Shots-From-the-Future.jpg",
+   "alt_title": "Murid Perempuan Saya Semuanya Tokoh Hebat dari Masa Depan",
+   "genres": [
+    "Action",
+    "Drama",
+    "Fantasy",
+    "Harem",
+    "Historical",
+    "Martial Arts",
+    "Shounen"
+   ],
+   "synopsis": "Komik ini mengisahkan tentang seorang guru muda yang tanpa sengaja mendapatkan beberapa murid perempuan yang berasal dari masa depan. Setiap murid memiliki kemampuan luar biasa dan pengetahuan canggih yang membuat mereka unggul di berbagai bidang. Guru tersebut harus menyesuaikan metode pengajarannya dan memahami teknologi serta budaya masa depan untuk mendukung kemajuan para muridnya.\n\nSeiring waktu, hubungan antara guru dan murid semakin erat. Mereka bersama-sama menghadapi berbagai tantangan yang muncul akibat perbedaan zaman dan konflik yang mungkin mengancam masa depan. Kisah ini menyampaikan pesan tentang kolaborasi antar generasi serta pentingnya pemahaman dan adaptasi terhadap perubahan zaman.",
+   "total_chapters": 423,
+   "missing_chapters": [],
+   "latest": {
+    "n": 424,
+    "u": "?ch=424",
+    "d": "2026-12-16"
+   },
+   "last3": [
+    {
+     "n": 422,
+     "u": "?ch=422",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 423,
+     "u": "?ch=423",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 424,
+     "u": "?ch=424",
      "d": "2026-12-16"
     }
    ],
