@@ -1,5 +1,5 @@
 {
- "total": 577,
+ "total": 578,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -29456,6 +29456,58 @@
     {
      "n": 49,
      "u": "?ch=49",
+     "d": "2026-12-16"
+    }
+   ],
+   "upd": "2026-12-16"
+  },
+  {
+   "slug": "uragirareta-rank-boukensha-no",
+   "title": "Uragirareta S Rank Boukensha no Ore wa, Aisuru Dorei no Kanojora to Tomoni Dorei dake no Harem Guild o Tsukuru",
+   "folder": "komik",
+   "komikup_slug": "uragirareta-s-rank-boukensha-no-ore-wa-aisuru-dorei-no-kanojora-to-tomoni-dorei-dake-no-harem-guild-o-tsukuru",
+   "mangaupdates": {
+    "series_id": 17997577501,
+    "title": "Uragirareta S-Rank Boukensha no Ore wa, Aisuru Dorei no Kanojora to Tomoni Dorei dake no Harem Guild o Tsukuru",
+    "matched_title": "Uragirareta S Rank Boukensha no Ore wa, Aisuru Dorei no Kanojora to Tomoni Dorei dake no Harem Guild o Tsukuru",
+    "url": "https://www.mangaupdates.com/series/89najod/uragirareta-s-rank-boukensha-no-ore-wa-aisuru-dorei-no-kanojora-to-tomoni-dorei-dake-no-harem-guild-o-tsukuru",
+    "type": "Manga",
+    "year": "2020"
+   },
+   "cover": "https://thumbnail.komiku.org/uploads/manga/uragirareta-s-rank-boukensha-no-ore-wa-aisuru-dorei-no-kanojora-to-tomoni-dorei-dake-no-harem-guild-o-tsukuru/manga_thumbnail-Head-Uragirareta-S-Rank-Boukensha-no-Ore-wa.jpg",
+   "alt_title": "Aku, Petualang S-Rank yang Dikhianati, Membangun Serikat Harem Pekerja Budak Bersama Kekasih Budakku",
+   "genres": [
+    "Action",
+    "Adult",
+    "Adventure",
+    "Comedy",
+    "Drama",
+    "Ecchi",
+    "Fantasy",
+    "Harem"
+   ],
+   "synopsis": "Setelah dikhianati oleh rekan-rekan petualangnya, seorang petualang S-Rank yang kuat dan dihormati memutuskan untuk membangun kehidupan baru yang berbeda. Ia memulai sebuah guild yang unik yang terdiri hanya dari budak-budak yang setia, dengan tujuan melindungi dan mendukung satu sama lain dalam dunia yang penuh bahaya. Di tengah perjalanan ini, ia menjalin hubungan khusus dengan para kekasih budaknya, menciptakan jaringan persaudaraan yang solid dan tidak biasa.\n\nGuild yang ia dirikan bukan hanya sekadar tempat berkumpul untuk para budak, melainkan sebuah komunitas yang penuh kehangatan dan kepercayaan. Bersama, mereka menghadapi berbagai tantangan, memperkuat ikatan yang menghubungkan mereka, dan perlahan membuktikan bahwa kekuatan sejati berasal dari rasa saling menghormati dan kasih sayang, bukan hanya kekuasaan dan status semata.",
+   "total_chapters": 149,
+   "missing_chapters": [],
+   "latest": {
+    "n": 150,
+    "u": "?ch=150",
+    "d": "2026-12-16"
+   },
+   "last3": [
+    {
+     "n": 148,
+     "u": "?ch=148",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 149,
+     "u": "?ch=149",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 150,
+     "u": "?ch=150",
      "d": "2026-12-16"
     }
    ],
