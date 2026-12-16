@@ -1,5 +1,5 @@
 {
- "total": 408,
+ "total": 409,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -20774,6 +20774,54 @@
     {
      "n": 101,
      "u": "?ch=101",
+     "d": "2026-12-16"
+    }
+   ],
+   "upd": "2026-12-16"
+  },
+  {
+   "slug": "starting-mythic-talent-cut",
+   "title": "Starting with a Mythic Talent, I Cut Down Gods!",
+   "folder": "komik",
+   "komikup_slug": "starting-with-a-mythic-talent-i-cut-down-gods",
+   "mangaupdates": {
+    "series_id": 45177228129,
+    "title": "Reborn as the Godslayer",
+    "matched_title": "Starting With a Mythic Talent, I Cut Down Gods!",
+    "url": "https://www.mangaupdates.com/series/kr5csbl/reborn-as-the-godslayer",
+    "type": "Manhua",
+    "year": "2025"
+   },
+   "cover": "https://thumbnail.komiku.org/img/upload/starting_with_a_mythic_talent__i_cut_down_gods_/img_6911b258855ab3.26010469.webp",
+   "alt_title": "Mulai dengan Bakat Mitis, Aku Menebas Dewa",
+   "genres": [
+    "Action",
+    "Drama",
+    "Fantasy",
+    "Shounen"
+   ],
+   "synopsis": "Cerita ini mengikuti petualangan seorang pemuda yang secara tiba-tiba mendapatkan kemampuan luar biasa dari sebuah bakat mitis. Dengan kekuatan baru ini, ia bertekad untuk menghadapi dan menantang para dewa yang mengatur dunia, mengubah takdir yang selama ini ia yakini.\n\nSelama perjalanannya, ia menghadapi berbagai rintangan dan musuh kuat dari dunia dewa hingga manusia. Kisah ini penuh dengan pertarungan seru dan intrik mendalam yang menguji keberanian serta tekadnya untuk mengukir jalan hidupnya sendiri tanpa bergantung pada para dewa tersebut.",
+   "total_chapters": 66,
+   "missing_chapters": [],
+   "latest": {
+    "n": 66,
+    "u": "?ch=66",
+    "d": "2026-12-16"
+   },
+   "last3": [
+    {
+     "n": 64,
+     "u": "?ch=64",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 65,
+     "u": "?ch=65",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 66,
+     "u": "?ch=66",
      "d": "2026-12-16"
     }
    ],
