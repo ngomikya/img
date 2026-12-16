@@ -1,5 +1,5 @@
 {
- "total": 428,
+ "total": 429,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -21765,6 +21765,55 @@
     {
      "n": 7,
      "u": "?ch=7",
+     "d": "2026-12-16"
+    }
+   ],
+   "upd": "2026-12-16"
+  },
+  {
+   "slug": "long-way-warrior",
+   "title": "The Long Way of the Warrior",
+   "folder": "komik",
+   "komikup_slug": "the-long-way-of-the-warrior",
+   "mangaupdates": {
+    "series_id": 37864666631,
+    "title": "The Long Way of the Warrior",
+    "matched_title": "The Long Way of the Warrior",
+    "url": "https://www.mangaupdates.com/series/he7n7rb/the-long-way-of-the-warrior",
+    "type": "Manhwa",
+    "year": "2020"
+   },
+   "cover": "https://thumbnail.komiku.org/uploads/manga/the-long-way-of-the-warrior/manga_thumbnail-Manhwa-The-Long-Way-of-the-Warrior.jpeg",
+   "alt_title": "Perjalanan Panjang Sang Pejuang",
+   "genres": [
+    "Adventure",
+    "Drama",
+    "Historical",
+    "Martial Arts",
+    "Seinen"
+   ],
+   "synopsis": "Komik ini mengisahkan tentang perjalanan seorang pejuang muda yang meninggalkan desanya untuk mencari makna sebenarnya dari kekuatan dan keberanian. Dalam perjalanannya, ia menghadapi berbagai rintangan dan bertemu dengan sekutu maupun musuh yang membentuk karakter dan prinsipnya sebagai pejuang sejati. \n\nSelain perjuangannya menghadapi ancaman eksternal, pejuang tersebut juga berjuang melawan konflik batin dan keraguan diri yang memicu pertumbuhan pribadi. Cerita ini menunjukkan bahwa menjadi seorang pejuang bukan hanya soal kehebatan dalam bertarung, tetapi juga soal keteguhan hati dan nilai-nilai yang dipegang teguh sepanjang hidup.",
+   "total_chapters": 143,
+   "missing_chapters": [],
+   "latest": {
+    "n": 145,
+    "u": "?ch=145",
+    "d": "2026-12-16"
+   },
+   "last3": [
+    {
+     "n": 143,
+     "u": "?ch=143",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 144,
+     "u": "?ch=144",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 145,
+     "u": "?ch=145",
      "d": "2026-12-16"
     }
    ],
