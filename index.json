@@ -1,5 +1,5 @@
 {
- "total": 395,
+ "total": 396,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -20138,6 +20138,54 @@
     {
      "n": 35,
      "u": "?ch=35",
+     "d": "2026-12-16"
+    }
+   ],
+   "upd": "2026-12-16"
+  },
+  {
+   "slug": "takou-no-ichigun-gyaru",
+   "title": "Takou no Ichigun Gyaru to Eki no Home de Hajimaru Aoharu",
+   "folder": "komik",
+   "komikup_slug": "takou-no-ichigun-gyaru-to-eki-no-home-de-hajimaru-aoharu",
+   "mangaupdates": {
+    "series_id": 55967840589,
+    "title": "My Youth Begins on a Train Platform With a Top-Tier Gal From Another School",
+    "matched_title": "Takou no Ichigun Gyaru to Eki no Home de Hajimaru Aoharu",
+    "url": "https://www.mangaupdates.com/series/pplt26l/my-youth-begins-on-a-train-platform-with-a-top-tier-gal-from-another-school",
+    "type": "Manga",
+    "year": "2026"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/11/17/20261117193027_fe261ad7f76790f5_7e2b28e8.webp",
+   "alt_title": "Masa Muda Dimulai di Peron Stasiun Bersama Gyaru Paling Populer",
+   "genres": [
+    "Comedy",
+    "Romance",
+    "School",
+    "Shounen"
+   ],
+   "synopsis": "Kehidupan sekolah seorang remaja biasa berubah ketika ia bertemu dengan gyaru paling populer di sekolahnya di peron stasiun. Di balik penampilannya yang percaya diri dan ceria, gadis itu ternyata menyimpan sisi pribadi yang tidak banyak diketahui orang. Pertemuan sederhana tersebut perlahan menjadi awal dari hubungan yang lebih dekat dan penuh kejutan.\n\nSeiring rutinitas menunggu kereta, keduanya mulai berbagi cerita, keresahan, serta momen-momen kecil khas masa sekolah. Di antara salah tingkah, kesalahpahaman, dan perasaan yang tumbuh diam-diam, mereka belajar memahami satu sama lain. Kisah ini menghadirkan romansa remaja yang ringan, hangat, dan dekat dengan nuansa keseharian anak muda.",
+   "total_chapters": 8,
+   "missing_chapters": [],
+   "latest": {
+    "n": 8,
+    "u": "?ch=8",
+    "d": "2026-12-16"
+   },
+   "last3": [
+    {
+     "n": 6,
+     "u": "?ch=6",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 7,
+     "u": "?ch=7",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 8,
+     "u": "?ch=8",
      "d": "2026-12-16"
     }
    ],
