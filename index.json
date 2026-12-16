@@ -1,5 +1,5 @@
 {
- "total": 501,
+ "total": 502,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -25680,6 +25680,55 @@
     {
      "n": 12,
      "u": "?ch=12",
+     "d": "2026-12-16"
+    }
+   ],
+   "upd": "2026-12-16"
+  },
+  {
+   "slug": "ultimate-all-ages",
+   "title": "The Ultimate of All Ages",
+   "folder": "komik",
+   "komikup_slug": "the-ultimate-of-all-ages",
+   "mangaupdates": {
+    "series_id": 45983968973,
+    "title": "Rebirth of the Ultimate Master",
+    "matched_title": "The Ultimate of All Ages",
+    "url": "https://www.mangaupdates.com/series/l4ho1jh/rebirth-of-the-ultimate-master",
+    "type": "Manhua",
+    "year": "2021"
+   },
+   "cover": "https://thumbnail.komiku.org/uploads/manga/the-ultimate-of-all-ages/manga_thumbnail-Manhua-The-Ultimate-of-All-Ages.jpg",
+   "alt_title": "Puncak dari Semua Zaman",
+   "genres": [
+    "Action",
+    "Fantasy",
+    "Historical",
+    "Martial Arts",
+    "Reincarnation"
+   ],
+   "synopsis": "The Ultimate of All Ages mengeksplorasi petualangan seorang protagonis muda yang secara tak sengaja menemukan kekuatan luar biasa yang mengubah hidupnya selamanya. Dalam perjalanannya, dia bertemu dengan berbagai karakter unik dan menghadapi tantangan yang menguji keberanian serta kebijaksanaannya dalam dunia yang penuh misteri dan bahaya. \n\nCerita berfokus pada bagaimana sang tokoh utama berusaha memahami dan mengendalikan kekuatannya, sembari mengungkap rahasia masa lalu yang misterius serta ancaman masa depan yang mengintai. Selain itu, kisah ini juga memperlihatkan dinamika persahabatan dan konflik internal yang berkembang seiring dengan perjalanan waktu.",
+   "total_chapters": 590,
+   "missing_chapters": [],
+   "latest": {
+    "n": 592,
+    "u": "?ch=592",
+    "d": "2026-12-16"
+   },
+   "last3": [
+    {
+     "n": 590,
+     "u": "?ch=590",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 591,
+     "u": "?ch=591",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 592,
+     "u": "?ch=592",
      "d": "2026-12-16"
     }
    ],
