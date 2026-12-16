@@ -1,5 +1,5 @@
 {
- "total": 502,
+ "total": 503,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -25729,6 +25729,55 @@
     {
      "n": 592,
      "u": "?ch=592",
+     "d": "2026-12-16"
+    }
+   ],
+   "upd": "2026-12-16"
+  },
+  {
+   "slug": "love-demon-lord-so",
+   "title": "I Love the Demon Lord So Much That Even My Female Disciples Want to Kill Me",
+   "folder": "komik",
+   "komikup_slug": "i-love-the-demon-lord-so-much-that-even-my-female-disciples-want-to-kill-me",
+   "mangaupdates": {
+    "series_id": 9208244552,
+    "title": "Demon Lord: My Twists With Female Disciples",
+    "matched_title": "I Love the Demon Lord So Much That Even My Female Disciples Want to Kill Me",
+    "url": "https://www.mangaupdates.com/series/48acmyw/demon-lord-my-twists-with-female-disciples",
+    "type": "Manhua",
+    "year": "2024"
+   },
+   "cover": "https://thumbnail.komiku.to/uploads/manga/i-love-the-demon-lord-so-much-that-even-my-female-disciples-want-to-kill-me/manga_thumbnail-Head-I-Love-the-Demon-Lord-So-Much-That-Even-My-Female-Disciples-Want-to-Kill-Me.jpg",
+   "alt_title": "Aku Sangat Mencintai Raja Iblis Hingga Murid Perempuanku Ingin Membunuhku",
+   "genres": [
+    "Action",
+    "Drama",
+    "Fantasy",
+    "Martial Arts",
+    "Shounen"
+   ],
+   "synopsis": "Cerita ini mengisahkan seorang penyihir muda yang tanpa diduga jatuh cinta kepada Raja Iblis, sosok yang dipandang sebagai musuh besar dunia. Meski menyadari risiko besar, perasaan tulusnya membuatnya berani untuk menjalin hubungan rumit yang penuh dengan bahaya dan rahasia.\n\nDi sisi lain, murid-murid perempuannya yang kuat dan setia merasa terancam oleh cinta sang guru pada Raja Iblis, sehingga mereka berusaha menghentikan hubungan tersebut dengan segala cara, menciptakan konflik emosional yang intens dan pertarungan antara kesetiaan dan cinta sejati.",
+   "total_chapters": 152,
+   "missing_chapters": [],
+   "latest": {
+    "n": 152,
+    "u": "?ch=152",
+    "d": "2026-12-16"
+   },
+   "last3": [
+    {
+     "n": 150,
+     "u": "?ch=150",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 151,
+     "u": "?ch=151",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 152,
+     "u": "?ch=152",
      "d": "2026-12-16"
     }
    ],
