@@ -1,5 +1,5 @@
 {
- "total": 583,
+ "total": 584,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -29750,6 +29750,58 @@
     {
      "n": 234,
      "u": "?ch=234",
+     "d": "2026-12-16"
+    }
+   ],
+   "upd": "2026-12-16"
+  },
+  {
+   "slug": "musume-ni-danzai-sareru",
+   "title": "Musume Ni Danzai Sareru Akuyaku Koushaku Ni Tensei Shitemashita ~Akuyaku Muubu o Yameta no ni Nazeka Musume ga Koori No Reijou Ka Suru Ken~",
+   "folder": "komik",
+   "komikup_slug": "musume-ni-danzai-sareru-akuyaku-koushaku-ni-tensei-shitemashita-akuyaku-muubu-o-yameta-no-ni-nazeka-musume-ga-koori-no-reijou-ka-suru-ken",
+   "mangaupdates": {
+    "series_id": 22348079045,
+    "title": "Musume ni Danzai Sareru Akuyaku Koushaku ni Tensei Shitemashita: Akuyaku Move o Yameta noni Nazeka Musume ga \"Koori no Reijou\" Kasuru Ken",
+    "matched_title": "Musume ni Danzai Sareru Akuyaku Koushaku ni Tensei Shitemashita ~Akuyaku Muubu o Yameta no ni Nazeka Musume ga Koori no Reijou Ka Suru Ken~",
+    "url": "https://www.mangaupdates.com/series/a9lgw5h/musume-ni-danzai-sareru-akuyaku-koushaku-ni-tensei-shitemashita-akuyaku-move-o-yameta-noni-nazeka-musume-ga-koori-no-reijou-kasuru-ken",
+    "type": "Manga",
+    "year": "2026"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/05/28/20260528181519_d49aa8e02cc4470d_4a4a898c.jpg",
+   "alt_title": "Aku Bereinkarnasi Menjadi Adipati Penjahat yang Dihukum Putriku ~Sudah Tobat, Tapi Entah Mengapa Putriku Menjadi Nona Es~",
+   "genres": [
+    "Comedy",
+    "Fantasy",
+    "Harem",
+    "Isekai",
+    "Magic",
+    "Monster girls",
+    "Reincarnation",
+    "Shounen"
+   ],
+   "synopsis": "Seorang pria modern tiba-tiba bereinkarnasi sebagai adipati penjahat yang di masa depan akan diadili dan dijatuhi hukuman oleh putrinya sendiri. Berbekal ingatan akan akhir tragis itu, ia memutuskan berhenti total dari aksi jahat, merombak kebijakan wilayah, serta menjadi ayah yang benar-benar hadir. Namun upaya canggungnya justru menimbulkan salah paham di kalangan bangsawan dan rakyat, sementara putrinya tumbuh menjadi sosok berwibawa yang dingin, dijuluki Nona Es.\nSaat intrik politik dan ramalan buruk kembali bermunculan, sang ayah berjuang membalik semua bendera kemalangan tanpa mengulang kesalahan lamanya. Ia menavigasi perebutan kekuasaan, menjaga keamanan wilayah, dan yang paling sulit, mencairkan hati putrinya yang makin tertutup. Humor salah paham, momen wholesome keluarga, dan duel akal para bangsawan berpadu dalam kisah tebusan dosa seorang ayah yang ingin membuktikan bahwa masa depan tidak harus berakhir di ruang pengadilan putrinya.",
+   "total_chapters": 14,
+   "missing_chapters": [],
+   "latest": {
+    "n": 8.1,
+    "u": "?ch=8.1",
+    "d": "2026-12-16"
+   },
+   "last3": [
+    {
+     "n": 7.1,
+     "u": "?ch=7.1",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 7.2,
+     "u": "?ch=7.2",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 8.1,
+     "u": "?ch=8.1",
      "d": "2026-12-16"
     }
    ],
