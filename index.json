@@ -1,5 +1,5 @@
 {
- "total": 564,
+ "total": 565,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -28827,6 +28827,55 @@
     {
      "n": 429,
      "u": "?ch=429",
+     "d": "2026-12-16"
+    }
+   ],
+   "upd": "2026-12-16"
+  },
+  {
+   "slug": "shinsoo-kindergarten",
+   "title": "Shinsoo Kindergarten",
+   "folder": "komik",
+   "komikup_slug": "shinsoo-kindergarten",
+   "mangaupdates": {
+    "series_id": 5678506746,
+    "title": "Kindergarten for Divine Beasts",
+    "matched_title": "Shinsoo Kindergarten",
+    "url": "https://www.mangaupdates.com/series/2lwu3ui/kindergarten-for-divine-beasts",
+    "type": "Manhwa",
+    "year": "2025"
+   },
+   "cover": "https://thumbnail.komiku.org/img/upload/shinsoo_kindergarten/img_682d58bcd9b635.29180067.jpg",
+   "alt_title": "Taman Kanak-Kanak Shinsoo",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Comedy",
+    "Drama",
+    "Fantasy"
+   ],
+   "synopsis": "Shinsoo Kindergarten mengikuti kisah seorang guru muda yang penuh semangat, menghadapi tantangan dan petualangan sehari-hari bersama anak-anak di taman kanak-kanak. Dalam perjalanan ini, ia belajar tentang pentingnya kesabaran, kreativitas, dan membangun hubungan yang kuat dengan murid-muridnya. \n\nSambil menjelajahi dinamika kehidupan sekolah, berbagai kejadian lucu dan momen mengharukan turut mewarnai cerita, memperlihatkan betapa berharga dan serunya dunia anak-anak. Komik ini memperlihatkan sisi menyentuh dari pendidikan dan persahabatan yang berkembang di lingkungan taman kanak-kanak tersebut.",
+   "total_chapters": 92,
+   "missing_chapters": [],
+   "latest": {
+    "n": 92,
+    "u": "?ch=92",
+    "d": "2026-12-16"
+   },
+   "last3": [
+    {
+     "n": 90,
+     "u": "?ch=90",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 91,
+     "u": "?ch=91",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 92,
+     "u": "?ch=92",
      "d": "2026-12-16"
     }
    ],
