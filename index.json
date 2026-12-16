@@ -1,5 +1,5 @@
 {
- "total": 536,
+ "total": 537,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -27476,6 +27476,54 @@
     {
      "n": 34,
      "u": "?ch=34",
+     "d": "2026-12-16"
+    }
+   ],
+   "upd": "2026-12-16"
+  },
+  {
+   "slug": "sss-level-paladin-who",
+   "title": "SSS-level Paladin Who Breaks All Logic",
+   "folder": "komik",
+   "komikup_slug": "sss-level-paladin-who-breaks-all-logic",
+   "mangaupdates": {
+    "series_id": 17590636149,
+    "title": "The SSS-Rank Paladin Who Breaks All Rules",
+    "matched_title": "SSS-Level Paladin Who Breaks All Logic",
+    "url": "https://www.mangaupdates.com/series/82x0dpx/the-sss-rank-paladin-who-breaks-all-rules",
+    "type": "Manhua",
+    "year": "2024"
+   },
+   "cover": "https://thumbnail.komiku.org/uploads/manga/sss-level-paladin-who-breaks-all-logic/manga_thumbnail-Head-SSS-level-Paladin-Who-Breaks-All-Logic.jpg",
+   "alt_title": "Paladin Level SSS yang Menghancurkan Semua Logika",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy",
+    "Game"
+   ],
+   "synopsis": "Cerita ini mengikuti perjalanan seorang paladin yang memiliki kekuatan luar biasa di level SSS yang tidak masuk akal oleh logika dunia tempatnya berada. Ia menjalani misi-misi berbahaya dengan kemampuan yang melampaui batas manusia biasa, menghadapi musuh dan tantangan yang bahkan para petualang terbaik pun takut untuk menyelesaikannya. Namun, kehebatan paladin ini sering kali menimbulkan keheranan dan konflik karena metode dan kekuatannya yang unik dan tidak konvensional.\n\nDalam perjalanannya, paladin ini bertemu dengan berbagai karakter yang memperkaya pengalamannya baik dalam pertempuran maupun kehidupan. Ia harus belajar untuk menyeimbangkan kekuatannya dengan kebijaksanaan dan nilai-nilai kemanusiaan agar tidak kehilangan jati dirinya. Konflik dan intrik yang muncul dari dunia fantasi ini memberikan warna unik dalam cerita yang penuh aksi dan drama ini.",
+   "total_chapters": 187,
+   "missing_chapters": [],
+   "latest": {
+    "n": 187,
+    "u": "?ch=187",
+    "d": "2026-12-16"
+   },
+   "last3": [
+    {
+     "n": 185,
+     "u": "?ch=185",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 186,
+     "u": "?ch=186",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 187,
+     "u": "?ch=187",
      "d": "2026-12-16"
     }
    ],
