@@ -1,5 +1,5 @@
 {
- "total": 515,
+ "total": 516,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -26360,6 +26360,54 @@
     {
      "n": 80,
      "u": "?ch=80",
+     "d": "2026-12-16"
+    }
+   ],
+   "upd": "2026-12-16"
+  },
+  {
+   "slug": "kajidaikou-no-arbeit-wo",
+   "title": "Kajidaikou no Arbeit wo Hajimetara Gakuen Ichi no Bishoujo no Kazoku ni Kiniirarechaimashita",
+   "folder": "komik",
+   "komikup_slug": "kajidaikou-no-arbeit-wo-hajimetara-gakuen-ichi-no-bishoujo-no-kazoku-ni-kiniirarechaimashita",
+   "mangaupdates": {
+    "series_id": 32019672010,
+    "title": "Kajidaikou no Arbeit o Hajimetara Gakuen Ichi no Bishoujo no Kazoku ni Kiniirarechaimashita.",
+    "matched_title": "Kajidaikou no Arbeit wo Hajimetara Gakuen Ichi no Bishoujo no Kazoku ni Kiniirarechaimashita",
+    "url": "https://www.mangaupdates.com/series/epjop1m/kajidaikou-no-arbeit-o-hajimetara-gakuen-ichi-no-bishoujo-no-kazoku-ni-kiniirarechaimashita",
+    "type": "Manga",
+    "year": "2024"
+   },
+   "cover": "https://thumbnail.komiku.org/img/upload/kajidaikou_no_arbeit_wo_hajimetara_gakuen_ichi/img_683fee96d1f879.24661209.png",
+   "alt_title": "Mulai Kerja Paruh Waktu di Klub Masa Lalu dan Terpilih Jadi Keluarga Gadis Cantik Terpopuler di Sekolah",
+   "genres": [
+    "Comedy",
+    "Romance",
+    "School life",
+    "Slice of Life"
+   ],
+   "synopsis": "Cerita ini mengikuti perjalanan seorang siswa SMA yang memulai pekerjaan paruh waktu di sebuah klub masa lalu yang unik. Tanpa disangka, ia menemukan dirinya dekat dengan gadis paling populer di sekolah yang ternyata menganggapnya sebagai bagian dari keluarganya. Hubungan yang terjalin membawa berbagai dinamika dan tantangan antara tokoh utama dengan teman-teman dan keluarga gadis tersebut.\n\nSeiring waktu berjalan, kedekatan mereka berkembang menjadi ikatan yang hangat dan penuh kepercayaan. Namun, harus ada keseimbangan yang dijaga antara tanggung jawab pekerjaan, kehidupan sekolah, dan perasaan yang mulai muncul. Komik ini menampilkan sisi drama, komedi, dan romansa yang mampu menarik perhatian pembaca muda secara menyenangkan dan bermakna.",
+   "total_chapters": 23,
+   "missing_chapters": [],
+   "latest": {
+    "n": 18.5,
+    "u": "?ch=18.5",
+    "d": "2026-12-16"
+   },
+   "last3": [
+    {
+     "n": 17,
+     "u": "?ch=17",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 18,
+     "u": "?ch=18",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 18.5,
+     "u": "?ch=18.5",
      "d": "2026-12-16"
     }
    ],
