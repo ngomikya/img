@@ -1,5 +1,5 @@
 {
- "total": 457,
+ "total": 458,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -23478,6 +23478,54 @@
     {
      "n": 151,
      "u": "?ch=151",
+     "d": "2026-12-16"
+    }
+   ],
+   "upd": "2026-12-16"
+  },
+  {
+   "slug": "entomologist-sichuan-tang-clan",
+   "title": "Entomologist in Sichuan Tang Clan",
+   "folder": "komik",
+   "komikup_slug": "entomologist-in-sichuan-tang-clan",
+   "mangaupdates": {
+    "series_id": 28528306452,
+    "title": "The Sichuan Tang Clan's Entomologist",
+    "matched_title": "Entomologist in Sichuan Tang Clan",
+    "url": "https://www.mangaupdates.com/series/d3t0m50/the-sichuan-tang-clan-s-entomologist",
+    "type": "Manhwa",
+    "year": "2024"
+   },
+   "cover": "https://thumbnail.komiku.org/uploads/manga/entomologist-in-sichuan-tang-clan/manga_thumbnail-A2-Entomologist-in-Sichuan-Tang-Clan.jpg",
+   "alt_title": "Ahli Entomologi di Klán Tang Sichuan",
+   "genres": [
+    "Action",
+    "Fantasy",
+    "Martial Arts",
+    "Reincarnation"
+   ],
+   "synopsis": "Komik ini mengisahkan petualangan seorang ahli entomologi muda yang melakukan penelitian di pegunungan Sichuan. Dia menemukan berbagai spesies serangga langka serta rahasia ekosistem lokal yang belum pernah terungkap sebelumnya. Dengan keahliannya, ia berusaha menjaga keseimbangan alam dan mengedukasi masyarakat sekitar tentang pentingnya konservasi. Selain tantangan ilmiah, ia juga menghadapi konflik personal dan dinamika budaya di komunitas Tang Clan.\n\nSeiring berjalannya waktu, ia menjalin hubungan erat dengan penduduk setempat, yang membantu memperdalam pemahamannya tentang keanekaragaman hayati di daerah tersebut. Cerita ini mengangkat tema tentang kecintaan terhadap alam, pentingnya penelitian ilmiah, dan bagaimana kolaborasi antar manusia dapat menjaga kelangsungan hidup lingkungan sekitar. Komik ini memberikan perspektif unik tentang dunia serangga yang memukau sekaligus menegaskan nilai pelestarian alam.",
+   "total_chapters": 118,
+   "missing_chapters": [],
+   "latest": {
+    "n": 118,
+    "u": "?ch=118",
+    "d": "2026-12-16"
+   },
+   "last3": [
+    {
+     "n": 116,
+     "u": "?ch=116",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 117,
+     "u": "?ch=117",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 118,
+     "u": "?ch=118",
      "d": "2026-12-16"
     }
    ],
