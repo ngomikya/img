@@ -1,5 +1,5 @@
 {
- "total": 447,
+ "total": 448,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -22741,6 +22741,55 @@
     {
      "n": 147,
      "u": "?ch=147",
+     "d": "2026-12-16"
+    }
+   ],
+   "upd": "2026-12-16"
+  },
+  {
+   "slug": "gal-yome-no-himitsu",
+   "title": "Gal Yome no Himitsu",
+   "folder": "komik",
+   "komikup_slug": "gal-yome-no-himitsu",
+   "mangaupdates": {
+    "series_id": 62134222149,
+    "title": "Gal Yome no Himitsu",
+    "matched_title": "Gal Yome no Himitsu",
+    "url": "https://www.mangaupdates.com/series/sjl40n9/gal-yome-no-himitsu",
+    "type": "Manga",
+    "year": "2023"
+   },
+   "cover": "https://thumbnail.komiku.org/uploads/manga/gal-yome-no-himitsu/manga_thumbnail-Head-Gal-Yome-no-Himitsu.jpg",
+   "alt_title": "Rahasia Istri Cantikku",
+   "genres": [
+    "Adult",
+    "Comedy",
+    "Ecchi",
+    "Romance",
+    "Seinen"
+   ],
+   "synopsis": "Komik ini berkisah tentang kehidupan sehari-hari seorang pria muda yang tiba-tiba menikah dengan seorang wanita cantik yang penuh misteri. Hubungan mereka awalnya terjalin dari perjodohan keluarga, namun seiring waktu pria tersebut mulai menyelami kepribadian istrinya yang jauh dari yang terlihat di permukaan. Rahasia-rahasia kecil yang disembunyikan sang istri membuat hubungan mereka penuh dinamika dan kejutan.\n\nDalam perjalanan cerita, berbagai konflik dan kejadian lucu hingga dramatis mewarnai kehidupan pasangan ini. Si pria harus belajar memahami dan menerima sisi lain dari istrinya sembari mengatasi berbagai tekanan dari lingkungan sekitar. Kebersamaan mereka menjadi ujian bagi komitmen dan kepercayaan yang terjalin dalam pernikahan mereka yang unik ini.",
+   "total_chapters": 76,
+   "missing_chapters": [],
+   "latest": {
+    "n": 73,
+    "u": "?ch=73",
+    "d": "2026-12-16"
+   },
+   "last3": [
+    {
+     "n": 71,
+     "u": "?ch=71",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 72,
+     "u": "?ch=72",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 73,
+     "u": "?ch=73",
      "d": "2026-12-16"
     }
    ],
