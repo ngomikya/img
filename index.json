@@ -1,5 +1,5 @@
 {
- "total": 446,
+ "total": 447,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -22690,6 +22690,57 @@
     {
      "n": 270,
      "u": "?ch=270",
+     "d": "2026-12-16"
+    }
+   ],
+   "upd": "2026-12-16"
+  },
+  {
+   "slug": "reincarnated-escort-warrior",
+   "title": "Reincarnated Escort Warrior",
+   "folder": "komik",
+   "komikup_slug": "reincarnated-escort-warrior",
+   "mangaupdates": {
+    "series_id": 71203953321,
+    "title": "The Reincarnated Armed Escort",
+    "matched_title": "Reincarnated Escort Warrior",
+    "url": "https://www.mangaupdates.com/series/wpkzu09/the-reincarnated-armed-escort",
+    "type": "Manhwa",
+    "year": "2022"
+   },
+   "cover": "https://thumbnail.komiku.org/uploads/manga/reincarnated-escort-warrior/manga_thumbnail-Manhwa-Reincarnated-Escort-Warrior.jpg",
+   "alt_title": "Pejuang Pendamping yang Bereinkarnasi",
+   "genres": [
+    "Action",
+    "Drama",
+    "Fantasy",
+    "Historical",
+    "Martial Arts",
+    "Reincarnation",
+    "Shounen"
+   ],
+   "synopsis": "Komik ini mengisahkan seorang pria yang bereinkarnasi ke dunia lain dengan peran sebagai pengawal dan pendamping seorang pahlawan. Di dunia baru ini, ia harus menggunakan kemampuan dan pengalamannya dari kehidupan sebelumnya untuk melindungi serta membantu pahlawan tersebut menghadapi berbagai tantangan berbahaya yang mengancam keselamatan mereka.\n\nSepanjang petualangannya, sang pengawal tidak hanya belajar tentang dunia baru yang penuh dengan sihir dan makhluk magis, tetapi juga menemukan arti persahabatan dan pengorbanan sejati. Cerita ini membawa pembaca menyelami perjuangan dan pertumbuhan karakter utama dalam menghadapi konflik yang kompleks dan pengkhianatan yang mengejutkan.",
+   "total_chapters": 146,
+   "missing_chapters": [],
+   "latest": {
+    "n": 147,
+    "u": "?ch=147",
+    "d": "2026-12-16"
+   },
+   "last3": [
+    {
+     "n": 145,
+     "u": "?ch=145",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 146,
+     "u": "?ch=146",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 147,
+     "u": "?ch=147",
      "d": "2026-12-16"
     }
    ],
