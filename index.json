@@ -1,5 +1,5 @@
 {
- "total": 435,
+ "total": 436,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -22102,6 +22102,55 @@
     {
      "n": 6,
      "u": "?ch=6",
+     "d": "2026-12-16"
+    }
+   ],
+   "upd": "2026-12-16"
+  },
+  {
+   "slug": "dungeon-de-tatakaitsuzukete-20",
+   "title": "Dungeon de Tatakaitsuzukete 20-nen no Doutei Yuusha, Chijou ni Modottara Danjoubi 1:1000 no Sekai Datta",
+   "folder": "komik",
+   "komikup_slug": "dungeon-de-tatakaitsuzukete-20-nen-no-doutei-yuusha-chijou-ni-modottara-danjoubi-11000-no-sekai-datta",
+   "mangaupdates": {
+    "series_id": 55958825574,
+    "title": "Dungeon de Tatakaitsuzukete 20-nen no Doutei Yuusha, Chijou ni Modottara Danjoubi 1:1000 no Sekai Datta",
+    "matched_title": "Dungeon de Tatakaitsuzukete 20-nen no Doutei Yuusha, Chijou ni Modottara Danjoubi 1:1000 no Sekai Datta",
+    "url": "https://www.mangaupdates.com/series/ppgfu5i/dungeon-de-tatakaitsuzukete-20-nen-no-doutei-yuusha-chijou-ni-modottara-danjoubi-1-1000-no-sekai-datta",
+    "type": "Manga",
+    "year": "2026"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/04/24/20260424004521_05fea923f3b503fc_f678fa57.jpg",
+   "alt_title": "Pahlawan Perjaka yang 20 Tahun Bertarung di Dungeon, Saat Kembali ke Permukaan Ternyata Dunia Berasio Pria:Wanita 1:1000",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy",
+    "Harem",
+    "Shounen"
+   ],
+   "synopsis": "Selama dua dekade, sang pahlawan menghabiskan hidupnya bertarung tanpa henti di kedalaman dungeon. Ia menahan diri dari dunia luar, mengasah skill sampai level absurd, dan bertahan hanya dengan tujuan menyelesaikan misi. Namun ketika akhirnya kembali ke permukaan, ia mendapati realitas yang tak terduga: rasio gender berubah drastis menjadi pria:wanita 1:1000, membuat dirinya yang langka langsung jadi pusat perhatian semua pihak.\nDi tengah euforia dan kehebohan, pahlawan yang polos soal hubungan manusia harus menavigasi undangan dari guild, proposal dari bangsawan, hingga perebutan pengaruh antarkota. Ia berusaha tetap waras, menata ulang hidup, dan menentukan batasan di dunia yang mendadak menempatkannya di puncak hirarki sosial. Antara panggilan bertarung, tanggung jawab moral, dan kebebasan pribadi, ia harus memilih jalan yang tidak hanya menyelamatkan orang lain, tapi juga dirinya sendiri.",
+   "total_chapters": 21,
+   "missing_chapters": [],
+   "latest": {
+    "n": 8.4,
+    "u": "?ch=8.4",
+    "d": "2026-12-16"
+   },
+   "last3": [
+    {
+     "n": 8.2,
+     "u": "?ch=8.2",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 8.3,
+     "u": "?ch=8.3",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 8.4,
+     "u": "?ch=8.4",
      "d": "2026-12-16"
     }
    ],
