@@ -1,5 +1,5 @@
 {
- "total": 372,
+ "total": 373,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -19026,6 +19026,55 @@
     {
      "n": 3,
      "u": "?ch=3",
+     "d": "2026-12-16"
+    }
+   ],
+   "upd": "2026-12-16"
+  },
+  {
+   "slug": "became-target-harem-another",
+   "title": "I Became the Target of the Harem in Another World",
+   "folder": "komik",
+   "komikup_slug": "i-became-the-target-of-the-harem-in-another-world",
+   "mangaupdates": {
+    "series_id": 35509845245,
+    "title": "All Intruders Crave Me",
+    "matched_title": "I Became the Target of the Harem in Another World",
+    "url": "https://www.mangaupdates.com/series/gb9n7y5/all-intruders-crave-me",
+    "type": "Manhua",
+    "year": "2024"
+   },
+   "cover": "https://thumbnail.komiku.org/uploads/manga/i-became-the-target-of-the-harem-in-another-world/manga_thumbnail-A2-I-Became-the-Target-of-the-Harem-in-Another-World.jpg",
+   "alt_title": "Aku Menjadi Sasaran Harem di Dunia Lain",
+   "genres": [
+    "Drama",
+    "Ecchi",
+    "Fantasy",
+    "Harem",
+    "Shounen"
+   ],
+   "synopsis": "Cerita ini mengikuti petualangan seorang pemuda yang terbangun di dunia lain dengan kemampuan unik yang membuatnya menjadi pusat perhatian banyak perempuan. Dia harus menavigasi hubungan rumit dan dinamika sosial di dunia baru ini sambil menghadapi berbagai tantangan dan ancaman yang datang. Meski awalnya kebingungan, dia mulai menerima perannya dan memahami pentingnya koneksi yang terjalin dalam perjalanan hidupnya. Keberadaan harem ini bukan hanya soal cinta tetapi juga tentang kekuatan, kepercayaan, dan persahabatan yang tumbuh di tengah situasi luar biasa.\n\nSeiring waktu berjalan, sang protagonis mulai menggali misteri dunia lain tempat dia berada. Berbagai karakter menarik dan berbagai latar belakang bergabung dalam kisah ini, memberikan warna dan kedalaman tersendiri. Dengan keuletan dan kecerdasannya, ia mencoba menjaga kedamaian di antara mereka yang mengelilinginya sekaligus mencari jalan pulang atau setidaknya tujuan pasti dalam dunia yang asing tersebut.",
+   "total_chapters": 51,
+   "missing_chapters": [],
+   "latest": {
+    "n": 55,
+    "u": "?ch=55",
+    "d": "2026-12-16"
+   },
+   "last3": [
+    {
+     "n": 53,
+     "u": "?ch=53",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 54,
+     "u": "?ch=54",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 55,
+     "u": "?ch=55",
      "d": "2026-12-16"
     }
    ],
