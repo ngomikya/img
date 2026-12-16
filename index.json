@@ -1,5 +1,5 @@
 {
- "total": 526,
+ "total": 527,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -26990,6 +26990,55 @@
     {
      "n": 56,
      "u": "?ch=56",
+     "d": "2026-12-16"
+    }
+   ],
+   "upd": "2026-12-16"
+  },
+  {
+   "slug": "undead-unluck",
+   "title": "Undead Unluck",
+   "folder": "komik",
+   "komikup_slug": "undead-unluck",
+   "mangaupdates": {
+    "series_id": 6376149234,
+    "title": "Undead Unluck",
+    "matched_title": "Undead Unluck",
+    "url": "https://www.mangaupdates.com/series/2xg708i/undead-unluck",
+    "type": "Manga",
+    "year": "2020"
+   },
+   "cover": "https://thumbnail.komiku.org/uploads/manga/undead-unluck/manga_thumbnail-Manga-Undead-Unluck.jpg",
+   "alt_title": "Mayat Hidup dan Keberuntungan",
+   "genres": [
+    "Action",
+    "Comedy",
+    "Sci-fi",
+    "Shounen",
+    "Supernatural"
+   ],
+   "synopsis": "Undead Unluck menceritakan tentang Fushi Usuko yang memiliki kutukan kematian setiap kali disentuh orang lain. Hidupnya yang penuh kesialan berubah saat bertemu dengan Andy, seorang pria abadi yang ingin mengakhiri hidupnya dengan alasan tertentu. Bersama-sama mereka bergabung dengan kelompok LLP yang beranggotakan orang-orang dengan kemampuan unik, bertujuan untuk menghadapi ancaman besar yang mengancam dunia.\n\nDalam perjalanan mereka, Fushi dan Andy menghadapi banyak tantangan dari musuh-musuh yang ingin memanfaatkan kekuatan mereka. Kisah ini menggabungkan aksi intens, humor gelap, dan kisah persahabatan yang kuat sambil mengungkap rahasia dunia paralel dan makna hidup serta kematian melalui karakter-karakter yang kompleks dan penuh warna.",
+   "total_chapters": 90,
+   "missing_chapters": [],
+   "latest": {
+    "n": 90,
+    "u": "?ch=90",
+    "d": "2026-12-16"
+   },
+   "last3": [
+    {
+     "n": 88,
+     "u": "?ch=88",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 89,
+     "u": "?ch=89",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 90,
+     "u": "?ch=90",
      "d": "2026-12-16"
     }
    ],
