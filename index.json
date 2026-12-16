@@ -1,5 +1,5 @@
 {
- "total": 442,
+ "total": 443,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -22435,6 +22435,54 @@
     {
      "n": 300,
      "u": "?ch=300",
+     "d": "2026-12-16"
+    }
+   ],
+   "upd": "2026-12-16"
+  },
+  {
+   "slug": "unbeknownst-am-secretly-dating",
+   "title": "Unbeknownst to Me, I am Secretly Dating the Emperor",
+   "folder": "komik",
+   "komikup_slug": "unbeknownst-to-me-i-am-secretly-dating-the-emperor",
+   "mangaupdates": {
+    "series_id": 25007446755,
+    "title": "Unbeknownst to Me, I Am Secretly Dating the Emperor",
+    "matched_title": "Unbeknownst to Me, I Am Secretly Dating the Emperor",
+    "url": "https://www.mangaupdates.com/series/bhksder/unbeknownst-to-me-i-am-secretly-dating-the-emperor",
+    "type": "Manhwa",
+    "year": "2026"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/05/30/20260530100006_06f885e734275c06_bdc3cc21.jpg",
+   "alt_title": "Tanpa Sadar, Aku Diam-diam Berpacaran dengan Kaisar",
+   "genres": [
+    "Comedy",
+    "Fantasy",
+    "Josei",
+    "Romance"
+   ],
+   "synopsis": "Eliane hanya ingin hidup tenang sebagai arsiparis istana yang jarang terlihat. Di luar jam kerja, ia berpacaran dengan pria kalem bernama Cian yang selalu datang tanpa pengawal, suka menyamar dengan jubah lusuh, dan paham betul seluk-beluk protokol istana. Saat serangkaian insiden aneh muncul—penjaga yang tiba-tiba memberi hormat, cincin berukir lambang kekaisaran, hingga pintu istana yang terbuka untuk mereka berdua—Eliane mulai curiga. Tanpa ia sadari, ia sudah terlalu jauh jatuh cinta pada seseorang yang jelas bukan rakyat biasa. Ketika upaya pembunuhan terhadap kaisar mengguncang ibu kota, potongan puzzle itu akhirnya mengarah pada satu kebenaran yang sulit diterima.\nMengetahui siapa Cian sebenarnya membuat Eliane terseret ke arus politik yang tak ia pilih. Para bangsawan menuntut jawaban, faksi lawan memanfaatkan rumor, dan keamanan istana menilai Eliane sebagai celah berbahaya. Di tengah tekanan, Cian menawarkan kejujuran penuh sekaligus meminta kepercayaan terakhir. Eliane harus memutuskan apakah ia akan tetap menjadi rahasia terindah sang kaisar atau berdiri di sampingnya secara terbuka, dengan segala konsekuensinya. Perjalanan mereka menguji batas antara cinta yang personal dan tanggung jawab yang publik, diakhiri dengan keberanian untuk menulis aturan mereka sendiri.",
+   "total_chapters": 52,
+   "missing_chapters": [],
+   "latest": {
+    "n": 52,
+    "u": "?ch=52",
+    "d": "2026-12-16"
+   },
+   "last3": [
+    {
+     "n": 50,
+     "u": "?ch=50",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 51,
+     "u": "?ch=51",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 52,
+     "u": "?ch=52",
      "d": "2026-12-16"
     }
    ],
