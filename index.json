@@ -1,5 +1,5 @@
 {
- "total": 531,
+ "total": 532,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -27239,6 +27239,54 @@
     {
      "n": 130,
      "u": "?ch=130",
+     "d": "2026-12-16"
+    }
+   ],
+   "upd": "2026-12-16"
+  },
+  {
+   "slug": "100-curses-illeston-mansion",
+   "title": "The 100 Curses of Illeston Mansion",
+   "folder": "komik",
+   "komikup_slug": "the-100-curses-of-illeston-mansion",
+   "mangaupdates": {
+    "series_id": 69733556034,
+    "title": "The 100 Curses of Illeston Manor",
+    "matched_title": "The 100 Curses of Illeston Mansion",
+    "url": "https://www.mangaupdates.com/series/w19k476/the-100-curses-of-illeston-manor",
+    "type": "Manhwa",
+    "year": "2025"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/09/06/20260906003025_9878f0a71fbbd2a2_a5599138.png",
+   "alt_title": "100 Kutukan Rumah Besar Illeston",
+   "genres": [
+    "Fantasy",
+    "Horror",
+    "Josei",
+    "Romance"
+   ],
+   "synopsis": "-\n\n-",
+   "total_chapters": 59,
+   "missing_chapters": [],
+   "latest": {
+    "n": 59,
+    "u": "?ch=59",
+    "d": "2026-12-16"
+   },
+   "last3": [
+    {
+     "n": 57,
+     "u": "?ch=57",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 58,
+     "u": "?ch=58",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 59,
+     "u": "?ch=59",
      "d": "2026-12-16"
     }
    ],
