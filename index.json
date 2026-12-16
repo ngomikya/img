@@ -1,5 +1,5 @@
 {
- "total": 597,
+ "total": 598,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -30425,6 +30425,56 @@
     {
      "n": 3,
      "u": "?ch=3",
+     "d": "2026-12-16"
+    }
+   ],
+   "upd": "2026-12-16"
+  },
+  {
+   "slug": "offering-kimchi-cup-noodles",
+   "title": "Offering Kimchi Cup Noodles to the Gods' Group Chat",
+   "folder": "komik",
+   "komikup_slug": "offering-kimchi-cup-noodles-to-the-gods-group-chat",
+   "mangaupdates": {
+    "series_id": 25449620284,
+    "title": "I Offered Kimchi Bowl Noodles to the Gods' Group Chat",
+    "matched_title": "Offering Kimchi Cup Noodles to the Gods' Group Chat",
+    "url": "https://www.mangaupdates.com/series/bow1oos/i-offered-kimchi-bowl-noodles-to-the-gods-group-chat",
+    "type": "Manhwa",
+    "year": "2026"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/09/24/20260924021513_b9b57d6616260268_abafa0d9.webp",
+   "alt_title": "Menawarkan Mi Cup Kimchi di Grup Chat Para Dewa",
+   "genres": [
+    "Comedy",
+    "Cooking",
+    "Fantasy",
+    "Isekai",
+    "Slice of Life",
+    "Webtoons"
+   ],
+   "synopsis": "Seorang pemuda biasa tanpa sengaja masuk ke dalam grup chat yang berisi para dewa dari berbagai mitologi. Mengira percakapan itu hanya lelucon atau komunitas daring yang aneh, ia mencoba mengirimkan mi cup rasa kimchi sebagai persembahan sederhana. Di luar dugaan, para dewa benar-benar menerima makanan tersebut dan menganggapnya sebagai hidangan langka dari dunia manusia.\n\nSejak saat itu, mi instan, camilan, dan berbagai makanan modern menjadi alat tawar yang mengubah hidupnya. Setiap persembahan mendatangkan bantuan, perlindungan, atau kekuatan khusus, tetapi juga membuatnya terseret ke dalam urusan para dewa yang penuh konflik. Dengan memanfaatkan kecerdikan dan pengetahuan masa kini, ia harus bertahan sambil mencari tahu alasan dirinya dipilih oleh grup chat tersebut.",
+   "total_chapters": 16,
+   "missing_chapters": [],
+   "latest": {
+    "n": 16,
+    "u": "?ch=16",
+    "d": "2026-12-16"
+   },
+   "last3": [
+    {
+     "n": 14,
+     "u": "?ch=14",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 15,
+     "u": "?ch=15",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 16,
+     "u": "?ch=16",
      "d": "2026-12-16"
     }
    ],
