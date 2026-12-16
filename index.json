@@ -1,5 +1,5 @@
 {
- "total": 436,
+ "total": 437,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -22151,6 +22151,54 @@
     {
      "n": 8.4,
      "u": "?ch=8.4",
+     "d": "2026-12-16"
+    }
+   ],
+   "upd": "2026-12-16"
+  },
+  {
+   "slug": "teisou-gyakuten-sekai-nara",
+   "title": "Teisou Gyakuten Sekai Nara Moteru to Omotte Itara",
+   "folder": "komik",
+   "komikup_slug": "teisou-gyakuten-sekai-nara-moteru-to-omotte-itara",
+   "mangaupdates": {
+    "series_id": 10505149037,
+    "title": "Teisou Gyakuten Sekai Nara Moteru to Omotte Itara",
+    "matched_title": "Teisou Gyakuten Sekai Nara Moteru to Omotte Itara",
+    "url": "https://www.mangaupdates.com/series/4tqhsvh/teisou-gyakuten-sekai-nara-moteru-to-omotte-itara",
+    "type": "Manga",
+    "year": "2025"
+   },
+   "cover": "https://thumbnail.komiku.org/img/upload/teisou_gyakuten_sekai_nara_moteru_to_omotte_itara/img_69369260d8fff9.87711596.jpg",
+   "alt_title": "Aku Pikir Bakal Populer di Dunia yang Terbalik Setelah Penahanan",
+   "genres": [
+    "Comedy",
+    "Harem",
+    "Romance",
+    "Slice of Life"
+   ],
+   "synopsis": "Cerita ini mengikuti perjalanan seorang pemuda yang tiba-tiba terlempar ke dalam dunia yang berbeda, di mana sistem sosial dan kekuasaan berjalan berlawanan dengan dunia aslinya. Dengan harapan bisa menjadi populer dan diterima di dunia baru tersebut, dia mencoba menyesuaikan diri sambil menghadapi berbagai tantangan dan intrik yang ada.\n\nNamun, kenyataan membuktikan bahwa dunia tersebut penuh dengan tipu daya dan konflik yang rumit. Dalam usahanya untuk bertahan dan meraih posisi yang diinginkan, protagonis harus mengungkap rahasia di balik sistem penahanan dunia itu dan memutar strategi agar bisa sukses dan mendapatkan tempat di masyarakat yang baru baginya.",
+   "total_chapters": 17,
+   "missing_chapters": [],
+   "latest": {
+    "n": 11.1,
+    "u": "?ch=11.1",
+    "d": "2026-12-16"
+   },
+   "last3": [
+    {
+     "n": 10.1,
+     "u": "?ch=10.1",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 10.2,
+     "u": "?ch=10.2",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 11.1,
+     "u": "?ch=11.1",
      "d": "2026-12-16"
     }
    ],
