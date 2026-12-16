@@ -1,5 +1,5 @@
 {
- "total": 426,
+ "total": 427,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -21666,6 +21666,55 @@
     {
      "n": 127,
      "u": "?ch=127",
+     "d": "2026-12-16"
+    }
+   ],
+   "upd": "2026-12-16"
+  },
+  {
+   "slug": "risou-no-kanojo",
+   "title": "Risou no Kanojo",
+   "folder": "komik",
+   "komikup_slug": "risou-no-kanojo",
+   "mangaupdates": {
+    "series_id": 20467619145,
+    "title": "Risou no Kanojo",
+    "matched_title": "Risou no Kanojo",
+    "url": "https://www.mangaupdates.com/series/9ehw409/risou-no-kanojo",
+    "type": "Manga",
+    "year": "2024"
+   },
+   "cover": "https://thumbnail.komiku.org/img/upload/risou_no_kanojo/img_685cfc1f94f948.20168364.jpg",
+   "alt_title": "Pacar Impian",
+   "genres": [
+    "Adult",
+    "Comedy",
+    "Ecchi",
+    "Romance",
+    "Slice of Life"
+   ],
+   "synopsis": "Cerita ini mengisahkan seorang pria muda yang secara tak sengaja bertemu dengan wanita sempurnanya dalam sebuah kencan yang tak terlupakan. Seiring waktu berjalan, hubungan mereka menghadapi berbagai tantangan yang menguji ketulusan dan kekuatan cinta mereka. Mereka belajar banyak tentang arti kepercayaan dan pengorbanan di tengah dunia yang penuh ketidakpastian.\n\nKomik ini menampilkan perkembangan karakter yang mendalam serta interaksi penuh emosi antara tokoh utama. Dengan latar belakang kehidupan sehari-hari yang realistis, kisah ini mengajak pembaca memahami bagaimana cinta sejati dapat tumbuh meskipun keadaan tidak selalu berjalan mulus.",
+   "total_chapters": 30,
+   "missing_chapters": [],
+   "latest": {
+    "n": 30.5,
+    "u": "?ch=30.5",
+    "d": "2026-12-16"
+   },
+   "last3": [
+    {
+     "n": 29,
+     "u": "?ch=29",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 30,
+     "u": "?ch=30",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 30.5,
+     "u": "?ch=30.5",
      "d": "2026-12-16"
     }
    ],
