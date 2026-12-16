@@ -1,5 +1,5 @@
 {
- "total": 476,
+ "total": 477,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -24398,6 +24398,53 @@
     {
      "n": 66,
      "u": "?ch=66",
+     "d": "2026-12-16"
+    }
+   ],
+   "upd": "2026-12-16"
+  },
+  {
+   "slug": "martial-god-regressed-level",
+   "title": "Martial God Regressed to Level 2",
+   "folder": "komik",
+   "komikup_slug": "martial-god-regressed-to-level-2",
+   "mangaupdates": {
+    "series_id": 25821490516,
+    "title": "The Martial God Who Regressed Back to Level 2",
+    "matched_title": "Martial God Regressed to Level 2",
+    "url": "https://www.mangaupdates.com/series/bv1g5lg/the-martial-god-who-regressed-back-to-level-2",
+    "type": "Manhwa",
+    "year": "2023"
+   },
+   "cover": "https://thumbnail.komiku.org/img/upload/martial_god_regressed_to_level_2/img_682850bcb99e32.30242000.jpg",
+   "alt_title": "Dewa Bela Diri yang Kembali ke Level Dua",
+   "genres": [
+    "Action",
+    "Fantasy",
+    "Martial Arts"
+   ],
+   "synopsis": "Martial God Regressed to Level Two bercerita tentang seorang pendekar yang awalnya sangat kuat tapi tiba-tiba kehilangan kemampuannya hingga turun ke level dua. Di tengah perjuangannya untuk kembali pulih, dia menghadapi berbagai musuh dan tantangan berat yang semakin menguji tekad serta kekuatannya.\n\nSelama perjalanan tersebut, ia menemukan berbagai rahasia dunia bela diri dan kekuatan tersembunyi yang mampu mengubah nasibnya. Cerita ini menggambarkan bagaimana dia memanfaatkan pengalaman masa lalunya dan keuletan untuk mencapai puncak kembali sambil melindungi orang-orang terdekatnya.",
+   "total_chapters": 140,
+   "missing_chapters": [],
+   "latest": {
+    "n": 139,
+    "u": "?ch=139",
+    "d": "2026-12-16"
+   },
+   "last3": [
+    {
+     "n": 138,
+     "u": "?ch=138",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 138.2,
+     "u": "?ch=138.2",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 139,
+     "u": "?ch=139",
      "d": "2026-12-16"
     }
    ],
