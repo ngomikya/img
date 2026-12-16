@@ -1,5 +1,5 @@
 {
- "total": 491,
+ "total": 492,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -25112,6 +25112,56 @@
     {
      "n": 38,
      "u": "?ch=38",
+     "d": "2026-12-16"
+    }
+   ],
+   "upd": "2026-12-16"
+  },
+  {
+   "slug": "dungeon-ga-arawarete-nen",
+   "title": "Dungeon ga Arawarete 5-nen, 15-sai de Dungeon ni Idomu Koto ni Shita.",
+   "folder": "komik",
+   "komikup_slug": "dungeon-ga-arawarete-5-nen-15-sai-de-dungeon-ni-idomu-koto-ni-shita",
+   "mangaupdates": {
+    "series_id": 69021528279,
+    "title": "Dungeon ga Arawarete 5-nen, 15-sai de Dungeon ni Idomu koto ni shita.",
+    "matched_title": "Dungeon ga Arawarete 5-nen, 15-sai de Dungeon ni Idomu koto ni shita.",
+    "url": "https://www.mangaupdates.com/series/vphmw2f/dungeon-ga-arawarete-5-nen-15-sai-de-dungeon-ni-idomu-koto-ni-shita",
+    "type": "Manga",
+    "year": "2024"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/12/03/20261203013032_406e527c033e190c_73b48122.webp",
+   "alt_title": "Lima Tahun Setelah Dungeon Muncul, Aku Menantangnya di Usia 15 Tahun",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Ecchi",
+    "Fantasy",
+    "Harem",
+    "Tragedy"
+   ],
+   "synopsis": "Lima tahun setelah dungeon misterius muncul di berbagai penjuru dunia, kehidupan manusia berubah total. Dungeon bukan hanya tempat berbahaya, tetapi juga sumber material langka, kekuatan baru, dan peluang besar bagi mereka yang berani menjelajahinya. Di tengah perubahan tersebut, seorang remaja berusia 15 tahun memutuskan untuk memasuki dungeon dan membuktikan kemampuannya sendiri.\n\nDengan persiapan yang masih terbatas, ia harus menghadapi monster, perangkap, serta aturan dungeon yang belum sepenuhnya dipahami manusia. Setiap langkah menjadi ujian untuk bertahan hidup sekaligus kesempatan membuka rahasia di balik kemunculan dungeon. Perjalanannya pun berkembang dari tantangan pribadi menjadi petualangan yang dapat memengaruhi masa depan dunia.",
+   "total_chapters": 10,
+   "missing_chapters": [],
+   "latest": {
+    "n": 10,
+    "u": "?ch=10",
+    "d": "2026-12-16"
+   },
+   "last3": [
+    {
+     "n": 8,
+     "u": "?ch=8",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 9,
+     "u": "?ch=9",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 10,
+     "u": "?ch=10",
      "d": "2026-12-16"
     }
    ],
