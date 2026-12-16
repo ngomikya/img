@@ -1,5 +1,5 @@
 {
- "total": 449,
+ "total": 450,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -22837,6 +22837,53 @@
     {
      "n": 168,
      "u": "?ch=168",
+     "d": "2026-12-16"
+    }
+   ],
+   "upd": "2026-12-16"
+  },
+  {
+   "slug": "genius-decided-live-ordinary",
+   "title": "The Genius Decided to Live an Ordinary Life",
+   "folder": "komik",
+   "komikup_slug": "the-genius-decided-to-live-an-ordinary-life",
+   "mangaupdates": {
+    "series_id": 69340048861,
+    "title": "The Genius Wants an Ordinary Life",
+    "matched_title": "The Genius Decided to Live an Ordinary Life",
+    "url": "https://www.mangaupdates.com/series/vur9w4d/the-genius-wants-an-ordinary-life",
+    "type": "Manhwa",
+    "year": "2024"
+   },
+   "cover": "https://thumbnail.komiku.org/uploads/manga/the-genius-decided-to-live-an-ordinary-life/manga_thumbnail-A2-The-Genius-Decided-to-Live-an-Ordinary-Life.jpg",
+   "alt_title": "Jenius Memutuskan Hidup Biasa",
+   "genres": [
+    "Drama",
+    "Fantasy",
+    "Slice of Life"
+   ],
+   "synopsis": "Cerita ini mengikuti perjalanan seorang jenius yang memilih untuk menjauh dari dunia kecemerlangan dan hidup dalam kesederhanaan. Dia memutuskan untuk meninggalkan kepopuleran dan ekspektasi tinggi demi merasakan kehidupan sehari-hari yang biasa seperti orang pada umumnya. Pilihan ini membuatnya menemukan hal-hal baru yang sebelumnya terlupakan, termasuk nilai kebahagiaan dan hubungan personal yang nyata.\n\nDalam perjalanannya, sang jenius menghadapi berbagai tantangan dan dilema antara masa lalunya yang gemilang dan kehidupan barunya yang sederhana. Dia belajar untuk menyesuaikan diri dan menghadapi masalah tanpa mengandalkan kecerdasannya saja, sehingga membuatnya tumbuh lebih dewasa dan memahami arti sebenarnya dari hidup normal yang ia pilih.",
+   "total_chapters": 87,
+   "missing_chapters": [],
+   "latest": {
+    "n": 85,
+    "u": "?ch=85",
+    "d": "2026-12-16"
+   },
+   "last3": [
+    {
+     "n": 83,
+     "u": "?ch=83",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 84,
+     "u": "?ch=84",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 85,
+     "u": "?ch=85",
      "d": "2026-12-16"
     }
    ],
