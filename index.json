@@ -1,5 +1,5 @@
 {
- "total": 461,
+ "total": 462,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -23675,6 +23675,53 @@
     {
      "n": 76,
      "u": "?ch=76",
+     "d": "2026-12-16"
+    }
+   ],
+   "upd": "2026-12-16"
+  },
+  {
+   "slug": "dustland",
+   "title": "Dustland",
+   "folder": "komik",
+   "komikup_slug": "dustland",
+   "mangaupdates": {
+    "series_id": 32289700873,
+    "title": "Dustland",
+    "matched_title": "Dustland",
+    "url": "https://www.mangaupdates.com/series/eu0gcnd/dustland",
+    "type": "Manga",
+    "year": "2026"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/03/16/20260316030028_45da1e84e0febd3e_62c52ccc.jpg",
+   "alt_title": "Negeri Debu",
+   "genres": [
+    "Action",
+    "Comedy",
+    "Seinen"
+   ],
+   "synopsis": "Badai debu menutup langit, kota-kota hidup di balik kubah pendingin, dan air jadi mata uang paling mahal. Raka, kurir peta yang hafal arah angin, menemukan inti data dari pesawat karam yang menyimpan protokol pemanggilan awan terakhir. Temuan itu membuatnya jadi target Kawanan Serak, geng padang pasir yang ingin memonopoli hujan. Dibantu Aruna, mantan teknisi menara iklim, dan Kiko, drone kumbang uzur yang bandel, Raka melintasi lautan pasir sambil memecahkan enkripsi yang bisa mengubah nasib banyak orang.\nDi tengah pengejaran tanpa henti, mereka melintasi padang garam, pasar retak, dan hutan turbin patah. Raka dihadapkan pada pilihan sulit antara menjual data demi aman atau menyebarkannya untuk masa depan yang lebih adil, sementara Aruna menebus kesalahan masa lalunya dalam proyek yang pernah gagal. Klimaksnya pecah di Menara Atlas saat supercell terbentuk di atas kubah. Keputusan untuk menyalakan jaringan awan mengguncang peta kekuasaan, memicu hujan pertama yang jatuh keruh namun menjanjikan awal baru.",
+   "total_chapters": 23,
+   "missing_chapters": [],
+   "latest": {
+    "n": 23,
+    "u": "?ch=23",
+    "d": "2026-12-16"
+   },
+   "last3": [
+    {
+     "n": 21,
+     "u": "?ch=21",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 22,
+     "u": "?ch=22",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 23,
+     "u": "?ch=23",
      "d": "2026-12-16"
     }
    ],
