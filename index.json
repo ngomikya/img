@@ -1,5 +1,5 @@
 {
- "total": 537,
+ "total": 538,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -27524,6 +27524,53 @@
     {
      "n": 187,
      "u": "?ch=187",
+     "d": "2026-12-16"
+    }
+   ],
+   "upd": "2026-12-16"
+  },
+  {
+   "slug": "brother-mad-dog",
+   "title": "My Brother Is A Mad Dog",
+   "folder": "komik",
+   "komikup_slug": "my-brother-is-a-mad-dog",
+   "mangaupdates": {
+    "series_id": 67986348255,
+    "title": "My Brother Is a Mad Dog",
+    "matched_title": "My Brother Is a Mad Dog",
+    "url": "https://www.mangaupdates.com/series/v8dbe1r/my-brother-is-a-mad-dog",
+    "type": "Manhua",
+    "year": "2026"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/07/30/20260730161517_26d18cf54cba8079_67fabdc9.webp",
+   "alt_title": "Kakakku Si Anjing Gila",
+   "genres": [
+    "Action",
+    "Drama",
+    "School life"
+   ],
+   "synopsis": "Ara pulang ke kota setelah mendengar kabar bahwa Raka, kakaknya yang dulu hangat, kini jadi figur paling ditakuti di jalanan. Dijuluki Mad Dog karena temperamen meledak dan gaya bertarung tanpa ampun, Raka memimpin kru jalanan yang menguasai lorong-lorong gelap. Ara menolak percaya bahwa itu versi asli sang kakak. Ia menyusup ke lingkaran Raka, menelusuri jejak masa lalu, dan menemukan potongan-potongan aneh yang bikin merinding seperti catatan terapi yang dihilangkan, bekas luka yang tak masuk akal, hingga kode-kode yang tertanam dalam tato kru.\n\nSemakin dalam Ara menggali, semakin jelas bahwa julukan Mad Dog bukan hanya reputasi, melainkan label yang sengaja ditempelkan oleh pihak yang ingin menjadikan Raka alat. Di tengah konflik geng, pengkhianatan teman dekat, dan aksi kejar-kejaran yang intens, Ara dan Raka dipaksa menata ulang arti keluarga. Dengan bantuan sekutu tak terduga, mereka menyusun rencana untuk membalik permainan, menyingkap dalang di balik layar, dan memutus rantai yang mengikat. Tidak ada jalan pulang yang mulus, tapi ada harapan untuk menyembuhkan diri, satu langkah berani tiap babak.",
+   "total_chapters": 37,
+   "missing_chapters": [],
+   "latest": {
+    "n": 37,
+    "u": "?ch=37",
+    "d": "2026-12-16"
+   },
+   "last3": [
+    {
+     "n": 35,
+     "u": "?ch=35",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 36,
+     "u": "?ch=36",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 37,
+     "u": "?ch=37",
      "d": "2026-12-16"
     }
    ],
