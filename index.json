@@ -1,5 +1,5 @@
 {
- "total": 407,
+ "total": 408,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -20725,6 +20725,55 @@
     {
      "n": 155,
      "u": "?ch=155",
+     "d": "2026-12-16"
+    }
+   ],
+   "upd": "2026-12-16"
+  },
+  {
+   "slug": "return-apocalypse-class-death",
+   "title": "Return Of The Apocalypse-Class Death Knight",
+   "folder": "komik",
+   "komikup_slug": "return-of-the-apocalypse-class-death-knight",
+   "mangaupdates": {
+    "series_id": 77188967419,
+    "title": "The Apocalypse-Level Death Knight Returns",
+    "matched_title": "Return of the Apocalypse-Class Death Knight",
+    "url": "https://www.mangaupdates.com/series/zgkbgfv/the-apocalypse-level-death-knight-returns",
+    "type": "Manhwa",
+    "year": "2025"
+   },
+   "cover": "https://thumbnail.komiku.org/img/upload/return_of_the_apocalypse-class_death_knight/img_68635d9d4bf6b5.16214134.jpg",
+   "alt_title": "Kembalinya Ksatria Kematian Kelas Apokalips",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Drama",
+    "Fantasy",
+    "Magic"
+   ],
+   "synopsis": "Di dunia yang dilanda kehancuran akibat peperangan dan kekacauan, seorang ksatria kematian legendaris bangkit kembali dari kematian. Dengan kekuatan luar biasa dan pengalaman bertempur yang tak tertandingi, ia bertekad untuk mengubah nasib dunia dan menegakkan keadilan di tengah kekacauan yang melanda. Namun, kebangkitan sang ksatria tidak disambut dengan mudah, karena banyak musuh lama yang masih mengincarnya dan ancaman baru yang jauh lebih berbahaya muncul dari bayang-bayang. \n\nDalam perjalanan mengungkap rahasia di balik kehancuran dunia, sang ksatria berhadapan dengan berbagai tantangan, mulai dari persekutuan gelap hingga makhluk supernatural yang mengancam umat manusia. Setiap langkahnya penuh dengan pertarungan berat dan pengorbanan besar, namun tekadnya yang kuat untuk membawa perubahan tidak tergoyahkan. Kisah ini menggambarkan perjuangan heroik untuk mempertahankan harapan dan membangun masa depan baru di tengah runtuhan peradaban.",
+   "total_chapters": 101,
+   "missing_chapters": [],
+   "latest": {
+    "n": 101,
+    "u": "?ch=101",
+    "d": "2026-12-16"
+   },
+   "last3": [
+    {
+     "n": 99,
+     "u": "?ch=99",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 100,
+     "u": "?ch=100",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 101,
+     "u": "?ch=101",
      "d": "2026-12-16"
     }
    ],
