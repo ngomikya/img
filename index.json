@@ -1,5 +1,5 @@
 {
- "total": 546,
+ "total": 547,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -27954,6 +27954,56 @@
     {
      "n": 7.1,
      "u": "?ch=7.1",
+     "d": "2026-12-16"
+    }
+   ],
+   "upd": "2026-12-16"
+  },
+  {
+   "slug": "neko-kiss",
+   "title": "Neko to Kiss",
+   "folder": "komik",
+   "komikup_slug": "neko-to-kiss",
+   "mangaupdates": {
+    "series_id": 72179424977,
+    "title": "Neko to Kiss",
+    "matched_title": "Neko to Kiss",
+    "url": "https://www.mangaupdates.com/series/x5prkr5/neko-to-kiss",
+    "type": "Manga",
+    "year": "2020"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/12/06/20261206003009_420be4242a99e146_e130b086.webp",
+   "alt_title": "Kucing dan Ciuman",
+   "genres": [
+    "Crime",
+    "Romance",
+    "School",
+    "Shoujo",
+    "Slice of Life",
+    "Supernatural"
+   ],
+   "synopsis": "Seorang siswi SMA yang sangat menyukai kucing tiba-tiba terlibat dalam rahasia aneh milik seorang cowok populer di sekolahnya. Di balik sikapnya yang dingin dan sulit ditebak, cowok tersebut memiliki hubungan unik dengan kucing yang membuat sang tokoh utama semakin penasaran. Pertemuan mereka pun berkembang menjadi kedekatan yang tidak biasa.\n\nSaat rasa ingin tahu berubah menjadi perasaan khusus, keduanya harus menghadapi berbagai kesalahpahaman, momen manis, dan rahasia yang perlahan terbuka. Perpaduan antara romansa remaja, komedi ringan, dan pesona kucing membuat kisah ini terasa hangat, lucu, serta relatable bagi pembaca yang menyukai hubungan unik dan penuh kejutan.",
+   "total_chapters": 7,
+   "missing_chapters": [],
+   "latest": {
+    "n": 7,
+    "u": "?ch=7",
+    "d": "2026-12-16"
+   },
+   "last3": [
+    {
+     "n": 5,
+     "u": "?ch=5",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 6,
+     "u": "?ch=6",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 7,
+     "u": "?ch=7",
      "d": "2026-12-16"
     }
    ],
