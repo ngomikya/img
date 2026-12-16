@@ -1,5 +1,5 @@
 {
- "total": 539,
+ "total": 540,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -27617,6 +27617,55 @@
     {
      "n": 149,
      "u": "?ch=149",
+     "d": "2026-12-16"
+    }
+   ],
+   "upd": "2026-12-16"
+  },
+  {
+   "slug": "tensei-shitara-ken-deshita",
+   "title": "Tensei shitara Ken deshita",
+   "folder": "komik",
+   "komikup_slug": "tensei-shitara-ken-deshita",
+   "mangaupdates": {
+    "series_id": 51894964357,
+    "title": "Tensei Shitara Ken deshita",
+    "matched_title": "Tensei Shitara Ken deshita",
+    "url": "https://www.mangaupdates.com/series/nu8x6rp/tensei-shitara-ken-deshita",
+    "type": "Manga",
+    "year": "2016"
+   },
+   "cover": "https://thumbnail.komiku.org/uploads/manga/tensei-shitara-ken-deshita/manga_thumbnail-Komik-Tensei-shitara-Ken-deshita.jpeg",
+   "alt_title": "Reinkarnasi Menjadi Pedang",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy",
+    "Isekai",
+    "Shounen"
+   ],
+   "synopsis": "Cerita ini mengikuti perjalanan seorang pria yang bereinkarnasi menjadi pedang legendaris di dunia fantasi. Sebagai sebuah senjata yang memiliki kesadaran sendiri, ia harus menjalin hubungan dengan pemilik barunya dan belajar tentang dunia baru yang penuh dengan sihir dan petualangan.\n\nSeiring waktu, pedang ini tidak hanya berperan sebagai alat tempur tetapi juga sebagai teman dan pelindung bagi pemiliknya. Bersama-sama, mereka menghadapi berbagai ancaman dan berusaha mengungkap misteri di balik reinkarnasi sang pedang serta tujuan sebenarnya dari keberadaannya di dunia tersebut.",
+   "total_chapters": 103,
+   "missing_chapters": [],
+   "latest": {
+    "n": 100,
+    "u": "?ch=100",
+    "d": "2026-12-16"
+   },
+   "last3": [
+    {
+     "n": 98,
+     "u": "?ch=98",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 99,
+     "u": "?ch=99",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 100,
+     "u": "?ch=100",
      "d": "2026-12-16"
     }
    ],
