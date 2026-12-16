@@ -1,5 +1,5 @@
 {
- "total": 459,
+ "total": 460,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -23574,6 +23574,55 @@
     {
      "n": 32,
      "u": "?ch=32",
+     "d": "2026-12-16"
+    }
+   ],
+   "upd": "2026-12-16"
+  },
+  {
+   "slug": "sexy-little-snail",
+   "title": "My Sexy Little Snail",
+   "folder": "komik",
+   "komikup_slug": "my-sexy-little-snail",
+   "mangaupdates": {
+    "series_id": 54898096181,
+    "title": "My Lovely Snail",
+    "matched_title": "My Sexy Little Snail",
+    "url": "https://www.mangaupdates.com/series/p7wwq45/my-lovely-snail",
+    "type": "Manhwa",
+    "year": "2026"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/12/01/20261201173024_d73ba6890734761b_a598e5cc.webp",
+   "alt_title": "Siput Kecilku yang Seksi",
+   "genres": [
+    "Comedy",
+    "Josei",
+    "Romance",
+    "Shoujo",
+    "Supernatural"
+   ],
+   "synopsis": "Belum ada isi.\n\nBelum ada isi.",
+   "total_chapters": 28,
+   "missing_chapters": [],
+   "latest": {
+    "n": 38,
+    "u": "?ch=38",
+    "d": "2026-12-16"
+   },
+   "last3": [
+    {
+     "n": 36,
+     "u": "?ch=36",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 37,
+     "u": "?ch=37",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 38,
+     "u": "?ch=38",
      "d": "2026-12-16"
     }
    ],
