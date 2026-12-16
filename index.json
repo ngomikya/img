@@ -1,5 +1,5 @@
 {
- "total": 548,
+ "total": 549,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -28051,6 +28051,53 @@
     {
      "n": 28,
      "u": "?ch=28",
+     "d": "2026-12-16"
+    }
+   ],
+   "upd": "2026-12-16"
+  },
+  {
+   "slug": "national-power-level-labyrinth",
+   "title": "National Power Level Labyrinth Designer",
+   "folder": "komik",
+   "komikup_slug": "national-power-level-labyrinth-designer",
+   "mangaupdates": {
+    "series_id": 28230888512,
+    "title": "The Unrivaled Labyrinth Architect",
+    "matched_title": "National Power Level Labyrinth Designer",
+    "url": "https://www.mangaupdates.com/series/cyvxwzk/the-unrivaled-labyrinth-architect",
+    "type": "Manhwa",
+    "year": "2026"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/05/28/20260528181600_8cd803809dbe25b1_19ba6795.webp",
+   "alt_title": "Perancang Labirin Kelas Nasional",
+   "genres": [
+    "Action",
+    "Fantasy",
+    "Shounen"
+   ],
+   "synopsis": "Di era ketika labirin muncul sebagai fenomena global sekaligus sumber daya baru, negara membentuk otoritas khusus untuk mengatur, meneliti, dan memanfaatkan ruang anomali itu. Raka, mantan desainer gim dengan kemampuan unik memetakan aliran mana dan mensimulasikan ekologi monster, direkrut sebagai perancang labirin resmi. Tugasnya tidak sekadar menaruh jebakan, melainkan menyeimbangkan risiko publik, jalur ekspedisi, hingga ekonomi bahan sihir yang lahir dari dalam labirin. Sambil menyusun blueprint yang elegan namun aman, ia harus membuat konten yang menantang para penjelajah tanpa mengorbankan keselamatan sipil.\nKetika rancangan Raka mulai menjadi standar nasional, muncul pesaing dari serikat swasta, sindikat pasar gelap yang memonetisasi pintu liar, dan tekanan internasional yang ingin membajak desainnya. Sebuah arsip tua mengisyaratkan adanya cetak biru asal yang bisa menggabungkan semua labirin menjadi satu jaringan hidup. Di tengah intrik politik, audit keuangan, dan eksperimen etis mengenai koeksistensi monster dan manusia, Raka dipaksa merancang labirin yang tidak bisa ditaklukkan dengan kekuatan semata, melainkan kecerdasan, kerja sama, dan pilihan moral yang matang.",
+   "total_chapters": 47,
+   "missing_chapters": [],
+   "latest": {
+    "n": 47,
+    "u": "?ch=47",
+    "d": "2026-12-16"
+   },
+   "last3": [
+    {
+     "n": 45,
+     "u": "?ch=45",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 46,
+     "u": "?ch=46",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 47,
+     "u": "?ch=47",
      "d": "2026-12-16"
     }
    ],
