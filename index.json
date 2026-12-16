@@ -1,5 +1,5 @@
 {
- "total": 359,
+ "total": 360,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -18394,6 +18394,55 @@
     {
      "n": 6,
      "u": "?ch=6",
+     "d": "2026-12-16"
+    }
+   ],
+   "upd": "2026-12-16"
+  },
+  {
+   "slug": "rainbow-bridge-watchman",
+   "title": "Rainbow Bridge Watchman",
+   "folder": "komik",
+   "komikup_slug": "rainbow-bridge-watchman",
+   "mangaupdates": {
+    "series_id": 63471882412,
+    "title": "Rainbow Bridge Watchman",
+    "matched_title": "Rainbow Bridge Watchman",
+    "url": "https://www.mangaupdates.com/series/t5pipws/rainbow-bridge-watchman",
+    "type": "Manhwa",
+    "year": "2020"
+   },
+   "cover": "https://thumbnail.komiku.org/img/upload/rainbow_bridge_watchman/img_682d9d70ca51c7.82287811.png",
+   "alt_title": "Penjaga Jembatan Pelangi",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Comedy",
+    "Slice of Life",
+    "Supernatural"
+   ],
+   "synopsis": "Rainbow Bridge Watchman bercerita tentang seorang penjaga yang bertugas menjaga sebuah jembatan magis yang menghubungkan dunia manusia dengan alam roh. Dia memiliki kekuatan unik yang memungkinkannya berkomunikasi dengan makhluk supranatural dan menjaga keseimbangan antara dua dunia agar tetap harmonis. Namun, tugasnya tidak mudah karena ancaman dari kekuatan gelap yang ingin mengambil alih jembatan tersebut terus mengintai.\n\nDalam perjalanan ceritanya, sang penjaga harus menghadapi berbagai rintangan dan mengambil keputusan sulit demi melindungi jembatan dan mereka yang bergantung padanya. Kisah ini menggambarkan perjuangan, pengorbanan, serta pentingnya menjaga harmoni antara kehidupan dan kematian melalui petualangan yang penuh misteri dan ketegangan.",
+   "total_chapters": 205,
+   "missing_chapters": [],
+   "latest": {
+    "n": 216.2,
+    "u": "?ch=216.2",
+    "d": "2026-12-16"
+   },
+   "last3": [
+    {
+     "n": 215,
+     "u": "?ch=215",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 216,
+     "u": "?ch=216",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 216.2,
+     "u": "?ch=216.2",
      "d": "2026-12-16"
     }
    ],
