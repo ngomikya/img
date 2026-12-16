@@ -1,5 +1,5 @@
 {
- "total": 580,
+ "total": 581,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -29607,6 +29607,55 @@
     {
      "n": 25,
      "u": "?ch=25",
+     "d": "2026-12-16"
+    }
+   ],
+   "upd": "2026-12-16"
+  },
+  {
+   "slug": "heroine-ga-saigo-ni",
+   "title": "Heroine ga Saigo ni Shinu RabuKome",
+   "folder": "komik",
+   "komikup_slug": "heroine-ga-saigo-ni-shinu-rabukome",
+   "mangaupdates": {
+    "series_id": 25303428836,
+    "title": "Heroine ga Saigo ni Shinu LoveCome",
+    "matched_title": "Heroine ga Saigo ni Shinu Rabukome",
+    "url": "https://www.mangaupdates.com/series/bmh0an8/heroine-ga-saigo-ni-shinu-lovecome",
+    "type": "Manga",
+    "year": "2026"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/08/22/20260822024508_12e4c803b797a65b_61a659a3.webp",
+   "alt_title": "Komedi Romantis di Mana Heroine Mati di Akhir",
+   "genres": [
+    "Comedy",
+    "Drama",
+    "Romance",
+    "School life",
+    "Slice of Life"
+   ],
+   "synopsis": "Seorang siswa SMA yang hobi membaca komik romkom tiba-tiba menyadari kenyataan pahit: gadis ceria yang dekat dengannya membawa death flag yang tak bisa dihindari. Setiap adegan klise yang harusnya manis justru memicu tanda bahaya, seolah semesta sedang menulis kisah yang berakhir tragis. Menolak menyerah, ia mulai menghancurkan semua momen romkom standar, dari kebetulan jatuh bareng sampai festival sekolah, demi satu tujuan sederhana namun gila: membuat sang heroine tetap hidup.\nNamun semakin ia menolak naskah takdir, perasaannya sendiri makin tumbuh dan death flag makin agresif. Bersama sahabat, rival cinta, dan segudang strategi anti-trope, mereka merombak aturan genre dengan humor yang tetap menyisakan ancaman waktu. Pada akhirnya, mereka harus memilih antara mengakui cinta yang berisiko mematikan atau menciptakan definisi akhir cerita yang benar-benar baru.",
+   "total_chapters": 6,
+   "missing_chapters": [],
+   "latest": {
+    "n": 6,
+    "u": "?ch=6",
+    "d": "2026-12-16"
+   },
+   "last3": [
+    {
+     "n": 4,
+     "u": "?ch=4",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 5,
+     "u": "?ch=5",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 6,
+     "u": "?ch=6",
      "d": "2026-12-16"
     }
    ],
