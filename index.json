@@ -1,5 +1,5 @@
 {
- "total": 478,
+ "total": 479,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -24493,6 +24493,52 @@
     {
      "n": 10,
      "u": "?ch=10",
+     "d": "2026-12-16"
+    }
+   ],
+   "upd": "2026-12-16"
+  },
+  {
+   "slug": "osana-robot-abunai-hakase",
+   "title": "Osana Robot to Abunai Hakase",
+   "folder": "komik",
+   "komikup_slug": "osana-robot-to-abunai-hakase",
+   "mangaupdates": {
+    "series_id": 52661080331,
+    "title": "Osana Robot to Abunai Hakase",
+    "matched_title": "Osana Robot to Abunai Hakase",
+    "url": "https://www.mangaupdates.com/series/o6x1pmz/osana-robot-to-abunai-hakase",
+    "type": "Manga",
+    "year": "2025"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/03/28/20260328060011_41083b74db22bcde_ce4d2958.jpg",
+   "alt_title": "Robot Teman Masa Kecil dan Hakase Berbahaya",
+   "genres": [
+    "Comedy",
+    "Slice of Life"
+   ],
+   "synopsis": "Di pinggiran kota, bengkel milik seorang ilmuwan muda yang jenius sekaligus impulsif dikenal sebagai sumber keajaiban dan kekacauan. Ia dipanggil Hakase, dan partnernya adalah Osana, robot prototipe yang sudah menemaninya sejak lama. Setiap eksperimen baru berujung pada situasi tak terduga, dari alat bantu rumah tangga yang jadi liar sampai misi penyelamatan dadakan untuk tetangga. Namun, di balik tawa, keduanya terus menguji batas antara logika mesin dan spontanitas manusia.\nSaat permintaan aneh berdatangan, Osana menjalani upgrade kecil-kecilan pada modul emosi, mulai merasakan penasaran, takut, bahkan bangga. Hakase pun pelan-pelan belajar menahan ambisi agar tidak menempatkan orang lain dalam bahaya. Ketika jejak masa lalu Osana terkuak dan sebuah korporasi menawarkan upgrade total, mereka harus menentukan apa arti menjadi versi terbaik dari diri sendiri. Komedi sains, slice-of-life, dan momen hangat berkelindan dalam perjalanan dua sahabat yang berbeda dunia.",
+   "total_chapters": 79,
+   "missing_chapters": [],
+   "latest": {
+    "n": 77,
+    "u": "?ch=77",
+    "d": "2026-12-16"
+   },
+   "last3": [
+    {
+     "n": 75,
+     "u": "?ch=75",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 76,
+     "u": "?ch=76",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 77,
+     "u": "?ch=77",
      "d": "2026-12-16"
     }
    ],
