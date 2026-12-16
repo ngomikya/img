@@ -1,5 +1,5 @@
 {
- "total": 481,
+ "total": 482,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -24634,6 +24634,56 @@
     {
      "n": 99,
      "u": "?ch=99",
+     "d": "2026-12-16"
+    }
+   ],
+   "upd": "2026-12-16"
+  },
+  {
+   "slug": "beethoven-reborn",
+   "title": "Beethoven Reborn",
+   "folder": "komik",
+   "komikup_slug": "beethoven-reborn",
+   "mangaupdates": {
+    "series_id": 65293877783,
+    "title": "Beethoven Born Again",
+    "matched_title": "Beethoven Reborn",
+    "url": "https://www.mangaupdates.com/series/tzuaejb/beethoven-born-again",
+    "type": "Manhwa",
+    "year": "2024"
+   },
+   "cover": "https://thumbnail.komiku.org/uploads/manga/beethoven-reborn/manga_thumbnail-A1-Beethoven-Reborn.jpg",
+   "alt_title": "Beethoven Reborn: Kehidupan Baru Sang Maestro Musik",
+   "genres": [
+    "Comedy",
+    "Drama",
+    "Fantasy",
+    "Shounen",
+    "Slice of Life",
+    "Supernatural"
+   ],
+   "synopsis": "Beethoven Reborn mengisahkan perjalanan seorang pemuda yang memiliki jiwa musik luar biasa seperti Ludwig van Beethoven. Setelah mengalami kecelakaan misterius, ia terbangun di dunia modern dengan kemampuan musik yang membuatnya mampu menciptakan karya-karya yang menakjubkan. Dalam perjalanannya, ia berjuang memahami dunia baru yang penuh dengan teknologi sekaligus mencoba mengejar impian sang maestro klasik.\n\nNamun, tidak semua berjalan mulus. Ia menghadapi berbagai tantangan seperti persaingan ketat, konflik batin, hingga tekanan dari orang-orang sekitar yang meragukan kemampuannya. Beethoven Reborn membawa pesan tentang pentingnya keberanian dan ketekunan dalam mengejar passion, sekaligus mengingatkan nilai musik sebagai bahasa universal yang menghubungkan masa lalu dan masa kini.",
+   "total_chapters": 108,
+   "missing_chapters": [],
+   "latest": {
+    "n": 109,
+    "u": "?ch=109",
+    "d": "2026-12-16"
+   },
+   "last3": [
+    {
+     "n": 107,
+     "u": "?ch=107",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 108,
+     "u": "?ch=108",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 109,
+     "u": "?ch=109",
      "d": "2026-12-16"
     }
    ],
