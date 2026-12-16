@@ -1,5 +1,5 @@
 {
- "total": 371,
+ "total": 372,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -18980,6 +18980,52 @@
     {
      "n": 106,
      "u": "?ch=106",
+     "d": "2026-12-16"
+    }
+   ],
+   "upd": "2026-12-16"
+  },
+  {
+   "slug": "kimi-issho-ja-mama",
+   "title": "Kimi to Issho ja Mama Naranai",
+   "folder": "komik",
+   "komikup_slug": "kimi-to-issho-ja-mama-naranai",
+   "mangaupdates": {
+    "series_id": 73118026354,
+    "title": "Kimi to Issho ja Mama Naranai",
+    "matched_title": "Kimi to Issho ja Mama Naranai",
+    "url": "https://www.mangaupdates.com/series/xl8l27m/kimi-to-issho-ja-mama-naranai",
+    "type": "Manga",
+    "year": "2020"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/12/03/20261203011515_54d7eb8ef72f2e00_aa01b32a.jpg",
+   "alt_title": "Bersamamu, Segalanya Jadi Tak Mudah",
+   "genres": [
+    "Comedy",
+    "Romance"
+   ],
+   "synopsis": "Kisah ini mengikuti dua anak muda yang memiliki hubungan dekat, tetapi selalu kesulitan menjalani hari-hari dengan tenang saat bersama. Hal-hal sederhana berubah menjadi situasi canggung, penuh salah paham, dan tidak pernah berjalan sesuai rencana. Di balik kekacauan itu, keduanya perlahan menyadari bahwa kehadiran satu sama lain memberi warna berbeda dalam kehidupan mereka.\n\nSemakin sering menghabiskan waktu bersama, mereka mulai memahami perasaan dan sisi pribadi yang selama ini disembunyikan. Hubungan yang awalnya terasa merepotkan justru berkembang menjadi kedekatan yang tulus, menghadirkan momen manis, lucu, sekaligus emosional tentang proses tumbuh dewasa dan menerima seseorang apa adanya.",
+   "total_chapters": 3,
+   "missing_chapters": [],
+   "latest": {
+    "n": 3,
+    "u": "?ch=3",
+    "d": "2026-12-16"
+   },
+   "last3": [
+    {
+     "n": 1,
+     "u": "?ch=1",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 2,
+     "u": "?ch=2",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 3,
+     "u": "?ch=3",
      "d": "2026-12-16"
     }
    ],
