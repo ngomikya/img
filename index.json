@@ -1,5 +1,5 @@
 {
- "total": 544,
+ "total": 545,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -27858,6 +27858,54 @@
     {
      "n": 6,
      "u": "?ch=6",
+     "d": "2026-12-16"
+    }
+   ],
+   "upd": "2026-12-16"
+  },
+  {
+   "slug": "isekai-de-yakuza-hajimemashita",
+   "title": "Isekai de Yakuza Hajimemashita: Yume no Henkyou Slow Life wa Oazuke-chuu",
+   "folder": "komik",
+   "komikup_slug": "isekai-de-yakuza-hajimemashita-yume-no-henkyou-slow-life-wa-oazuke-chuu",
+   "mangaupdates": {
+    "series_id": 16206416418,
+    "title": "Isekai de Yakuza Hajimemashita: Yume no Henkyou Slow Life wa Oazuke-chuu",
+    "matched_title": "Isekai de Yakuza Hajimemashita: Yume no Henkyou Slow Life wa Oazuke-chuu",
+    "url": "https://www.mangaupdates.com/series/7g0vqxu/isekai-de-yakuza-hajimemashita-yume-no-henkyou-slow-life-wa-oazuke-chuu",
+    "type": "Manga",
+    "year": "2025"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/03/16/20260316030048_73045659da002ca1_6fd53a9f.jpg",
+   "alt_title": "Memulai Yakuza di Dunia Lain: Mimpi Slow Life di Perbatasan Ditunda Dulu",
+   "genres": [
+    "Comedy",
+    "Harem",
+    "Romance",
+    "Slice of Life"
+   ],
+   "synopsis": "Seorang pria yang dibesarkan dengan etos yakuza tiba-tiba terlempar ke dunia fantasi dan bertekad hidup santai di kota perbatasan. Tapi realita tidak seindah rencana. Di tengah bandit yang merajalela, pajak mencekik, dan guild yang penuh intrik, ia terpaksa kembali memakai naluri jalanan: membangun jaringan, menegakkan aturan, dan mengajarkan para preman lokal cara kerja yang fair. Alih-alih berkebun tenang, ia membuka negosiasi keras, menyelesaikan masalah dengan kepala dingin, dan menata kekacauan jadi peluang.\nSaat sekutu mulai berkumpul, dari prajurit pensiunan yang lurus sampai pelayan beastkin yang cekatan, ia menanam kultur kehormatan ala ninkyo untuk melindungi warga biasa. Usaha legal seperti penginapan, pemandian umum, dan logistik dipakai sebagai tulang punggung ekonomi sekaligus perisai dari kekuasaan korup. Pertarungan kepentingan dengan bangsawan dan gereja makin panas, namun humor, masak bareng, dan gotong royong bikin suasana tetap hangat. Slow life? Masih pending, tapi mimpinya justru tumbuh bersama kota yang jadi rumah baru.",
+   "total_chapters": 11,
+   "missing_chapters": [],
+   "latest": {
+    "n": 10,
+    "u": "?ch=10",
+    "d": "2026-12-16"
+   },
+   "last3": [
+    {
+     "n": 8,
+     "u": "?ch=8",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 9,
+     "u": "?ch=9",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 10,
+     "u": "?ch=10",
      "d": "2026-12-16"
     }
    ],
