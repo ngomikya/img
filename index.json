@@ -1,5 +1,5 @@
 {
- "total": 391,
+ "total": 392,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -19945,6 +19945,58 @@
     {
      "n": 226,
      "u": "?ch=226",
+     "d": "2026-12-16"
+    }
+   ],
+   "upd": "2026-12-16"
+  },
+  {
+   "slug": "tsue-tsurugi-no-wistoria",
+   "title": "Tsue to Tsurugi no Wistoria",
+   "folder": "komik",
+   "komikup_slug": "tsue-to-tsurugi-no-wistoria",
+   "mangaupdates": {
+    "series_id": 32295189380,
+    "title": "Tsue to Tsurugi no Wistoria",
+    "matched_title": "Tsue to Tsurugi no Wistoria",
+    "url": "https://www.mangaupdates.com/series/eu3pzlw/tsue-to-tsurugi-no-wistoria",
+    "type": "Manga",
+    "year": "2020"
+   },
+   "cover": "https://thumbnail.komiku.org/uploads/manga/tsue-to-tsurugi-no-wistoria/manga_thumbnail-Manga-Tsue-to-Tsurugi-no-Wistoria.jpg",
+   "alt_title": "Tsue dan Pedang Wistoria",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy",
+    "Magic",
+    "Martial Arts",
+    "School life",
+    "Shounen",
+    "Supernatural"
+   ],
+   "synopsis": "Tsue adalah seorang pemuda yang tinggal di sebuah desa kecil yang penuh dengan legenda tentang pedang sakti bernama Wistoria. Suatu hari, Tsue menemukan pedang tersebut dan mulai menyadari bahwa pedang itu memiliki kekuatan luar biasa yang bisa mengubah nasib dunia. Namun, bersama dengan kekuatan datang tanggung jawab besar untuk melindungi pedang dari tangan-tangan jahat.\n\nDalam perjalanan Tsue untuk memahami kekuatan Wistoria, ia bertemu dengan berbagai karakter yang membantunya, termasuk sahabat setia dan musuh yang kuat. Cerita ini menggabungkan petualangan, persahabatan, dan perjuangan melawan kegelapan yang mengancam dunia mereka, sementara Tsue berusaha menemukan jati dirinya sebagai pahlawan yang sesungguhnya.",
+   "total_chapters": 80,
+   "missing_chapters": [],
+   "latest": {
+    "n": 71,
+    "u": "?ch=71",
+    "d": "2026-12-16"
+   },
+   "last3": [
+    {
+     "n": 69,
+     "u": "?ch=69",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 70,
+     "u": "?ch=70",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 71,
+     "u": "?ch=71",
      "d": "2026-12-16"
     }
    ],
