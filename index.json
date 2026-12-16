@@ -1,5 +1,5 @@
 {
- "total": 355,
+ "total": 356,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -18202,6 +18202,53 @@
     {
      "n": 54,
      "u": "?ch=54",
+     "d": "2026-12-15"
+    }
+   ],
+   "upd": "2026-12-15"
+  },
+  {
+   "slug": "brother-am-cute",
+   "title": "Brother, Am I Cute?",
+   "folder": "komik",
+   "komikup_slug": "brother-am-i-cute",
+   "mangaupdates": {
+    "series_id": 20667147364,
+    "title": "My Brother and His Gift",
+    "matched_title": "Brother, Am I Cute?",
+    "url": "https://www.mangaupdates.com/series/9hsooys/my-brother-and-his-gift",
+    "type": "Manhwa",
+    "year": "2023"
+   },
+   "cover": "https://thumbnail.komiku.org/uploads/manga/brother-am-i-cute/manga_thumbnail-Head-Brother-Am-I-Cute.jpg",
+   "alt_title": "Kakak, Apakah Aku Imut?",
+   "genres": [
+    "Drama",
+    "Fantasy",
+    "Slice of Life"
+   ],
+   "synopsis": "Komik ini menceritakan hubungan unik antara seorang kakak laki-laki dan adik perempuannya yang memiliki kepribadian berbeda namun saling melengkapi. Sang adik selalu berusaha membuat kakaknya tersenyum dengan tingkah lucu dan sikap manisnya, sementara sang kakak mencoba melindungi dan memahami perasaan adiknya yang sering kali sulit diungkapkan.\n\nSeiring berjalannya waktu, mereka menghadapi berbagai tantangan dalam kehidupan sehari-hari yang menguji ikatan dan kasih sayang di antara mereka. Komik ini menghadirkan dinamika keluarga yang hangat sekaligus lucu, memperlihatkan betapa pentingnya dukungan dan pengertian dalam hubungan saudara.",
+   "total_chapters": 110,
+   "missing_chapters": [],
+   "latest": {
+    "n": 110,
+    "u": "?ch=110",
+    "d": "2026-12-15"
+   },
+   "last3": [
+    {
+     "n": 108,
+     "u": "?ch=108",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 109,
+     "u": "?ch=109",
+     "d": "2026-12-15"
+    },
+    {
+     "n": 110,
+     "u": "?ch=110",
      "d": "2026-12-15"
     }
    ],
