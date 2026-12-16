@@ -1,5 +1,5 @@
 {
- "total": 589,
+ "total": 590,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -30044,6 +30044,54 @@
     {
      "n": 109,
      "u": "?ch=109",
+     "d": "2026-12-16"
+    }
+   ],
+   "upd": "2026-12-16"
+  },
+  {
+   "slug": "like-father-like-son",
+   "title": "Like Father, Like Son",
+   "folder": "komik",
+   "komikup_slug": "like-father-like-son",
+   "mangaupdates": {
+    "series_id": 41305872663,
+    "title": "Like Father, Like Son",
+    "matched_title": "Like Father, Like Son",
+    "url": "https://www.mangaupdates.com/series/iz4g7br/like-father-like-son",
+    "type": "Manhwa",
+    "year": "2026"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/05/17/20260517231555_c3c2e6d881e8bed9_d11b62b3.webp",
+   "alt_title": "Seperti Ayah, Seperti Anak",
+   "genres": [
+    "Action",
+    "Drama",
+    "Harem",
+    "School life"
+   ],
+   "synopsis": "Raka tumbuh di bawah bayang-bayang Adi, ayahnya yang dikenal sebagai mekanik andal sekaligus figur panutan di kampung. Menjelang kelulusan, masa depan Raka seolah sudah ditetapkan: meneruskan bengkel keluarga. Saat Adi harus istirahat karena sakit, Raka mengambil alih dan tanpa sengaja menemukan kotak berisi foto Polaroid, sketsa mural, serta surat-surat yang mengungkap masa lalu Adi sebagai seniman jalanan yang pernah menantang proyek korporasi dan berpisah jalan dengan sahabatnya. Raka menyadari kemiripan mereka bukan sekadar wajah, melainkan cara memandang kota dan menolak kompromi yang tidak adil.\n\nBersama sahabatnya, Mira, Raka menelusuri jejak mural yang pudar untuk membaca ulang pilihan Adi ketika muda. Sementara Adi pulih, ketegangan memuncak antara kewajiban menjaga bengkel dan panggilan seni yang kian keras. Di titik genting, mereka memilih merespons warisan bukan dengan meniru, melainkan berdialog. Adi membuka rahasia yang selama ini ia kubur, Raka menuntaskan karya yang dulu tertunda. Keduanya menutup dinding terbesar di kampung dengan mural kolaboratif yang merekatkan luka lama dan merayakan harapan baru.",
+   "total_chapters": 30,
+   "missing_chapters": [],
+   "latest": {
+    "n": 30,
+    "u": "?ch=30",
+    "d": "2026-12-16"
+   },
+   "last3": [
+    {
+     "n": 28,
+     "u": "?ch=28",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 29,
+     "u": "?ch=29",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 30,
+     "u": "?ch=30",
      "d": "2026-12-16"
     }
    ],
