@@ -1,5 +1,5 @@
 {
- "total": 398,
+ "total": 399,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -20285,6 +20285,55 @@
     {
      "n": 99,
      "u": "?ch=99",
+     "d": "2026-12-16"
+    }
+   ],
+   "upd": "2026-12-16"
+  },
+  {
+   "slug": "underworld-monarch-am-abyss",
+   "title": "Underworld Monarch: I Am the Abyss",
+   "folder": "komik",
+   "komikup_slug": "underworld-monarch-i-am-the-abyss",
+   "mangaupdates": {
+    "series_id": 56254191624,
+    "title": "Underworld Monarch, I Am the Abyss",
+    "matched_title": "Underworld Monarch: I Am the Abyss",
+    "url": "https://www.mangaupdates.com/series/pucak20/underworld-monarch-i-am-the-abyss",
+    "type": "Manhua",
+    "year": "2026"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/09/06/20260906003039_829c5b8d06d70970_7f2f20ae.jpg",
+   "alt_title": "Raja Dunia Bawah: Akulah Jurang Neraka",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy",
+    "Shounen",
+    "Supernatural"
+   ],
+   "synopsis": "Di dunia yang dipenuhi kekuatan gaib, seorang tokoh misterius bangkit dari kedalaman dunia bawah dan mengklaim takhta yang telah lama kosong. Ia bukan sekadar penguasa baru, melainkan perwujudan jurang yang menyimpan kegelapan, rahasia, dan kekuatan yang mampu mengguncang tatanan dunia manusia maupun alam iblis.\n\nDalam perjalanannya menguasai dunia bawah, ia harus menghadapi kerajaan-kerajaan saingan, makhluk mengerikan, serta musuh yang berusaha mengungkap identitas dan masa lalunya. Setiap kemenangan membuat kekuatannya semakin besar, tetapi juga mendekatkannya pada konflik besar yang dapat menentukan nasib seluruh dunia.",
+   "total_chapters": 21,
+   "missing_chapters": [],
+   "latest": {
+    "n": 21,
+    "u": "?ch=21",
+    "d": "2026-12-16"
+   },
+   "last3": [
+    {
+     "n": 19,
+     "u": "?ch=19",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 20,
+     "u": "?ch=20",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 21,
+     "u": "?ch=21",
      "d": "2026-12-16"
     }
    ],
