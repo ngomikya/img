@@ -1,5 +1,5 @@
 {
- "total": 425,
+ "total": 426,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -21619,6 +21619,53 @@
     {
      "n": 28,
      "u": "?ch=28",
+     "d": "2026-12-16"
+    }
+   ],
+   "upd": "2026-12-16"
+  },
+  {
+   "slug": "became-sales-prodigy",
+   "title": "I Became a Sales Prodigy",
+   "folder": "komik",
+   "komikup_slug": "i-became-a-sales-prodigy",
+   "mangaupdates": {
+    "series_id": 31086145866,
+    "title": "I Became a Genius in Sales",
+    "matched_title": "I Became a Sales Prodigy",
+    "url": "https://www.mangaupdates.com/series/ea3vznu/i-became-a-genius-in-sales",
+    "type": "Manhwa",
+    "year": "2023"
+   },
+   "cover": "https://thumbnail.komiku.org/uploads/manga/i-became-a-sales-prodigy/manga_thumbnail-A2-I-Became-a-Sales-Prodigy.jpg",
+   "alt_title": "Aku Menjadi Ahli Penjualan Hebat",
+   "genres": [
+    "Drama",
+    "Shounen",
+    "Supernatural"
+   ],
+   "synopsis": "Komik ini mengikuti perjalanan seorang pemuda yang tiba-tiba menemukan dirinya dengan kemampuan luar biasa dalam dunia penjualan. Dari awal yang penuh tantangan, dia mulai mempelajari strategi-strategi unik untuk memenangkan hati pelanggan dan meraih kesuksesan dalam kariernya. Setiap pengalaman membawanya lebih dekat untuk menjadi sales terkemuka di bidangnya.\n\nSelama perjalanan, ia bertemu dengan berbagai karakter yang memberinya pelajaran berharga tentang kejujuran, kerja keras, dan pentingnya membangun hubungan yang tulus dengan pelanggan. Cerita ini menginspirasi pembaca untuk tidak takut menghadapi kegagalan dan terus berusaha mengembangkan potensi diri demi meraih mimpi.",
+   "total_chapters": 127,
+   "missing_chapters": [],
+   "latest": {
+    "n": 127,
+    "u": "?ch=127",
+    "d": "2026-12-16"
+   },
+   "last3": [
+    {
+     "n": 125,
+     "u": "?ch=125",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 126,
+     "u": "?ch=126",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 127,
+     "u": "?ch=127",
      "d": "2026-12-16"
     }
    ],
