@@ -1,5 +1,5 @@
 {
- "total": 592,
+ "total": 593,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -30185,6 +30185,54 @@
     {
      "n": 96,
      "u": "?ch=96",
+     "d": "2026-12-16"
+    }
+   ],
+   "upd": "2026-12-16"
+  },
+  {
+   "slug": "44th-period-survival-class",
+   "title": "44th Period Survival Class",
+   "folder": "komik",
+   "komikup_slug": "44th-period-survival-class",
+   "mangaupdates": {
+    "series_id": 50235114055,
+    "title": "44th Period: Survival Class",
+    "matched_title": "44th Period Survival Class",
+    "url": "https://www.mangaupdates.com/series/n2sou2v/44th-period-survival-class",
+    "type": "Manhwa",
+    "year": "2025"
+   },
+   "cover": "https://thumbnail.komiku.org/img/upload/44th_period_survival_class/img_683972d052a9d6.01040209.jpg",
+   "alt_title": "Kelas Bertahan Hidup Periode ke-44",
+   "genres": [
+    "Drama",
+    "Horror",
+    "School life",
+    "Seinen"
+   ],
+   "synopsis": "Di dunia yang penuh dengan bahaya dan ketidakpastian, sekelompok siswa terjebak dalam sebuah kelas khusus yang menguji keterampilan bertahan hidup fisik dan mental mereka. Mereka harus menghadapi berbagai tantangan berat, mulai dari perang antar kelompok hingga ancaman alam yang mematikan, demi mempertahankan kehidupan di periode ke-44 yang penuh kekacauan. \n\nSetiap karakter membawa latar belakang dan motivasi uniknya masing-masing, menciptakan dinamika dan konflik yang intens di antara mereka. Melalui perjuangan bersama, mereka belajar arti kerja sama, keberanian, dan ketahanan dalam menghadapi situasi keras yang tak terduga, membentuk ikatan kuat di tengah kekacauan yang mengancam keselamatan mereka.",
+   "total_chapters": 34,
+   "missing_chapters": [],
+   "latest": {
+    "n": 34,
+    "u": "?ch=34",
+    "d": "2026-12-16"
+   },
+   "last3": [
+    {
+     "n": 32,
+     "u": "?ch=32",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 33,
+     "u": "?ch=33",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 34,
+     "u": "?ch=34",
      "d": "2026-12-16"
     }
    ],
