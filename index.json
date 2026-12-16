@@ -1,5 +1,5 @@
 {
- "total": 596,
+ "total": 597,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -30377,6 +30377,54 @@
     {
      "n": 38,
      "u": "?ch=38",
+     "d": "2026-12-16"
+    }
+   ],
+   "upd": "2026-12-16"
+  },
+  {
+   "slug": "osananajimi-wa-sasoeba-itsu",
+   "title": "Osananajimi wa Sasoeba Itsu demo Dekiru Kankei",
+   "folder": "komik",
+   "komikup_slug": "osananajimi-wa-sasoeba-itsu-demo-dekiru-kankei",
+   "mangaupdates": {
+    "series_id": 70300137781,
+    "title": "Osananajimi wa Sasoeba Itsu demo Dekiru Kankei",
+    "matched_title": "Osananajimi wa Sasoeba Itsu demo Dekiru Kankei",
+    "url": "https://www.mangaupdates.com/series/wamvxh1/osananajimi-wa-sasoeba-itsu-demo-dekiru-kankei",
+    "type": "Manga",
+    "year": "2026"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/10/03/20261003081510_2a2d372376e57256_301d7bd1.png",
+   "alt_title": "Teman Masa Kecil yang Selalu Siap Jika Diajak",
+   "genres": [
+    "Comedy",
+    "Ecchi",
+    "Romance",
+    "Shounen"
+   ],
+   "synopsis": "Sejak kecil, Haru dan Aoi sudah tumbuh bersama sebagai teman masa kecil yang sangat dekat. Hubungan mereka terlihat santai dan penuh candaan, tetapi kedekatan itu menyimpan perasaan yang tidak pernah benar-benar mereka ungkapkan. Setiap kali Haru mengajak Aoi menghabiskan waktu berdua, Aoi selalu merespons dengan cara yang membuat batas antara persahabatan dan ketertarikan romantis semakin kabur.\n\nKebersamaan mereka perlahan berubah menjadi hubungan yang lebih intim dan penuh kejutan. Haru harus menghadapi rasa gugup serta kebingungan dalam memahami perasaan Aoi, sementara Aoi mulai menunjukkan bahwa kedekatan mereka bukan sekadar kebiasaan sejak kecil. Di antara momen manis, godaan, dan keputusan yang impulsif, keduanya belajar menentukan arah hubungan yang selama ini mereka jalani.",
+   "total_chapters": 3,
+   "missing_chapters": [],
+   "latest": {
+    "n": 3,
+    "u": "?ch=3",
+    "d": "2026-12-16"
+   },
+   "last3": [
+    {
+     "n": 1,
+     "u": "?ch=1",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 2,
+     "u": "?ch=2",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 3,
+     "u": "?ch=3",
      "d": "2026-12-16"
     }
    ],
