@@ -1,5 +1,5 @@
 {
- "total": 482,
+ "total": 483,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -24684,6 +24684,53 @@
     {
      "n": 109,
      "u": "?ch=109",
+     "d": "2026-12-16"
+    }
+   ],
+   "upd": "2026-12-16"
+  },
+  {
+   "slug": "kamatte-shinsotsu-chan-ga",
+   "title": "Kamatte Shinsotsu-chan ga Maikai Sasottekuru",
+   "folder": "komik",
+   "komikup_slug": "kamatte-shinsotsu-chan-ga-maikai-sasottekuru",
+   "mangaupdates": {
+    "series_id": 46947180513,
+    "title": "Kamatte Shinsotsu-chan ga Maikai Sasottekuru",
+    "matched_title": "Kamatte Shinsotsu-chan ga Maikai Sasottekuru",
+    "url": "https://www.mangaupdates.com/series/lkf50bl/kamatte-shinsotsu-chan-ga-maikai-sasottekuru",
+    "type": "Manga",
+    "year": "2022"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/09/14/20260914011510_375d60f36b6f827f_087ff7cb.webp",
+   "alt_title": "Pegawai Baru Selalu Mengajakku Berkencan",
+   "genres": [
+    "Comedy",
+    "Romance",
+    "Shounen"
+   ],
+   "synopsis": "Seorang pegawai baru yang ceria mulai menarik perhatian tokoh utama sejak hari pertamanya bekerja. Dengan sikap yang ramah dan keberanian yang cukup mengejutkan, ia berkali-kali mengajak tokoh utama menghabiskan waktu bersama setelah jam kantor. Awalnya, ajakan tersebut dianggap hanya sebagai bentuk keramahan kepada rekan kerja senior.\n\nNamun, intensitas perhatian sang pegawai baru membuat hubungan mereka terasa semakin personal. Di tengah rutinitas kantor, muncul momen canggung, manis, dan penuh kode yang perlahan mengubah cara tokoh utama memandangnya. Kisah ini mengikuti perkembangan kedekatan mereka saat batas antara hubungan profesional dan perasaan pribadi mulai menjadi semakin tipis.",
+   "total_chapters": 14,
+   "missing_chapters": [],
+   "latest": {
+    "n": 13,
+    "u": "?ch=13",
+    "d": "2026-12-16"
+   },
+   "last3": [
+    {
+     "n": 11,
+     "u": "?ch=11",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 12,
+     "u": "?ch=12",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 13,
+     "u": "?ch=13",
      "d": "2026-12-16"
     }
    ],
