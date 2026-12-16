@@ -1,5 +1,5 @@
 {
- "total": 411,
+ "total": 412,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -20931,6 +20931,54 @@
     {
      "n": 177,
      "u": "?ch=177",
+     "d": "2026-12-16"
+    }
+   ],
+   "upd": "2026-12-16"
+  },
+  {
+   "slug": "juvenile-prison",
+   "title": "Juvenile Prison",
+   "folder": "komik",
+   "komikup_slug": "juvenile-prison",
+   "mangaupdates": {
+    "series_id": 67849748132,
+    "title": "Juvenile Detention Center",
+    "matched_title": "Juvenile Prison",
+    "url": "https://www.mangaupdates.com/series/v63zkpw/juvenile-detention-center",
+    "type": "Manhwa",
+    "year": "2024"
+   },
+   "cover": "https://thumbnail.komiku.org/img/upload/juvenile_prison/img_682ef18b056578.02514860.jpg",
+   "alt_title": "Penjara Remaja",
+   "genres": [
+    "Action"
+   ],
+   "synopsis": "Juvenile Prison mengisahkan tentang kehidupan sekelompok remaja yang terjerat dalam sistem pemasyarakatan karena berbagai alasan yang kompleks. Mereka harus menghadapi kerasnya kehidupan di dalam penjara yang dipenuhi dengan konflik antar penghuni serta tantangan untuk mempertahankan harapan dan identitas diri.\n\nSelain perjuangan bertahan hidup, cerita ini juga mengeksplorasi dinamika sosial dan emosional di antara para tahanan muda tersebut, termasuk kisah persahabatan, pengkhianatan, serta upaya mereka untuk berubah dan mencari jalan keluar demi masa depan yang lebih baik.",
+   "total_chapters": 106,
+   "missing_chapters": [
+    25.2,
+    38.2
+   ],
+   "latest": {
+    "n": 111,
+    "u": "?ch=111",
+    "d": "2026-12-16"
+   },
+   "last3": [
+    {
+     "n": 105,
+     "u": "?ch=105",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 106,
+     "u": "?ch=106",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 111,
+     "u": "?ch=111",
      "d": "2026-12-16"
     }
    ],
