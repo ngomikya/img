@@ -1,5 +1,5 @@
 {
- "total": 551,
+ "total": 552,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -28193,6 +28193,53 @@
     {
      "n": 41.5,
      "u": "?ch=41.5",
+     "d": "2026-12-16"
+    }
+   ],
+   "upd": "2026-12-16"
+  },
+  {
+   "slug": "return-scorned-genius",
+   "title": "The Return of the Scorned Genius",
+   "folder": "komik",
+   "komikup_slug": "the-return-of-the-scorned-genius",
+   "mangaupdates": {
+    "series_id": 27517739708,
+    "title": "I Came From the Abyss",
+    "matched_title": "The Return of the Scorned Genius",
+    "url": "https://www.mangaupdates.com/series/cn3cnuk/i-came-from-the-abyss",
+    "type": "Manhua",
+    "year": "2026"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/10/04/20261004134512_705be5d01e1fcfd9_b103d504.jpg",
+   "alt_title": "Kembalinya Sang Jenius yang Diremehkan",
+   "genres": [
+    "Action",
+    "Fantasy",
+    "Shounen"
+   ],
+   "synopsis": "Dahulu, ia dikenal sebagai seorang jenius dengan masa depan cerah. Namun, kesombongan orang-orang di sekitarnya membuatnya dijatuhkan, dikhianati, dan diperlakukan seolah tidak pernah berarti. Setelah kehilangan segalanya, kesempatan kedua membawanya kembali ke masa lalu, tepat sebelum hidupnya berubah menjadi bencana.\n\nDengan ingatan tentang masa depan dan kemampuan yang dulu diremehkan, ia bertekad mengubah takdirnya. Kali ini, ia tidak akan membiarkan siapa pun memanfaatkan bakatnya. Sambil membalas pengkhianatan lama, ia harus membuktikan bahwa seorang jenius yang pernah dicemooh dapat bangkit menjadi sosok yang tidak lagi bisa diabaikan.",
+   "total_chapters": 34,
+   "missing_chapters": [],
+   "latest": {
+    "n": 35,
+    "u": "?ch=35",
+    "d": "2026-12-16"
+   },
+   "last3": [
+    {
+     "n": 33,
+     "u": "?ch=33",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 34,
+     "u": "?ch=34",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 35,
+     "u": "?ch=35",
      "d": "2026-12-16"
     }
    ],
