@@ -1,5 +1,5 @@
 {
- "total": 452,
+ "total": 453,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -22982,6 +22982,53 @@
     {
      "n": 14,
      "u": "?ch=14",
+     "d": "2026-12-16"
+    }
+   ],
+   "upd": "2026-12-16"
+  },
+  {
+   "slug": "surviving-genius-borrowed-time",
+   "title": "Surviving as a Genius on Borrowed Time",
+   "folder": "komik",
+   "komikup_slug": "surviving-as-a-genius-on-borrowed-time",
+   "mangaupdates": {
+    "series_id": 74570092283,
+    "title": "Chronicles of a Doomed Prodigy",
+    "matched_title": "Surviving as a Genius on Borrowed Time",
+    "url": "https://www.mangaupdates.com/series/y993vgb/chronicles-of-a-doomed-prodigy",
+    "type": "Manhwa",
+    "year": "2024"
+   },
+   "cover": "https://thumbnail.komiku.org/uploads/manga/surviving-as-a-genius-on-borrowed-time/manga_thumbnail-A2-Surviving-as-a-Genius-on-Borrowed-Time.jpg",
+   "alt_title": "Bertahan Hidup sebagai Jenius dengan Waktu Pinjaman",
+   "genres": [
+    "Action",
+    "Fantasy",
+    "Martial Arts"
+   ],
+   "synopsis": "Komik ini bercerita tentang seorang tokoh utama yang diberikan kesempatan kedua untuk hidup dengan kecerdasan luar biasa setelah mengalami tragedi besar. Dengan kemampuan jeniusnya, dia mencoba mengubah nasib dan memecahkan berbagai masalah yang sebelumnya tidak bisa dia atasi. Namun, waktu yang dimilikinya sangat terbatas sehingga setiap langkah harus penuh pertimbangan. \n\nDalam perjalanannya, tokoh utama menghadapi berbagai konflik mulai dari ancaman musuh hingga dilema moral yang menguji tekad dan integritasnya. Dia bertemu dengan sekutu dan lawan yang membentuk jalan cerita penuh ketegangan dan kejutan, sambil berusaha menemukan makna hidup dan memanfaatkan waktu pinjaman sebaik mungkin.",
+   "total_chapters": 103,
+   "missing_chapters": [],
+   "latest": {
+    "n": 103,
+    "u": "?ch=103",
+    "d": "2026-12-16"
+   },
+   "last3": [
+    {
+     "n": 101,
+     "u": "?ch=101",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 102,
+     "u": "?ch=102",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 103,
+     "u": "?ch=103",
      "d": "2026-12-16"
     }
    ],
