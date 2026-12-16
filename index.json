@@ -1,5 +1,5 @@
 {
- "total": 535,
+ "total": 536,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -27429,6 +27429,53 @@
     {
      "n": 120,
      "u": "?ch=120",
+     "d": "2026-12-16"
+    }
+   ],
+   "upd": "2026-12-16"
+  },
+  {
+   "slug": "get-dumb-when-re",
+   "title": "You Get Dumb When You're in Love",
+   "folder": "komik",
+   "komikup_slug": "you-get-dumb-when-youre-in-love",
+   "mangaupdates": {
+    "series_id": 21809923878,
+    "title": "You Become Dumb if You Like Someone",
+    "matched_title": "You Get Dumb When You're in Love",
+    "url": "https://www.mangaupdates.com/series/a0p2cyu/you-become-dumb-if-you-like-someone",
+    "type": "Manhwa",
+    "year": "2026"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/09/24/20260924074513_f9da9ccb86550588_b840e67b.png",
+   "alt_title": "Cinta Bikin Bodoh",
+   "genres": [
+    "Comedy",
+    "Romance",
+    "Slice of Life"
+   ],
+   "synopsis": "Seorang anak muda yang biasanya rasional mendadak kehilangan logika setelah jatuh cinta. Perasaan yang awalnya ingin disembunyikan justru membuatnya bertingkah canggung, salah mengambil keputusan, dan terus terjebak dalam situasi kocak bersama orang yang disukainya.\n\nDi tengah salah paham, momen manis, dan tingkah laku yang semakin tidak masuk akal, ia perlahan belajar bahwa cinta tidak selalu harus dijalani dengan sempurna. Hubungan mereka berkembang melalui keberanian untuk jujur, menerima kekurangan, dan memahami bahwa menjadi bodoh karena cinta kadang merupakan bagian paling menyenangkan dari proses tersebut.",
+   "total_chapters": 34,
+   "missing_chapters": [],
+   "latest": {
+    "n": 34,
+    "u": "?ch=34",
+    "d": "2026-12-16"
+   },
+   "last3": [
+    {
+     "n": 32,
+     "u": "?ch=32",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 33,
+     "u": "?ch=33",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 34,
+     "u": "?ch=34",
      "d": "2026-12-16"
     }
    ],
