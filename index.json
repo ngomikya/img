@@ -1,5 +1,5 @@
 {
- "total": 405,
+ "total": 406,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -20629,6 +20629,54 @@
     {
      "n": 216,
      "u": "?ch=216",
+     "d": "2026-12-16"
+    }
+   ],
+   "upd": "2026-12-16"
+  },
+  {
+   "slug": "baby-raises-villain",
+   "title": "The Baby Raises a Villain",
+   "folder": "komik",
+   "komikup_slug": "the-baby-raises-a-villain",
+   "mangaupdates": {
+    "series_id": 28558690310,
+    "title": "A Toddler's Guide to Gentle Parenting a Villain",
+    "matched_title": "The Baby Raises a Villain",
+    "url": "https://www.mangaupdates.com/series/d4b3uh2/a-toddler-s-guide-to-gentle-parenting-a-villain",
+    "type": "Manhwa",
+    "year": "2025"
+   },
+   "cover": "https://thumbnail.komiku.org/img/upload/the_baby_raises_a_villain/img_695b22809b85c0.45336451.jpg",
+   "alt_title": "Bayi yang Membesarkan Sang Penjahat",
+   "genres": [
+    "Drama",
+    "Fantasy",
+    "Romance",
+    "Shoujo"
+   ],
+   "synopsis": "Cerita ini mengikuti kisah seorang bayi yang secara tidak sengaja membesarkan seorang penjahat terkenal dalam dunia fantasi yang penuh sihir dan intrik. Bayi ini memiliki kemampuan unik yang membuatnya menarik perhatian banyak pihak, termasuk para pahlawan dan penjahat. Mereka berdua menjalani kehidupan yang penuh tantangan, dengan bayi itu secara bertahap mengubah sikap sang penjahat lewat kasih sayang dan kepolosannya.\n\nDengan latar belakang konflik antara kerajaan dan kelompok penjahat, kisah ini menampilkan bagaimana interaksi antara bayi dan penjahat membuka jalan bagi perubahan besar di dunia mereka. Cerita ini juga menyoroti pentingnya pengampunan dan bagaimana cinta bisa menembus sifat keburukan seseorang, memberikan harapan di tengah situasi paling gelap sekalipun.",
+   "total_chapters": 67,
+   "missing_chapters": [],
+   "latest": {
+    "n": 66,
+    "u": "?ch=66",
+    "d": "2026-12-16"
+   },
+   "last3": [
+    {
+     "n": 64,
+     "u": "?ch=64",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 65,
+     "u": "?ch=65",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 66,
+     "u": "?ch=66",
      "d": "2026-12-16"
     }
    ],
