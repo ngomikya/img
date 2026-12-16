@@ -1,5 +1,5 @@
 {
- "total": 453,
+ "total": 454,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -23029,6 +23029,54 @@
     {
      "n": 103,
      "u": "?ch=103",
+     "d": "2026-12-16"
+    }
+   ],
+   "upd": "2026-12-16"
+  },
+  {
+   "slug": "sword-god-livestream",
+   "title": "Sword God's Livestream",
+   "folder": "komik",
+   "komikup_slug": "sword-gods-livestream",
+   "mangaupdates": {
+    "series_id": 40587302665,
+    "title": "The Sword God's Livestream",
+    "matched_title": "Sword God's Livestream",
+    "url": "https://www.mangaupdates.com/series/in8mr61/the-sword-god-s-livestream",
+    "type": "Manhwa",
+    "year": "2026"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/05/28/20260528181540_bcb645fe4011e1d1_7d8592cc.webp",
+   "alt_title": "Siaran Langsung Dewa Pedang",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy",
+    "Martial Arts"
+   ],
+   "synopsis": "Di era ketika semua hal bisa ditonton real-time, seorang pendekar legendaris yang pensiun diam-diam kembali dengan identitas baru sebagai streamer. Dengan pedang yang menyerap energi niat penonton, setiap siaran menjadi arena duel melawan roh jahat, kultivator sesat, dan monster urban yang muncul di tengah kota modern. Chat yang berisik justru membantu, dari taktik kilat sampai peringatan bahaya, sementara donasi membangkitkan jurus pamungkas yang dulu hanya mitos. Popularitasnya meningkat, tapi setiap like berarti musuh yang lebih kuat ikut menonton.\n\nSaat angka penonton meroket, kontrak sponsoran misterius dan guild rahasia mulai mendekat, menuntut aksi yang lebih ekstrem. Sang Dewa Pedang harus menyeimbangkan transparansi konten dengan rahasia masa lalu yang tidak boleh bocor. Di balik layar, seseorang memanipulasi algoritma untuk menjatuhkannya, menjadikan setiap siaran sebagai ujian moral dan nyali. Finalnya mengarah ke turnamen lintas dimensi yang disiarkan ke seluruh dunia, di mana satu tebasan dapat mengubah takdir jutaan penonton.",
+   "total_chapters": 49,
+   "missing_chapters": [],
+   "latest": {
+    "n": 49,
+    "u": "?ch=49",
+    "d": "2026-12-16"
+   },
+   "last3": [
+    {
+     "n": 47,
+     "u": "?ch=47",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 48,
+     "u": "?ch=48",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 49,
+     "u": "?ch=49",
      "d": "2026-12-16"
     }
    ],
