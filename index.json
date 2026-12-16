@@ -1,5 +1,5 @@
 {
- "total": 422,
+ "total": 423,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -21475,6 +21475,54 @@
     {
      "n": 222,
      "u": "?ch=222",
+     "d": "2026-12-16"
+    }
+   ],
+   "upd": "2026-12-16"
+  },
+  {
+   "slug": "boku-dake-ga-shitterun",
+   "title": "Boku dake ga Shitterun daze",
+   "folder": "komik",
+   "komikup_slug": "boku-dake-ga-shitterun-daze",
+   "mangaupdates": {
+    "series_id": 59403627513,
+    "title": "Boku Dake ga Shitterundaze",
+    "matched_title": "Boku dake ga Shitterun Daze",
+    "url": "https://www.mangaupdates.com/series/rafdwc9/boku-dake-ga-shitterundaze",
+    "type": "Manga",
+    "year": "2024"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/09/14/20260914011519_cf6b5c3dd7a0ba8e_1d553847.webp",
+   "alt_title": "Hanya Aku yang Tahu",
+   "genres": [
+    "Drama",
+    "Romance",
+    "School life",
+    "Seinen"
+   ],
+   "synopsis": "Belum ada isi.\n\nBelum ada isi.",
+   "total_chapters": 28,
+   "missing_chapters": [],
+   "latest": {
+    "n": 23,
+    "u": "?ch=23",
+    "d": "2026-12-16"
+   },
+   "last3": [
+    {
+     "n": 21,
+     "u": "?ch=21",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 22,
+     "u": "?ch=22",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 23,
+     "u": "?ch=23",
      "d": "2026-12-16"
     }
    ],
