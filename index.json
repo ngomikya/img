@@ -1,5 +1,5 @@
 {
- "total": 361,
+ "total": 362,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -18497,6 +18497,53 @@
     {
      "n": 26,
      "u": "?ch=26",
+     "d": "2026-12-16"
+    }
+   ],
+   "upd": "2026-12-16"
+  },
+  {
+   "slug": "endless-yearning",
+   "title": "Endless Yearning",
+   "folder": "komik",
+   "komikup_slug": "endless-yearning",
+   "mangaupdates": {
+    "series_id": 69178401336,
+    "title": "A Lifelong Yearning for You",
+    "matched_title": "Endless Yearning",
+    "url": "https://www.mangaupdates.com/series/vs3183c/a-lifelong-yearning-for-you",
+    "type": "Manhwa",
+    "year": "2026"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/06/02/20260602123025_ad41405ae03bdebc_283fa235.jpg",
+   "alt_title": "Rindu Tak Berujung",
+   "genres": [
+    "Drama",
+    "Josei",
+    "Romance"
+   ],
+   "synopsis": "Arka, seorang barista yang bercita-cita jadi ilustrator, tidak sengaja kehilangan buku sketsanya di kereta malam. Di sisi lain, Naya, mahasiswi musik yang perfeksionis, menemukan buku itu bersamaan dengan sebuah mixtape anonim yang berisi potongan melodi yang terasa akrab. Tanpa bertatap muka, keduanya mulai saling berkomunikasi lewat chat dan catatan suara, bertukar karya, dan berbagi potongan hari yang tak sempat mereka kirim ke siapa pun. Rindu tumbuh dari hal-hal kecil: pesan larut malam, sketsa yang belum rampung, dan melodi yang seolah mengenal luka yang sama.\n\nSeiring kedekatan virtual mereka makin intens, masa lalu ikut mengetuk. Arka belajar berdamai dengan duka kakaknya yang tak pernah usai, sementara Naya menantang kecemasannya menghadapi panggung yang selalu ia tunda. Kota menjadi saksi: kafe-kafe lampu hangat, peron stasiun yang dingin, dan atap gedung tempat bintang terlihat sedikit lebih dekat. Di ujung benang merah, mereka harus memilih apakah akan terus memelihara fantasi yang nyaman, atau berani bertemu dan menguji apakah rindu ini dapat berdiri di dunia nyata.",
+   "total_chapters": 39,
+   "missing_chapters": [],
+   "latest": {
+    "n": 40,
+    "u": "?ch=40",
+    "d": "2026-12-16"
+   },
+   "last3": [
+    {
+     "n": 38,
+     "u": "?ch=38",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 39,
+     "u": "?ch=39",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 40,
+     "u": "?ch=40",
      "d": "2026-12-16"
     }
    ],
