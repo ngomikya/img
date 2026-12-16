@@ -1,5 +1,5 @@
 {
- "total": 467,
+ "total": 468,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -23965,6 +23965,54 @@
     {
      "n": 91,
      "u": "?ch=91",
+     "d": "2026-12-16"
+    }
+   ],
+   "upd": "2026-12-16"
+  },
+  {
+   "slug": "tenmaku-no-jaadugar",
+   "title": "Tenmaku no Jaadugar",
+   "folder": "komik",
+   "komikup_slug": "tenmaku-no-jaadugar",
+   "mangaupdates": {
+    "series_id": 13050465222,
+    "title": "Tenmaku no Jaadugar",
+    "matched_title": "Tenmaku no Jaadugar",
+    "url": "https://www.mangaupdates.com/series/5ztwreu/tenmaku-no-jaadugar",
+    "type": "Manga",
+    "year": "2021"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/07/08/20260708150054_2b82abe50caed236_aad6b823.webp",
+   "alt_title": "Pesulap di Balik Tenda",
+   "genres": [
+    "Drama",
+    "Historical",
+    "Josei",
+    "Military"
+   ],
+   "synopsis": "Di tengah hiruk pikuk pasar malam dan pertunjukan keliling, seorang remaja bertalenta menemukan panggilannya sebagai jaadugar, pesulap yang menjadikan kain, tirai, dan cahaya sebagai medium ilusi. Setiap kota yang disinggahi rombongannya menjadi panggung ujian baru, dari duel trik yang menegangkan sampai aksi penyamaran berisiko. Ketika sebuah rahasia lama tentang asal usulnya mulai terkuak, ia sadar bahwa seni panggung yang ia cintai juga bisa menjadi kunci untuk menyelamatkan orang banyak.\nNamun semakin besar sorotan, semakin tajam pula persaingan. Rival sesama pesulap, sindikat yang memonopoli hiburan, hingga pejabat korup berusaha menjatuhkannya. Bersama kru tenda yang solid, ia meramu koreografi ilusi menjadi strategi, mengubah misdirection menjadi senjata, dan menapaki garis tipis antara sulap dan sihir. Perjalanan ini bukan sekadar mengejar tepuk tangan, tetapi membuktikan bahwa keajaiban paling kuat lahir dari keberanian memilih kebenaran di balik tirai.",
+   "total_chapters": 21,
+   "missing_chapters": [],
+   "latest": {
+    "n": 23,
+    "u": "?ch=23",
+    "d": "2026-12-16"
+   },
+   "last3": [
+    {
+     "n": 21,
+     "u": "?ch=21",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 22,
+     "u": "?ch=22",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 23,
+     "u": "?ch=23",
      "d": "2026-12-16"
     }
    ],
