@@ -1,5 +1,5 @@
 {
- "total": 488,
+ "total": 489,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -24969,6 +24969,53 @@
     {
      "n": 35,
      "u": "?ch=35",
+     "d": "2026-12-16"
+    }
+   ],
+   "upd": "2026-12-16"
+  },
+  {
+   "slug": "meddler-love",
+   "title": "My Meddler in Love",
+   "folder": "komik",
+   "komikup_slug": "my-meddler-in-love",
+   "mangaupdates": {
+    "series_id": 69889910831,
+    "title": "My Meddler in Love",
+    "matched_title": "My Meddler in Love",
+    "url": "https://www.mangaupdates.com/series/w3uncbz/my-meddler-in-love",
+    "type": "Manhwa",
+    "year": "2025"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/09/21/20260921081515_e01a4daef5df9bd4_3251f97e.png",
+   "alt_title": "Si Pengusik Cintaku",
+   "genres": [
+    "Drama",
+    "Josei",
+    "Romance"
+   ],
+   "synopsis": "Kehidupan percintaan tokoh utama berubah kacau ketika seseorang yang terlalu ikut campur mulai masuk ke dalam setiap urusan hatinya. Niat yang awalnya tampak mengganggu perlahan membuka rahasia, salah paham, dan perasaan yang selama ini disembunyikan.\n\nDi tengah hubungan yang semakin rumit, tokoh utama harus menentukan apakah campur tangan tersebut benar-benar menjadi masalah atau justru membantu menemukan cinta yang selama ini dicari. Dengan dinamika romantis, momen canggung, dan konflik emosional, kisah ini menyoroti bagaimana cinta dapat tumbuh dari situasi yang tidak terduga.",
+   "total_chapters": 55,
+   "missing_chapters": [],
+   "latest": {
+    "n": 56,
+    "u": "?ch=56",
+    "d": "2026-12-16"
+   },
+   "last3": [
+    {
+     "n": 54,
+     "u": "?ch=54",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 55,
+     "u": "?ch=55",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 56,
+     "u": "?ch=56",
      "d": "2026-12-16"
     }
    ],
