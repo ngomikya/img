@@ -1,5 +1,5 @@
 {
- "total": 498,
+ "total": 499,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -25453,6 +25453,55 @@
     {
      "n": 41,
      "u": "?ch=41",
+     "d": "2026-12-16"
+    }
+   ],
+   "upd": "2026-12-16"
+  },
+  {
+   "slug": "anyone-beats-original",
+   "title": "Anyone Beats the Original",
+   "folder": "komik",
+   "komikup_slug": "anyone-beats-the-original",
+   "mangaupdates": {
+    "series_id": 8321788645,
+    "title": "You Think It's Easy Rewriting a Story?",
+    "matched_title": "Anyone Beats the Original",
+    "url": "https://www.mangaupdates.com/series/3tmkt7p/you-think-it-s-easy-rewriting-a-story",
+    "type": "Manhwa",
+    "year": "2025"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/11/01/20261101013058_8b329bf51991b508_98cb598b.png",
+   "alt_title": "Siapa Pun Bisa Mengalahkan Sang Orisinal",
+   "genres": [
+    "Comedy",
+    "Drama",
+    "Fantasy",
+    "Romance",
+    "Shoujo"
+   ],
+   "synopsis": "Seorang tokoh yang terlempar ke dalam dunia komik mendapati bahwa alur cerita tidak berjalan seperti yang seharusnya. Sang tokoh orisinal, yang awalnya dianggap sebagai pusat dari seluruh konflik, justru kehilangan kendali ketika berbagai karakter mulai menentang perannya dan mengambil keputusan sendiri.\n\nDi tengah perubahan tersebut, protagonis harus memahami aturan dunia baru, menghadapi persaingan antarkarakter, serta mencari tahu alasan mengapa sang orisinal begitu mudah dikalahkan. Setiap pilihan membuka kemungkinan baru, membuat batas antara pahlawan, lawan, dan karakter pendukung menjadi semakin samar.",
+   "total_chapters": 92,
+   "missing_chapters": [],
+   "latest": {
+    "n": 101,
+    "u": "?ch=101",
+    "d": "2026-12-16"
+   },
+   "last3": [
+    {
+     "n": 99,
+     "u": "?ch=99",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 100,
+     "u": "?ch=100",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 101,
+     "u": "?ch=101",
      "d": "2026-12-16"
     }
    ],
