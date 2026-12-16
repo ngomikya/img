@@ -1,5 +1,5 @@
 {
- "total": 566,
+ "total": 567,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -28922,6 +28922,54 @@
     {
      "n": 24,
      "u": "?ch=24",
+     "d": "2026-12-16"
+    }
+   ],
+   "upd": "2026-12-16"
+  },
+  {
+   "slug": "flex",
+   "title": "FLEX",
+   "folder": "komik",
+   "komikup_slug": "flex",
+   "mangaupdates": {
+    "series_id": 57741106813,
+    "title": "FLEX",
+    "matched_title": "FLEX",
+    "url": "https://www.mangaupdates.com/series/qixkb5p/flex",
+    "type": "Manhwa",
+    "year": "2023"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/12/05/20261205153010_4e06949bf4b0a3d8_9f23a07b.png",
+   "alt_title": "FLEX",
+   "genres": [
+    "Action",
+    "Drama",
+    "Martial Arts",
+    "Seinen"
+   ],
+   "synopsis": "Belum ada isi.\n\nBelum ada isi.",
+   "total_chapters": 52,
+   "missing_chapters": [],
+   "latest": {
+    "n": 52,
+    "u": "?ch=52",
+    "d": "2026-12-16"
+   },
+   "last3": [
+    {
+     "n": 50,
+     "u": "?ch=50",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 51,
+     "u": "?ch=51",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 52,
+     "u": "?ch=52",
      "d": "2026-12-16"
     }
    ],
