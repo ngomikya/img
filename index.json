@@ -1,5 +1,5 @@
 {
- "total": 500,
+ "total": 501,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -25633,6 +25633,53 @@
     {
      "n": 229,
      "u": "?ch=229",
+     "d": "2026-12-16"
+    }
+   ],
+   "upd": "2026-12-16"
+  },
+  {
+   "slug": "kimi-no-kami-ga",
+   "title": "Kimi no Kami ga Ki ni Naru nda",
+   "folder": "komik",
+   "komikup_slug": "kimi-no-kami-ga-ki-ni-naru-nda",
+   "mangaupdates": {
+    "series_id": 11148472145,
+    "title": "Kimi no Kami ga Ki ni Naru nda",
+    "matched_title": "Kimi no Kami ga Ki ni Naru nda",
+    "url": "https://www.mangaupdates.com/series/54dig5t/kimi-no-kami-ga-ki-ni-naru-nda",
+    "type": "Manga",
+    "year": "2026"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/10/06/20261006153046_d6ebd39a78718beb_daf6b405.webp",
+   "alt_title": "Rambutmu Membuatku Penasaran",
+   "genres": [
+    "Romance",
+    "Slice of Life",
+    "Sports"
+   ],
+   "synopsis": "Belum ada isi.\n\nBelum ada isi.",
+   "total_chapters": 12,
+   "missing_chapters": [],
+   "latest": {
+    "n": 12,
+    "u": "?ch=12",
+    "d": "2026-12-16"
+   },
+   "last3": [
+    {
+     "n": 10,
+     "u": "?ch=10",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 11,
+     "u": "?ch=11",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 12,
+     "u": "?ch=12",
      "d": "2026-12-16"
     }
    ],
