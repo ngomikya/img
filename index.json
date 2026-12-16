@@ -1,5 +1,5 @@
 {
- "total": 506,
+ "total": 507,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -25922,6 +25922,55 @@
     {
      "n": 120,
      "u": "?ch=120",
+     "d": "2026-12-16"
+    }
+   ],
+   "upd": "2026-12-16"
+  },
+  {
+   "slug": "maid-child",
+   "title": "The Maid With a Child",
+   "folder": "komik",
+   "komikup_slug": "the-maid-with-a-child",
+   "mangaupdates": {
+    "series_id": 71522160640,
+    "title": "The Maid With a Child",
+    "matched_title": "The Maid With a Child",
+    "url": "https://www.mangaupdates.com/series/wuug4cg/the-maid-with-a-child",
+    "type": "Manhwa",
+    "year": "2026"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/08/19/20260819150018_bc6c7aeb31ff4b86_63e0df7e.jpg",
+   "alt_title": "Pelayan yang Membawa Anak",
+   "genres": [
+    "Drama",
+    "Fantasy",
+    "Historical",
+    "Romance",
+    "Shoujo"
+   ],
+   "synopsis": "Lila, seorang pelayan muda yang tangguh, mengetuk pintu kediaman Adipati Kael sambil menggendong putrinya, Nia. Ia mencari pekerjaan yang stabil sekaligus tempat aman untuk memulai hidup baru. Rumah besar yang dikenal dingin dan penuh aturan tiba-tiba terasa hidup ketika tawa Nia menular pada para pelayan. Di balik senyum ramahnya, Lila menyimpan rahasia tentang masa lalu dan alasan mengapa ia tidak pernah melepaskan anak itu dari pelukannya.\nSaat tanda lahir di pergelangan tangan Nia mirip dengan lambang keluarga bangsawan, bisik-bisik mulai beredar. Intrik politik, perebutan warisan, dan dendam lama muncul ke permukaan. Lila dipaksa memilih antara bersembunyi demi keselamatan atau mengungkap kebenaran yang bisa mengguncang seluruh wilayah. Di tengah tekanan dan bahaya, kedekatan Lila dan Kael tumbuh perlahan. Mereka belajar bahwa keluarga tidak selalu lahir dari darah, melainkan dari keberanian untuk saling menjaga hingga akhir.",
+   "total_chapters": 40,
+   "missing_chapters": [],
+   "latest": {
+    "n": 40,
+    "u": "?ch=40",
+    "d": "2026-12-16"
+   },
+   "last3": [
+    {
+     "n": 38,
+     "u": "?ch=38",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 39,
+     "u": "?ch=39",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 40,
+     "u": "?ch=40",
      "d": "2026-12-16"
     }
    ],
