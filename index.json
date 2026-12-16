@@ -1,5 +1,5 @@
 {
- "total": 514,
+ "total": 515,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -26312,6 +26312,54 @@
     {
      "n": 15,
      "u": "?ch=15",
+     "d": "2026-12-16"
+    }
+   ],
+   "upd": "2026-12-16"
+  },
+  {
+   "slug": "silent-transfer-student",
+   "title": "Silent Transfer Student",
+   "folder": "komik",
+   "komikup_slug": "silent-transfer-student",
+   "mangaupdates": {
+    "series_id": 40085239199,
+    "title": "The Silent Transfer Student",
+    "matched_title": "Silent Transfer Student",
+    "url": "https://www.mangaupdates.com/series/iexpsin/the-silent-transfer-student",
+    "type": "Manhwa",
+    "year": "2025"
+   },
+   "cover": "https://thumbnail.komiku.org/img/upload/silent_transfer_student/img_682a5d6f64f876.81762330.png",
+   "alt_title": "Siswa Transfer yang Diam",
+   "genres": [
+    "Action",
+    "Drama",
+    "School life",
+    "Shounen"
+   ],
+   "synopsis": "Silent Transfer Student mengisahkan seorang siswa pindahan yang datang ke sekolah baru dengan sikap pendiam dan misterius. Kehadirannya yang tenang membangkitkan rasa penasaran teman-teman sekelas yang mencoba mencari tahu lebih dalam tentang dirinya. Namun, siswa ini tampaknya menyimpan rahasia besar yang membuatnya enggan membuka diri.\n\nSeiring waktu, berbagai peristiwa di sekolah mulai mengungkap sisi lain dari siswa tersebut. Ia tidak hanya pendiam tapi juga memiliki kemampuan unik yang berdampak pada kehidupan sekolah. Kisah ini membawa pembaca melalui perjalanan emosional dan intrik yang berkembang di balik sikap kalem sang siswa pindahan.",
+   "total_chapters": 81,
+   "missing_chapters": [],
+   "latest": {
+    "n": 80,
+    "u": "?ch=80",
+    "d": "2026-12-16"
+   },
+   "last3": [
+    {
+     "n": 78,
+     "u": "?ch=78",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 79,
+     "u": "?ch=79",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 80,
+     "u": "?ch=80",
      "d": "2026-12-16"
     }
    ],
