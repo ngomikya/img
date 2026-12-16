@@ -1,5 +1,5 @@
 {
- "total": 541,
+ "total": 542,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -27714,6 +27714,53 @@
     {
      "n": 43,
      "u": "?ch=43",
+     "d": "2026-12-16"
+    }
+   ],
+   "upd": "2026-12-16"
+  },
+  {
+   "slug": "kakure-tensei",
+   "title": "Kakure Tensei",
+   "folder": "komik",
+   "komikup_slug": "kakure-tensei",
+   "mangaupdates": {
+    "series_id": 5398824988,
+    "title": "Kakure Tensei",
+    "matched_title": "Kakure Tensei",
+    "url": "https://www.mangaupdates.com/series/2habk0s/kakure-tensei",
+    "type": "Manga",
+    "year": "2024"
+   },
+   "cover": "https://thumbnail.komiku.org/img/upload/kakure_tensei/img_696217cd88e498.82306867.jpg",
+   "alt_title": "Reinkarnasi Tersembunyi",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy"
+   ],
+   "synopsis": "Kakure Tensei mengisahkan seorang pria yang mengalami kematian tragis dan diberi kesempatan kedua dengan reinkarnasi di dunia paralel penuh sihir dan intrik. Dalam kehidupan barunya, ia mencoba memahami kekuatan yang diberikan serta menyusun strategi untuk bertahan hidup di tengah ancaman dari berbagai pihak.  \n\nMenelusuri masa lalu dan rahasia tersembunyi, tokoh utama menghadapi dilema moral dan konflik pribadi yang menguji tekad serta integritasnya. Petualangan ini menyajikan perjalanan pertumbuhan karakter dengan berbagai sisi emosional yang membuat cerita semakin mendalam dan menarik untuk diikuti.",
+   "total_chapters": 11,
+   "missing_chapters": [],
+   "latest": {
+    "n": 11,
+    "u": "?ch=11",
+    "d": "2026-12-16"
+   },
+   "last3": [
+    {
+     "n": 9,
+     "u": "?ch=9",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 10,
+     "u": "?ch=10",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 11,
+     "u": "?ch=11",
      "d": "2026-12-16"
     }
    ],
