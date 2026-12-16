@@ -1,5 +1,5 @@
 {
- "total": 479,
+ "total": 480,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -24539,6 +24539,54 @@
     {
      "n": 77,
      "u": "?ch=77",
+     "d": "2026-12-16"
+    }
+   ],
+   "upd": "2026-12-16"
+  },
+  {
+   "slug": "lord-who-levels-up",
+   "title": "The Lord Who Levels Up By Devouring",
+   "folder": "komik",
+   "komikup_slug": "the-lord-who-levels-up-by-devouring",
+   "mangaupdates": {
+    "series_id": 46713922860,
+    "title": "The Lord Who Levels up by Devouring",
+    "matched_title": "The Lord Who Levels up by Devouring",
+    "url": "https://www.mangaupdates.com/series/lgk9hkc/the-lord-who-levels-up-by-devouring",
+    "type": "Manhwa",
+    "year": "2026"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/09/06/20260906003013_f094f91e43f51e5a_bfa6324d.jpg",
+   "alt_title": "Sang Tuan yang Naik Level dengan Melahap",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy",
+    "Martial Arts"
+   ],
+   "synopsis": "Di dunia yang dikuasai monster, kemampuan khusus, dan perebutan wilayah, seorang bangsawan muda mendapatkan kekuatan aneh yang memungkinkannya berkembang dengan melahap inti serta kemampuan makhluk yang dikalahkannya. Awalnya dianggap lemah dan tidak layak memimpin, ia perlahan mengubah kelemahan itu menjadi senjata paling berbahaya.\n\nDalam perjalanannya, sang tuan harus menghadapi monster yang semakin kuat, musuh politik, serta rahasia kelam di balik kekuatannya. Setiap kemenangan membuatnya naik level, tetapi semakin besar kekuatannya, semakin berat pula konsekuensi yang harus ia tanggung demi melindungi wilayah dan orang-orang yang berada di bawah kepemimpinannya.",
+   "total_chapters": 37,
+   "missing_chapters": [],
+   "latest": {
+    "n": 36,
+    "u": "?ch=36",
+    "d": "2026-12-16"
+   },
+   "last3": [
+    {
+     "n": 34,
+     "u": "?ch=34",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 35,
+     "u": "?ch=35",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 36,
+     "u": "?ch=36",
      "d": "2026-12-16"
     }
    ],
