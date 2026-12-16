@@ -1,5 +1,5 @@
 {
- "total": 508,
+ "total": 509,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -26019,6 +26019,55 @@
     {
      "n": 38,
      "u": "?ch=38",
+     "d": "2026-12-16"
+    }
+   ],
+   "upd": "2026-12-16"
+  },
+  {
+   "slug": "rebirth-monarch-dead",
+   "title": "Rebirth: Monarch of the Dead",
+   "folder": "komik",
+   "komikup_slug": "rebirth-monarch-of-the-dead",
+   "mangaupdates": {
+    "series_id": 12467831494,
+    "title": "Rebirth: Monarch of the Dead",
+    "matched_title": "Rebirth: Monarch of the Dead",
+    "url": "https://www.mangaupdates.com/series/5q70wcm/rebirth-monarch-of-the-dead",
+    "type": "Manhua",
+    "year": "2026"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/08/24/20260824180008_c890fc9b7e5b5a76_64de2534.jpg",
+   "alt_title": "Kelahiran Kembali: Penguasa Kaum Mati",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Drama",
+    "Fantasy",
+    "Long Strip"
+   ],
+   "synopsis": "Setelah gugur di medan perang, Kaelan terbangun di ambang kematian dan menerima tawaran misterius untuk menjadi penguasa baru para arwah. Ia kembali ke dunia yang porak-poranda dengan ingatan utuh, membawa kendali atas tulang, bayangan, dan bisikan jiwa. Di tengah runtuhnya kerajaan lama dan bangkitnya kultus fanatik, Kaelan membangun fondasi kekuatan dari bawah tanah, merekrut roh para pahlawan, penjahat, dan rakyat biasa yang menuntut keadilan yang tak mereka dapat saat hidup.\nSaat pasukan hidup menuduhnya sebagai ancaman, Kaelan justru menata batas antara hidup dan mati agar tidak lagi dimonopoli penguasa korup. Bersama seorang pendeta idealis dan seorang pembunuh yang bereinkarnasi sebagai wraith, ia menantang dewa, necromancer saingan, serta politik istana. Di hadapan pilihan sulit antara kemanusiaan dan kekuasaan absolut, Kaelan harus menentukan makna sejati menjadi Monarch of the Dead tanpa berubah menjadi tiran yang ia benci.",
+   "total_chapters": 47,
+   "missing_chapters": [],
+   "latest": {
+    "n": 47,
+    "u": "?ch=47",
+    "d": "2026-12-16"
+   },
+   "last3": [
+    {
+     "n": 45,
+     "u": "?ch=45",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 46,
+     "u": "?ch=46",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 47,
+     "u": "?ch=47",
      "d": "2026-12-16"
     }
    ],
