@@ -1,5 +1,5 @@
 {
- "total": 516,
+ "total": 517,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -26408,6 +26408,55 @@
     {
      "n": 18.5,
      "u": "?ch=18.5",
+     "d": "2026-12-16"
+    }
+   ],
+   "upd": "2026-12-16"
+  },
+  {
+   "slug": "cool-na-megami-sama",
+   "title": "Cool na Megami-sama to Issho ni Sundara, Amayakashi Sugite Ponkotsu ni shite Shimatta Ken ni Tsuite",
+   "folder": "komik",
+   "komikup_slug": "cool-na-megami-sama-to-issho-ni-sundara-amayakashi-sugite-ponkotsu-ni-shite-shimatta-ken-ni-tsuite",
+   "mangaupdates": {
+    "series_id": 76232951031,
+    "title": "Cool na Megami-sama to Issho ni Sundara, Amayakashisugite Ponkotsu ni Shiteshimatta Ken ni tsuite",
+    "matched_title": "Cool na Megami-sama to Issho ni Sundara, Amayakashi Sugite Ponkotsu ni Shite Shimatta Ken ni tsuite",
+    "url": "https://www.mangaupdates.com/series/z0r4ph3/cool-na-megami-sama-to-issho-ni-sundara-amayakashisugite-ponkotsu-ni-shiteshimatta-ken-ni-tsuite",
+    "type": "Manga",
+    "year": "2023"
+   },
+   "cover": "https://thumbnail.komiku.org/img/upload/cool_na_megami-sama_to_issho_ni_sundara__amayakashi_sugite_ponkotsu_ni_shite_shimatta_ken_ni_tsuite/img_684bdb97344314.24464169.jpg",
+   "alt_title": "Cerita Tentang Hidup Bersama Dewi Keren yang Membuat Prawan Manis Tapi Jadinya Malah Penuh Kekacauan",
+   "genres": [
+    "Comedy",
+    "Drama",
+    "Romance",
+    "School life",
+    "Slice of Life"
+   ],
+   "synopsis": "Komik ini mengisahkan kehidupan seorang pria yang secara tak sengaja tinggal bersama dewi yang sangat memikat dan penyayang. Kehadirannya yang manis dan lemah lembut justru mengubah hari-harinya menjadi penuh dengan kejadian lucu dan kekacauan tak terduga. Bersama sang dewi, ia belajar membuka hatinya dan menghadapi berbagai tantangan dalam hubungan mereka yang unik.\nDi tengah dinamika yang penuh warna itu, mereka berdua menjalani petualangan yang membangun kepercayaan dan mempererat ikatan. Sementara itu, komik ini secara halus mengangkat tema tentang kehangatan, penerimaan, dan bagaimana cinta bisa muncul dari situasi paling tidak sempurna sekalipun.",
+   "total_chapters": 42,
+   "missing_chapters": [],
+   "latest": {
+    "n": 39,
+    "u": "?ch=39",
+    "d": "2026-12-16"
+   },
+   "last3": [
+    {
+     "n": 37,
+     "u": "?ch=37",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 38,
+     "u": "?ch=38",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 39,
+     "u": "?ch=39",
      "d": "2026-12-16"
     }
    ],
