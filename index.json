@@ -1,5 +1,5 @@
 {
- "total": 503,
+ "total": 504,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -25778,6 +25778,54 @@
     {
      "n": 152,
      "u": "?ch=152",
+     "d": "2026-12-16"
+    }
+   ],
+   "upd": "2026-12-16"
+  },
+  {
+   "slug": "youngest-son-eunhae-merchant",
+   "title": "The Youngest Son of the Eunhae Merchant Group",
+   "folder": "komik",
+   "komikup_slug": "the-youngest-son-of-the-eunhae-merchant-group",
+   "mangaupdates": {
+    "series_id": 10642841594,
+    "title": "Eunhae Merchant Guild's Youngest Son",
+    "matched_title": "The Youngest Son of the Eunhae Merchant Group",
+    "url": "https://www.mangaupdates.com/series/4w0h14q/eunhae-merchant-guild-s-youngest-son",
+    "type": "Manhwa",
+    "year": "2025"
+   },
+   "cover": "https://thumbnail.komiku.org/img/upload/the_youngest_son_of_the_eunhae_merchant_group/img_683feec73cb977.28304921.jpg",
+   "alt_title": "Putra Bungsu Grup Pedagang Eunhae",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Martial Arts",
+    "Mystery"
+   ],
+   "synopsis": "Kisah ini mengisahkan perjalanan seorang pemuda yang merupakan anak bungsu dari keluarga pedagang terkenal di Eunhae. Meski dianggap remeh oleh keluarganya, ia menyimpan bakat luar biasa dan tekad kuat untuk membuktikan kemampuannya dalam dunia bisnis yang keras. Sepanjang perjalanan, ia menghadapi berbagai tantangan mulai dari persaingan internal hingga konflik eksternal yang menguji ketangguhan dan kecerdasannya.\n\nDengan kecerdasan strategi dan keberanian melangkah keluar dari zona nyaman, sang tokoh utama berusaha mengubah nasib keluarganya yang mulai goyah. Dalam menghadapi perubahan zaman dan intrik dalam bisnis, ia belajar arti sejati keluarga, kepercayaan, serta pentingnya inovasi demi mempertahankan kejayaan keluarga pedagang mereka.",
+   "total_chapters": 89,
+   "missing_chapters": [],
+   "latest": {
+    "n": 89,
+    "u": "?ch=89",
+    "d": "2026-12-16"
+   },
+   "last3": [
+    {
+     "n": 87,
+     "u": "?ch=87",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 88,
+     "u": "?ch=88",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 89,
+     "u": "?ch=89",
      "d": "2026-12-16"
     }
    ],
