@@ -1,5 +1,5 @@
 {
- "total": 593,
+ "total": 594,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -30233,6 +30233,55 @@
     {
      "n": 34,
      "u": "?ch=34",
+     "d": "2026-12-16"
+    }
+   ],
+   "upd": "2026-12-16"
+  },
+  {
+   "slug": "tonari-no-seki-no",
+   "title": "Tonari no Seki no Yatsu ga Souiu Me de Mitekuru",
+   "folder": "komik",
+   "komikup_slug": "tonari-no-seki-no-yatsu-ga-souiu-me-de-mitekuru",
+   "mangaupdates": {
+    "series_id": 19942150512,
+    "title": "Tonari no Seki no Yatsu ga Eroi me de Mitekuru Hanashi",
+    "matched_title": "Tonari no Seki no Yatsu ga Souiu me de Mitekuru",
+    "url": "https://www.mangaupdates.com/series/95t1htc/tonari-no-seki-no-yatsu-ga-eroi-me-de-mitekuru-hanashi",
+    "type": "Manga",
+    "year": "2024"
+   },
+   "cover": "https://thumbnail.komiku.org/uploads/manga/tonari-no-seki-no-yatsu-ga-souiu-me-de-mitekuru/manga_thumbnail-A2-Tonari-no-Seki-no-Yatsu-ga-Souiu-Me-de-Mitekuru..jpg",
+   "alt_title": "Teman Sebelah Meja Itu Melihat dengan Tatapan Seperti Itu",
+   "genres": [
+    "Adult",
+    "Ecchi",
+    "Romance",
+    "School life",
+    "Slice of Life"
+   ],
+   "synopsis": "Komik ini menceritakan tentang Seki, seorang siswa yang selalu melakukan berbagai aktivitas unik dan lucu di dalam kelas tanpa diketahui guru. Temannya, Yokoi, selalu penasaran dan mencoba mengawasinya dengan seksama, tapi Seki selalu berhasil membuatnya terkejut dengan aksi-aksinya yang tidak terduga.\n\nSetiap bab dalam komik ini menghadirkan situasi baru di mana Seki melakukan eksperimen atau permainan yang penuh kreativitas, sementara Yokoi berusaha keras untuk tetap fokus mengikuti pelajaran meskipun terganggu oleh kelakuan temannya tersebut. Kisah ini memberikan nuansa humor ringan sekaligus menunjukkan dinamika persahabatan yang erat di antara mereka berdua.",
+   "total_chapters": 122,
+   "missing_chapters": [],
+   "latest": {
+    "n": 121,
+    "u": "?ch=121",
+    "d": "2026-12-16"
+   },
+   "last3": [
+    {
+     "n": 119,
+     "u": "?ch=119",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 120,
+     "u": "?ch=120",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 121,
+     "u": "?ch=121",
      "d": "2026-12-16"
     }
    ],
