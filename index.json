@@ -1,5 +1,5 @@
 {
- "total": 380,
+ "total": 381,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -19412,6 +19412,53 @@
     {
      "n": 70,
      "u": "?ch=70",
+     "d": "2026-12-16"
+    }
+   ],
+   "upd": "2026-12-16"
+  },
+  {
+   "slug": "forgotten-field",
+   "title": "The Forgotten Field",
+   "folder": "komik",
+   "komikup_slug": "the-forgotten-field",
+   "mangaupdates": {
+    "series_id": 40767329551,
+    "title": "The Forgotten Field",
+    "matched_title": "The Forgotten Field",
+    "url": "https://www.mangaupdates.com/series/iq7tcsv/the-forgotten-field",
+    "type": "Manhwa",
+    "year": "2026"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/05/13/20260513164503_a379ac0abac4b48b_494f3ebe.jpg",
+   "alt_title": "Lapangan yang Terlupa",
+   "genres": [
+    "Drama",
+    "Fantasy",
+    "Romance"
+   ],
+   "synopsis": "Naya, 17 tahun, pulang ke kota pesisir tempat ia dibesarkan dan mendapati lapangan bola tuanya akan digusur untuk proyek ritel. Di bangku penonton yang berdebu, ia menemukan buku catatan tim sekolah lama dan rekaman suara yang menyinggung laga terakhir yang tak pernah selesai. Setiap senja, garis putih lapangan tampak berpendar, memunculkan gema sorak yang tidak ada dan bayangan pemain yang berlari. Naya makin yakin bahwa lapangan ini menyimpan memori kolektif yang terlupakan sekaligus petunjuk soal seorang pemain yang menghilang sepuluh tahun lalu.\nBersama Ardi, eks-kapten tim yang kini bekerja di bengkel, Naya membangun arsip warga dan menelusuri jejak peristiwa malam itu. Di tengah tekanan pengembang dan aparat desa, mereka menggalang komunitas, membuat pameran kecil, dan membongkar penutup fakta yang sudah lama mengendap. Ketika kapsul waktu ditemukan di bawah tiang gawang, kebenaran tentang kecelakaan yang dikubur akhirnya muncul ke permukaan. Naya harus memilih antara pergi mengejar masa depan atau tinggal untuk mengubah lapangan yang terhapus dari peta menjadi ruang hidup bagi bersama.",
+   "total_chapters": 44,
+   "missing_chapters": [],
+   "latest": {
+    "n": 44,
+    "u": "?ch=44",
+    "d": "2026-12-16"
+   },
+   "last3": [
+    {
+     "n": 42,
+     "u": "?ch=42",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 43,
+     "u": "?ch=43",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 44,
+     "u": "?ch=44",
      "d": "2026-12-16"
     }
    ],
