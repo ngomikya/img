@@ -1,5 +1,5 @@
 {
- "total": 394,
+ "total": 395,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -20090,6 +20090,54 @@
     {
      "n": 115,
      "u": "?ch=115",
+     "d": "2026-12-16"
+    }
+   ],
+   "upd": "2026-12-16"
+  },
+  {
+   "slug": "sword-saint-reincarnated-into",
+   "title": "The Sword Saint Reincarnated Into A Noble Mage Family",
+   "folder": "komik",
+   "komikup_slug": "the-sword-saint-reincarnated-into-a-noble-mage-family",
+   "mangaupdates": {
+    "series_id": 39222777340,
+    "title": "Mahou Meika ni Tensei Shita Saikyou Kensei",
+    "matched_title": "The Sword Saint Reincarnated Into a Noble Mage Family",
+    "url": "https://www.mangaupdates.com/series/i0o88os/mahou-meika-ni-tensei-shita-saikyou-kensei",
+    "type": "Manga",
+    "year": "2026"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/07/31/20260731090023_90f711a193edd478_3d185324.png",
+   "alt_title": "Santo Pedang Reinkarnasi ke Keluarga Bangsawan Penyihir",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy",
+    "Martial Arts"
+   ],
+   "synopsis": "Di akhir hidupnya, Santo Pedang yang melegenda gugur di medan perang dan terlahir kembali sebagai putra bungsu keluarga bangsawan penyihir. Semua orang menilainya minim bakat sihir, tetapi memori dan insting tempurnya tetap tajam. Ia memilih tetap kalem dan tidak menonjol, sambil mempelajari arkanum keluarga untuk memadukan teknik pedang presisi dengan mantra berbasis runa. Di balik dinding akademi sihir dan etika bangsawan, ia bereksperimen menciptakan aliran pedang-sihir yang efisien dan sulit dibaca.\n\nPerjalanannya tidak hanya soal naik level kemampuan. Intrik suksesi, duel akademi, dan bayang-bayang musuh lama yang mungkin ikut bereinkarnasi menyeretnya ke pusaran konflik. Saat rahasia darah bangsawan dan masa lalunya saling terkait, ia harus memilih antara tetap bersembunyi atau membuka jati diri demi melindungi keluarga barunya. Dengan jaringan sekutu yang tumbuh dan teknik hibrida yang kian matang, ia bersiap menantang konspirasi yang mengancam stabilitas kerajaan.",
+   "total_chapters": 35,
+   "missing_chapters": [],
+   "latest": {
+    "n": 35,
+    "u": "?ch=35",
+    "d": "2026-12-16"
+   },
+   "last3": [
+    {
+     "n": 33,
+     "u": "?ch=33",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 34,
+     "u": "?ch=34",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 35,
+     "u": "?ch=35",
      "d": "2026-12-16"
     }
    ],
