@@ -1,5 +1,5 @@
 {
- "total": 480,
+ "total": 481,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -24587,6 +24587,53 @@
     {
      "n": 36,
      "u": "?ch=36",
+     "d": "2026-12-16"
+    }
+   ],
+   "upd": "2026-12-16"
+  },
+  {
+   "slug": "99-wooden-stick",
+   "title": "+99 Wooden Stick",
+   "folder": "komik",
+   "komikup_slug": "99-wooden-stick",
+   "mangaupdates": {
+    "series_id": 9550354702,
+    "title": "+99 Reinforced Wooden Stick",
+    "matched_title": "+99 Wooden Stick",
+    "url": "https://www.mangaupdates.com/series/4dy18um/99-reinforced-wooden-stick",
+    "type": "Manhwa",
+    "year": "2022"
+   },
+   "cover": "https://thumbnail.komiku.org/uploads/manga/99-wooden-stick/manga_thumbnail-Manhwa-99-Wooden-Stick.jpg",
+   "alt_title": "Tongkat Kayu +99",
+   "genres": [
+    "Action",
+    "Drama",
+    "Shounen"
+   ],
+   "synopsis": "Cerita berpusat pada seorang petualang muda yang menemukan sebuah tongkat kayu unik dengan kekuatan luar biasa. Tongkat tersebut memberinya kemampuan bertahan dan menyerang yang tak tertandingi, meskipun tampak sederhana, dan membawanya ke berbagai tantangan berbahaya yang menguji keberanian serta kecerdasannya. Di dunia yang penuh dengan makhluk mistis dan bahaya tersembunyi, sang tokoh harus belajar memanfaatkan kekuatan tongkatnya dengan bijak untuk melindungi diri dan orang-orang terdekatnya.\n\nSeiring perjalanan, ia berjumpa dengan sekutu dan musuh yang memiliki tujuan berbeda mengenai kekuatan tongkat itu. Konflik dan persahabatan menjadi tema utama dalam perjalanannya yang penuh aksi dan strategi. Selain aksi yang mendebarkan, cerita ini juga menyajikan momen reflektif tentang tanggung jawab dan arti kekuatan sejati dalam menghadapi berbagai rintangan hidup.",
+   "total_chapters": 97,
+   "missing_chapters": [],
+   "latest": {
+    "n": 99,
+    "u": "?ch=99",
+    "d": "2026-12-16"
+   },
+   "last3": [
+    {
+     "n": 97,
+     "u": "?ch=97",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 98,
+     "u": "?ch=98",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 99,
+     "u": "?ch=99",
      "d": "2026-12-16"
     }
    ],
