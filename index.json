@@ -1,5 +1,5 @@
 {
- "total": 390,
+ "total": 391,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -19896,6 +19896,55 @@
     {
      "n": 4.1,
      "u": "?ch=4.1",
+     "d": "2026-12-16"
+    }
+   ],
+   "upd": "2026-12-16"
+  },
+  {
+   "slug": "fairy-tail-100-years",
+   "title": "Fairy Tail: 100 Years Quest",
+   "folder": "komik",
+   "komikup_slug": "fairy-tail-100-years-quest",
+   "mangaupdates": {
+    "series_id": 17858499552,
+    "title": "Fairy Tail: 100 Years Quest",
+    "matched_title": "Fairy Tail: 100 Years Quest",
+    "url": "https://www.mangaupdates.com/series/87chmg0/fairy-tail-100-years-quest",
+    "type": "Manga",
+    "year": "2018"
+   },
+   "cover": "https://thumbnail.komiku.org/uploads/manga/fairy-tail-100-years-quest/manga_thumbnail-Manga-Fairy-Tail-100-Years-Quest.jpg",
+   "alt_title": "Tugas Seratus Tahun Fairy Tail",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy",
+    "Magic",
+    "Shounen"
+   ],
+   "synopsis": "Fairy Tail: Tugas Seratus Tahun melanjutkan petualangan grup penyihir legendaris Fairy Tail yang kini menghadapi sebuah misi yang belum pernah terselesaikan selama satu abad. Natsu Dragneel dan teman-temannya harus menyelesaikan tugas berbahaya yang menguji kemampuan dan kekompakan mereka jauh melebihi misi-misi sebelumnya. Dalam perjalanan ini, mereka berhadapan dengan musuh baru dan kekuatan misterius yang mengancam dunia sihir.\n\nSelain dari ancaman luar, para anggota Fairy Tail juga harus menghadapi konflik internal dan rahasia lama yang muncul kembali, memperkuat drama serta dinamika kelompok. Mereka berusaha membuktikan bahwa persahabatan dan keberanian dapat mengatasi segala rintangan, dengan misi ini menjadi bukti nyata keberanian mereka menghadapi tantangan yang tampaknya mustahil.",
+   "total_chapters": 226,
+   "missing_chapters": [],
+   "latest": {
+    "n": 226,
+    "u": "?ch=226",
+    "d": "2026-12-16"
+   },
+   "last3": [
+    {
+     "n": 224,
+     "u": "?ch=224",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 225,
+     "u": "?ch=225",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 226,
+     "u": "?ch=226",
      "d": "2026-12-16"
     }
    ],
