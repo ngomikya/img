@@ -1,5 +1,5 @@
 {
- "total": 538,
+ "total": 539,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -27571,6 +27571,52 @@
     {
      "n": 37,
      "u": "?ch=37",
+     "d": "2026-12-16"
+    }
+   ],
+   "upd": "2026-12-16"
+  },
+  {
+   "slug": "return-bloodthirsty-police",
+   "title": "Return of the Bloodthirsty Police",
+   "folder": "komik",
+   "komikup_slug": "return-of-the-bloodthirsty-police",
+   "mangaupdates": {
+    "series_id": 62243833229,
+    "title": "Killer Cop",
+    "matched_title": "Return of the Bloodthirsty Police",
+    "url": "https://www.mangaupdates.com/series/sledd3h/killer-cop",
+    "type": "Manhwa",
+    "year": "2023"
+   },
+   "cover": "https://thumbnail.komiku.org/uploads/manga/return-of-the-bloodthirsty-police/manga_thumbnail-Head-Return-of-the-Bloodthirsty-Police.jpg",
+   "alt_title": "Kembalinya Polisi Pemburu Darah",
+   "genres": [
+    "Action",
+    "Drama"
+   ],
+   "synopsis": "Return of the Bloodthirsty Police mengikuti kisah seorang detektif yang kembali beraksi setelah pensiun panjang. Dengan metode unik dan tekad kuat, ia memburu para kriminal yang telah lama lolos dari hukum demi memastikan keadilan ditegakkan.\n\nDalam perjalanan ini, detektif tersebut menghadapi berbagai tantangan dari musuh lama sekaligus ancaman baru yang lebih berbahaya. Kisah ini menonjolkan konflik emosional dan ketegangan tinggi yang menguji keteguhan hati dan prinsip sang protagonis.",
+   "total_chapters": 145,
+   "missing_chapters": [],
+   "latest": {
+    "n": 149,
+    "u": "?ch=149",
+    "d": "2026-12-16"
+   },
+   "last3": [
+    {
+     "n": 147,
+     "u": "?ch=147",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 148,
+     "u": "?ch=148",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 149,
+     "u": "?ch=149",
      "d": "2026-12-16"
     }
    ],
