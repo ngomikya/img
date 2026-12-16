@@ -1,5 +1,5 @@
 {
- "total": 365,
+ "total": 366,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -18688,6 +18688,53 @@
     {
      "n": 31,
      "u": "?ch=31",
+     "d": "2026-12-16"
+    }
+   ],
+   "upd": "2026-12-16"
+  },
+  {
+   "slug": "all-alter-egos-tycoons",
+   "title": "All My Alter Egos Are Tycoons",
+   "folder": "komik",
+   "komikup_slug": "all-my-alter-egos-are-tycoons",
+   "mangaupdates": {
+    "series_id": 14798302513,
+    "title": "My Avatars' Path to Greatness",
+    "matched_title": "All My Alter Egos Are Tycoons",
+    "url": "https://www.mangaupdates.com/series/6sqizap/my-avatars-path-to-greatness",
+    "type": "Manhwa",
+    "year": "2024"
+   },
+   "cover": "https://thumbnail.komiku.org/uploads/manga/all-my-alter-egos-are-tycoons/manga_thumbnail-A2-All-My-Alter-Egos-Are-Tycoons.jpg",
+   "alt_title": "Semua Alter Ego Saya Adalah Miliarder",
+   "genres": [
+    "Action",
+    "Fantasy",
+    "Shounen"
+   ],
+   "synopsis": "Cerita ini mengikuti perjalanan seorang pemuda biasa yang secara ajaib bertemu dengan alter ego dirinya yang sukses dan kaya raya. Setiap alter ego mencerminkan sisi berbeda dari kepribadiannya yang kini menguasai dunia usaha dan industri dengan kekayaan besar serta pengaruh yang luar biasa. Bersama mereka, sang tokoh utama belajar bagaimana mengelola bisnis dan menghadapi berbagai tantangan yang muncul, baik dari dalam diri sendiri maupun dari lingkungan eksternal.\n\nSeiring berjalannya waktu, ia mulai menyadari bahwa kekayaan dan kesuksesan tidak selalu membawa kebahagiaan sejati. Ia pun berusaha menyeimbangkan antara ambisi, tanggung jawab, dan hubungan personal yang mulai terganggu karena pola hidup barunya. Komik ini menggambarkan dinamika pertumbuhan karakter dan refleksi mendalam tentang arti kesuksesan dalam kehidupan modern.",
+   "total_chapters": 110,
+   "missing_chapters": [],
+   "latest": {
+    "n": 110,
+    "u": "?ch=110",
+    "d": "2026-12-16"
+   },
+   "last3": [
+    {
+     "n": 108,
+     "u": "?ch=108",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 109,
+     "u": "?ch=109",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 110,
+     "u": "?ch=110",
      "d": "2026-12-16"
     }
    ],
