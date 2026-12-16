@@ -1,5 +1,5 @@
 {
- "total": 418,
+ "total": 419,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -21274,6 +21274,56 @@
     {
      "n": 198,
      "u": "?ch=198",
+     "d": "2026-12-16"
+    }
+   ],
+   "upd": "2026-12-16"
+  },
+  {
+   "slug": "regressing-reincarnated-bastard",
+   "title": "Regressing As The Reincarnated Bastard Of The Sword Clan",
+   "folder": "komik",
+   "komikup_slug": "regressing-as-the-reincarnated-bastard-of-the-sword-clan",
+   "mangaupdates": {
+    "series_id": 32895221226,
+    "title": "The Bastard of Swordborne",
+    "matched_title": "Regressing as the Reincarnated Bastard of the Sword Clan",
+    "url": "https://www.mangaupdates.com/series/f40yr56/the-bastard-of-swordborne",
+    "type": "Manhwa",
+    "year": "2024"
+   },
+   "cover": "https://thumbnail.komiku.org/uploads/manga/regressing-as-the-reincarnated-bastard-of-the-sword-clan/manga_thumbnail-A2-Regressing-As-The-Reincarnated-Bastard-Of-The-Sword-Clan.jpg",
+   "alt_title": "Menurun Kembali Sebagai Anak Haram Klan Pedang",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Comedy",
+    "Drama",
+    "Fantasy",
+    "Supernatural"
+   ],
+   "synopsis": "Cerita berputar pada tokoh utama yang bereinkarnasi sebagai anak tidak sah dari klan pedang yang terkenal. Mewarisi ingatan masa lalunya yang penuh penyesalan, ia bertekad mengubah nasib keluarganya yang selalu dipandang sebelah mata oleh masyarakat. Dengan semangat baru dan kemampuan yang luar biasa, ia mulai menapaki jalan untuk mendapatkan pengakuan dan kekuatan sejati.\n\nSelama perjalanan, ia menghadapi berbagai konflik internal dan eksternal, termasuk persaingan antar klan dan pengkhianatan dalam keluarganya. Namun, tekad serta dukungan dari teman-teman setia menjadi kunci untuk mengatasi rintangan tersebut dan menemukan jati diri sesungguhnya dalam dunia yang keras dan penuh intrik ini.",
+   "total_chapters": 125,
+   "missing_chapters": [],
+   "latest": {
+    "n": 125,
+    "u": "?ch=125",
+    "d": "2026-12-16"
+   },
+   "last3": [
+    {
+     "n": 123,
+     "u": "?ch=123",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 124,
+     "u": "?ch=124",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 125,
+     "u": "?ch=125",
      "d": "2026-12-16"
     }
    ],
