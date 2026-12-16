@@ -1,5 +1,5 @@
 {
- "total": 468,
+ "total": 469,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -24013,6 +24013,53 @@
     {
      "n": 23,
      "u": "?ch=23",
+     "d": "2026-12-16"
+    }
+   ],
+   "upd": "2026-12-16"
+  },
+  {
+   "slug": "intai-shita-saikyou-ansatsusha",
+   "title": "Intai Shita Saikyou Ansatsusha wa Henkyou no Shima de Shizuka ni Kurashitai",
+   "folder": "komik",
+   "komikup_slug": "intai-shita-saikyou-ansatsusha-wa-henkyou-no-shima-de-shizuka-ni-kurashitai",
+   "mangaupdates": {
+    "series_id": 28322609205,
+    "title": "Intai Shita Saikyou Ansatsusha wa Henkyou no Shima de Shizuka ni Kurashitai",
+    "matched_title": "Intai Shita Saikyou Ansatsusha wa Henkyou no Shima de Shizuka ni Kurashitai",
+    "url": "https://www.mangaupdates.com/series/d0ejt4l/intai-shita-saikyou-ansatsusha-wa-henkyou-no-shima-de-shizuka-ni-kurashitai",
+    "type": "Manga",
+    "year": "2026"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/11/23/20261123063059_68b4fe940d566e13_6dfd4c1c.jpg",
+   "alt_title": "Mantan Pembunuh Bayaran Terkuat Ingin Hidup Tenang di Pulau Terpencil",
+   "genres": [
+    "Action",
+    "Comedy",
+    "Fantasy"
+   ],
+   "synopsis": "Setelah bertahun-tahun dikenal sebagai pembunuh bayaran terkuat, sang protagonis akhirnya memutuskan untuk pensiun dari dunia penuh darah dan intrik. Ia meninggalkan kehidupan lamanya demi tinggal dengan tenang di sebuah pulau terpencil yang jauh dari kerajaan, organisasi rahasia, dan para pengejarnya.\n\nNamun, kedamaian yang diimpikan tidak semudah bayangannya. Masa lalu, kemampuan luar biasa, serta berbagai masalah yang muncul di pulau tersebut perlahan kembali menyeretnya ke dalam konflik. Di antara usaha menyembunyikan identitas dan keinginan melindungi kehidupan barunya, ia harus menghadapi ancaman yang tidak pernah benar-benar hilang.",
+   "total_chapters": 12,
+   "missing_chapters": [],
+   "latest": {
+    "n": 12,
+    "u": "?ch=12",
+    "d": "2026-12-16"
+   },
+   "last3": [
+    {
+     "n": 10,
+     "u": "?ch=10",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 11,
+     "u": "?ch=11",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 12,
+     "u": "?ch=12",
      "d": "2026-12-16"
     }
    ],
