@@ -1,5 +1,5 @@
 {
- "total": 396,
+ "total": 397,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -20186,6 +20186,57 @@
     {
      "n": 8,
      "u": "?ch=8",
+     "d": "2026-12-16"
+    }
+   ],
+   "upd": "2026-12-16"
+  },
+  {
+   "slug": "maou-sama-retry",
+   "title": "Maou-sama, Retry! R",
+   "folder": "komik",
+   "komikup_slug": "maou-sama-retry-r",
+   "mangaupdates": {
+    "series_id": 72106806660,
+    "title": "Maou-sama, Retry! R",
+    "matched_title": "Maou-sama, Retry! R",
+    "url": "https://www.mangaupdates.com/series/x4ij43o/maou-sama-retry-r",
+    "type": "Manga",
+    "year": "2020"
+   },
+   "cover": "https://thumbnail.komiku.org/uploads/manga/maou-sama-retry-r/manga_thumbnail-Manga-Maou-sama-Retry-R.jpg",
+   "alt_title": "Tuhan Setan Coba Lagi",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Comedy",
+    "Drama",
+    "Fantasy",
+    "Harem",
+    "Seinen"
+   ],
+   "synopsis": "Maou-sama Retry R berkisah tentang Akira Oono yang secara misterius terjebak dalam dunia game yang pernah diciptakannya. Ia mengadopsi identitas Maou, raja iblis, dan berkelana menjelajahi dunia tersebut untuk menemukan jawaban atas perubahan yang terjadi serta mencari cara kembali ke dunia nyata. Sepanjang perjalanannya, Akira bertemu dengan berbagai karakter unik dan menghadapi tantangan yang menguji kemampuannya.\n\nDalam petualangannya, Akira tidak hanya berusaha mengungkap misteri dunia baru ini, tetapi juga melindungi orang-orang yang ditemuinya. Cerita ini menggabungkan unsur aksi, fantasi, dan intrik politik yang membuatnya semakin menarik dan penuh kejutan. Maou-sama Retry R menawarkan perspektif berbeda bagi para pecinta genre isekai dan fantasi modern.",
+   "total_chapters": 75,
+   "missing_chapters": [],
+   "latest": {
+    "n": 60.1,
+    "u": "?ch=60.1",
+    "d": "2026-12-16"
+   },
+   "last3": [
+    {
+     "n": 59.1,
+     "u": "?ch=59.1",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 59.2,
+     "u": "?ch=59.2",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 60.1,
+     "u": "?ch=60.1",
      "d": "2026-12-16"
     }
    ],
