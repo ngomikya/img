@@ -1,5 +1,5 @@
 {
- "total": 389,
+ "total": 390,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -19848,6 +19848,54 @@
     {
      "n": 4,
      "u": "?ch=4",
+     "d": "2026-12-16"
+    }
+   ],
+   "upd": "2026-12-16"
+  },
+  {
+   "slug": "oneesan-ha-no-ore",
+   "title": "Oneesan-ha no Ore ga Naze Chicchai Kimi o Suki ni Natta no ka?",
+   "folder": "komik",
+   "komikup_slug": "oneesan-ha-no-ore-ga-naze-chicchai-kimi-o-suki-ni-natta-no-ka",
+   "mangaupdates": {
+    "series_id": 31467281842,
+    "title": "Oneesan-ha no Ore ga Naze Chicchai Kimi o Suki ni Natta no ka?",
+    "matched_title": "Oneesan-ha no Ore ga Naze Chicchai Kimi o Suki ni Natta no ka?",
+    "url": "https://www.mangaupdates.com/series/eget22a/oneesan-ha-no-ore-ga-naze-chicchai-kimi-o-suki-ni-natta-no-ka",
+    "type": "Manga",
+    "year": "2026"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/12/09/20261209144524_e92ff1ce3cde9164_b6ca7419.webp",
+   "alt_title": "Mengapa Aku, Sang Kakak Perempuan, Jatuh Cinta pada Dirimu yang Mungil?",
+   "genres": [
+    "Comedy",
+    "Romance",
+    "School life",
+    "Seinen"
+   ],
+   "synopsis": "Seorang perempuan yang lebih dewasa dan terbiasa bersikap seperti kakak bagi orang-orang di sekitarnya mulai menyadari perasaannya terhadap seorang gadis bertubuh mungil. Awalnya, kedekatan mereka terasa seperti hubungan kakak dan adik yang penuh perhatian, tetapi interaksi sehari-hari perlahan menghadirkan rasa nyaman, gugup, dan ketertarikan yang sulit diabaikan.\n\nDi tengah perbedaan usia, kepribadian, dan cara mereka memandang hubungan, keduanya harus memahami arti perasaan yang mulai tumbuh. Kisah ini mengangkat romansa ringan tentang kedekatan yang berkembang secara perlahan, momen-momen manis, serta keberanian untuk menerima cinta tanpa terjebak pada anggapan orang lain.",
+   "total_chapters": 6,
+   "missing_chapters": [],
+   "latest": {
+    "n": 4.1,
+    "u": "?ch=4.1",
+    "d": "2026-12-16"
+   },
+   "last3": [
+    {
+     "n": 3.1,
+     "u": "?ch=3.1",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 3.2,
+     "u": "?ch=3.2",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 4.1,
+     "u": "?ch=4.1",
      "d": "2026-12-16"
     }
    ],
