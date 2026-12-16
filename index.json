@@ -1,5 +1,5 @@
 {
- "total": 549,
+ "total": 550,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -28098,6 +28098,53 @@
     {
      "n": 47,
      "u": "?ch=47",
+     "d": "2026-12-16"
+    }
+   ],
+   "upd": "2026-12-16"
+  },
+  {
+   "slug": "hero-killer",
+   "title": "Hero Killer",
+   "folder": "komik",
+   "komikup_slug": "hero-killer",
+   "mangaupdates": {
+    "series_id": 66563328994,
+    "title": "Hero Killer",
+    "matched_title": "Hero Killer",
+    "url": "https://www.mangaupdates.com/series/uku35cy/hero-killer",
+    "type": "Manga",
+    "year": "2016"
+   },
+   "cover": "https://thumbnail.komiku.org/uploads/manga/hero-killer/manga_thumbnail-Manhwa-Hero-Killer.png",
+   "alt_title": "Pembunuh Pahlawan",
+   "genres": [
+    "Action",
+    "Fantasy",
+    "Martial Arts"
+   ],
+   "synopsis": "Di dunia di mana pahlawan memiliki kekuatan luar biasa dan dihormati sebagai pelindung masyarakat, muncul sosok misterius yang dikenal sebagai Pembunuh Pahlawan. Dia adalah ancaman besar yang bertekad mengungkap sisi gelap para pahlawan dan membongkar kebohongan yang selama ini menyelimuti dunia mereka. Konflik ini memaksa para pahlawan untuk menghadapi kenyataan pahit serta pertarungan yang tidak hanya menyangkut kekuatan fisik, tetapi juga moral dan kepercayaan.\n\nPembunuh Pahlawan bukan hanya sekadar tokoh pembawa malapetaka, tetapi juga simbol ketidakadilan dan pemberontakan terhadap sistem. Cerita dalam komik ini mengeksplorasi dilema etika, pengkhianatan, dan perjuangan antara kebenaran serta kebohongan yang membuat pembaca terus tertarik untuk mengikuti setiap langkahnya. Di tengah bahaya yang mengintai, pahlawan dan manusia biasa berusaha mencari pengharapan di tengah kekacauan yang terjadi.",
+   "total_chapters": 298,
+   "missing_chapters": [],
+   "latest": {
+    "n": 300,
+    "u": "?ch=300",
+    "d": "2026-12-16"
+   },
+   "last3": [
+    {
+     "n": 298,
+     "u": "?ch=298",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 299,
+     "u": "?ch=299",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 300,
+     "u": "?ch=300",
      "d": "2026-12-16"
     }
    ],
