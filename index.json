@@ -1,5 +1,5 @@
 {
- "total": 567,
+ "total": 568,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -28970,6 +28970,55 @@
     {
      "n": 52,
      "u": "?ch=52",
+     "d": "2026-12-16"
+    }
+   ],
+   "upd": "2026-12-16"
+  },
+  {
+   "slug": "kagurabachi",
+   "title": "Kagurabachi",
+   "folder": "komik",
+   "komikup_slug": "kagurabachi",
+   "mangaupdates": {
+    "series_id": 60441951323,
+    "title": "Kagurabachi",
+    "matched_title": "Kagurabachi",
+    "url": "https://www.mangaupdates.com/series/rrlks4b/kagurabachi",
+    "type": "Manga",
+    "year": "2023"
+   },
+   "cover": "https://thumbnail.komiku.org/uploads/manga/kagurabachi/manga_thumbnail-Head-Kagurabachi.jpg",
+   "alt_title": "Kagurabachi: Petarung Terhebat",
+   "genres": [
+    "Action",
+    "Drama",
+    "Mature",
+    "Shounen",
+    "Supernatural"
+   ],
+   "synopsis": "Kagurabachi mengikuti perjalanan seorang pemuda berbakat yang berjuang menjadi petarung terkuat di dunia. Dalam prosesnya, ia menghadapi berbagai lawan tangguh serta mengungkap rahasia tersembunyi tentang kekuatan sebenarnya yang dimilikinya. Cerita ini menggali tekad dan semangat pantang menyerah untuk mencapai puncak kejayaan. \n\nPerjalanan Kagurabachi juga menunjukkan nilai persahabatan, pengorbanan, dan bagaimana perjuangan membentuk karakter seseorang. Setiap pertarungan membawa tantangan baru yang membuatnya terus berkembang dan lebih kuat, diiringi berbagai intrik dan konflik yang menambah ketegangan cerita.",
+   "total_chapters": 140,
+   "missing_chapters": [],
+   "latest": {
+    "n": 142,
+    "u": "?ch=142",
+    "d": "2026-12-16"
+   },
+   "last3": [
+    {
+     "n": 140,
+     "u": "?ch=140",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 141,
+     "u": "?ch=141",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 142,
+     "u": "?ch=142",
      "d": "2026-12-16"
     }
    ],
