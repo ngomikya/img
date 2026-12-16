@@ -1,5 +1,5 @@
 {
- "total": 509,
+ "total": 510,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -26068,6 +26068,53 @@
     {
      "n": 47,
      "u": "?ch=47",
+     "d": "2026-12-16"
+    }
+   ],
+   "upd": "2026-12-16"
+  },
+  {
+   "slug": "grand-blue",
+   "title": "Grand Blue",
+   "folder": "komik",
+   "komikup_slug": "31514-grand-blue",
+   "mangaupdates": {
+    "series_id": 65672018770,
+    "title": "Grand Blue",
+    "matched_title": "Grand Blue",
+    "url": "https://www.mangaupdates.com/series/u63f9zm/grand-blue",
+    "type": "Manga",
+    "year": "2014"
+   },
+   "cover": "https://thumbnail.komiku.org/uploads/manga/31514-grand-blue/manga_thumbnail-Komik-Grand-Blue.jpg",
+   "alt_title": "Grand Blue: Petualangan Menyelam dan Persahabatan",
+   "genres": [
+    "Comedy",
+    "Seinen",
+    "Slice of Life"
+   ],
+   "synopsis": "Cerita Grand Blue mengikuti Iori Kitahara yang pindah ke kota pesisir untuk memulai kehidupannya sebagai mahasiswa di Universitas Izu. Dia pun bergabung dengan klub menyelam setempat yang dipenuhi oleh anggota eksentrik dan penuh semangat, memulai perjalanan penuh tawa, tantangan, dan persahabatan sejati. \n\nMeski awalnya tidak terlalu tertarik dengan dunia selam, Iori akhirnya terlibat dalam berbagai pengalaman seru yang tidak hanya mengasah kemampuan menyelamnya, tetapi juga membawa dia lebih dekat dengan teman-teman yang membuat hari-harinya di kampus semakin berwarna dan bermakna.",
+   "total_chapters": 144,
+   "missing_chapters": [],
+   "latest": {
+    "n": 112.5,
+    "u": "?ch=112.5",
+    "d": "2026-12-16"
+   },
+   "last3": [
+    {
+     "n": 111,
+     "u": "?ch=111",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 112,
+     "u": "?ch=112",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 112.5,
+     "u": "?ch=112.5",
      "d": "2026-12-16"
     }
    ],
