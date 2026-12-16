@@ -1,5 +1,5 @@
 {
- "total": 378,
+ "total": 379,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -19313,6 +19313,54 @@
     {
      "n": 116,
      "u": "?ch=116",
+     "d": "2026-12-16"
+    }
+   ],
+   "upd": "2026-12-16"
+  },
+  {
+   "slug": "ponkotsu-skill-shika-tsukaenai",
+   "title": "Ponkotsu Skill Shika Tsukaenai Akuyaku Majo dakedo, Tame Shita Paripi na Slime Tachi to Tsuyoku Ikimasu!",
+   "folder": "komik",
+   "komikup_slug": "ponkotsu-skill-shika-tsukaenai-akuyaku-majo-dakedo-tame-shita-paripi-na-slime-tachi-to-tsuyoku-ikimasu",
+   "mangaupdates": {
+    "series_id": 3350387424,
+    "title": "Ponkotsu Skill Shika Tsukaenai Akuyaku Majo dakedo, Tame Shita Paripi na Slime Tachi to Tsuyoku Ikimasu!",
+    "matched_title": "Ponkotsu Skill Shika Tsukaenai Akuyaku Majo dakedo, Tame Shita Paripi na Slime Tachi to Tsuyoku Ikimasu!",
+    "url": "https://www.mangaupdates.com/series/1jeqfhc/ponkotsu-skill-shika-tsukaenai-akuyaku-majo-dakedo-tame-shita-paripi-na-slime-tachi-to-tsuyoku-ikimasu",
+    "type": "Manga",
+    "year": "2024"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/11/12/20261112193044_49b40ca9cefa59ce_f74beed9.jpg",
+   "alt_title": "Penyihir Jahat dengan Skill Payah, tetapi Menjadi Kuat Bersama Para Slime Gaul yang Ia Selamatkan!",
+   "genres": [
+    "Comedy",
+    "Fantasy",
+    "Isekai",
+    "Josei"
+   ],
+   "synopsis": "Seorang wanita terlahir kembali sebagai penyihir jahat dalam dunia fantasi. Sayangnya, ia hanya memiliki skill yang dianggap tidak berguna dan sama sekali tidak cocok untuk bertarung. Di tengah ancaman hukuman serta pandangan buruk dari orang-orang di sekitarnya, ia berusaha mencari cara untuk bertahan hidup dengan kemampuannya yang serba terbatas.\n\nDalam perjalanannya, ia menyelamatkan sekelompok slime yang memiliki kepribadian unik dan gaya hidup layaknya anak muda penuh energi. Berkat kerja sama mereka, skill yang awalnya tampak payah justru mulai menunjukkan potensi tersembunyi. Bersama para slime tersebut, sang penyihir perlahan membangun kekuatan, menghadapi berbagai masalah, dan menantang takdir sebagai karakter antagonis.",
+   "total_chapters": 7,
+   "missing_chapters": [],
+   "latest": {
+    "n": 7,
+    "u": "?ch=7",
+    "d": "2026-12-16"
+   },
+   "last3": [
+    {
+     "n": 5,
+     "u": "?ch=5",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 6,
+     "u": "?ch=6",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 7,
+     "u": "?ch=7",
      "d": "2026-12-16"
     }
    ],
