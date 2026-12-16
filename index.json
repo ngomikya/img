@@ -1,5 +1,5 @@
 {
- "total": 427,
+ "total": 428,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -21715,6 +21715,56 @@
     {
      "n": 30.5,
      "u": "?ch=30.5",
+     "d": "2026-12-16"
+    }
+   ],
+   "upd": "2026-12-16"
+  },
+  {
+   "slug": "jibun-wo-sss-kyuda",
+   "title": "Jibun Wo SSS Kyuda to Omoikondeiru C Kyu Majutsu Gakusei",
+   "folder": "komik",
+   "komikup_slug": "jibun-wo-sss-kyuda-to-omoikondeiru-c-kyu-majutsu-gakusei",
+   "mangaupdates": {
+    "series_id": 73060113180,
+    "title": "Jibun wo SSS-kyuu da to Omoikonde Iru C-kyuu Majutsu Gakusei",
+    "matched_title": "Jibun Wo SSS Kyuda to Omoikondeiru C Kyu Majutsu Gakusei",
+    "url": "https://www.mangaupdates.com/series/xka3s4c/jibun-wo-sss-kyuu-da-to-omoikonde-iru-c-kyuu-majutsu-gakusei",
+    "type": "Manga",
+    "year": "2026"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/05/04/20260504221508_c16c0843d39fc3de_b16d51a2.jpg",
+   "alt_title": "Siswa Sihir Peringkat C yang Mengira Dirinya SSS",
+   "genres": [
+    "Action",
+    "Comedy",
+    "Fantasy",
+    "Harem",
+    "School life",
+    "Shounen"
+   ],
+   "synopsis": "Di Akademi Majutsu Arclight, semua orang hidup dan mati oleh sistem peringkat, dari C sampai SSS. Tokoh utama kita, seorang siswa peringkat C, yakin sepenuh hati kalau dirinya sebenarnya SSS. Ia menuduh ada bug di kristal evaluasi, merancang metode latihan nyeleneh, lalu terjun ke praktik lapangan dengan rasa percaya diri yang bikin guru geleng-geleng. Ironisnya, kesalahpahaman dan trik out of the box itu justru berkali-kali menyelamatkan timnya dari krisis yang seharusnya mustahil untuk level C.\n\nSaat anomali dungeon mulai bermunculan dan politik kampus menghangat, posisinya sebagai underdog dengan mentalitas SSS menjadi kunci. Ia memimpin investigasi dengan strategi tak terduga, membongkar kelemahan sistem peringkat yang terlalu fokus pada angka ketimbang kreativitas. Dalam perjalanan, ia harus memilih antara membuktikan diri di atas kertas atau tetap menjadi outlier yang mengguncang status quo. Kepercayaan dirinya yang dianggap delusi berubah jadi senjata, sementara dunia sihir belajar bahwa label bukan segalanya.",
+   "total_chapters": 7,
+   "missing_chapters": [],
+   "latest": {
+    "n": 7,
+    "u": "?ch=7",
+    "d": "2026-12-16"
+   },
+   "last3": [
+    {
+     "n": 5,
+     "u": "?ch=5",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 6,
+     "u": "?ch=6",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 7,
+     "u": "?ch=7",
      "d": "2026-12-16"
     }
    ],
