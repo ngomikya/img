@@ -1,5 +1,5 @@
 {
- "total": 504,
+ "total": 505,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -25826,6 +25826,54 @@
     {
      "n": 89,
      "u": "?ch=89",
+     "d": "2026-12-16"
+    }
+   ],
+   "upd": "2026-12-16"
+  },
+  {
+   "slug": "erica-when-friend-obsessed",
+   "title": "Erica, When a Friend Is Obsessed With Me",
+   "folder": "komik",
+   "komikup_slug": "erica-when-a-friend-is-obsessed-with-me",
+   "mangaupdates": {
+    "series_id": 56892592071,
+    "title": "Erica - When My Friend Obsesses Over Me",
+    "matched_title": "Erica - When a Friend Is Obsessed With Me",
+    "url": "https://www.mangaupdates.com/series/q4wdozr/erica-when-my-friend-obsesses-over-me",
+    "type": "Manhwa",
+    "year": "2026"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/08/30/20260830180017_78b77361ef0afab3_fcfe7efc.jpg",
+   "alt_title": "Erica, Ketika Seorang Teman Terobsesi Padaku",
+   "genres": [
+    "Adventure",
+    "Drama",
+    "Fantasy",
+    "Romance"
+   ],
+   "synopsis": "Erica, putri bangsawan yang tumbuh dengan etika sempurna, mulai sadar bahwa perhatian berlebihan dari teman terdekatnya berubah menjadi kontrol. Isyarat kecil yang dulu terasa wajar pelan-pelan menjadi red flag: pesan yang menuntut, cemburu buta, sampai sabotase halus pada relasi Erica dengan orang lain. Saat reputasinya di akademi goyah dan keselamatannya ikut terancam, Erica memutuskan untuk menetapkan batas yang jelas, mencari sekutu yang dapat dipercaya, dan mengambil kembali arah hidupnya.\nDi tengah intrik ibu kota dan tekanan sosial kelas atas, Erica menelusuri sumber obsesi yang membelit dirinya. Ia harus menyeimbangkan empati dengan naluri bertahan, menggali rahasia masa lalu yang membuat sahabatnya semakin tak stabil, dan menghadapi pilihan sulit antara menyelamatkan hubungan yang sudah retak atau menyelamatkan diri. Langkah apa pun yang ia ambil akan membawa konsekuensi yang mengguncang tatanan sosial dan masa depannya sendiri.",
+   "total_chapters": 35,
+   "missing_chapters": [],
+   "latest": {
+    "n": 35,
+    "u": "?ch=35",
+    "d": "2026-12-16"
+   },
+   "last3": [
+    {
+     "n": 33,
+     "u": "?ch=33",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 34,
+     "u": "?ch=34",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 35,
+     "u": "?ch=35",
      "d": "2026-12-16"
     }
    ],
