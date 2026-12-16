@@ -1,5 +1,5 @@
 {
- "total": 568,
+ "total": 569,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -29019,6 +29019,53 @@
     {
      "n": 142,
      "u": "?ch=142",
+     "d": "2026-12-16"
+    }
+   ],
+   "upd": "2026-12-16"
+  },
+  {
+   "slug": "looking-top-tier-combat",
+   "title": "Looking for a Top-Tier Combat Coach",
+   "folder": "komik",
+   "komikup_slug": "looking-for-a-top-tier-combat-coach",
+   "mangaupdates": {
+    "series_id": 17176071667,
+    "title": "Looking for a Top-Tier Fighting Coach",
+    "matched_title": "Looking for a Top-Tier Combat Coach",
+    "url": "https://www.mangaupdates.com/series/7w26tpv/looking-for-a-top-tier-fighting-coach",
+    "type": "Manhwa",
+    "year": "2026"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/07/21/20260721124506_c16cf0a254e5fee1_73633458.webp",
+   "alt_title": "Mencari Pelatih Tempur Papan Atas",
+   "genres": [
+    "Action",
+    "Drama",
+    "Martial Arts"
+   ],
+   "synopsis": "Arkan, kadet berbakat di Akademi Aegis, berada di ambang dikeluarkan dari tim utama setelah performanya stagnan. Di tengah kompetisi brutal dan perburuan peringkat, ia mendengar desas-desus tentang seorang pelatih legendaris yang pernah mencetak juara, lalu menghilang dari radar. Demi menyelamatkan kariernya, Arkan memutuskan berburu sosok tersebut, menabrak batas aturan akademi dan rasa aman dirinya sendiri. Misinya jelas: temukan pelatih papan atas, upgrade mentalitas, dan rebut kembali panggung utama.\n\nYang ia temukan adalah Damar, mantan ahli strategi yang reputasinya kusut dan kini hidup low profile di pinggiran kota. Dengan metode latihan yang tidak ortodoks, Damar memadukan analitik biomekanik, simulasi taktis, dan skenario jalanan untuk membongkar kebiasaan buruk Arkan. Di saat duo ini mulai klik, intrik akademi, sponsor yang penuh agenda, dan rival-rival sinis berusaha mematahkan langkah mereka. Arkan harus memilih antara mengejar trik meta jangka pendek atau merajut fundamental jangka panjang, sambil membuktikan bahwa disiplin dan visi bisa menumbangkan sistem yang tampak tak tergoyahkan.",
+   "total_chapters": 26,
+   "missing_chapters": [],
+   "latest": {
+    "n": 26,
+    "u": "?ch=26",
+    "d": "2026-12-16"
+   },
+   "last3": [
+    {
+     "n": 24,
+     "u": "?ch=24",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 25,
+     "u": "?ch=25",
+     "d": "2026-12-16"
+    },
+    {
+     "n": 26,
+     "u": "?ch=26",
      "d": "2026-12-16"
     }
    ],
