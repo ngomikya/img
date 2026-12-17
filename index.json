@@ -1,5 +1,5 @@
 {
- "total": 708,
+ "total": 709,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -35856,6 +35856,54 @@
     {
      "n": 96,
      "u": "?ch=96",
+     "d": "2026-12-17"
+    }
+   ],
+   "upd": "2026-12-17"
+  },
+  {
+   "slug": "baby-fairy-villain",
+   "title": "The Baby Fairy is a Villain",
+   "folder": "komik",
+   "komikup_slug": "the-baby-fairy-is-a-villain",
+   "mangaupdates": {
+    "series_id": 18702244418,
+    "title": "The Baby Fairy Is a Villainess",
+    "matched_title": "The Baby Fairy Is a Villain",
+    "url": "https://www.mangaupdates.com/series/8lau05e/the-baby-fairy-is-a-villainess",
+    "type": "Manhwa",
+    "year": "2025"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/07/03/20260703141505_9ea6e8efe07d5511_e5f28569.webp",
+   "alt_title": "Peri Bayi adalah Villain",
+   "genres": [
+    "Comedy",
+    "Fantasy",
+    "Historical",
+    "Romance"
+   ],
+   "synopsis": "Saat membuka mata di hutan berkilau, ia menyadari diri telah bereinkarnasi sebagai peri bayi yang dicap calon perusak dunia. Dengan otak orang dewasa terperangkap dalam tubuh mungil, ia harus bertahan di tengah istana peri yang penuh intrik, ramalan kelam, dan tatapan curiga. Memanfaatkan pesona imut sebagai topeng, ia menukar tangisan dengan taktik, dan bermain cantik dalam politik sihir untuk menunda hari ketika ramalan menelan semua yang ia sayangi.\nAncaman dari para pemburu manusia dan roh kuno menekan dari luar, sementara faksi peri saling berebut pengaruh dari dalam. Bersama sekutu tak terduga seperti kesatria jatuh, alkemis jamur, dan pixie gosip yang selalu update rumor, ia menyusun rencana berlapis demi membalikkan nubuatan. Setiap langkah penyelamatan yang ia lakukan justru membuat label villain kian melekat, hingga ia harus memilih: membiarkan dunia percaya ia penjahat, atau mengungkap dalang sebenarnya dan membayar harganya.",
+   "total_chapters": 81,
+   "missing_chapters": [],
+   "latest": {
+    "n": 80,
+    "u": "?ch=80",
+    "d": "2026-12-17"
+   },
+   "last3": [
+    {
+     "n": 78.2,
+     "u": "?ch=78.2",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 79,
+     "u": "?ch=79",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 80,
+     "u": "?ch=80",
      "d": "2026-12-17"
     }
    ],
