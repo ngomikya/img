@@ -1,5 +1,5 @@
 {
- "total": 3076,
+ "total": 3077,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -148538,6 +148538,57 @@
     {
      "n": 132,
      "u": "?ch=132",
+     "d": "2026-12-17"
+    }
+   ],
+   "upd": "2026-12-17"
+  },
+  {
+   "slug": "boruto-two-blue-vortex",
+   "title": "Boruto: Two Blue Vortex",
+   "folder": "komik4",
+   "komikup_slug": "boruto-two-blue-vortex",
+   "mangaupdates": {
+    "series_id": 7116013078,
+    "title": "Boruto: Two Blue Vortex",
+    "matched_title": "Boruto: Two Blue Vortex",
+    "url": "https://www.mangaupdates.com/series/39oouty/boruto-two-blue-vortex",
+    "type": "Manga",
+    "year": "2023"
+   },
+   "cover": "https://thumbnail.komiku.org/uploads/manga/boruto-two-blue-vortex/manga_thumbnail-Head-Boruto-Two-Blue-Vortex.jpg",
+   "alt_title": "Boruto Dua Samudra Biru",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Comedy",
+    "Drama",
+    "Fantasy",
+    "Martial Arts",
+    "Shounen"
+   ],
+   "synopsis": "Boruto Uzumaki terus melangkah di jalannya sebagai ninja dengan menghadapi berbagai tantangan baru yang menguji kekuatan dan tekadnya. Bersama teman-teman dan timnya, dia berusaha menjaga kedamaian desa Konoha sambil mengeksplorasi misteri di balik ancaman baru yang mengintai dunia shinobi.\n\nDalam perjuangannya, Boruto tidak hanya berhadapan dengan musuh yang kuat, tetapi juga harus menghadapi konflik internal dan pilihan sulit yang menguji nilai-nilai serta rasa tanggung jawabnya sebagai pewaris warisan shinobi. Cerita ini menampilkan pertarungan epik, persahabatan yang erat, dan perkembangan karakter yang mendalam bagi Boruto dan teman-temannya.",
+   "total_chapters": 41,
+   "missing_chapters": [],
+   "latest": {
+    "n": 40,
+    "u": "?ch=40",
+    "d": "2026-12-17"
+   },
+   "last3": [
+    {
+     "n": 38,
+     "u": "?ch=38",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 39,
+     "u": "?ch=39",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 40,
+     "u": "?ch=40",
      "d": "2026-12-17"
     }
    ],
