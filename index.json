@@ -1,5 +1,5 @@
 {
- "total": 614,
+ "total": 615,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -31260,6 +31260,54 @@
     {
      "n": 51,
      "u": "?ch=51",
+     "d": "2026-12-17"
+    }
+   ],
+   "upd": "2026-12-17"
+  },
+  {
+   "slug": "isshou-hatarakitakunai-ore-ga",
+   "title": "Isshou Hatarakitakunai Ore ga Classmate no Daininki Idol ni Natsukaretara",
+   "folder": "komik",
+   "komikup_slug": "isshou-hatarakitakunai-ore-ga-classmate-no-daininki-idol-ni-natsukaretara",
+   "mangaupdates": {
+    "series_id": 60632612530,
+    "title": "Isshou Hatarakitakunai Ore ga, Classmate no Daininki Idol ni Natsukaretara",
+    "matched_title": "Isshou Hatarakitakunai Ore ga, Classmate no Daininki Idol ni Natsukaretara",
+    "url": "https://www.mangaupdates.com/series/rur3b8y/isshou-hatarakitakunai-ore-ga-classmate-no-daininki-idol-ni-natsukaretara",
+    "type": "Manga",
+    "year": "2023"
+   },
+   "cover": "https://thumbnail.komiku.org/uploads/manga/isshou-hatarakitakunai-ore-ga-classmate-no-daininki-idol-ni-natsukaretara/manga_thumbnail-Head-Isshou-Hatarakitakunai-Ore-ga-Classmate-no-Daininki-Idol-ni-Natsukaretara.jpg",
+   "alt_title": "Aku yang Tidak Ingin Bekerja Sepenuh Waktu, Terikat oleh Idol Terpopuler di Kelas",
+   "genres": [
+    "Comedy",
+    "Romance",
+    "School life",
+    "Slice of Life"
+   ],
+   "synopsis": "Cerita ini mengikuti perjalanan seorang siswa SMA yang enggan untuk bekerja keras dan lebih memilih menjalani kehidupan santainya. Namun, kehidupannya mulai berubah ketika idol paling populer di kelasnya mulai mendekatinya secara tiba-tiba. Awalnya, sang tokoh utama merasa risih dan tidak yakin dengan perhatian yang diterimanya, tetapi seiring waktu, hubungan mereka berkembang menjadi lebih dekat dan penuh warna.\n\nKonflik batin dan proses penyesuaian diri menjadi tema utama dalam kisah ini. Sang protagonis belajar untuk membuka diri dan menemukan motivasi baru dari sosok idol tersebut yang memberi inspirasi dan dukungan. Dari pertemuan sederhana hingga persahabatan yang erat, kisah ini menghadirkan nuansa kehidupan remaja yang hangat dan realistis, dengan sentuhan komedi serta drama yang menghibur.",
+   "total_chapters": 39,
+   "missing_chapters": [],
+   "latest": {
+    "n": 38,
+    "u": "?ch=38",
+    "d": "2026-12-17"
+   },
+   "last3": [
+    {
+     "n": 36,
+     "u": "?ch=36",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 37,
+     "u": "?ch=37",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 38,
+     "u": "?ch=38",
      "d": "2026-12-17"
     }
    ],
