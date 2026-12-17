@@ -1,5 +1,5 @@
 {
- "total": 2346,
+ "total": 2347,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -113402,6 +113402,53 @@
     {
      "n": 6,
      "u": "?ch=6",
+     "d": "2026-12-17"
+    }
+   ],
+   "upd": "2026-12-17"
+  },
+  {
+   "slug": "yume-de-mita-ano",
+   "title": "Yume de Mita Ano Ko no Tame ni",
+   "folder": "komik3",
+   "komikup_slug": "erase",
+   "mangaupdates": {
+    "series_id": 56800645529,
+    "title": "Yume de Mita Ano Ko no Tame ni",
+    "matched_title": "Yume de Mita Ano Ko no Tame ni",
+    "url": "https://www.mangaupdates.com/series/q3dmyl5/yume-de-mita-ano-ko-no-tame-ni",
+    "type": "Manga",
+    "year": "2017"
+   },
+   "cover": "https://thumbnail.komiku.org/images",
+   "alt_title": "Erase",
+   "genres": [
+    "Josei",
+    "Romance",
+    "Slice of Life"
+   ],
+   "synopsis": "Seorang remaja tiba-tiba menyadari bahwa sebagian kenangan dalam hidupnya telah hilang. Orang-orang di sekitarnya bersikap seolah tidak ada yang aneh, tetapi potongan kejadian yang tersisa terus mengarah pada sebuah rahasia besar. Dalam upaya memahami masa lalu, ia mulai mempertanyakan ingatan, identitas, dan orang-orang yang paling ia percaya.\n\nPenyelidikannya membawanya pada pilihan sulit: mengembalikan semua kenangan yang terhapus atau membiarkannya hilang demi melindungi diri sendiri dan orang lain. Seiring kebenaran terungkap, ia harus menghadapi luka lama serta konsekuensi dari keinginan untuk menghapus masa lalu.",
+   "total_chapters": 5,
+   "missing_chapters": [],
+   "latest": {
+    "n": 3,
+    "u": "?ch=3",
+    "d": "2026-12-17"
+   },
+   "last3": [
+    {
+     "n": 2.1,
+     "u": "?ch=2.1",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 2.2,
+     "u": "?ch=2.2",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 3,
+     "u": "?ch=3",
      "d": "2026-12-17"
     }
    ],
