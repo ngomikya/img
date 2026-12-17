@@ -1,5 +1,5 @@
 {
- "total": 762,
+ "total": 763,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -38483,6 +38483,55 @@
     {
      "n": 51,
      "u": "?ch=51",
+     "d": "2026-12-17"
+    }
+   ],
+   "upd": "2026-12-17"
+  },
+  {
+   "slug": "now-draw",
+   "title": "Now That We Draw",
+   "folder": "komik",
+   "komikup_slug": "now-that-we-draw",
+   "mangaupdates": {
+    "series_id": 14977995738,
+    "title": "Kakunaru Ue wa",
+    "matched_title": "Now That We Draw",
+    "url": "https://www.mangaupdates.com/series/6vpifh6/kakunaru-ue-wa",
+    "type": "Manga",
+    "year": "2023"
+   },
+   "cover": "https://thumbnail.komiku.org/uploads/manga/now-that-we-draw/manga_thumbnail-A2-Now-That-We-Draw.jpg",
+   "alt_title": "Kini Kita Gambar",
+   "genres": [
+    "Comedy",
+    "Ecchi",
+    "Romance",
+    "School life",
+    "Seinen"
+   ],
+   "synopsis": "Kini Kita Gambar mengisahkan perjalanan dua sahabat yang menemukan ikatan kuat melalui kecintaan mereka pada seni menggambar. Mereka menggunakan kreativitas sebagai bahasa untuk mengekspresikan perasaan serta memahami dunia di sekitar mereka. Komik ini mengangkat tema persahabatan, pertumbuhan diri, dan pentingnya mengekspresikan diri secara kreatif. \n\nSeiring berjalannya cerita, mereka dihadapkan pada berbagai tantangan baik di dunia nyata maupun dalam pemahaman diri sendiri. Melalui perjuangan dan dukungan satu sama lain, mereka belajar untuk berani tampil beda dan mengejar impian dengan penuh keyakinan dan semangat positif.",
+   "total_chapters": 55,
+   "missing_chapters": [],
+   "latest": {
+    "n": 55,
+    "u": "?ch=55",
+    "d": "2026-12-17"
+   },
+   "last3": [
+    {
+     "n": 53,
+     "u": "?ch=53",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 54,
+     "u": "?ch=54",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 55,
+     "u": "?ch=55",
      "d": "2026-12-17"
     }
    ],
