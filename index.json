@@ -1,5 +1,5 @@
 {
- "total": 2333,
+ "total": 2334,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -112776,6 +112776,53 @@
     {
      "n": 51,
      "u": "?ch=51",
+     "d": "2026-12-17"
+    }
+   ],
+   "upd": "2026-12-17"
+  },
+  {
+   "slug": "onna-kishi-kemomimi-no",
+   "title": "Onna Kishi to Kemomimi no Ko",
+   "folder": "komik3",
+   "komikup_slug": "onna-kishi-to-kemomimi-no-ko",
+   "mangaupdates": {
+    "series_id": 34251580293,
+    "title": "Onna Kishi to Kemomimi no Ko",
+    "matched_title": "Onna Kishi to Kemomimi no Ko",
+    "url": "https://www.mangaupdates.com/series/fqgi8hx/onna-kishi-to-kemomimi-no-ko",
+    "type": "Manga",
+    "year": "2022"
+   },
+   "cover": "https://thumbnail.komiku.org/uploads/manga/onna-kishi-to-kemomimi-no-ko/manga_thumbnail-OnnaKishiCover.jpg",
+   "alt_title": "Ksatria Wanita dan Anak Berbulu Hewan",
+   "genres": [
+    "Fantasy",
+    "Seinen",
+    "Slice of Life"
+   ],
+   "synopsis": "Komik ini mengisahkan petualangan seorang ksatria wanita yang bertemu dengan seorang anak berbulu hewan yang misterius. Mereka memulai perjalanan bersama untuk menemukan asal-usul si anak sekaligus menghadapi berbagai rintangan di dunia fantasi penuh makhluk ajaib. Dalam perjalanannya, mereka belajar tentang kepercayaan, keberanian, dan arti keluarga sejati. \n\nSelain menghadapi bahaya dari musuh yang mengincar anak berbulu hewan tersebut, keduanya juga menemukan ikatan yang kuat di antara mereka. Cerita penuh dengan momen emosional dan aksi seru yang mengajak pembaca untuk terus mengikuti perkembangan hubungan mereka yang tumbuh semakin erat.",
+   "total_chapters": 105,
+   "missing_chapters": [],
+   "latest": {
+    "n": 81,
+    "u": "?ch=81",
+    "d": "2026-12-17"
+   },
+   "last3": [
+    {
+     "n": 80.6,
+     "u": "?ch=80.6",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 80.7,
+     "u": "?ch=80.7",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 81,
+     "u": "?ch=81",
      "d": "2026-12-17"
     }
    ],
