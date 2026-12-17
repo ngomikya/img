@@ -1,5 +1,5 @@
 {
- "total": 711,
+ "total": 712,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -36007,6 +36007,53 @@
     {
      "n": 22,
      "u": "?ch=22",
+     "d": "2026-12-17"
+    }
+   ],
+   "upd": "2026-12-17"
+  },
+  {
+   "slug": "wind-mage",
+   "title": "The Wind Mage",
+   "folder": "komik",
+   "komikup_slug": "the-wind-mage",
+   "mangaupdates": {
+    "series_id": 64203017741,
+    "title": "The Wind Mage",
+    "matched_title": "The Wind Mage",
+    "url": "https://www.mangaupdates.com/series/thsthjh/the-wind-mage",
+    "type": "Manhwa",
+    "year": "2026"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/07/30/20260730161513_31b973ff570f4f52_e69d6c8b.jpg",
+   "alt_title": "Sang Penyihir Angin",
+   "genres": [
+    "Action",
+    "Fantasy",
+    "Shounen"
+   ],
+   "synopsis": "Kael, remaja dari desa pesisir yang kerap dilanda topan, mendapati dirinya mampu membaca arah arus dan membelokkan hembusan angin. Setelah secara tak sengaja menyelamatkan desanya, ia direkrut oleh Ordo Anemoi, sebuah perkumpulan magus yang menjaga keseimbangan cuaca. Di sana, Kael belajar teknik, etika, dan batasan kekuatan, sekaligus berteman dengan Rani si perakit alat dan Damar sang pendekar. Namun latihan mereka terusik oleh gejala ganjil. Roh angin melemah, jalur pelayaran kacau, dan badai muncul di musim yang salah.\nKael dan timnya menelusuri sumber kekacauan hingga menemukan proyek rahasia kerajaan yang mengekstrak inti langit untuk menggerakkan mesin perang. Ketika penyelidikan berubah jadi pelarian, Kael dipaksa bernegosiasi dengan sosok Roh Badai Tertua yang menuntut tebusan berat. Di persimpangan antara menyelamatkan sahabat atau membebaskan angin dari belenggu, Kael harus memilih jalan yang mungkin mengubah tatanan dunia dan identitasnya sebagai penyihir angin.",
+   "total_chapters": 35,
+   "missing_chapters": [],
+   "latest": {
+    "n": 37,
+    "u": "?ch=37",
+    "d": "2026-12-17"
+   },
+   "last3": [
+    {
+     "n": 35,
+     "u": "?ch=35",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 36,
+     "u": "?ch=36",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 37,
+     "u": "?ch=37",
      "d": "2026-12-17"
     }
    ],
