@@ -1,5 +1,5 @@
 {
- "total": 761,
+ "total": 762,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -38436,6 +38436,53 @@
     {
      "n": 120,
      "u": "?ch=120",
+     "d": "2026-12-17"
+    }
+   ],
+   "upd": "2026-12-17"
+  },
+  {
+   "slug": "emperor-runs-marriage-scam",
+   "title": "This Emperor Runs a Marriage Scam",
+   "folder": "komik",
+   "komikup_slug": "this-emperor-runs-a-marriage-scam",
+   "mangaupdates": {
+    "series_id": 22945808469,
+    "title": "This Emperor Commits Marriage Fraud",
+    "matched_title": "This Emperor Runs a Marriage Scam",
+    "url": "https://www.mangaupdates.com/series/ajhcb4l/this-emperor-commits-marriage-fraud",
+    "type": "Manhwa",
+    "year": "2026"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/05/19/20260519183002_5f70fa6040468208_eaa5cfec.webp",
+   "alt_title": "Kaisar Ini Menipu Lewat Pernikahan",
+   "genres": [
+    "Fantasy",
+    "Romance",
+    "Shoujo"
+   ],
+   "synopsis": "Di tengah hiruk-pikuk istana, seorang kaisar muda mempertahankan kekuasaan dengan trik paling tak terduga: rangkaian pernikahan kontrak yang berakhir cepat, demi aliansi, dana, dan reputasi. Rencananya selalu mulus sampai ia memilih pengantin baru yang bukan sekadar pion. Sang calon permaisuri adalah otak licik dengan agenda pribadi, menandatangani kontrak rahasia untuk menyelamatkan keluarganya sekaligus menumbangkan para bangsawan korup yang memanfaatkan celah hukum.\nKetika sandiwara kemesraan berubah jadi taktik bersama, keduanya dipaksa bermain cantik di hadapan mata publik, faksi politik, dan lawan yang mengendus kebohongan. Gala istana jadi arena heist, sidang kerajaan jadi duel kata-kata, dan setiap janji nikah jadi kode misi. Antara rasa yang tumbuh dan skema yang membesar, mereka harus memilih: terus menipu sistem atau jujur pada satu sama lain sebelum semuanya runtuh.",
+   "total_chapters": 51,
+   "missing_chapters": [],
+   "latest": {
+    "n": 51,
+    "u": "?ch=51",
+    "d": "2026-12-17"
+   },
+   "last3": [
+    {
+     "n": 49,
+     "u": "?ch=49",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 50,
+     "u": "?ch=50",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 51,
+     "u": "?ch=51",
      "d": "2026-12-17"
     }
    ],
