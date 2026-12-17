@@ -1,5 +1,5 @@
 {
- "total": 626,
+ "total": 627,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -31840,6 +31840,52 @@
     {
      "n": 26,
      "u": "?ch=26",
+     "d": "2026-12-17"
+    }
+   ],
+   "upd": "2026-12-17"
+  },
+  {
+   "slug": "taoreta-fujin-wo-sukutta",
+   "title": "Taoreta Fujin wo Sukutta Gohoubi wa, Musume no Bijin Futago to no Otsukiai Deshita.",
+   "folder": "komik",
+   "komikup_slug": "taoreta-fujin-wo-sukutta-gohoubi-wa-musume-no-bijin-futago-to-no-otsukiai-deshita",
+   "mangaupdates": {
+    "series_id": 73844753287,
+    "title": "Taoreta Fujin wo Sukutta Gohoubi wa, Musume no Bijin Futago to no Otsukiai deshita.",
+    "matched_title": "Taoreta Fujin wo Sukutta Gohoubi wa, Musume no Bijin Futago to no Otsukiai deshita.",
+    "url": "https://www.mangaupdates.com/series/xx99cav/taoreta-fujin-wo-sukutta-gohoubi-wa-musume-no-bijin-futago-to-no-otsukiai-deshita",
+    "type": "Manga",
+    "year": "2026"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/03/16/20260316214514_d35dc5880f3885c6_a230eccb.jpg",
+   "alt_title": "Hadiah karena Menyelamatkan Nyonya yang Pingsan adalah Berpacaran dengan Putri Kembar Cantiknya",
+   "genres": [
+    "Drama",
+    "Romance"
+   ],
+   "synopsis": "Seorang pegawai kantoran yang hidupnya datar tiba-tiba jadi pusat perhatian setelah ia menolong seorang nyonya yang pingsan di jalan. Si nyonya bersikeras memberi hadiah, lalu memperkenalkannya pada putri kembar cantiknya yang punya vibe kontras. Dengan restu sang ibu, si kembar menawarkan kencan sebagai bentuk terima kasih. Ia gamang, tapi mereka menegosiasikan aturan yang jelas: semuanya atas persetujuan, ritme pelan, dan saling menghormati batasan.\nHari-hari berikutnya jadi campuran romansa manis dan slice of life: masak bareng, jalan sore, bantu proyek kampus, hingga curhat soal impian dan insekuritas. Perbedaan sifat si kembar memantik canda, sedikit cemburu yang lucu, dan momen hangat yang bikin nyaman. Di tengah kekonyolan dan kehangatan keluarga, mereka bertiga belajar cara berkomunikasi dengan jujur, menata prioritas, dan memahami arti memilih perasaan tanpa menyakiti satu sama lain.",
+   "total_chapters": 12,
+   "missing_chapters": [],
+   "latest": {
+    "n": 10,
+    "u": "?ch=10",
+    "d": "2026-12-17"
+   },
+   "last3": [
+    {
+     "n": 8,
+     "u": "?ch=8",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 9,
+     "u": "?ch=9",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 10,
+     "u": "?ch=10",
      "d": "2026-12-17"
     }
    ],
