@@ -1,5 +1,5 @@
 {
- "total": 720,
+ "total": 721,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -36440,6 +36440,57 @@
     {
      "n": 74,
      "u": "?ch=74",
+     "d": "2026-12-17"
+    }
+   ],
+   "upd": "2026-12-17"
+  },
+  {
+   "slug": "replica-datte-koi-wo",
+   "title": "Replica Datte, Koi wo suru.",
+   "folder": "komik",
+   "komikup_slug": "replica-datte-koi-wo-suru",
+   "mangaupdates": {
+    "series_id": 11784158738,
+    "title": "Replica datte, Koi o Suru.",
+    "matched_title": "Replica datte, Koi wo Suru.",
+    "url": "https://www.mangaupdates.com/series/5evzf2q/replica-datte-koi-o-suru",
+    "type": "Manga",
+    "year": "2023"
+   },
+   "cover": "https://thumbnail.komiku.org/img/upload/replica_datte__koi_wo_suru/img_6874b1b8902df7.05046792.jpg",
+   "alt_title": "Replica Juga Bisa Jatuh Cinta",
+   "genres": [
+    "Comedy",
+    "Drama",
+    "Mystery",
+    "Romance",
+    "School life",
+    "Slice of Life",
+    "Supernatural"
+   ],
+   "synopsis": "Replica Datte, Koi wo suru. mengisahkan tentang seorang gadis yang tiba-tiba bertemu dengan replika manusia yang memiliki perasaan dan emosi seperti manusia asli. Replica ini dirancang untuk membantu dan menemani manusia, tetapi seiring berjalannya waktu, ia mulai merasakan perasaan cinta yang rumit dan membuatnya merenungkan arti sejati dari hubungan dan kasih sayang.\n\nDalam perjalanan mereka, sang gadis dan replika harus menghadapi berbagai tantangan dari lingkungan sekitar yang skeptis terhadap hubungan mereka. Mereka berusaha membuktikan bahwa cinta tidak mengenal batas, termasuk batas penciptaan dan identitas, sekaligus menunjukkan bahwa replika pun bisa memiliki hati dan keinginan seperti manusia pada umumnya.",
+   "total_chapters": 30,
+   "missing_chapters": [],
+   "latest": {
+    "n": 28,
+    "u": "?ch=28",
+    "d": "2026-12-17"
+   },
+   "last3": [
+    {
+     "n": 26,
+     "u": "?ch=26",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 27,
+     "u": "?ch=27",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 28,
+     "u": "?ch=28",
      "d": "2026-12-17"
     }
    ],
