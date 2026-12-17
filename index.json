@@ -1,5 +1,5 @@
 {
- "total": 689,
+ "total": 690,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -34896,6 +34896,57 @@
     {
      "n": 31,
      "u": "?ch=31",
+     "d": "2026-12-17"
+    }
+   ],
+   "upd": "2026-12-17"
+  },
+  {
+   "slug": "hachigatsu-kokonoka-boku-wa",
+   "title": "Hachigatsu Kokonoka Boku wa Kimi ni Kuwareru.",
+   "folder": "komik",
+   "komikup_slug": "hachigatsu-kokonoka-boku-wa-kimi-ni-kuwareru",
+   "mangaupdates": {
+    "series_id": 21993012378,
+    "title": "Hachigatsu Kokonoka Boku wa Kimi ni Kuwareru.",
+    "matched_title": "Hachigatsu Kokonoka Boku wa Kimi ni Kuwareru.",
+    "url": "https://www.mangaupdates.com/series/a3q2kyi/hachigatsu-kokonoka-boku-wa-kimi-ni-kuwareru",
+    "type": "Manga",
+    "year": "2020"
+   },
+   "cover": "https://thumbnail.komiku.org/uploads/manga/hachigatsu-kokonoka-boku-wa-kimi-ni-kuwareru/manga_thumbnail-1-2.png",
+   "alt_title": "Tanggal Delapan Bulan Enam Aku Terpecah oleh Dirimu",
+   "genres": [
+    "Drama",
+    "Horror",
+    "Mystery",
+    "Psychological",
+    "Romance",
+    "Seinen",
+    "Supernatural"
+   ],
+   "synopsis": "Cerita ini berkisah tentang hubungan kompleks antara dua remaja yang berusaha memahami perasaan satu sama lain di tengah ketidakpastian masa muda mereka. Protagonis berusaha mengatasi rasa sakit dan kebingungan yang timbul dari perasaan yang bertentangan dan dinamika emosional yang intens dengan orang yang sangat berarti baginya. \n\nSeiring waktu berlalu, mereka menghadapi konflik internal dan eksternal yang menguji kekuatan dan kedalaman hubungan mereka. Melalui berbagai pengalaman bersama, mereka belajar tentang arti pengorbanan, penerimaan, dan tumbuh dewasa dalam sebuah ikatan yang penuh liku namun membangun.",
+   "total_chapters": 49,
+   "missing_chapters": [],
+   "latest": {
+    "n": 49,
+    "u": "?ch=49",
+    "d": "2026-12-17"
+   },
+   "last3": [
+    {
+     "n": 47,
+     "u": "?ch=47",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 48,
+     "u": "?ch=48",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 49,
+     "u": "?ch=49",
      "d": "2026-12-17"
     }
    ],
