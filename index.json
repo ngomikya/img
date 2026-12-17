@@ -1,5 +1,5 @@
 {
- "total": 693,
+ "total": 694,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -35090,6 +35090,53 @@
     {
      "n": 53,
      "u": "?ch=53",
+     "d": "2026-12-17"
+    }
+   ],
+   "upd": "2026-12-17"
+  },
+  {
+   "slug": "julie-elena-no-mori",
+   "title": "Julie to Elena no Mori no Soudanjo",
+   "folder": "komik",
+   "komikup_slug": "julie-to-elena-no-mori-no-soudanjo",
+   "mangaupdates": {
+    "series_id": 71831315717,
+    "title": "Julie to Elena no Mori no Soudanjo",
+    "matched_title": "Julie to Elena no Mori no Soudanjo",
+    "url": "https://www.mangaupdates.com/series/wzyidxh/julie-to-elena-no-mori-no-soudanjo",
+    "type": "Manga",
+    "year": "2026"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/11/01/20261101011540_b33c63319f900579_c2d489e8.jpg",
+   "alt_title": "Biro Konsultasi Hutan Julie dan Elena",
+   "genres": [
+    "Fantasy",
+    "Josei",
+    "Slice of Life"
+   ],
+   "synopsis": "Di tengah hutan yang tenang, Julie dan Elena membuka sebuah biro konsultasi untuk membantu siapa pun yang datang membawa masalah. Mulai dari persoalan kecil para penghuni hutan hingga konflik yang lebih rumit, keduanya berusaha mendengarkan setiap keluhan dengan sabar dan mencari solusi yang tepat.\n\nDalam setiap kunjungan, Julie dan Elena menemukan kisah unik tentang persahabatan, keluarga, rasa takut, dan harapan. Suasana hutan yang magis menjadi latar bagi perjalanan hangat dan menyentuh, ketika berbagai karakter belajar memahami diri sendiri serta orang-orang di sekitar mereka.",
+   "total_chapters": 6,
+   "missing_chapters": [],
+   "latest": {
+    "n": 7,
+    "u": "?ch=7",
+    "d": "2026-12-17"
+   },
+   "last3": [
+    {
+     "n": 5,
+     "u": "?ch=5",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 6,
+     "u": "?ch=6",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 7,
+     "u": "?ch=7",
      "d": "2026-12-17"
     }
    ],
