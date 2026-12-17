@@ -1,5 +1,5 @@
 {
- "total": 3033,
+ "total": 3034,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -146431,6 +146431,55 @@
     {
      "n": 27,
      "u": "?ch=27",
+     "d": "2026-12-17"
+    }
+   ],
+   "upd": "2026-12-17"
+  },
+  {
+   "slug": "magic-lord",
+   "title": "Magic Lord",
+   "folder": "komik4",
+   "komikup_slug": "magic-lord",
+   "mangaupdates": {
+    "series_id": 68090215752,
+    "title": "The Sorcerer Lord",
+    "matched_title": "Magic Lord",
+    "url": "https://www.mangaupdates.com/series/va35mq0/the-sorcerer-lord",
+    "type": "Manhwa",
+    "year": "2025"
+   },
+   "cover": "https://thumbnail.komiku.org/img/upload/magic_lord/img_686cd4f19bf7b0.86916834.jpg",
+   "alt_title": "Penguasa Sihir",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Comedy",
+    "Drama",
+    "Fantasy"
+   ],
+   "synopsis": "Magic Lord berkisah tentang seorang penyihir muda yang menemukan kekuatan luar biasa yang mengubah hidupnya selamanya. Dalam perjalanan mencari jati diri dan menguasai sihirnya, ia menghadapi berbagai tantangan dari musuh dan dunia magis yang penuh bahaya. \n\nBersama teman-teman barunya, ia berusaha melindungi dunia dari ancaman gelap yang berusaha menguasai segalanya. Perjalanan ini mengajarkan tentang keberanian, persahabatan, dan tanggung jawab atas kekuatan yang dimilikinya.",
+   "total_chapters": 52,
+   "missing_chapters": [],
+   "latest": {
+    "n": 52,
+    "u": "?ch=52",
+    "d": "2026-12-17"
+   },
+   "last3": [
+    {
+     "n": 50,
+     "u": "?ch=50",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 51,
+     "u": "?ch=51",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 52,
+     "u": "?ch=52",
      "d": "2026-12-17"
     }
    ],
