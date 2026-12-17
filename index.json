@@ -1,5 +1,5 @@
 {
- "total": 771,
+ "total": 772,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -38922,6 +38922,54 @@
     {
      "n": 76,
      "u": "?ch=76",
+     "d": "2026-12-17"
+    }
+   ],
+   "upd": "2026-12-17"
+  },
+  {
+   "slug": "temporarily-fostering-demon",
+   "title": "Temporarily Fostering a Demon",
+   "folder": "komik",
+   "komikup_slug": "temporarily-fostering-a-demon",
+   "mangaupdates": {
+    "series_id": 9154672834,
+    "title": "Temporarily Under Devil's Protection!",
+    "matched_title": "Temporarily Fostering a Demon!",
+    "url": "https://www.mangaupdates.com/series/47egerm/temporarily-under-devil-s-protection",
+    "type": "Manhwa",
+    "year": "2026"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/11/01/20261101181538_24c68a199421df9e_84280aa5.webp",
+   "alt_title": "Mengasuh Iblis untuk Sementara",
+   "genres": [
+    "Action",
+    "Comedy",
+    "Fantasy",
+    "Webtoons"
+   ],
+   "synopsis": "Seorang tokoh utama tiba-tiba harus merawat sosok iblis yang tampak berbahaya, tetapi justru memiliki sisi polos dan membutuhkan perlindungan. Situasi yang awalnya dianggap sebagai tugas sementara perlahan berubah menjadi hubungan penuh kejutan, terutama ketika sang iblis mulai beradaptasi dengan kehidupan manusia.\n\nDi tengah ancaman dari pihak-pihak yang ingin menangkap atau memanfaatkan kekuatan iblis tersebut, tokoh utama berusaha menjaga identitas dan keselamatannya tetap tersembunyi. Keduanya pun menghadapi berbagai masalah, salah paham, serta momen hangat yang membuat batas antara pengasuh dan makhluk supernatural semakin kabur.",
+   "total_chapters": 31,
+   "missing_chapters": [],
+   "latest": {
+    "n": 31,
+    "u": "?ch=31",
+    "d": "2026-12-17"
+   },
+   "last3": [
+    {
+     "n": 29,
+     "u": "?ch=29",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 30,
+     "u": "?ch=30",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 31,
+     "u": "?ch=31",
      "d": "2026-12-17"
     }
    ],
