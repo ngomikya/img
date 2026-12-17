@@ -1,5 +1,5 @@
 {
- "total": 670,
+ "total": 671,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -33950,6 +33950,54 @@
     {
      "n": 7,
      "u": "?ch=7",
+     "d": "2026-12-17"
+    }
+   ],
+   "upd": "2026-12-17"
+  },
+  {
+   "slug": "unrequited-love-obsession-club",
+   "title": "The Unrequited Love Obsession Club",
+   "folder": "komik",
+   "komikup_slug": "the-unrequited-love-obsession-club",
+   "mangaupdates": {
+    "series_id": 42540096414,
+    "title": "Unrequited Love Over-Obsessed Club",
+    "matched_title": "The Unrequited Love Obsession Club",
+    "url": "https://www.mangaupdates.com/series/jjj9wgu/unrequited-love-over-obsessed-club",
+    "type": "Manhwa",
+    "year": "2026"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/09/06/20260906004542_6d1b4709748d00fa_9f78c5a3.webp",
+   "alt_title": "Klub Obsesi Cinta Bertepuk Sebelah Tangan",
+   "genres": [
+    "Drama",
+    "Romance",
+    "School life",
+    "Webtoons"
+   ],
+   "synopsis": "Sekelompok anak muda yang sama-sama terjebak dalam cinta sepihak membentuk sebuah klub untuk saling berbagi cerita, mencari dukungan, dan memahami perasaan mereka. Namun, pertemuan rutin itu perlahan membuka rahasia, kecemburuan, serta obsesi yang selama ini disembunyikan di balik sikap biasa saja.\n\nKetika hubungan antaranggota mulai semakin rumit, batas antara perhatian tulus dan keterikatan berlebihan pun menjadi kabur. Klub yang awalnya dimaksudkan sebagai tempat pelarian berubah menjadi ruang penuh konflik, memaksa setiap anggotanya menghadapi perasaan sendiri dan menentukan apakah mereka akan terus mengejar cinta yang belum tentu terbalas.",
+   "total_chapters": 11,
+   "missing_chapters": [],
+   "latest": {
+    "n": 11,
+    "u": "?ch=11",
+    "d": "2026-12-17"
+   },
+   "last3": [
+    {
+     "n": 9,
+     "u": "?ch=9",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 10,
+     "u": "?ch=10",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 11,
+     "u": "?ch=11",
      "d": "2026-12-17"
     }
    ],
