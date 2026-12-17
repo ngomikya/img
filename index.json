@@ -1,5 +1,5 @@
 {
- "total": 3081,
+ "total": 3082,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -148782,6 +148782,62 @@
     {
      "n": 29,
      "u": "?ch=29",
+     "d": "2026-12-17"
+    }
+   ],
+   "upd": "2026-12-17"
+  },
+  {
+   "slug": "kiyoubinbou-jou-wo-tateru",
+   "title": "Kiyoubinbou, Jou wo Tateru – Kaitaku Gakuen no Rettousei na no ni, Joukyuu-shoku no Skill to Mahou ga Subete Tsukaemasu",
+   "folder": "komik4",
+   "komikup_slug": "kiyoubinbou-jou-wo-tateru-kaitaku-gakuen-no-rettousei-na-no-ni-joukyuu-shoku-no-skill-to-mahou-ga-subete-tsukaemasu",
+   "mangaupdates": {
+    "series_id": 18471822076,
+    "title": "Kiyoubinbou, Jou wo Tateru - Kaitaku Gakuen no Rettousei na no ni, Joukyuu-shoku no Skill to Mahou ga Subete Tsukaemasu @COMIC",
+    "matched_title": "Kiyoubinbou, Jou wo Tateru - Kaitaku Gakuen no Rettousei na no ni, Joukyuu-shoku no Skill to Mahou ga Subete Tsukaemasu",
+    "url": "https://www.mangaupdates.com/series/8hhn94s/kiyoubinbou-jou-wo-tateru-kaitaku-gakuen-no-rettousei-na-no-ni-joukyuu-shoku-no-skill-to-mahou-ga-subete-tsukaemasu-comic",
+    "type": "Manga",
+    "year": "2022"
+   },
+   "cover": "https://thumbnail.komiku.org/uploads/manga/kiyoubinbou-jou-wo-tateru-kaitaku-gakuen-no-rettousei-na-no-ni-joukyuu-shoku-no-skill-to-mahou-ga-subete-tsukaemasu/manga_thumbnail-Manga-Kiyoubinbou-Jou-wo-Tateru-Kaitaku-Gakuen-no-Rettousei-na-no-ni-Joukyuu-shoku-no-Skill-to-Mahou-ga-Subete-Tsukaemasu.jpg",
+   "alt_title": "Orang yang Malas Membangun Kastil Tapi Bisa Menggunakan Semua Skill dan Sihir Tingkat Tinggi di Sekolah Pengembangan",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Comedy",
+    "Drama",
+    "Fantasy",
+    "Harem",
+    "Magic",
+    "Martial Arts",
+    "Romance",
+    "School life",
+    "Shounen",
+    "Supernatural"
+   ],
+   "synopsis": "Di dunia di mana sihir dan kemampuan khusus adalah kunci untuk bertahan hidup dan membangun kekuatan, seorang protagonis dengan latar belakang kurang menonjol berusaha membuktikan dirinya. Meski sifatnya malas dan cenderung santai, ia memiliki akses penuh ke skill dan sihir tingkat tinggi, yang membuatnya unik di antara teman-temannya di akademi pengembangan kastil.\n\nPerjalanan di akademi ini mengajarkannya untuk memanfaatkan potensinya secara maksimal, menavigasi persaingan, dan menghadapi berbagai tantangan yang muncul. Berkat keahliannya, ia perlahan membangun tempatnya dalam dunia sihir sambil mengatasi rintangan yang datang dari citra malasnya.",
+   "total_chapters": 29,
+   "missing_chapters": [],
+   "latest": {
+    "n": 28,
+    "u": "?ch=28",
+    "d": "2026-12-17"
+   },
+   "last3": [
+    {
+     "n": 26,
+     "u": "?ch=26",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 27,
+     "u": "?ch=27",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 28,
+     "u": "?ch=28",
      "d": "2026-12-17"
     }
    ],
