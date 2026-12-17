@@ -1,5 +1,5 @@
 {
- "total": 3049,
+ "total": 3050,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -147211,6 +147211,54 @@
     {
      "n": 56,
      "u": "?ch=56",
+     "d": "2026-12-17"
+    }
+   ],
+   "upd": "2026-12-17"
+  },
+  {
+   "slug": "became-wizard-medieval-fantasy",
+   "title": "I Became a Wizard in a Medieval Fantasy World",
+   "folder": "komik4",
+   "komikup_slug": "i-became-a-wizard-in-a-medieval-fantasy-world",
+   "mangaupdates": {
+    "series_id": 12400302893,
+    "title": "I Became a Mage in a Medieval Fantasy World",
+    "matched_title": "I Became a Wizard in a Medieval Fantasy World",
+    "url": "https://www.mangaupdates.com/series/5p2tiy5/i-became-a-mage-in-a-medieval-fantasy-world",
+    "type": "Manhwa",
+    "year": "2026"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/05/01/20260501110013_c935dbedadcf4ac5_41e7ab32.webp",
+   "alt_title": "Aku Menjadi Penyihir di Dunia Fantasi Abad Pertengahan",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy",
+    "Shounen"
+   ],
+   "synopsis": "Seorang mahasiswa biasa tiba-tiba terbangun di dunia yang terasa seperti campuran sejarah abad pertengahan dan RPG, lengkap dengan guild, bangsawan, dan gereja yang berkuasa. Ia segera menyadari bahwa sihir di sana bekerja dengan pola yang bisa dihitung, dan otaknya yang terbiasa dengan sains modern memberinya keunggulan. Dari menafsirkan rune kuno hingga membuat lingkaran sihir yang efisien, ia naik level bukan lewat pedang, melainkan lewat rumus, eksperimen, dan strategi.\n\nNamun semakin kuat, semakin besar pula sorotan yang mengarah padanya. Intrik politik menyeretnya ke perselisihan antara keluarga bangsawan dan otoritas gereja, sementara legenda tentang bencana kuno kembali ramai dibicarakan. Di persimpangan antara ambisi dan tanggung jawab, ia harus memilih: menggunakan kekuatannya untuk merombak tatanan, atau menjaga keseimbangan rapuh dunia ini, sembari menguak rahasia yang menghubungkan sihir, sejarah, dan dirinya sendiri.",
+   "total_chapters": 48,
+   "missing_chapters": [],
+   "latest": {
+    "n": 48,
+    "u": "?ch=48",
+    "d": "2026-12-17"
+   },
+   "last3": [
+    {
+     "n": 46,
+     "u": "?ch=46",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 47,
+     "u": "?ch=47",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 48,
+     "u": "?ch=48",
      "d": "2026-12-17"
     }
    ],
