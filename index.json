@@ -1,5 +1,5 @@
 {
- "total": 633,
+ "total": 634,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -32169,6 +32169,54 @@
     {
      "n": 2,
      "u": "?ch=2",
+     "d": "2026-12-17"
+    }
+   ],
+   "upd": "2026-12-17"
+  },
+  {
+   "slug": "mansion-awaits-spring",
+   "title": "The Mansion Awaits Spring",
+   "folder": "komik",
+   "komikup_slug": "the-mansion-awaits-spring",
+   "mangaupdates": {
+    "series_id": 54119584045,
+    "title": "The Manor Awaits Spring",
+    "matched_title": "The Mansion Awaits Spring",
+    "url": "https://www.mangaupdates.com/series/ov1eib1/the-manor-awaits-spring",
+    "type": "Manhwa",
+    "year": "2026"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/07/01/20260701213038_695f191ae02fa665_6e6a1b65.jpg",
+   "alt_title": "Puri Menanti Musim Semi",
+   "genres": [
+    "Drama",
+    "Fantasy",
+    "Romance",
+    "Shoujo"
+   ],
+   "synopsis": "Ketika Alya, mahasiswi arsitektur lanskap, menerima pekerjaan musiman sebagai penjaga kebun di sebuah puri tepi danau, ia menemukan fakta aneh: halaman yang membentang berhektar-hektar tetap beku meski kalender sudah berputar. Warga setempat berbisik bahwa puri itu menunggu musim semi yang tak pernah tiba karena janji lama yang dilupakan keluarga pendirinya. Di antara rumah kaca yang retak, orangerie yang kusam, dan lorong-lorong penuh potret, Alya mulai merawat tanah, berharap bisa menyalakan kembali siklus yang macet.\n\nDibantu Nadir, juru kunci yang tertutup, dan Kirana, pembuat konten lokal yang penasaran, Alya membuka arsip surat dan peta kebun yang menyimpan rahasia pewaris terakhir. Setiap tunas yang muncul menyeret mereka ke kenangan, konflik warisan, dan pertanyaan tentang memaafkan atau melepaskan. Saat jam-jam cahaya makin panjang, puri menggeliat, namun pilihan mereka menentukan apakah musim semi datang sebagai kelegaan atau hanya menjadi ilusi baru. Ini kisah perawatan, pemulihan, dan keberanian mengubah pola yang membeku.",
+   "total_chapters": 44,
+   "missing_chapters": [],
+   "latest": {
+    "n": 44,
+    "u": "?ch=44",
+    "d": "2026-12-17"
+   },
+   "last3": [
+    {
+     "n": 42,
+     "u": "?ch=42",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 43,
+     "u": "?ch=43",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 44,
+     "u": "?ch=44",
      "d": "2026-12-17"
     }
    ],
