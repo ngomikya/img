@@ -1,5 +1,5 @@
 {
- "total": 656,
+ "total": 657,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -33277,6 +33277,55 @@
     {
      "n": 26,
      "u": "?ch=26",
+     "d": "2026-12-17"
+    }
+   ],
+   "upd": "2026-12-17"
+  },
+  {
+   "slug": "calamity-prince-desires-fake",
+   "title": "The Calamity Prince Desires the Fake Princess",
+   "folder": "komik",
+   "komikup_slug": "the-calamity-prince-desires-the-fake-princess",
+   "mangaupdates": {
+    "series_id": 3915909421,
+    "title": "Yakusai no Ouji wa Nisemono Koujo wo Goshomou desu",
+    "matched_title": "The Calamity Prince Desires the Fake Princess",
+    "url": "https://www.mangaupdates.com/series/1srfj1p/yakusai-no-ouji-wa-nisemono-koujo-wo-goshomou-desu",
+    "type": "Manga",
+    "year": "2026"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/08/21/20260821011508_5b94d755308022b1_1e12f7c0.webp",
+   "alt_title": "Pangeran Malapetaka Menginginkan Putri Palsu",
+   "genres": [
+    "Drama",
+    "Fantasy",
+    "Historical",
+    "Romance",
+    "Shoujo"
+   ],
+   "synopsis": "Semua orang memanggilnya Pangeran Malapetaka karena setiap langkahnya memicu hujan batu, retakan tanah, dan langit yang murka. Terkurung oleh protokol dan takdir, ia hidup dalam jarak aman dari siapa pun sampai kerajaan butuh umpan untuk menenangkan musuh. Lira, gadis jalanan yang kebetulan mirip putri mahkota, direkrut menjadi pengganti di panggung politik. Misinya simpel di atas kertas: tampil cantik, patuh pada naskah, lalu menghilang begitu honor cair. Namun rencana buyar ketika tatapannya bertemu dengan sang pangeran di tengah ritual penjinakan badai, dan keajaiban kecil terjadi setiap kali mereka berdiri berdekatan.\nDi istana, bisik-bisik tumbuh jadi badai kedua. Faksi bangsawan berebut memonopoli efek Lira, sementara sang pangeran, yang lelah hidup sebagai lambang bencana, menawarkan satu kontrak: kebebasan Lira ditukar dengan pertunangan pura-pura untuk menunda perang suksesi. Kedekatan yang awalnya taktis berubah jadi keterikatan yang sulit disangkal, apalagi saat terkuak bahwa masa lalu Lira terhubung ke ritus kuno yang memutus kutuk. Saat malam penobatan mendekat dan para pemburu takhta bersiap menggoreng narasi, keduanya harus melangkah melawan skrip yang ditulis takdir agar kerajaan terselamatkan tanpa mengorbankan hati mereka sendiri.",
+   "total_chapters": 31,
+   "missing_chapters": [],
+   "latest": {
+    "n": 31,
+    "u": "?ch=31",
+    "d": "2026-12-17"
+   },
+   "last3": [
+    {
+     "n": 29,
+     "u": "?ch=29",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 30,
+     "u": "?ch=30",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 31,
+     "u": "?ch=31",
      "d": "2026-12-17"
     }
    ],
