@@ -1,5 +1,5 @@
 {
- "total": 642,
+ "total": 643,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -32601,6 +32601,52 @@
     {
      "n": 66,
      "u": "?ch=66",
+     "d": "2026-12-17"
+    }
+   ],
+   "upd": "2026-12-17"
+  },
+  {
+   "slug": "hinekure-ryoushu-no-koufukutan",
+   "title": "Hinekure Ryoushu no Koufukutan",
+   "folder": "komik",
+   "komikup_slug": "hinekure-ryoushu-no-koufukutan",
+   "mangaupdates": {
+    "series_id": 29157538385,
+    "title": "Hinekure Ryoushu no Koufukutan",
+    "matched_title": "Hinekure Ryoushu no Koufukutan",
+    "url": "https://www.mangaupdates.com/series/de7n8lt/hinekure-ryoushu-no-koufukutan",
+    "type": "Manga",
+    "year": "2023"
+   },
+   "cover": "https://thumbnail.komiku.org/uploads/manga/hinekure-ryoushu-no-koufukutan/manga_thumbnail-Head-Hinekure-Ryoushu-no-Koufukutan.jpg",
+   "alt_title": "Kisah Bahagia Pemburu Hinekure",
+   "genres": [
+    "Action",
+    "Fantasy"
+   ],
+   "synopsis": "Hinekure Ryoushu no Koufukutan mengisahkan seorang pemburu bernama Hinekure yang menjalani kehidupannya dengan penuh tekad meski menghadapi berbagai rintangan. Dalam perjalanan memburunya, ia menemukan makna baru tentang kebahagiaan yang tidak hanya didapat dari hasil tangkapan, tetapi juga dari hubungan yang ia bangun dengan alam dan orang-orang di sekitarnya.\nCerita ini membawa pembaca menyusuri berbagai petualangan Hinekure yang penuh kejutan dan pelajaran hidup. Saat ia menghadapi tantangan dan musuh yang berbahaya, Hinekure belajar untuk mengandalkan kekuatan hati dan ketulusan agar bisa mencapai kebahagiaan sejati yang selama ini ia cari.",
+   "total_chapters": 30,
+   "missing_chapters": [],
+   "latest": {
+    "n": 27,
+    "u": "?ch=27",
+    "d": "2026-12-17"
+   },
+   "last3": [
+    {
+     "n": 26.3,
+     "u": "?ch=26.3",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 26.4,
+     "u": "?ch=26.4",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 27,
+     "u": "?ch=27",
      "d": "2026-12-17"
     }
    ],
