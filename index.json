@@ -1,5 +1,5 @@
 {
- "total": 713,
+ "total": 714,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -36105,6 +36105,54 @@
     {
      "n": 116,
      "u": "?ch=116",
+     "d": "2026-12-17"
+    }
+   ],
+   "upd": "2026-12-17"
+  },
+  {
+   "slug": "gamaran",
+   "title": "Gamaran",
+   "folder": "komik",
+   "komikup_slug": "gamaran",
+   "mangaupdates": {
+    "series_id": 46738447670,
+    "title": "Gamaran",
+    "matched_title": "Gamaran",
+    "url": "https://www.mangaupdates.com/series/lgyv512/gamaran",
+    "type": "Manga",
+    "year": "2009"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/11/29/20261129014536_ee1d94fecc622979_998d786f.jpg",
+   "alt_title": "Gamaran: Pertarungan di Gunung Iblis",
+   "genres": [
+    "Action",
+    "Historical",
+    "Martial Arts",
+    "Shounen"
+   ],
+   "synopsis": "Pada zaman Edo, wilayah Unabara dikenal sebagai Gunung Iblis karena dipenuhi pendekar dari berbagai aliran bela diri. Gama Kurogane, seorang remaja ahli pedang yang masih mencari jati diri, dipilih untuk bergabung dalam rombongan Pangeran Naoyoshi. Sang pangeran sedang mengikuti kompetisi besar demi menentukan penerus wilayah Unabara, dan setiap peserta harus membawa pendekar terkuat sebagai wakilnya.\n\nBersama para petarung dari berbagai sekolah, Gama menghadapi duel brutal yang menguji kemampuan, keberanian, dan prinsip hidupnya. Di tengah persaingan tersebut, ia perlahan mengungkap hubungan kelam dengan ayahnya, Kurogane Jinsuke, seorang pendekar legendaris yang pernah ditakuti di seluruh Unabara. Setiap pertarungan membawa Gama semakin dekat pada rahasia masa lalu dan makna menjadi pendekar sejati.",
+   "total_chapters": 70,
+   "missing_chapters": [],
+   "latest": {
+    "n": 70,
+    "u": "?ch=70",
+    "d": "2026-12-17"
+   },
+   "last3": [
+    {
+     "n": 68,
+     "u": "?ch=68",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 69,
+     "u": "?ch=69",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 70,
+     "u": "?ch=70",
      "d": "2026-12-17"
     }
    ],
