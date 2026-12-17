@@ -1,5 +1,5 @@
 {
- "total": 3029,
+ "total": 3030,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -146234,6 +146234,54 @@
     {
      "n": 119,
      "u": "?ch=119",
+     "d": "2026-12-17"
+    }
+   ],
+   "upd": "2026-12-17"
+  },
+  {
+   "slug": "what-bountiful-harvest-demon",
+   "title": "What A Bountiful Harvest, Demon Lord!",
+   "folder": "komik4",
+   "komikup_slug": "what-a-bountiful-harvest-demon-lord",
+   "mangaupdates": {
+    "series_id": 35582519678,
+    "title": "What a Bountiful Harvest, Demon Lord!",
+    "matched_title": "What a Bountiful Harvest, Demon Lord!",
+    "url": "https://www.mangaupdates.com/series/gcgwvwe/what-a-bountiful-harvest-demon-lord",
+    "type": "Manhwa",
+    "year": "2025"
+   },
+   "cover": "https://thumbnail.komiku.org/uploads/manga/what-a-bountiful-harvest-demon-lord/manga_thumbnail-A2-What-A-Bountiful-Harvest-Demon-Lord.jpg",
+   "alt_title": "Panen Melimpah, Raja Iblis",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Comedy",
+    "Fantasy"
+   ],
+   "synopsis": "Cerita ini berpusat pada seorang Raja Iblis yang kembali ke dunia manusia setelah lama menghilang dengan tujuan memanen hasil bumi yang berlimpah untuk membuktikan bahwa kekuatan tidak melulu soal peperangan. Ia menemukan bahwa dunia manusia telah berubah dan harus menyesuaikan diri dengan kehidupan baru sambil melindungi rakyat dari ancaman yang muncul. Dalam petualangannya, Raja Iblis ini membangun hubungan unik dengan para petani dan penduduk desa yang awalnya takut kepadanya.\n\nSeiring waktu, Raja Iblis belajar pentingnya kerja keras dan kebersamaan dalam mencapai kemakmuran. Konflik dengan musuh lama dan tantangan baru memaksanya untuk menggabungkan kekuatan sihir dan strategi bertani demi menjaga kedamaian dan mengamankan panen. Cerita mengangkat tema tentang perubahan, kerja sama, dan nilai-nilai persahabatan dalam konteks fantasi yang menarik.",
+   "total_chapters": 94,
+   "missing_chapters": [],
+   "latest": {
+    "n": 94,
+    "u": "?ch=94",
+    "d": "2026-12-17"
+   },
+   "last3": [
+    {
+     "n": 92,
+     "u": "?ch=92",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 93,
+     "u": "?ch=93",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 94,
+     "u": "?ch=94",
      "d": "2026-12-17"
     }
    ],
