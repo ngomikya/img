@@ -1,5 +1,5 @@
 {
- "total": 692,
+ "total": 693,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -35043,6 +35043,53 @@
     {
      "n": 69.5,
      "u": "?ch=69.5",
+     "d": "2026-12-17"
+    }
+   ],
+   "upd": "2026-12-17"
+  },
+  {
+   "slug": "villain-pure-love",
+   "title": "The Villain's Pure Love",
+   "folder": "komik",
+   "komikup_slug": "the-villains-pure-love",
+   "mangaupdates": {
+    "series_id": 19606045172,
+    "title": "The Villain's Pure Love",
+    "matched_title": "The Villain's Pure Love",
+    "url": "https://www.mangaupdates.com/series/908xl9w/the-villain-s-pure-love",
+    "type": "Manhwa",
+    "year": "2025"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/03/13/20260313050301_088b42b4a750e896_ad5bfb17.webp",
+   "alt_title": "Cinta Murni Sang Penjahat",
+   "genres": [
+    "Drama",
+    "Josei",
+    "Romance"
+   ],
+   "synopsis": "Di tengah intrik kerajaan dan perburuan reputasi, seorang duke bernama Kael dicap sebagai penjahat paling berbahaya. Namun di balik topeng sinisnya, ia menyimpan janji yang tidak diketahui siapa pun: melindungi Elara, seorang tabib desa yang pernah menyelamatkan hidupnya. Kael bergerak dalam bayang-bayang, membongkar jaringan korupsi yang sama sekali tidak memercayainya, sementara Elara perlahan menyadari bahwa penyelamat rahasianya adalah pria yang seluruh negeri minta untuk diburu.\nSaat rumor makin bising dan sekutu palsu bermunculan, pilihan Kael tinggal dua: tetap menjadi sosok yang semua orang takuti demi keselamatan Elara, atau mengungkapkan kebenaran dan mempertaruhkan segalanya. Cinta mereka tumbuh lewat surat-surat tanpa nama dan misi penyelamatan yang tidak pernah diberitakan, tapi setiap langkah mendekat membuka luka lama, kutukan keluarga, dan dilema moral yang tidak punya jawaban mudah. Ketika pengadilan suci menuntut kepalanya, Kael dan Elara harus membuktikan bahwa cinta yang murni bisa bertahan dalam dunia yang sengaja menolak melihatnya.",
+   "total_chapters": 53,
+   "missing_chapters": [],
+   "latest": {
+    "n": 53,
+    "u": "?ch=53",
+    "d": "2026-12-17"
+   },
+   "last3": [
+    {
+     "n": 51,
+     "u": "?ch=51",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 52,
+     "u": "?ch=52",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 53,
+     "u": "?ch=53",
      "d": "2026-12-17"
     }
    ],
