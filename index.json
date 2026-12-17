@@ -1,5 +1,5 @@
 {
- "total": 2308,
+ "total": 2309,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -111559,6 +111559,57 @@
     {
      "n": 28,
      "u": "?ch=28",
+     "d": "2026-12-17"
+    }
+   ],
+   "upd": "2026-12-17"
+  },
+  {
+   "slug": "tier-shimai-yuumei-yonshimai",
+   "title": "Tier 1 Shimai: Yuumei Yonshimai wa Boku nashi de wa Ikirarenai",
+   "folder": "komik3",
+   "komikup_slug": "tier-1-shimai-yuumei-yonshimai-wa-boku-nashi-de-wa-ikirarenai",
+   "mangaupdates": {
+    "series_id": 77060506811,
+    "title": "Tier 1 Shimai: Yuumei Yonshimai wa Boku nashi de wa Ikirarenai",
+    "matched_title": "Tier 1 Shimai: Yuumei Yonshimai wa Boku nashi de wa Ikirarenai",
+    "url": "https://www.mangaupdates.com/series/zefu3ln/tier-1-shimai-yuumei-yonshimai-wa-boku-nashi-de-wa-ikirarenai",
+    "type": "Manga",
+    "year": "2026"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/03/15/20260315021555_bbc5e32fb0a5ce2a_fd5cd26f.jpg",
+   "alt_title": "Tier 1 Saudari: Empat Saudari Terkenal Tak Bisa Hidup Tanpa Aku",
+   "genres": [
+    "Comedy",
+    "Drama",
+    "Harem",
+    "Romance",
+    "School life",
+    "Seinen",
+    "Slice of Life"
+   ],
+   "synopsis": "Riku, siswa SMA biasa dengan keahlian manajerial level dewa, tiba-tiba direkrut menjadi pendamping harian empat saudari paling viral di kota. Masing-masing berada di tier teratas: model yang nyentrik, streamer pro-gaming, aktris cilik yang kini rising, dan siswi teladan dengan jutaan pengikut. Di balik sorotan, mereka kacau total dalam urusan hidup mandiri. Dari jadwal syuting, drama brand, sampai krisis reputasi, Riku jadi satu-satunya penyeimbang yang bikin rumah dan karier mereka tetap on track.\nSaat momen privat berbaur dengan dunia publik, batas profesional dan perasaan mulai blur. Riku harus menjaga rahasia, mengurus chaos harian, serta berhadapan dengan gosip, penguntit, dan rivalitas industri. Dalam keseharian yang kocak tapi hangat, keempat saudari belajar turun dari podium kesempurnaan, sementara Riku pelan-pelan menyadari bahwa tempatnya bukan sekadar di balik layar, melainkan di hati keluarga kecil yang baru ia temukan.",
+   "total_chapters": 8,
+   "missing_chapters": [],
+   "latest": {
+    "n": 4.2,
+    "u": "?ch=4.2",
+    "d": "2026-12-17"
+   },
+   "last3": [
+    {
+     "n": 3.2,
+     "u": "?ch=3.2",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 4.1,
+     "u": "?ch=4.1",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 4.2,
+     "u": "?ch=4.2",
      "d": "2026-12-17"
     }
    ],
