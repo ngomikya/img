@@ -1,5 +1,5 @@
 {
- "total": 740,
+ "total": 741,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -37407,6 +37407,55 @@
     {
      "n": 6.1,
      "u": "?ch=6.1",
+     "d": "2026-12-17"
+    }
+   ],
+   "upd": "2026-12-17"
+  },
+  {
+   "slug": "anta-osananajimitte-dake-demo",
+   "title": "Anta to Osananajimitte dake demo Iyananoni! ~Zekkou kara Hajimaru S-kyuu Bishoujo to no Gakuen Nariagari Seikatsu~",
+   "folder": "komik",
+   "komikup_slug": "anta-to-osananajimitte-dake-demo-iyananoni-zekkou-kara-hajimaru-s-kyuu-bishoujo-to-no-gakuen-nariagari-seikatsu",
+   "mangaupdates": {
+    "series_id": 15319884592,
+    "title": "Anta to Osananajimi tte dake demo Iya nanoni!: Zekkou kara Hajimaru S-kyuu Bishoujo to no Gakuen Nariagari Seikatsu",
+    "matched_title": "Anta to Osananajimitte dake demo Iyananoni! ~Zekkou kara Hajimaru S-kyuu Bishoujo to no Gakuen Nariagari Seikatsu~",
+    "url": "https://www.mangaupdates.com/series/71d2als/anta-to-osananajimi-tte-dake-demo-iya-nanoni-zekkou-kara-hajimaru-s-kyuu-bishoujo-to-no-gakuen-nariagari-seikatsu",
+    "type": "Manga",
+    "year": "2025"
+   },
+   "cover": "https://thumbnail.komiku.org/img/upload/anta_to_osananajimitte_dake_demo_iyananoni/img_6836b7013a6581.34615115.jpg",
+   "alt_title": "Aku dan Teman Masa Kecil yang Sebenarnya Tidak Aku Suka Tapi... ~Kehidupan Sekolah Bersama Gadis Cantik Kelas S yang Dimulai dari Puncak~",
+   "genres": [
+    "Comedy",
+    "Harem",
+    "Romance",
+    "School life",
+    "Seinen"
+   ],
+   "synopsis": "Cerita ini mengikuti kehidupan seorang siswa yang secara tak terduga harus bergaul dengan teman masa kecilnya yang selama ini dia hindari. Meski hubungan mereka penuh ketegangan dan rasa tidak nyaman, kedekatan yang terjalin di antara mereka mulai membawa perubahan pada kehidupan sehari-hari mereka di sekolah yang penuh warna dan dinamika. Takdir mempertemukan mereka kembali dalam situasi yang mendekatkan dan sekaligus menguji kesabaran serta perasaan masing-masing.\n\nDi tengah ketegangan yang terjadi, mereka juga bertemu dengan gadis cantik terbaik di sekolah yang memikat perhatian banyak orang. Bersama-sama, mereka menjalani berbagai tantangan dan momen berharga yang mempererat hubungan mereka. Dari situ, kisah tentang persahabatan, cinta, dan perjalanan menemukan diri sendiri secara perlahan mulai terungkap dalam kehidupan sekolah yang penuh kejutan ini.",
+   "total_chapters": 18,
+   "missing_chapters": [],
+   "latest": {
+    "n": 18,
+    "u": "?ch=18",
+    "d": "2026-12-17"
+   },
+   "last3": [
+    {
+     "n": 16,
+     "u": "?ch=16",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 17,
+     "u": "?ch=17",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 18,
+     "u": "?ch=18",
      "d": "2026-12-17"
     }
    ],
