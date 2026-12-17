@@ -1,5 +1,5 @@
 {
- "total": 726,
+ "total": 727,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -36735,6 +36735,55 @@
     {
      "n": 118,
      "u": "?ch=118",
+     "d": "2026-12-17"
+    }
+   ],
+   "upd": "2026-12-17"
+  },
+  {
+   "slug": "kuroiwa-medaka-ni-watashi",
+   "title": "Kuroiwa Medaka ni Watashi no Kawaii ga Tsuujinai",
+   "folder": "komik",
+   "komikup_slug": "kuroiwa-medaka-ni-watashi-no-kawaii-ga-tsuujinai",
+   "mangaupdates": {
+    "series_id": 57710374159,
+    "title": "Kuroiwa Medaka ni Watashi no Kawaii ga Tsuujinai",
+    "matched_title": "Kuroiwa Medaka ni Watashi no Kawaii ga Tsuujinai",
+    "url": "https://www.mangaupdates.com/series/qif9lov/kuroiwa-medaka-ni-watashi-no-kawaii-ga-tsuujinai",
+    "type": "Manga",
+    "year": "2021"
+   },
+   "cover": "https://thumbnail.komiku.org/uploads/manga/kuroiwa-medaka-ni-watashi-no-kawaii-ga-tsuujinai/manga_thumbnail-Manga-Kuroiwa-Medaka-ni-Watashi-no-Kawaii-ga-Tsuujinai.jpg",
+   "alt_title": "Kuroiwa Medaka Tidak Memahami Imutku",
+   "genres": [
+    "Comedy",
+    "Ecchi",
+    "Romance",
+    "Shounen",
+    "Slice of Life"
+   ],
+   "synopsis": "Kuroiwa Medaka adalah seorang siswa yang tampan dan populer namun memiliki kesulitan memahami ekspresi perasaannya sendiri maupun orang lain. Di sekolah, ia bertemu dengan seorang gadis yang sangat imut dan ceria yang selalu berusaha membuatnya memahami arti perasaan dan perhatian yang tulus. Meskipun Medaka awalnya canggung dengan sikap gadis tersebut, perlahan ia mulai menyadari bahwa ada hal yang lebih penting dari sekadar penampilan luar. \n\nCerita ini mengikuti perjalanan mereka membangun hubungan yang unik di mana Medaka belajar mengungkapkan perasaannya dengan cara yang baru dan berbeda. Melalui interaksi sehari-hari, mereka saling mengubah perspektif satu sama lain dan menemukan arti sebenarnya dari kasih sayang dan pengertian dalam sebuah hubungan yang sederhana namun sangat berarti.",
+   "total_chapters": 247,
+   "missing_chapters": [],
+   "latest": {
+    "n": 246,
+    "u": "?ch=246",
+    "d": "2026-12-17"
+   },
+   "last3": [
+    {
+     "n": 244,
+     "u": "?ch=244",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 245,
+     "u": "?ch=245",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 246,
+     "u": "?ch=246",
      "d": "2026-12-17"
     }
    ],
