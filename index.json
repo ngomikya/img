@@ -1,5 +1,5 @@
 {
- "total": 673,
+ "total": 674,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -34096,6 +34096,53 @@
     {
      "n": 257,
      "u": "?ch=257",
+     "d": "2026-12-17"
+    }
+   ],
+   "upd": "2026-12-17"
+  },
+  {
+   "slug": "honzuki-no-gekokujou-ferdinand",
+   "title": "Honzuki no Gekokujou Ferdinand no Yakata ni Te",
+   "folder": "komik",
+   "komikup_slug": "honzuki-no-gekokujou-ferdinand-no-yakata-ni-te",
+   "mangaupdates": {
+    "series_id": 12333071593,
+    "title": "Honzuki no Gekokujou: Ferdinand no Yakata ni Te",
+    "matched_title": "Honzuki no Gekokujou: Ferdinand no Yakata ni Te",
+    "url": "https://www.mangaupdates.com/series/5nysiy1/honzuki-no-gekokujou-ferdinand-no-yakata-ni-te",
+    "type": "Manga",
+    "year": "2026"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/04/01/20260401060014_fcea69ea9ed8f91d_98cfd1a1.jpg",
+   "alt_title": "Honzuki no Gekokujou: Di Kediaman Ferdinand",
+   "genres": [
+    "Fantasy",
+    "Magic",
+    "Supernatural"
+   ],
+   "synopsis": "Spin-off ini mengajak pembaca menyusuri rutinitas di kediaman Ferdinand, bangsawan perfeksionis yang selalu serba rapi. Dari dapur hingga laboratorium alkimia, para pelayan dan pengawal bergerak cepat menyesuaikan standar tinggi tuannya, sembari menjaga ritme rumah agar tetap kondusif. Di balik etiket ketat dan tumpukan dokumen, ada momen-momen hangat yang menyingkap sisi manusiawi Ferdinand serta dinamika lucu antarstaf.\nSaat Rozemyne sesekali berkunjung, suasana berubah jadi lebih hidup. Resep baru, ide buku, dan alat sihir unik membuat rutinitas harian bergeser ke mode darurat namun tetap menyenangkan. Cerita meramu humor ringan, detail dunia bangsawan Ehrenfest, dan sentuhan emosional yang menegaskan kepercayaan yang tumbuh di antara mereka.",
+   "total_chapters": 10,
+   "missing_chapters": [],
+   "latest": {
+    "n": 10,
+    "u": "?ch=10",
+    "d": "2026-12-17"
+   },
+   "last3": [
+    {
+     "n": 8,
+     "u": "?ch=8",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 9,
+     "u": "?ch=9",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 10,
+     "u": "?ch=10",
      "d": "2026-12-17"
     }
    ],
