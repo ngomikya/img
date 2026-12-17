@@ -1,5 +1,5 @@
 {
- "total": 2327,
+ "total": 2328,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -112480,6 +112480,56 @@
     {
      "n": 81.5,
      "u": "?ch=81.5",
+     "d": "2026-12-17"
+    }
+   ],
+   "upd": "2026-12-17"
+  },
+  {
+   "slug": "youngest-scion-mages",
+   "title": "Youngest Scion of the Mages",
+   "folder": "komik3",
+   "komikup_slug": "youngest-scion-of-the-mages",
+   "mangaupdates": {
+    "series_id": 51839209099,
+    "title": "House Mayton's Youngest",
+    "matched_title": "Youngest Scion of the Mages",
+    "url": "https://www.mangaupdates.com/series/ntbq5qj/house-mayton-s-youngest",
+    "type": "Manhwa",
+    "year": "2022"
+   },
+   "cover": "https://thumbnail.komiku.org/img/upload/youngest_scion_of_the_mages/img_696217659c9be7.49125138.jpg",
+   "alt_title": "Pewaris Termuda Para Penyihir",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy",
+    "Magic",
+    "Reincarnation",
+    "Shounen"
+   ],
+   "synopsis": "Komik ini mengikuti kisah seorang anak muda yang merupakan keturunan terakhir dari keluarga penyihir legendaris. Meskipun usianya masih muda, ia memiliki potensi magis yang luar biasa yang membuat banyak pihak tertarik dan memperhitungkan keberadaannya di dunia sihir. Ia menghadapi berbagai rintangan dan konflik yang menguji kepercayaannya pada diri sendiri serta kemampuannya mengendalikan sihir yang diwariskan.\n\nDalam perjalanannya, sang tokoh utama bertemu dengan berbagai karakter yang membantu dan juga menantangnya. Cerita ini mengeksplorasi tema tentang tanggung jawab, pengembangan diri, dan bagaimana menghadapi masa lalu keluarga yang penuh misteri. Setiap bab membawa pembaca lebih dalam pada dunia magis yang penuh keajaiban dan tantangan unik yang harus dihadapi sang pewaris termuda.",
+   "total_chapters": 146,
+   "missing_chapters": [],
+   "latest": {
+    "n": 145,
+    "u": "?ch=145",
+    "d": "2026-12-17"
+   },
+   "last3": [
+    {
+     "n": 143,
+     "u": "?ch=143",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 144,
+     "u": "?ch=144",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 145,
+     "u": "?ch=145",
      "d": "2026-12-17"
     }
    ],
