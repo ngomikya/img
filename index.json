@@ -1,5 +1,5 @@
 {
- "total": 653,
+ "total": 654,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -33133,6 +33133,56 @@
     {
      "n": 112,
      "u": "?ch=112",
+     "d": "2026-12-17"
+    }
+   ],
+   "upd": "2026-12-17"
+  },
+  {
+   "slug": "crimson-dragon-martial-emperor",
+   "title": "The Crimson Dragon Martial Emperor",
+   "folder": "komik",
+   "komikup_slug": "the-crimson-dragon-martial-emperor",
+   "mangaupdates": {
+    "series_id": 62925444421,
+    "title": "Red Dragon Emperor",
+    "matched_title": "The Crimson Dragon Martial Emperor",
+    "url": "https://www.mangaupdates.com/series/swo6nnp/red-dragon-emperor",
+    "type": "Manhwa",
+    "year": "2026"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/09/06/20260906004511_dcc8cdda04e812ff_6c8ea4e1.jpg",
+   "alt_title": "Kaisar Bela Diri Naga Merah",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Demon",
+    "Fantasy",
+    "Martial Arts",
+    "Murim"
+   ],
+   "synopsis": "Seorang pemuda yang diremehkan karena dianggap tidak memiliki masa depan tiba-tiba membangkitkan kekuatan naga merah dalam tubuhnya. Kekuatan tersebut membawanya ke dunia bela diri yang dipenuhi sekte, klan bangsawan, perebutan artefak, dan pertarungan antarkultivator. Dengan tekad untuk mengubah nasib, ia mulai menapaki jalan sebagai pendekar yang disegani.\n\nNamun, kekuatan naga merah ternyata menyimpan rahasia besar yang berkaitan dengan kehancuran masa lalu dan ancaman bagi seluruh dunia. Dalam perjalanannya, ia harus menghadapi musuh yang jauh lebih kuat, mengungkap identitas sejatinya, serta membuktikan bahwa seorang petarung yang pernah dipandang rendah mampu mencapai puncak kekuasaan. Setiap pertarungan menjadi langkah baru menuju gelar Kaisar Bela Diri.",
+   "total_chapters": 31,
+   "missing_chapters": [],
+   "latest": {
+    "n": 30,
+    "u": "?ch=30",
+    "d": "2026-12-17"
+   },
+   "last3": [
+    {
+     "n": 28,
+     "u": "?ch=28",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 29,
+     "u": "?ch=29",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 30,
+     "u": "?ch=30",
      "d": "2026-12-17"
     }
    ],
