@@ -1,5 +1,5 @@
 {
- "total": 630,
+ "total": 631,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -32027,6 +32027,57 @@
     {
      "n": 28,
      "u": "?ch=28",
+     "d": "2026-12-17"
+    }
+   ],
+   "upd": "2026-12-17"
+  },
+  {
+   "slug": "bastard-hwang-youngchan",
+   "title": "Bastard (HWANG Youngchan)",
+   "folder": "komik",
+   "komikup_slug": "bastard-hwang-youngchan",
+   "mangaupdates": {
+    "series_id": 76354207868,
+    "title": "Bastard (HWANG Youngchan)",
+    "matched_title": "Bastard (HWANG Youngchan)",
+    "url": "https://www.mangaupdates.com/series/z2rbnuk/bastard-hwang-youngchan",
+    "type": "Manhwa",
+    "year": "2014"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/12/03/20261203013018_1284599552f0b1bc_cd637706.jpg",
+   "alt_title": "Bastard: Anak Si Pembunuh",
+   "genres": [
+    "Drama",
+    "Horror",
+    "Mystery",
+    "Psychological",
+    "School life",
+    "Seinen",
+    "Tragedy"
+   ],
+   "synopsis": "Jin Seon adalah remaja yang hidup dalam tekanan berat. Di sekolah, ia dijauhi karena kondisi fisiknya dan rumor tentang keluarganya. Di rumah, ia tinggal bersama ayahnya, seorang pria terpandang yang diam-diam merupakan pembunuh berantai. Jin dipaksa menjadi kaki tangan dalam setiap kejahatan, sampai sebuah kejadian membuatnya mulai menolak perintah sang ayah.\n\nKetika ayahnya menjadikan seorang siswi baru sebagai target berikutnya, Jin berusaha melindunginya tanpa membongkar seluruh rahasia keluarganya. Di tengah ancaman, rasa bersalah, dan ketakutan, ia harus memilih antara terus tunduk atau melawan orang yang paling berbahaya dalam hidupnya. Perjuangan tersebut menguji keberaniannya sekaligus mengungkap sisi gelap hubungan antara ayah dan anak.",
+   "total_chapters": 93,
+   "missing_chapters": [],
+   "latest": {
+    "n": 92.5,
+    "u": "?ch=92.5",
+    "d": "2026-12-17"
+   },
+   "last3": [
+    {
+     "n": 91,
+     "u": "?ch=91",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 92,
+     "u": "?ch=92",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 92.5,
+     "u": "?ch=92.5",
      "d": "2026-12-17"
     }
    ],
