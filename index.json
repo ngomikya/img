@@ -1,5 +1,5 @@
 {
- "total": 3088,
+ "total": 3089,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -149124,6 +149124,54 @@
     {
      "n": 11,
      "u": "?ch=11",
+     "d": "2026-12-17"
+    }
+   ],
+   "upd": "2026-12-17"
+  },
+  {
+   "slug": "momose-akira-no-hatsukoi",
+   "title": "Momose Akira no Hatsukoi Hatan-chuu.",
+   "folder": "komik4",
+   "komikup_slug": "momose-akira-no-hatsukoi-hatan-chuu",
+   "mangaupdates": {
+    "series_id": 70802283135,
+    "title": "Momose Akira no Hatsukoi Hatan-chuu.",
+    "matched_title": "Momose Akira no Hatsukoi Hatan-chuu.",
+    "url": "https://www.mangaupdates.com/series/wixunb3/momose-akira-no-hatsukoi-hatan-chuu",
+    "type": "Manga",
+    "year": "2024"
+   },
+   "cover": "https://thumbnail.komiku.org/img/upload/momose_akira_no_hatsukoi_hatan-chuu/img_6855095443e9d8.93731295.png",
+   "alt_title": "Perang Cinta Pertama Momose Akira",
+   "genres": [
+    "Comedy",
+    "Romance",
+    "School life",
+    "Slice of Life"
+   ],
+   "synopsis": "Momose Akira adalah seorang siswi SMA yang dikenal pendiam dan fokus pada studinya. Namun, hatinya mulai bergejolak ketika ia bertemu dengan teman sekelas yang ceria dan penuh percaya diri. Meskipun awalnya mereka sering berselisih paham, lambat laun Akira mulai merasakan ketertarikan yang belum pernah ia alami sebelumnya. Kisah ini menggambarkan perjalanan Akira memahami perasaannya dan menghadapi tantangan cinta pertamanya dengan penuh keberanian.\n\nDalam prosesnya, Akira belajar bahwa cinta bukan hanya soal perasaan tapi juga keberanian mengambil langkah dan membuka diri pada orang lain. Bersama teman-temannya, ia menjalani berbagai momen menyenangkan dan konflik kecil yang membuat perjalanan cintanya semakin bermakna. Komik ini menampilkan dinamika hubungan remaja dengan pendekatan yang ringan namun tetap menyentuh hati, cocok untuk pembaca muda yang sedang menjelajahi dunia cinta dan persahabatan.",
+   "total_chapters": 96,
+   "missing_chapters": [],
+   "latest": {
+    "n": 96,
+    "u": "?ch=96",
+    "d": "2026-12-17"
+   },
+   "last3": [
+    {
+     "n": 94,
+     "u": "?ch=94",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 95,
+     "u": "?ch=95",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 96,
+     "u": "?ch=96",
      "d": "2026-12-17"
     }
    ],
