@@ -1,5 +1,5 @@
 {
- "total": 723,
+ "total": 724,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -36592,6 +36592,54 @@
     {
      "n": 44,
      "u": "?ch=44",
+     "d": "2026-12-17"
+    }
+   ],
+   "upd": "2026-12-17"
+  },
+  {
+   "slug": "garbage-brave-isekai-ni",
+   "title": "Garbage Brave: Isekai ni Shoukan Sare Suterareta Yuusha no Fukushuu Monogatari",
+   "folder": "komik",
+   "komikup_slug": "garbage-brave-isekai-ni-shoukan-sare-suterareta-yuusha-no-fukushuu-monogatari",
+   "mangaupdates": {
+    "series_id": 35353939876,
+    "title": "Garbage Brave: Isekai ni Shoukan Sare Suterareta Yuusha no Fukushuu Monogatari",
+    "matched_title": "Garbage Brave: Isekai ni Shoukan Sare Suterareta Yuusha no Fukushuu Monogatari",
+    "url": "https://www.mangaupdates.com/series/g8otmlg/garbage-brave-isekai-ni-shoukan-sare-suterareta-yuusha-no-fukushuu-monogatari",
+    "type": "Manga",
+    "year": "2019"
+   },
+   "cover": "https://thumbnail.komiku.org/uploads/manga/garbage-brave-isekai-ni-shoukan-sare-suterareta-yuusha-no-fukushuu-monogatari/manga_thumbnail-Manga-Garbage-Brave-Isekai-ni-Shoukan-Sare-Suterareta-Yuusha-no-Fukushuu-Monogatari.jpg",
+   "alt_title": "Sampah Pemberani: Kisah Balas Dendam Pahlawan yang Dipanggil ke Dunia Lain dan Dibuang",
+   "genres": [
+    "Adventure",
+    "Fantasy",
+    "Isekai",
+    "Shounen"
+   ],
+   "synopsis": "Seorang pahlawan dipanggil ke dunia lain untuk melindungi kerajaan dari ancaman kegelapan. Namun, bukannya dihormati, ia malah dibuang dan dianggap tidak berguna oleh para penguasa yang mempercayai hal itu akan menyelesaikan masalah mereka. Terisolasi dan dikhianati, pahlawan ini memutuskan untuk membalas dendam terhadap mereka yang telah menghinanya. \n\nDalam perjuangannya, ia berjuang mengasah kemampuan dan mengumpulkan kekuatan dari sisa-sisa yang dianggap 'sampah' oleh dunia tersebut. Melalui tekad yang kuat dan strategi cerdas, pahlawan yang dulu dipinggirkan ini menunjukkan bahwa sebuah kekuatan sejati tidak bergantung pada status tapi pada kemauan untuk bertahan dan melawan.",
+   "total_chapters": 58,
+   "missing_chapters": [],
+   "latest": {
+    "n": 56,
+    "u": "?ch=56",
+    "d": "2026-12-17"
+   },
+   "last3": [
+    {
+     "n": 54,
+     "u": "?ch=54",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 55,
+     "u": "?ch=55",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 56,
+     "u": "?ch=56",
      "d": "2026-12-17"
     }
    ],
