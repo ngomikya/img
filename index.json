@@ -1,5 +1,5 @@
 {
- "total": 704,
+ "total": 705,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -35617,6 +35617,101 @@
     {
      "n": 76,
      "u": "?ch=76",
+     "d": "2026-12-17"
+    }
+   ],
+   "upd": "2026-12-17"
+  },
+  {
+   "slug": "lv-99-princess-black",
+   "title": "Lv. 99 Princess of Black Flame",
+   "folder": "komik",
+   "komikup_slug": "lv-99-princess-of-black-flame",
+   "mangaupdates": {
+    "series_id": 72332319748,
+    "title": "Lv. 99 Princess of Black Flame",
+    "matched_title": "Lv. 99 Princess of Black Flame",
+    "url": "https://www.mangaupdates.com/series/x88sn44/lv-99-princess-of-black-flame",
+    "type": "Manhwa",
+    "year": "2025"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/08/26/20260826220018_fee6910ee3054f56_da04978d.jpg",
+   "alt_title": "Putri Api Hitam Level 99",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Drama",
+    "Fantasy",
+    "Josei",
+    "Romance",
+    "Supernatural"
+   ],
+   "synopsis": "Di ambang kehancuran kerajaan, Putri Lysia membuat kontrak rahasia dengan Api Hitam, kekuatan purba yang menaruh cap dosa pada setiap penggunanya. Kontrak itu langsung mendorongnya ke Level 99, melewati batas manusia biasa. Alih-alih dielu-elukan, ia dicap sebagai bencana dan diasingkan ke perbatasan. Di sana, Lysia menyembunyikan statusnya, mengasah kendali atas nyala yang bisa membakar jiwa, sambil mengamati bagaimana para bangsawan, gereja, dan “pahlawan resmi” berebut panggung sebagai penyelamat palsu.\n\nKetika intrik istana memicu perang saudara dan rakyat menjadi tumbal reputasi, Lysia memutuskan kembali ke ibu kota dengan identitas samar. Ia merakit tim dari orang-orang yang juga disisihkan: seorang ksatria yang dilucuti gelarnya, seorang penyihir arsip yang difitnah, dan seorang pencuri yang tahu rahasia gereja. Dengan setiap langkah, ia menantang sistem level yang disakralkan, membongkar kebohongan pahlawan boneka, dan menukar rasa takut publik menjadi harapan. Namun Api Hitam menagih harga. Agar tidak hilang kendali, Lysia harus memilih antara membakar habis tatanan lama atau menyalakan jalan baru yang sanggup ditanggung semua orang, termasuk dirinya sendiri.",
+   "total_chapters": 15,
+   "missing_chapters": [
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    54,
+    55
+   ],
+   "latest": {
+    "n": 58,
+    "u": "?ch=58",
+    "d": "2026-12-17"
+   },
+   "last3": [
+    {
+     "n": 56,
+     "u": "?ch=56",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 57,
+     "u": "?ch=57",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 58,
+     "u": "?ch=58",
      "d": "2026-12-17"
     }
    ],
