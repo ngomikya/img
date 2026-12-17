@@ -1,5 +1,5 @@
 {
- "total": 695,
+ "total": 696,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -35184,6 +35184,59 @@
     {
      "n": 25,
      "u": "?ch=25",
+     "d": "2026-12-17"
+    }
+   ],
+   "upd": "2026-12-17"
+  },
+  {
+   "slug": "banshee-bashing",
+   "title": "Banshee Bashing",
+   "folder": "komik",
+   "komikup_slug": "banshee-bashing",
+   "mangaupdates": {
+    "series_id": 16751618468,
+    "title": "Zhuansheng Chengwei Lingyi Shijie De Weiwu Zhe, Ye Zhi Dui Nv Gui Zhong Quan Chuji!",
+    "matched_title": "Banshee Bashing",
+    "url": "https://www.mangaupdates.com/series/7p1hbj8/zhuansheng-chengwei-lingyi-shijie-de-weiwu-zhe-ye-zhi-dui-nv-gui-zhong-quan-chuji",
+    "type": "Manhua",
+    "year": "2023"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/11/29/20261129211534_78dbcf00c0578c8a_c80e7e0a.jpg",
+   "alt_title": "Pembasmi Banshee",
+   "genres": [
+    "Action",
+    "Drama",
+    "Ecchi",
+    "Fantasy",
+    "Harem",
+    "Historical",
+    "Martial Arts",
+    "Shounen",
+    "Supernatural"
+   ],
+   "synopsis": "Di sebuah kota yang sering diganggu jeritan makhluk gaib, seorang pemburu supernatural harus menghadapi para banshee yang muncul tanpa pola. Suara tangisan mereka bukan sekadar teror, melainkan pertanda bahwa sesuatu yang jauh lebih berbahaya sedang mendekat.\n\nDengan perlengkapan seadanya dan keberanian yang terus diuji, sang pemburu mulai mengungkap hubungan antara kemunculan banshee, rahasia kelam kota, dan kejadian dari masa lalu. Perburuan yang awalnya terlihat seperti pekerjaan biasa berubah menjadi misi penuh bahaya, humor gelap, dan kejutan.",
+   "total_chapters": 20,
+   "missing_chapters": [],
+   "latest": {
+    "n": 20,
+    "u": "?ch=20",
+    "d": "2026-12-17"
+   },
+   "last3": [
+    {
+     "n": 18,
+     "u": "?ch=18",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 19,
+     "u": "?ch=19",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 20,
+     "u": "?ch=20",
      "d": "2026-12-17"
     }
    ],
