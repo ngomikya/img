@@ -1,5 +1,5 @@
 {
- "total": 628,
+ "total": 629,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -31933,6 +31933,53 @@
     {
      "n": 5.5,
      "u": "?ch=5.5",
+     "d": "2026-12-17"
+    }
+   ],
+   "upd": "2026-12-17"
+  },
+  {
+   "slug": "saiaku-no-avalon",
+   "title": "Saiaku no Avalon",
+   "folder": "komik",
+   "komikup_slug": "saiaku-no-avalon",
+   "mangaupdates": {
+    "series_id": 16680841396,
+    "title": "Wazawai no Avalon",
+    "matched_title": "Saiaku no Avalon",
+    "url": "https://www.mangaupdates.com/series/7nvcblg/wazawai-no-avalon",
+    "type": "Manga",
+    "year": "2023"
+   },
+   "cover": "https://thumbnail.komiku.org/uploads/manga/saiaku-no-avalon/manga_thumbnail-Head-Saiaku-no-Avalon.jpg",
+   "alt_title": "Avalon Terburuk",
+   "genres": [
+    "Action",
+    "Fantasy",
+    "Seinen"
+   ],
+   "synopsis": "Komik Saiaku no Avalon mengikuti perjalanan seorang pemuda yang secara tidak sengaja terjebak di dunia Avalon yang penuh dengan konflik dan sihir. Di sana, ia harus belajar menggunakan kekuatan baru yang didapatnya untuk bertahan hidup dan mengungkap misteri di balik dunia tersebut. \n\nDalam usahanya mengatasi berbagai rintangan dan musuh yang menghadangnya, sang tokoh utama menemukan sekutu yang membantunya memahami arti persahabatan dan keberanian. Ia juga mulai merasakan tanggung jawab besar yang membebani pundaknya demi menyelamatkan Avalon dari kehancuran yang mengancam.",
+   "total_chapters": 62,
+   "missing_chapters": [],
+   "latest": {
+    "n": 61,
+    "u": "?ch=61",
+    "d": "2026-12-17"
+   },
+   "last3": [
+    {
+     "n": 59,
+     "u": "?ch=59",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 60,
+     "u": "?ch=60",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 61,
+     "u": "?ch=61",
      "d": "2026-12-17"
     }
    ],
