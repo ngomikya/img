@@ -1,5 +1,5 @@
 {
- "total": 2301,
+ "total": 2302,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -111223,6 +111223,54 @@
     {
      "n": 7.2,
      "u": "?ch=7.2",
+     "d": "2026-12-17"
+    }
+   ],
+   "upd": "2026-12-17"
+  },
+  {
+   "slug": "janome-san-wa-hohoemitai",
+   "title": "Janome-san wa Hohoemitai!",
+   "folder": "komik3",
+   "komikup_slug": "janome-san-wa-hohoemitai",
+   "mangaupdates": {
+    "series_id": 24761099253,
+    "title": "Janome-san wa Hohoemitai!",
+    "matched_title": "Janome-san wa Hohoemitai!",
+    "url": "https://www.mangaupdates.com/series/bdi4agl/janome-san-wa-hohoemitai",
+    "type": "Manga",
+    "year": "2025"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/05/13/20260513171718_5b8feccf3c33e2d5_49358959.webp",
+   "alt_title": "Janome Ingin Tersenyum!",
+   "genres": [
+    "Comedy",
+    "Drama",
+    "Romance",
+    "Slice of Life"
+   ],
+   "synopsis": "Janome dikenal di sekolah sebagai gadis dengan tatapan tajam dan wajah datar yang bikin orang mundur duluan. Padahal, di dalam hati ia cuma ingin tersenyum dan punya teman. Saat seorang teman sekelas yang super komunikatif tanpa sengaja memergoki usaha canggungnya untuk berlatih senyum, keduanya mulai membuat misi kecil untuk membantu Janome membuka diri.\n\nDari latihan ekspresi di cermin sampai tantangan sosial yang makin berani, Janome belajar mengekspresikan perasaannya dengan cara yang jujur. Interaksi yang awalnya kikuk berubah jadi hangat, penuh komedi ringan, dan sedikit bumbu romansa, sementara Janome perlahan menyadari bahwa senyum tidak harus sempurna untuk terasa tulus.",
+   "total_chapters": 14,
+   "missing_chapters": [],
+   "latest": {
+    "n": 13,
+    "u": "?ch=13",
+    "d": "2026-12-17"
+   },
+   "last3": [
+    {
+     "n": 11.5,
+     "u": "?ch=11.5",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 12,
+     "u": "?ch=12",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 13,
+     "u": "?ch=13",
      "d": "2026-12-17"
     }
    ],
