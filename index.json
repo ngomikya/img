@@ -1,5 +1,5 @@
 {
- "total": 3050,
+ "total": 3051,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -147259,6 +147259,53 @@
     {
      "n": 48,
      "u": "?ch=48",
+     "d": "2026-12-17"
+    }
+   ],
+   "upd": "2026-12-17"
+  },
+  {
+   "slug": "sakamoto-days",
+   "title": "Sakamoto Days",
+   "folder": "komik4",
+   "komikup_slug": "sakamoto-days",
+   "mangaupdates": {
+    "series_id": 55469435605,
+    "title": "Sakamoto Days",
+    "matched_title": "Sakamoto Days",
+    "url": "https://www.mangaupdates.com/series/phd2ifp/sakamoto-days",
+    "type": "Manga",
+    "year": "2020"
+   },
+   "cover": "https://thumbnail.komiku.org/uploads/manga/sakamoto-days/manga_thumbnail-Manga-Sakamoto-Days.jpg",
+   "alt_title": "Hari-Hari Sakamoto",
+   "genres": [
+    "Action",
+    "Comedy",
+    "Shounen"
+   ],
+   "synopsis": "Sakamoto adalah mantan pembunuh bayaran yang kini menjalani kehidupan normal sebagai pemilik toko kelontong. Meski sudah pensiun dari dunia gelap, kemampuan tempurnya yang luar biasa membuatnya harus selalu siap menghadapi berbagai bahaya yang mengancam kesehariannya. Kehidupan damai Sakamoto berubah ketika lawan-lawan lama mulai muncul kembali dan mencoba menggoyahkan ketenangannya. \n\nDalam usahanya menjaga kedamaian hidupnya dan keluarganya, Sakamoto kadang harus mengeluarkan kehebatan tersembunyinya. Cerita ini menggabungkan aksi yang seru dengan momen komedi yang ringan, menampilkan perjuangan seorang pria yang memilih jalan damai namun tidak bisa sepenuhnya lepas dari masa lalunya yang berbahaya.",
+   "total_chapters": 283,
+   "missing_chapters": [],
+   "latest": {
+    "n": 284,
+    "u": "?ch=284",
+    "d": "2026-12-17"
+   },
+   "last3": [
+    {
+     "n": 282,
+     "u": "?ch=282",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 283,
+     "u": "?ch=283",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 284,
+     "u": "?ch=284",
      "d": "2026-12-17"
     }
    ],
