@@ -1,5 +1,5 @@
 {
- "total": 3082,
+ "total": 3083,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -148838,6 +148838,54 @@
     {
      "n": 28,
      "u": "?ch=28",
+     "d": "2026-12-17"
+    }
+   ],
+   "upd": "2026-12-17"
+  },
+  {
+   "slug": "when-pet-became-villain",
+   "title": "When My Pet Became the Villain",
+   "folder": "komik4",
+   "komikup_slug": "when-my-pet-became-the-villain",
+   "mangaupdates": {
+    "series_id": 33335075366,
+    "title": "When My Pet Became the Villain",
+    "matched_title": "When My Pet Became the Villain",
+    "url": "https://www.mangaupdates.com/series/fbaucrq/when-my-pet-became-the-villain",
+    "type": "Manhwa",
+    "year": "2026"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/07/21/20260721124553_30034db1ee219a90_54e63426.jpg",
+   "alt_title": "Saat Peliharaku Menjadi Villain",
+   "genres": [
+    "Comedy",
+    "Fantasy",
+    "Romance",
+    "Shoujo"
+   ],
+   "synopsis": "Rin tidak pernah menyangka hidupnya berubah total sejak menyelamatkan seekor makhluk mungil yang ia namai Kiro. Kiro manis, penurut, dan selalu menempel. Namun ketika runtuhan sihir kuno mengguncang kota, Kiro berevolusi menjadi sosok manusia dengan kekuatan gelap dan ingatan yang tercabik, lalu muncul di hadapan dunia sebagai villain karismatik yang memandang manusia sebagai ancaman. Di tengah kepanikan publik dan perburuan besar, Rin dihantui rasa bersalah karena menyadari bahwa kasih dan rahasianya mungkin ikut membentuk monster yang kini ia hadapi.\nMenolak untuk memandang segala sesuatu hitam putih, Rin menempuh jalan sulit antara menebus kesalahan dan melindungi orang banyak. Ia menyusuri arsip terlarang, menawar dengan para penyihir, dan berhadapan dengan guild pemburu yang hanya melihat target. Semakin dekat ia pada inti tragedi, semakin jelas bahwa ada tangan-tangan lain yang merancang kelahiran sang villain. Pada akhirnya, Rin harus memilih, apakah ia akan melepaskan Kiro dari rantai masa lalu atau mengakhirinya sebelum dunia runtuh untuk kedua kalinya.",
+   "total_chapters": 40,
+   "missing_chapters": [],
+   "latest": {
+    "n": 40,
+    "u": "?ch=40",
+    "d": "2026-12-17"
+   },
+   "last3": [
+    {
+     "n": 38,
+     "u": "?ch=38",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 39,
+     "u": "?ch=39",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 40,
+     "u": "?ch=40",
      "d": "2026-12-17"
     }
    ],
