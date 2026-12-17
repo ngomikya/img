@@ -1,5 +1,5 @@
 {
- "total": 2306,
+ "total": 2307,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -111464,6 +111464,54 @@
     {
      "n": 88,
      "u": "?ch=88",
+     "d": "2026-12-17"
+    }
+   ],
+   "upd": "2026-12-17"
+  },
+  {
+   "slug": "insatiable-duke-three-year",
+   "title": "My Insatiable Duke in a Three-Year Marriage",
+   "folder": "komik3",
+   "komikup_slug": "my-insatiable-duke-in-a-three-year-marriage",
+   "mangaupdates": {
+    "series_id": 4052665718,
+    "title": "My Insatiable Duke in a Three-Year Marriage",
+    "matched_title": "My Insatiable Duke in a Three-Year Marriage",
+    "url": "https://www.mangaupdates.com/series/1v0uovq/my-insatiable-duke-in-a-three-year-marriage",
+    "type": "Manhua",
+    "year": "2025"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/09/23/20260923111512_7fa6b85c40fbc045_0b2a6474.webp",
+   "alt_title": "Dukaku yang Tak Pernah Puas dalam Pernikahan Tiga Tahun",
+   "genres": [
+    "Fantasy",
+    "Josei",
+    "Romance",
+    "Smut"
+   ],
+   "synopsis": "Seorang perempuan bangsawan menerima pernikahan kontrak selama tiga tahun dengan seorang duke yang terkenal dingin, sulit didekati, dan memiliki reputasi mengerikan. Kesepakatan itu seharusnya hanya menjadi jalan keluar bagi keduanya: sang perempuan ingin menyelamatkan keluarganya, sementara sang duke membutuhkan pasangan demi memenuhi tuntutan politik dan sosial di lingkungan aristokrat.\n\nNamun, hubungan yang awalnya dibuat dengan aturan tegas perlahan berubah ketika sang duke mulai menunjukkan perhatian yang semakin intens. Ia tampak tidak pernah puas dengan jarak yang dibuat istrinya, sementara sang perempuan mulai menyadari bahwa di balik sikap posesifnya tersimpan kesepian dan perasaan yang tulus. Ketika batas waktu tiga tahun semakin dekat, keduanya harus menentukan apakah pernikahan itu hanya akan berakhir sebagai kontrak atau berubah menjadi ikatan yang benar-benar mereka pilih.",
+   "total_chapters": 37,
+   "missing_chapters": [],
+   "latest": {
+    "n": 37,
+    "u": "?ch=37",
+    "d": "2026-12-17"
+   },
+   "last3": [
+    {
+     "n": 35,
+     "u": "?ch=35",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 36,
+     "u": "?ch=36",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 37,
+     "u": "?ch=37",
      "d": "2026-12-17"
     }
    ],
