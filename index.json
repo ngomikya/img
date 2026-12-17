@@ -1,5 +1,5 @@
 {
- "total": 3056,
+ "total": 3057,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -147541,6 +147541,57 @@
     {
      "n": 22,
      "u": "?ch=22",
+     "d": "2026-12-17"
+    }
+   ],
+   "upd": "2026-12-17"
+  },
+  {
+   "slug": "seirei-gensouki-konna-sekai",
+   "title": "Seirei Gensouki: Konna Sekai de Deaeta Kimi ni",
+   "folder": "komik4",
+   "komikup_slug": "seirei-gensouki-konna-sekai-de-deaeta-kimi-ni",
+   "mangaupdates": {
+    "series_id": 25974991890,
+    "title": "Seirei Gensouki - Konna Sekai de Deaeta Kimi ni",
+    "matched_title": "Seirei Gensouki - Konna Sekai de Deaeta Kimi ni",
+    "url": "https://www.mangaupdates.com/series/bxku80i/seirei-gensouki-konna-sekai-de-deaeta-kimi-ni",
+    "type": "Manga",
+    "year": "2016"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/04/01/20260401051506_2a4a41f91a84c272_1a829d7c.jpg",
+   "alt_title": "Seirei Gensouki: Untukmu yang Kutemui di Dunia Ini",
+   "genres": [
+    "Comedy",
+    "Drama",
+    "Fantasy",
+    "Magic",
+    "Reincarnation",
+    "Romance",
+    "School life"
+   ],
+   "synopsis": "Rio, seorang bocah miskin di kawasan kumuh, tiba-tiba terbangun dengan ingatan Haruto Amakawa, pemuda Jepang yang meninggal dalam kecelakaan. Dua kesadaran dalam satu tubuh ini memberinya kecerdasan, ketenangan, dan talenta seni roh yang langka. Momen ketika ia menyelamatkan seorang putri yang diculik menyeretnya ke akademi bangsawan, namun statusnya yang rendah membuatnya jadi target prasangka dan intrik.\n\nTertekan oleh permainan politik, Rio memilih menempuh jalan petualangan keliling benua untuk menguak kematian ibunya dan misteri resonansi jiwanya dengan Haruto. Di perjalanan, ia mengikat kontrak dengan roh kuat, membangun aliansi lintas negara, dan terus dihadapkan pada pilihan sulit antara balas dendam dan harapan, terutama saat bayang-bayang masa lalu Haruto kembali dalam wujud seseorang yang tak pernah ia duga.",
+   "total_chapters": 8,
+   "missing_chapters": [],
+   "latest": {
+    "n": 5.1,
+    "u": "?ch=5.1",
+    "d": "2026-12-17"
+   },
+   "last3": [
+    {
+     "n": 4.1,
+     "u": "?ch=4.1",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 4.2,
+     "u": "?ch=4.2",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 5.1,
+     "u": "?ch=5.1",
      "d": "2026-12-17"
     }
    ],
