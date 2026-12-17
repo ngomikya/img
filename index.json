@@ -1,5 +1,5 @@
 {
- "total": 3073,
+ "total": 3074,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -148418,6 +148418,43 @@
     {
      "n": 3,
      "u": "?ch=3",
+     "d": "2026-12-17"
+    }
+   ],
+   "upd": "2026-12-17"
+  },
+  {
+   "slug": "backstage",
+   "title": "Backstage!",
+   "folder": "komik4",
+   "komikup_slug": "backstage",
+   "mangaupdates": {
+    "series_id": 38469424668,
+    "title": "Backstage!",
+    "matched_title": "Backstage!",
+    "url": "https://www.mangaupdates.com/series/ho7pa1o/backstage",
+    "type": "Manga",
+    "year": "2017"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/11/20/20261120014535_87de266846bc1453_bd4c84ba.jpg",
+   "alt_title": "Di Balik Panggung!",
+   "genres": [
+    "Ecchi",
+    "Seinen",
+    "Slice of Life"
+   ],
+   "synopsis": "Belum ada isi.\n\nBelum ada isi.",
+   "total_chapters": 1,
+   "missing_chapters": [],
+   "latest": {
+    "n": 1,
+    "u": "?ch=1",
+    "d": "2026-12-17"
+   },
+   "last3": [
+    {
+     "n": 1,
+     "u": "?ch=1",
      "d": "2026-12-17"
     }
    ],
