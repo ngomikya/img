@@ -1,5 +1,5 @@
 {
- "total": 725,
+ "total": 726,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -36687,6 +36687,54 @@
     {
      "n": 58,
      "u": "?ch=58",
+     "d": "2026-12-17"
+    }
+   ],
+   "upd": "2026-12-17"
+  },
+  {
+   "slug": "onii-chan-wa-oshimai",
+   "title": "Onii-chan wa Oshimai",
+   "folder": "komik",
+   "komikup_slug": "onii-chan-wa-oshimai",
+   "mangaupdates": {
+    "series_id": 33644443268,
+    "title": "Onii-chan wa Oshimai!",
+    "matched_title": "Onii-chan wa Oshimai!",
+    "url": "https://www.mangaupdates.com/series/fgf16kk/onii-chan-wa-oshimai",
+    "type": "Manga",
+    "year": "2017"
+   },
+   "cover": "https://thumbnail.komiku.org/uploads/manga/onii-chan-wa-oshimai/manga_thumbnail-Manga-Onii-chan-wa-Oshimai.jpeg",
+   "alt_title": "Kakak Perempuan Tersayang",
+   "genres": [
+    "Comedy",
+    "Gender Bender",
+    "Sci-fi",
+    "Slice of Life"
+   ],
+   "synopsis": "Cerita ini mengikuti perjalanan hubungan antara kakak laki-laki dan adik perempuannya yang berubah secara drastis setelah sebuah insiden misterius. Ketika sang kakak berubah menjadi sosok perempuan, dinamika keluarga mereka pun ikut mengalami perubahan yang penuh dengan kebingungan namun juga kehangatan.\n\nDengan berbagai momen penuh tawa dan emosi, komik ini menggali tema tentang penerimaan diri dan pentingnya hubungan keluarga. Dalam perjuangan menghadapi perubahan, mereka berdua belajar untuk saling mengerti dan menerima keunikan masing-masing dengan cara yang tulus.",
+   "total_chapters": 131,
+   "missing_chapters": [],
+   "latest": {
+    "n": 118,
+    "u": "?ch=118",
+    "d": "2026-12-17"
+   },
+   "last3": [
+    {
+     "n": 116,
+     "u": "?ch=116",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 117,
+     "u": "?ch=117",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 118,
+     "u": "?ch=118",
      "d": "2026-12-17"
     }
    ],
