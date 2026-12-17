@@ -1,5 +1,5 @@
 {
- "total": 3034,
+ "total": 3035,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -146480,6 +146480,54 @@
     {
      "n": 52,
      "u": "?ch=52",
+     "d": "2026-12-17"
+    }
+   ],
+   "upd": "2026-12-17"
+  },
+  {
+   "slug": "keiken-wo-sukiru-ni",
+   "title": "Keiken wo Sukiru ni suru Bannou na Nouryoku wo Te ni Irete, Saikyou no Tansaku-sha ni Narimashita ~JK to Issho ni Dungeon Tansaku de Nariagaru~",
+   "folder": "komik4",
+   "komikup_slug": "keiken-wo-sukiru-ni-suru-bannou-na-nouryoku-wo-te-ni-irete-saikyou-no-tansaku-sha-ni-narimashita-jk-to-issho-ni-dungeon-tansaku-de-nariagaru",
+   "mangaupdates": {
+    "series_id": 43570129931,
+    "title": "Keiken wo Sukiru ni suru Bannou na Nouryoku wo Te ni Irete, Saikyou no Tansaku-sha ni Narimashita ~JK to Issho ni Dungeon Tansaku de Nariagaru~",
+    "matched_title": "Keiken wo Sukiru ni suru Bannou na Nouryoku wo Te ni Irete, Saikyou no Tansaku-sha ni Narimashita ~JK to Issho ni Dungeon Tansaku de Nariagaru~",
+    "url": "https://www.mangaupdates.com/series/k0kj3ez/keiken-wo-sukiru-ni-suru-bannou-na-nouryoku-wo-te-ni-irete-saikyou-no-tansaku-sha-ni-narimashita-jk-to-issho-ni-dungeon-tansaku-de-nariagaru",
+    "type": "Manga",
+    "year": "2025"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/05/17/20260517231548_549570f55ed97d3b_88517c71.webp",
+   "alt_title": "Mendapat Kemampuan Serbabisa untuk Mengubah Pengalaman Menjadi Skill, Aku Jadi Penjelajah Terkuat: Menanjak Bersama Siswi SMA dalam Penjelajahan Dungeon",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy",
+    "Romance"
+   ],
+   "synopsis": "Di Jepang modern, kemunculan dungeon mengubah ekonomi dan hiburan; profesi penjelajah lahir sebagai pekerjaan berisiko tinggi dengan imbalan besar. Seorang pemuda biasa tiba-tiba membangkitkan kemampuan langka yang bisa mengonversi semua pengalaman hidup menjadi skill nyata. Dari lari pagi, kerja paruh waktu, sampai gaming, semuanya dapat diolah menjadi statistik dan teknik yang berguna. Dengan sistem ini, ia meracik build fleksibel, menumpuk kombo unik, dan melesat dari pemula ke calon unggulan.\nDalam salah satu ekspedisi, ia berpasangan dengan seorang siswi SMA berani yang punya insting tajam. Keduanya membentuk tim solid, menantang bos lantai, menipu jebakan, sekaligus menavigasi drama guild dan sorotan media yang haus sensasi. Sambil upgrade perlengkapan dan memperdalam sinergi, mereka mencium kejanggalan pada struktur dungeon serta asal-usul kemampuan sang tokoh. Saat taruhannya kian tinggi, mereka harus menyeimbangkan eksposur, keamanan, dan ambisi untuk menembus lantai terdalam.",
+   "total_chapters": 18,
+   "missing_chapters": [],
+   "latest": {
+    "n": 18,
+    "u": "?ch=18",
+    "d": "2026-12-17"
+   },
+   "last3": [
+    {
+     "n": 16,
+     "u": "?ch=16",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 17,
+     "u": "?ch=17",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 18,
+     "u": "?ch=18",
      "d": "2026-12-17"
     }
    ],
