@@ -1,5 +1,5 @@
 {
- "total": 3075,
+ "total": 3076,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -148490,6 +148490,54 @@
     {
      "n": 78,
      "u": "?ch=78",
+     "d": "2026-12-17"
+    }
+   ],
+   "upd": "2026-12-17"
+  },
+  {
+   "slug": "princess-imprints-traitor",
+   "title": "The Princess Imprints A Traitor",
+   "folder": "komik4",
+   "komikup_slug": "the-princess-imprints-a-traitor",
+   "mangaupdates": {
+    "series_id": 27706172205,
+    "title": "Revolutionary Princess Eve",
+    "matched_title": "Princess Imprints a Traitor",
+    "url": "https://www.mangaupdates.com/series/cq7jfal/revolutionary-princess-eve",
+    "type": "Manhwa",
+    "year": "2021"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/09/20/20260920154536_e3a14d84a5edfc2d_e528d2fc.png",
+   "alt_title": "Sang Putri Menandai Sang Pengkhianat",
+   "genres": [
+    "Drama",
+    "Fantasy",
+    "Josei",
+    "Romance"
+   ],
+   "synopsis": "Sang putri mengetahui bahwa kerajaannya akan hancur akibat pengkhianatan seseorang yang kelak menjadi ancaman terbesar bagi seluruh negeri. Alih-alih menunggu takdir berjalan seperti semestinya, ia memilih mengambil langkah berisiko dengan memberikan tanda khusus kepada sosok yang dipercaya akan mengkhianati kerajaan tersebut.\n\nNamun, rencana itu tidak semudah yang dibayangkan. Sang pengkhianat ternyata memiliki tujuan, rahasia, dan kekuatan sendiri. Di tengah intrik istana, konflik politik, serta hubungan yang makin sulit didefinisikan, sang putri harus mencari cara untuk mengubah masa depan tanpa kehilangan kendali atas permainan yang ia mulai sendiri.",
+   "total_chapters": 132,
+   "missing_chapters": [],
+   "latest": {
+    "n": 132,
+    "u": "?ch=132",
+    "d": "2026-12-17"
+   },
+   "last3": [
+    {
+     "n": 130,
+     "u": "?ch=130",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 131,
+     "u": "?ch=131",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 132,
+     "u": "?ch=132",
      "d": "2026-12-17"
     }
    ],
