@@ -1,5 +1,5 @@
 {
- "total": 664,
+ "total": 665,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -33661,6 +33661,53 @@
     {
      "n": 21,
      "u": "?ch=21",
+     "d": "2026-12-17"
+    }
+   ],
+   "upd": "2026-12-17"
+  },
+  {
+   "slug": "osananajimi-wo-miru-ga",
+   "title": "Osananajimi wo Miru Me ga Kawatte Shimatta",
+   "folder": "komik",
+   "komikup_slug": "osananajimi-wo-miru-me-ga-kawatte-shimatta",
+   "mangaupdates": {
+    "series_id": 21771922642,
+    "title": "Osananajimi wo Miru Me ga Kawatte Shimatta",
+    "matched_title": "Osananajimi wo Miru Me ga Kawatte Shimatta",
+    "url": "https://www.mangaupdates.com/series/a02fv0y/osananajimi-wo-miru-me-ga-kawatte-shimatta",
+    "type": "Manga",
+    "year": "2025"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/03/28/20260328193010_f45bf282d1b6f335_2d133bb3.png",
+   "alt_title": "Cara Pandangku terhadap Sahabat Masa Kecil Berubah",
+   "genres": [
+    "Comedy",
+    "Romance",
+    "Slice of Life"
+   ],
+   "synopsis": "Suatu hari yang tampak biasa, seorang siswa SMA menyadari ada yang berbeda dari sahabat masa kecilnya. Bukan sekadar potongan rambut baru atau seragam yang lebih rapi, melainkan cara ia tertawa, cara menatap, dan kepercayaan diri yang pelan-pelan tumbuh. Perubahan kecil itu bikin hati ikut berdebar. Ia mulai waspada terhadap hal-hal yang dulu terasa sepele, seperti pulang bareng sehabis kelas atau berbagi payung saat hujan, karena kini semua terasa punya makna lebih.\nSeiring hari-hari berjalan, keduanya belajar membaca sinyal yang samar, antara nyaman sebagai sahabat dan deg-degan sebagai seseorang yang lebih dari itu. Ada cemburu yang malu-malu, ada jarak yang tiba-tiba terasa, tetapi juga ada keberanian untuk jujur. Di tengah rutinitas sekolah dan obrolan ringan, mereka pelan-pelan mencari jawaban: apakah hubungan ini tetap aman sebagai teman, atau naik level menjadi sesuatu yang baru.",
+   "total_chapters": 19,
+   "missing_chapters": [],
+   "latest": {
+    "n": 19,
+    "u": "?ch=19",
+    "d": "2026-12-17"
+   },
+   "last3": [
+    {
+     "n": 17,
+     "u": "?ch=17",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 18,
+     "u": "?ch=18",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 19,
+     "u": "?ch=19",
      "d": "2026-12-17"
     }
    ],
