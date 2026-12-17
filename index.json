@@ -1,5 +1,5 @@
 {
- "total": 671,
+ "total": 672,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -33998,6 +33998,55 @@
     {
      "n": 11,
      "u": "?ch=11",
+     "d": "2026-12-17"
+    }
+   ],
+   "upd": "2026-12-17"
+  },
+  {
+   "slug": "haimiya-senpai-wa-kowakute",
+   "title": "Haimiya-senpai wa Kowakute Kawaii",
+   "folder": "komik",
+   "komikup_slug": "haimiya-senpai-wa-kowakute-kawaii",
+   "mangaupdates": {
+    "series_id": 39677598384,
+    "title": "Haimiya-senpai wa Kowakute Kawaii",
+    "matched_title": "Haimiya-senpai wa Kowakute Kawaii",
+    "url": "https://www.mangaupdates.com/series/i870muo/haimiya-senpai-wa-kowakute-kawaii",
+    "type": "Manga",
+    "year": "2025"
+   },
+   "cover": "https://thumbnail.komiku.org/img/upload/haimiya-senpai_wa_kowakute_kawaii/img_690ef597ead4d7.84819415.jpg",
+   "alt_title": "Haimiya-senpai Itu Menakutkan dan Imut",
+   "genres": [
+    "Comedy",
+    "Drama",
+    "Romance",
+    "School life",
+    "Slice of Life"
+   ],
+   "synopsis": "Cerita ini mengikuti seorang siswa baru yang merasa cemas saat bertemu dengan Haimiya-senpai, seorang senior yang terlihat menakutkan karena sikap dingin dan tatapan tajamnya. Namun, seiring berjalannya waktu, terungkap bahwa di balik sosok yang keras itu terdapat sifat lembut dan perhatian yang membuatnya sebenarnya sangat menggemaskan.\n\nPersahabatan di antara keduanya tumbuh perlahan dengan beragam momen manis dan lucu, memperlihatkan bahwa tidak semua yang menakutkan itu buruk dan kadang hal-hal yang tampak berbeda justru membawa kehangatan tersendiri. Komik ini mengangkat tema tentang memahami seseorang lebih dalam dan menemukan sisi menyenangkan dari hubungan yang awalnya penuh ketegangan.",
+   "total_chapters": 51,
+   "missing_chapters": [],
+   "latest": {
+    "n": 49,
+    "u": "?ch=49",
+    "d": "2026-12-17"
+   },
+   "last3": [
+    {
+     "n": 47,
+     "u": "?ch=47",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 48,
+     "u": "?ch=48",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 49,
+     "u": "?ch=49",
      "d": "2026-12-17"
     }
    ],
