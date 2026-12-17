@@ -1,5 +1,5 @@
 {
- "total": 696,
+ "total": 697,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -35237,6 +35237,59 @@
     {
      "n": 20,
      "u": "?ch=20",
+     "d": "2026-12-17"
+    }
+   ],
+   "upd": "2026-12-17"
+  },
+  {
+   "slug": "shikabane-hime",
+   "title": "Shikabane Hime",
+   "folder": "komik",
+   "komikup_slug": "shikabane-hime",
+   "mangaupdates": {
+    "series_id": 73512378993,
+    "title": "Shikabane Hime",
+    "matched_title": "Shikabane Hime",
+    "url": "https://www.mangaupdates.com/series/xrrdenl/shikabane-hime",
+    "type": "Manga",
+    "year": "2005"
+   },
+   "cover": "https://thumbnail.komiku.to/new/img/images/2026/11/29/20261129211600_4992b237ddb35f58_b071257f.webp",
+   "alt_title": "Putri Mayat",
+   "genres": [
+    "Action",
+    "Drama",
+    "Ecchi",
+    "Horror",
+    "Mystery",
+    "Romance",
+    "School",
+    "Shounen",
+    "Supernatural"
+   ],
+   "synopsis": "Makina Hoshimura adalah seorang gadis yang telah berubah menjadi mayat hidup setelah kematiannya. Dengan senjata api dan kemampuan bertarung yang mengerikan, ia memburu 108 mayat hidup lain agar bisa memperoleh pembebasan dan naik ke surga. Dalam perjalanannya, Makina dibantu oleh Keisei Tagami, seorang biksu yang terikat kontrak dengannya, meski hubungan mereka menyimpan luka dan rahasia dari masa lalu.\n\nKehidupan Makina berubah ketika Ouri Kagami, seorang remaja yang dapat melihat makhluk gaib, terlibat dalam dunia penuh kutukan tersebut. Ouri perlahan memahami bahwa menjadi Putri Mayat bukan sekadar menjalankan misi, tetapi juga menghadapi rasa sakit, kehilangan, serta pertanyaan tentang arti hidup setelah kematian. Bersama Makina, ia berhadapan dengan kelompok mayat hidup, organisasi keagamaan, dan kebenaran kelam di balik keberadaan mereka.",
+   "total_chapters": 8,
+   "missing_chapters": [],
+   "latest": {
+    "n": 8,
+    "u": "?ch=8",
+    "d": "2026-12-17"
+   },
+   "last3": [
+    {
+     "n": 6,
+     "u": "?ch=6",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 7,
+     "u": "?ch=7",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 8,
+     "u": "?ch=8",
      "d": "2026-12-17"
     }
    ],
