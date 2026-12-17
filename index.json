@@ -1,5 +1,5 @@
 {
- "total": 2322,
+ "total": 2323,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -112240,6 +112240,54 @@
     {
      "n": 9,
      "u": "?ch=9",
+     "d": "2026-12-17"
+    }
+   ],
+   "upd": "2026-12-17"
+  },
+  {
+   "slug": "world-teacher-isekaishiki",
+   "title": "World Teacher: Isekaishiki Kyouiku Agent",
+   "folder": "komik3",
+   "komikup_slug": "world-teacher-isekaishiki-kyouiku-agent",
+   "mangaupdates": {
+    "series_id": 22628319411,
+    "title": "World Teacher - Isekaishiki Kyouiku Agent",
+    "matched_title": "World Teacher - Isekaishiki Kyouiku Agent",
+    "url": "https://www.mangaupdates.com/series/ae8bf03/world-teacher-isekaishiki-kyouiku-agent",
+    "type": "Manga",
+    "year": "2016"
+   },
+   "cover": "https://thumbnail.komiku.org/uploads/manga/world-teacher-isekaishiki-kyouiku-agent/manga_thumbnail-Manga-World-Teacher-Isekaishiki-Kyouiku-Agent.jpg",
+   "alt_title": "Guru Dunia Lain: Agen Pendidikan dari Dunia Lain",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy",
+    "Isekai"
+   ],
+   "synopsis": "Cerita ini mengikuti seorang guru yang bereinkarnasi ke dunia lain dengan kemampuan luar biasa dalam mengajar dan melatih para muridnya. Ia menggunakan metode pendidikan uniknya untuk membantu murid-muridnya mengembangkan potensi mereka di dunia yang penuh dengan sihir dan konflik. Dengan kemampuan yang kuat, sang guru membawa perubahan besar di sekolah dan lingkungan sekitarnya.\n\nSelain menghadapi tantangan dalam dunia barunya, ia juga berperan sebagai agen khusus yang ditugaskan untuk memajukan pendidikan dan menjaga stabilitas. Melalui berbagai petualangan dan pertempuran, Guru Dunia Lain membuktikan bahwa pendidikan adalah kekuatan sejati untuk mengubah dunia dan membentuk masa depan yang lebih baik.",
+   "total_chapters": 99,
+   "missing_chapters": [],
+   "latest": {
+    "n": 98,
+    "u": "?ch=98",
+    "d": "2026-12-17"
+   },
+   "last3": [
+    {
+     "n": 96,
+     "u": "?ch=96",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 97,
+     "u": "?ch=97",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 98,
+     "u": "?ch=98",
      "d": "2026-12-17"
     }
    ],
