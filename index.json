@@ -1,5 +1,5 @@
 {
- "total": 768,
+ "total": 769,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -38772,6 +38772,54 @@
     {
      "n": 77,
      "u": "?ch=77",
+     "d": "2026-12-17"
+    }
+   ],
+   "upd": "2026-12-17"
+  },
+  {
+   "slug": "owe-billion-dollars-am",
+   "title": "I Owe A Billion Dollars And I am Forced to Become A Worker For An Evil God",
+   "folder": "komik",
+   "komikup_slug": "i-owe-a-billion-dollars-and-i-am-forced-to-become-a-worker-for-an-evil-god",
+   "mangaupdates": {
+    "series_id": 39270452140,
+    "title": "Soul Pact: Working for an Evil God to Pay Off My Debt",
+    "matched_title": "I Owe a Billion Dollars and I Am Forced to Become a Worker for an Evil God",
+    "url": "https://www.mangaupdates.com/series/i1gm2ss/soul-pact-working-for-an-evil-god-to-pay-off-my-debt",
+    "type": "Manhua",
+    "year": "2025"
+   },
+   "cover": "https://thumbnail.komiku.org/img/upload/i_owe_a_billion_dollars_and_i_am_forced_to_become_a_worker_for_an_evil_god/img_689075cab3e933.90704946.png",
+   "alt_title": "Aku Berutang Satu Miliar Dolar dan Terpaksa Menjadi Pekerja untuk Dewa Jahat",
+   "genres": [
+    "Action",
+    "Drama",
+    "Fantasy",
+    "Shounen"
+   ],
+   "synopsis": "Seorang pria yang mengalami nasib buruk tiba-tiba menemukan dirinya terbeban hutang satu miliar dolar setelah sebuah perjanjian misterius. Untuk melunasi utangnya yang tak terbayar, dia harus bekerja di bawah perintah seorang dewa jahat yang menguasai dunia kegelapan. Dalam perjalanan ini, dia menghadapi berbagai tantangan dan bahaya yang menguji keberanian dan ketekunannya.\n\nSaat dia melangkah lebih dalam ke dunia para dewa, hubungan rumit dan intrik mulai terungkap. Meski dihadapkan pada situasi yang memaksa dan tak diinginkan, dia terus berusaha mencari jalan keluar yang membawa harapan baru dan mengubah takdirnya menjadi lebih baik.",
+   "total_chapters": 70,
+   "missing_chapters": [],
+   "latest": {
+    "n": 70,
+    "u": "?ch=70",
+    "d": "2026-12-17"
+   },
+   "last3": [
+    {
+     "n": 68,
+     "u": "?ch=68",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 69,
+     "u": "?ch=69",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 70,
+     "u": "?ch=70",
      "d": "2026-12-17"
     }
    ],
