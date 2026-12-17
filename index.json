@@ -1,5 +1,5 @@
 {
- "total": 2344,
+ "total": 2345,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -113306,6 +113306,53 @@
     {
      "n": 3,
      "u": "?ch=3",
+     "d": "2026-12-17"
+    }
+   ],
+   "upd": "2026-12-17"
+  },
+  {
+   "slug": "mistaken-romance",
+   "title": "Mistaken Romance",
+   "folder": "komik3",
+   "komikup_slug": "mistaken-romance",
+   "mangaupdates": {
+    "series_id": 12799888671,
+    "title": "Mistaken Romance",
+    "matched_title": "Mistaken Romance",
+    "url": "https://www.mangaupdates.com/series/5voq1b3/mistaken-romance",
+    "type": "Manhwa",
+    "year": "2026"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/11/23/20261123063021_a7da6f2aaddb8f4f_23c44a96.jpg",
+   "alt_title": "Romansa yang Keliru",
+   "genres": [
+    "Comedy",
+    "Josei",
+    "Romance"
+   ],
+   "synopsis": "Sebuah kesalahpahaman kecil mempertemukan dua orang yang sama-sama sedang berusaha memahami perasaan mereka. Ketika perhatian, pesan, dan kebetulan mulai dianggap sebagai tanda cinta, hubungan keduanya berkembang ke arah yang tidak pernah mereka rencanakan. Di tengah situasi yang canggung, mereka harus membedakan antara perasaan nyata dan harapan yang dibangun sendiri.\n\nSemakin dekat, semakin sulit bagi mereka untuk mengungkapkan kebenaran. Rahasia, asumsi, dan ketakutan akan penolakan membuat romansa ini dipenuhi momen manis sekaligus rumit. Jika kesalahpahaman itu akhirnya terbongkar, mereka harus menentukan apakah hubungan tersebut layak diperjuangkan atau memang sejak awal hanya sebuah kekeliruan.",
+   "total_chapters": 7,
+   "missing_chapters": [],
+   "latest": {
+    "n": 7,
+    "u": "?ch=7",
+    "d": "2026-12-17"
+   },
+   "last3": [
+    {
+     "n": 5,
+     "u": "?ch=5",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 6,
+     "u": "?ch=6",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 7,
+     "u": "?ch=7",
      "d": "2026-12-17"
     }
    ],
