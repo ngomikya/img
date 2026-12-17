@@ -1,5 +1,5 @@
 {
- "total": 634,
+ "total": 635,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -32217,6 +32217,57 @@
     {
      "n": 44,
      "u": "?ch=44",
+     "d": "2026-12-17"
+    }
+   ],
+   "upd": "2026-12-17"
+  },
+  {
+   "slug": "battle-mexia",
+   "title": "Battle Mexia",
+   "folder": "komik",
+   "komikup_slug": "battle-mexia",
+   "mangaupdates": {
+    "series_id": 20894949777,
+    "title": "Battle Mexia",
+    "matched_title": "Battle Mexia",
+    "url": "https://www.mangaupdates.com/series/9lkbafl/battle-mexia",
+    "type": "Manga",
+    "year": "2016"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/12/02/20261202230015_abeda5b2b9035006_341eb490.jpg",
+   "alt_title": "Pertempuran Mexia",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Martial Arts",
+    "Romance",
+    "School life",
+    "Sci-fi",
+    "Shounen"
+   ],
+   "synopsis": "Belum ada isi.\n\nBelum ada isi.",
+   "total_chapters": 5,
+   "missing_chapters": [],
+   "latest": {
+    "n": 7,
+    "u": "?ch=7",
+    "d": "2026-12-17"
+   },
+   "last3": [
+    {
+     "n": 4,
+     "u": "?ch=4",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 5,
+     "u": "?ch=5",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 7,
+     "u": "?ch=7",
      "d": "2026-12-17"
     }
    ],
