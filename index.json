@@ -1,5 +1,5 @@
 {
- "total": 3106,
+ "total": 3107,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -150004,6 +150004,54 @@
     {
      "n": 7,
      "u": "?ch=7",
+     "d": "2026-12-17"
+    }
+   ],
+   "upd": "2026-12-17"
+  },
+  {
+   "slug": "inaho-kun-wa-nise",
+   "title": "Inaho-kun wa Nise Kanojo no Hazu na no ni",
+   "folder": "komik4",
+   "komikup_slug": "inaho-kun-wa-nise-kanojo-no-hazu-na-no-ni",
+   "mangaupdates": {
+    "series_id": 75017287812,
+    "title": "Inaho-kun wa Nise Kanojo no Hazu na no ni",
+    "matched_title": "Inaho-kun wa Nise Kanojo no Hazu na no ni",
+    "url": "https://www.mangaupdates.com/series/ygnctqc/inaho-kun-wa-nise-kanojo-no-hazu-na-no-ni",
+    "type": "Manga",
+    "year": "2024"
+   },
+   "cover": "https://thumbnail.komiku.org/img/upload/inaho-kun_wa_nise_kanojo_no_hazu_na_no_ni/img_68678428624199.98398333.jpg",
+   "alt_title": "Inaho-kun Seharusnya Pacar Palsuku",
+   "genres": [
+    "Comedy",
+    "Romance",
+    "Shounen Ai",
+    "Slice of Life"
+   ],
+   "synopsis": "Inaho-kun adalah seorang siswa yang tidak pernah mengira bahwa hubungannya dengan pacarnya yang palsu akan berkembang menjadi sesuatu yang jauh lebih serius. Awalnya, hubungan mereka dibuat hanya untuk menutupi alasan tertentu, namun seiring waktu, perasaan asli mulai muncul dan membuat segalanya menjadi rumit. Inaho harus menghadapi dilema antara kenyataan dan perasaan yang tumbuh dalam dirinya.\n\nDi tengah pergulatan hatinya, Inaho juga harus mengatasi berbagai tantangan dari lingkungan sekolah dan teman-temannya yang mulai curiga dengan hubungan mereka. Kisah ini mengikuti perjalanan Inaho dalam memahami arti cinta sejati serta bagaimana cara menerima diri dan orang lain apa adanya tanpa harus berpura-pura lagi.",
+   "total_chapters": 49,
+   "missing_chapters": [],
+   "latest": {
+    "n": 49,
+    "u": "?ch=49",
+    "d": "2026-12-17"
+   },
+   "last3": [
+    {
+     "n": 47,
+     "u": "?ch=47",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 48,
+     "u": "?ch=48",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 49,
+     "u": "?ch=49",
      "d": "2026-12-17"
     }
    ],
