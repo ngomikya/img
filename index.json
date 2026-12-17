@@ -1,5 +1,5 @@
 {
- "total": 694,
+ "total": 695,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -35137,6 +35137,53 @@
     {
      "n": 7,
      "u": "?ch=7",
+     "d": "2026-12-17"
+    }
+   ],
+   "upd": "2026-12-17"
+  },
+  {
+   "slug": "barakamon",
+   "title": "Barakamon",
+   "folder": "komik",
+   "komikup_slug": "barakamon",
+   "mangaupdates": {
+    "series_id": 55132007396,
+    "title": "Barakamon",
+    "matched_title": "Barakamon",
+    "url": "https://www.mangaupdates.com/series/pbs695w/barakamon",
+    "type": "Manga",
+    "year": "2009"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/11/29/20261129211518_60096ba4dc066853_6ebb9147.jpg",
+   "alt_title": "Barakamon: Kaligrafer di Pulau",
+   "genres": [
+    "Comedy",
+    "Shounen",
+    "Slice of Life"
+   ],
+   "synopsis": "Seishuu Handa adalah kaligrafer muda berbakat yang kehilangan kendali atas emosinya setelah mengkritik karya seorang sesepuh di dunia seni. Sebagai pelajaran, ayahnya mengirim Handa ke sebuah pulau terpencil di Kepulauan Gotō. Jauh dari kehidupan kota dan tekanan dunia profesional, ia diminta menenangkan diri sekaligus menemukan kembali makna dari karya yang ia buat.\n\nDi pulau tersebut, Handa harus beradaptasi dengan warga yang ramah, kebiasaan lokal yang unik, serta anak-anak penuh energi yang sering memasuki rumahnya tanpa izin. Kehadiran Naru Kotoishi dan penduduk desa perlahan mengubah cara pandangnya terhadap seni, hubungan antarmanusia, dan arti menjadi dewasa. Hari-hari sederhana di pulau itu pun menjadi perjalanan Handa untuk berkembang sebagai seniman dan sebagai pribadi.",
+   "total_chapters": 25,
+   "missing_chapters": [],
+   "latest": {
+    "n": 25,
+    "u": "?ch=25",
+    "d": "2026-12-17"
+   },
+   "last3": [
+    {
+     "n": 23,
+     "u": "?ch=23",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 24,
+     "u": "?ch=24",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 25,
+     "u": "?ch=25",
      "d": "2026-12-17"
     }
    ],
