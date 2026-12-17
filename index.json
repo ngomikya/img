@@ -1,5 +1,5 @@
 {
- "total": 739,
+ "total": 740,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -37359,6 +37359,54 @@
     {
      "n": 104,
      "u": "?ch=104",
+     "d": "2026-12-17"
+    }
+   ],
+   "upd": "2026-12-17"
+  },
+  {
+   "slug": "kakenai-node-yatte-mita",
+   "title": "Kakenai node Yatte Mita",
+   "folder": "komik",
+   "komikup_slug": "kakenai-node-yatte-mita",
+   "mangaupdates": {
+    "series_id": 5949782895,
+    "title": "Kakenai node Yattemita",
+    "matched_title": "Kakenai node Yatte Mita",
+    "url": "https://www.mangaupdates.com/series/2qechv3/kakenai-node-yattemita",
+    "type": "Manga",
+    "year": "2026"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/06/18/20260618143019_8070ac6d9be7ff70_5283181d.jpg",
+   "alt_title": "Karena Tidak Bisa Menggambar, Jadi Kucoba Langsung",
+   "genres": [
+    "Adult",
+    "Comedy",
+    "Ecchi",
+    "Romance"
+   ],
+   "synopsis": "Seorang kreator komik yang selalu mentok saat harus menggambar adegan rumit memutuskan untuk turun langsung melakukan riset. Dibantu teman yang merangkap editor, ia mencoba berbagai pose, sudut kamera, dan ekspresi di dunia nyata agar gambarnya terasa lebih hidup. Dari eksperimen kecil sampai observasi keseharian, semua kejadian itu berubah jadi referensi yang unexpectedly relatable.\nDi tiap bab, trial-and-error tersebut memicu kekacauan kecil yang kocak sekaligus membuka cara pandang baru tentang proses kreatif. Sambil dikejar deadline, sang kreator belajar menyeimbangkan intuisi dan data, menyusun ulang ambisi, dan akhirnya menemukan suara visualnya sendiri sebagai komikus.",
+   "total_chapters": 7,
+   "missing_chapters": [],
+   "latest": {
+    "n": 6.1,
+    "u": "?ch=6.1",
+    "d": "2026-12-17"
+   },
+   "last3": [
+    {
+     "n": 5.1,
+     "u": "?ch=5.1",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 5.2,
+     "u": "?ch=5.2",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 6.1,
+     "u": "?ch=6.1",
      "d": "2026-12-17"
     }
    ],
