@@ -1,5 +1,5 @@
 {
- "total": 742,
+ "total": 743,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -37504,6 +37504,58 @@
     {
      "n": 17,
      "u": "?ch=17",
+     "d": "2026-12-17"
+    }
+   ],
+   "upd": "2026-12-17"
+  },
+  {
+   "slug": "want-stop-being-holy",
+   "title": "I Want to Stop Being a Holy Hero Who Came Back from the Dead, Make a Harem, and Just Thrust My Hips",
+   "folder": "komik",
+   "komikup_slug": "i-want-to-stop-being-a-holy-hero-who-came-back-from-the-dead-make-a-harem-and-just-thrust-my-hips",
+   "mangaupdates": {
+    "series_id": 72489601508,
+    "title": "Shini Modotta Ore wa Seinaru Yuusha wo Yamete, Haremu Tsukutte Koshi wo Hekoheko Futte Itai",
+    "matched_title": "I Want to Stop Being a Holy Hero Who Came Back from the Dead, Make a Harem, and Just Thrust My Hips",
+    "url": "https://www.mangaupdates.com/series/xaufqhw/shini-modotta-ore-wa-seinaru-yuusha-wo-yamete-haremu-tsukutte-koshi-wo-hekoheko-futte-itai",
+    "type": "Manga",
+    "year": "2026"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/11/27/20261127220024_a8fc4dfcb9e28b7a_bd08b71e.jpg",
+   "alt_title": "Aku Ingin Berhenti Menjadi Pahlawan Suci yang Bangkit dari Kematian, Membentuk Harem, dan Hidup Sesuka Hati",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Comedy",
+    "Ecchi",
+    "Fantasy",
+    "Harem",
+    "Romance",
+    "Seinen"
+   ],
+   "synopsis": "Seorang pahlawan suci yang telah gugur tiba-tiba kembali ke dunia setelah kematian. Namun, ia tidak ingin lagi memikul takdir sebagai penyelamat, menghadapi peperangan, atau terus menjadi simbol harapan bagi banyak orang. Setelah melewati hidup yang penuh pengorbanan, ia memilih mengejar kebebasan dan menjalani kehidupan berdasarkan keinginannya sendiri.\n\nDalam perjalanannya, sang pahlawan bertemu dengan berbagai perempuan yang memiliki latar belakang, kekuatan, dan tujuan berbeda. Hubungan mereka berkembang di tengah konflik fantasi, rahasia tentang kebangkitannya, serta konsekuensi dari keputusan untuk meninggalkan jalan kepahlawanan. Cerita ini memadukan unsur fantasi gelap, komedi dewasa, romansa, dan kehidupan penuh kekacauan setelah sang pahlawan memutuskan untuk tidak lagi bermain sesuai aturan dunia.",
+   "total_chapters": 4,
+   "missing_chapters": [],
+   "latest": {
+    "n": 4,
+    "u": "?ch=4",
+    "d": "2026-12-17"
+   },
+   "last3": [
+    {
+     "n": 2,
+     "u": "?ch=2",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 3,
+     "u": "?ch=3",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 4,
+     "u": "?ch=4",
      "d": "2026-12-17"
     }
    ],
