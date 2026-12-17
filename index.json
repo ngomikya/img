@@ -1,5 +1,5 @@
 {
- "total": 3023,
+ "total": 3024,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -145941,6 +145941,55 @@
     }
    ],
    "upd": "2026-12-18"
+  },
+  {
+   "slug": "revenge-iron-blooded-sword",
+   "title": "Revenge of the Iron-Blooded Sword Hound",
+   "folder": "komik3",
+   "komikup_slug": "revenge-of-the-iron-blooded-sword-hound",
+   "mangaupdates": {
+    "series_id": 12770925855,
+    "title": "Revenge of the Baskerville Bloodhound",
+    "matched_title": "Revenge of the Iron-Blooded Sword Hound",
+    "url": "https://www.mangaupdates.com/series/5v7h9gf/revenge-of-the-baskerville-bloodhound",
+    "type": "Manhwa",
+    "year": "2023"
+   },
+   "cover": "https://thumbnail.komiku.org/uploads/manga/revenge-of-the-iron-blooded-sword-hound/manga_thumbnail-Head-Revenge-of-the-Iron-Blooded-Sword-Hound.jpg",
+   "alt_title": "Balas Dendam Anjing Pedang Berdarah Baja",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy",
+    "Martial Arts",
+    "Supernatural"
+   ],
+   "synopsis": "Dalam dunia penuh perseteruan dan intrik, seorang pejuang yang dikenal sebagai Anjing Pedang Berdarah Baja bertekad untuk membalas dendam atas kehancuran keluarganya. Dengan ketangguhan dan keahlian pedang yang luar biasa, ia menghadapi berbagai musuh dan rintangan untuk mencapai keadilan yang sejati. \n\nPerjalanannya tidak hanya membawa pertarungan yang intens, tapi juga menguji nilai kemanusiaan dan harga diri. Dalam prosesnya, ia menemukan teman serta musuh yang memperdalam makna balas dendam dan pengorbanan sejati.",
+   "total_chapters": 191,
+   "missing_chapters": [],
+   "latest": {
+    "n": 190,
+    "u": "?ch=190",
+    "d": "2026-12-17"
+   },
+   "last3": [
+    {
+     "n": 188,
+     "u": "?ch=188",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 189,
+     "u": "?ch=189",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 190,
+     "u": "?ch=190",
+     "d": "2026-12-17"
+    }
+   ],
+   "upd": "2026-12-17"
   }
  ]
 }
