@@ -1,5 +1,5 @@
 {
- "total": 669,
+ "total": 670,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -33903,6 +33903,53 @@
     {
      "n": 24,
      "u": "?ch=24",
+     "d": "2026-12-17"
+    }
+   ],
+   "upd": "2026-12-17"
+  },
+  {
+   "slug": "number-monster-trainer",
+   "title": "Number 1 Monster Trainer",
+   "folder": "komik",
+   "komikup_slug": "number-1-monster-trainer",
+   "mangaupdates": {
+    "series_id": 32226832089,
+    "title": "Di Yi Yu Shou Shi",
+    "matched_title": "Number 1 Monster Trainer",
+    "url": "https://www.mangaupdates.com/series/esz0us9/di-yi-yu-shou-shi",
+    "type": "Manhua",
+    "year": "2024"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/10/01/20261001131511_680fe4c1cabe1870_2a109e30.webp",
+   "alt_title": "Pelatih Monster Nomor Satu",
+   "genres": [
+    "Action",
+    "Fantasy",
+    "Shounen"
+   ],
+   "synopsis": "Di dunia tempat monster menjadi bagian penting dalam kehidupan manusia, seorang pemuda biasa mendapatkan kesempatan untuk menjadi pelatih monster terbaik. Berbekal tekad kuat dan kemampuan yang terus berkembang, ia memulai perjalanan dari nol untuk membangun tim monster yang mampu menandingi para pelatih elit.\n\nPerjalanannya tidak hanya diisi pertandingan dan penaklukan monster, tetapi juga berbagai tantangan, persaingan, serta rahasia besar tentang hubungan manusia dan monster. Dengan strategi cerdas, keberanian, dan ikatan kuat bersama partnernya, ia perlahan membuktikan bahwa gelar nomor satu bukan sekadar soal kekuatan, melainkan tentang kepercayaan dan ketekunan.",
+   "total_chapters": 7,
+   "missing_chapters": [],
+   "latest": {
+    "n": 7,
+    "u": "?ch=7",
+    "d": "2026-12-17"
+   },
+   "last3": [
+    {
+     "n": 5,
+     "u": "?ch=5",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 6,
+     "u": "?ch=6",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 7,
+     "u": "?ch=7",
      "d": "2026-12-17"
     }
    ],
