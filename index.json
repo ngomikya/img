@@ -1,5 +1,5 @@
 {
- "total": 3092,
+ "total": 3093,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -149317,6 +149317,56 @@
     {
      "n": 69,
      "u": "?ch=69",
+     "d": "2026-12-17"
+    }
+   ],
+   "upd": "2026-12-17"
+  },
+  {
+   "slug": "high-school-hack-slash",
+   "title": "High School Hack and Slash",
+   "folder": "komik4",
+   "komikup_slug": "high-school-hack-and-slash",
+   "mangaupdates": {
+    "series_id": 47062583886,
+    "title": "High School Hack and Slash",
+    "matched_title": "High School Hack and Slash",
+    "url": "https://www.mangaupdates.com/series/lmbui4u/high-school-hack-and-slash",
+    "type": "Manga",
+    "year": "2025"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/08/28/20260828211507_0736346255088e77_4fe77d10.webp",
+   "alt_title": "SMA Hack and Slash",
+   "genres": [
+    "Adult",
+    "Ecchi",
+    "Fantasy",
+    "Romance",
+    "School life",
+    "Seinen"
+   ],
+   "synopsis": "Di SMA Tunas Harapan, portal dungeon digital bernama Rift mulai muncul di lorong dan lapangan. Untuk menutupinya dari publik, sekolah membentuk tim rahasia berisi siswa pilihan yang beraksi setelah jam pelajaran. Raka, murid pindahan yang lihai game aksi, direkrut setelah memecahkan rekor simulasi. Dengan Relik yang menyinkronkan emosi menjadi senjata, mereka menyapu gerombolan monster dengan kombo cepat, mengejar drop langka dan waktu clear terbaik. Namun setiap Rift memakan energi stres siswa, dan tiap kemenangan menyisakan efek samping pada keseharian. Saat skor makin tinggi, risiko pun ikut naik.\n\nKetika tim makin kompak, tanda manipulasi mulai terlihat. Leaderboard antar sekolah ternyata bagian dari eksperimen besar, dan kepala sekolah menyimpan rahasia. Jejak siswa hilang mengarah ke dungeon kelas S tersembunyi di bawah aula, tempat inti Rift memelintir memori dan waktu. Raka harus memilih antara mengeksploitasi bug untuk speedrun atau percaya timnya meski menghadapi cooldown panjang. Di tengah ujian akhir dan jadwal raid, mereka menata strategi, memperkuat build, dan menantang boss pamungkas yang bisa menghapus seluruh sekolah dari realitas.",
+   "total_chapters": 10,
+   "missing_chapters": [],
+   "latest": {
+    "n": 8.2,
+    "u": "?ch=8.2",
+    "d": "2026-12-17"
+   },
+   "last3": [
+    {
+     "n": 7.2,
+     "u": "?ch=7.2",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 8.1,
+     "u": "?ch=8.1",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 8.2,
+     "u": "?ch=8.2",
      "d": "2026-12-17"
     }
    ],
