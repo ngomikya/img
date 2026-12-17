@@ -1,5 +1,5 @@
 {
- "total": 703,
+ "total": 704,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -35568,6 +35568,55 @@
     {
      "n": 32.1,
      "u": "?ch=32.1",
+     "d": "2026-12-17"
+    }
+   ],
+   "upd": "2026-12-17"
+  },
+  {
+   "slug": "kimi-ni-koisuru-sanshimai",
+   "title": "Kimi ni Koisuru Sanshimai",
+   "folder": "komik",
+   "komikup_slug": "kimi-ni-koisuru-sanshimai",
+   "mangaupdates": {
+    "series_id": 810632212,
+    "title": "Kimi ni Koisuru Sanshimai",
+    "matched_title": "Kimi ni Koisuru Sanshimai",
+    "url": "https://www.mangaupdates.com/series/0demntg/kimi-ni-koisuru-sanshimai",
+    "type": "Manga",
+    "year": "2023"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/03/13/20260313211521_40df4969111364f1_514380e4.webp",
+   "alt_title": "Tiga Saudari yang Jatuh Cinta Padamu",
+   "genres": [
+    "Comedy",
+    "Harem",
+    "Romance",
+    "Shounen",
+    "Slice of Life"
+   ],
+   "synopsis": "Arata, siswa pindahan yang mencoba start baru, tanpa sengaja tinggal di rumah kos milik keluarga Hoshino. Di sana ia berhadapan dengan tiga saudari yang karakternya saling bertolak belakang: Mio si kakak perfeksionis, Natsu yang tegas namun canggung, dan Yuki si bungsu ceria yang selalu impulsif. Seiring Arata membantu mereka sebagai tutor sekaligus penghuni baru, momen-momen kecil berubah jadi percikan rasa yang sulit diabaikan.\nSaat dunia sekolah dan rumah bercampur, batas antara perhatian tulus dan rasa suka semakin kabur. Festival budaya, target nilai, dan rumor yang beredar memaksa mereka belajar mengomunikasikan perasaan tanpa merusak keharmonisan keluarga. Arata harus menata keberanian untuk jujur, sementara ketiga saudari menimbang arti cinta yang tidak melukai siapa pun, termasuk diri sendiri.",
+   "total_chapters": 82,
+   "missing_chapters": [],
+   "latest": {
+    "n": 76,
+    "u": "?ch=76",
+    "d": "2026-12-17"
+   },
+   "last3": [
+    {
+     "n": 74,
+     "u": "?ch=74",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 75,
+     "u": "?ch=75",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 76,
+     "u": "?ch=76",
      "d": "2026-12-17"
     }
    ],
