@@ -1,5 +1,5 @@
 {
- "total": 3105,
+ "total": 3106,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -149955,6 +149955,55 @@
     {
      "n": 3.5,
      "u": "?ch=3.5",
+     "d": "2026-12-17"
+    }
+   ],
+   "upd": "2026-12-17"
+  },
+  {
+   "slug": "about-mind",
+   "title": "About Mind",
+   "folder": "komik4",
+   "komikup_slug": "about-mind",
+   "mangaupdates": {
+    "series_id": 58355616144,
+    "title": "About Mind",
+    "matched_title": "About Mind",
+    "url": "https://www.mangaupdates.com/series/qt3fdlc/about-mind",
+    "type": "Manhwa",
+    "year": "2026"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/11/18/20261118080019_1241f381f076ea48_228740be.webp",
+   "alt_title": "Tentang Pikiran",
+   "genres": [
+    "Drama",
+    "Romance",
+    "School",
+    "Slice of Life",
+    "Yaoi"
+   ],
+   "synopsis": "Belum ada isi.\n\nBelum ada isi.",
+   "total_chapters": 7,
+   "missing_chapters": [],
+   "latest": {
+    "n": 7,
+    "u": "?ch=7",
+    "d": "2026-12-17"
+   },
+   "last3": [
+    {
+     "n": 5,
+     "u": "?ch=5",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 6,
+     "u": "?ch=6",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 7,
+     "u": "?ch=7",
      "d": "2026-12-17"
     }
    ],
