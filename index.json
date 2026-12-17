@@ -1,5 +1,5 @@
 {
- "total": 772,
+ "total": 773,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -38970,6 +38970,54 @@
     {
      "n": 31,
      "u": "?ch=31",
+     "d": "2026-12-17"
+    }
+   ],
+   "upd": "2026-12-17"
+  },
+  {
+   "slug": "kokou-no-ou-hidamari",
+   "title": "Kokou no Ou to Hidamari no Hanayome ga Saikou no Fuufu ni Naru made",
+   "folder": "komik",
+   "komikup_slug": "kokou-no-ou-to-hidamari-no-hanayome-ga-saikou-no-fuufu-ni-naru-made",
+   "mangaupdates": {
+    "series_id": 1527699415,
+    "title": "Kokou no Ou to Hidamari no Hanayome ga Saikou no Fuufu ni Naru made",
+    "matched_title": "Kokou no Ou to Hidamari no Hanayome ga Saikou no Fuufu ni Naru made",
+    "url": "https://www.mangaupdates.com/series/0p9jwev/kokou-no-ou-to-hidamari-no-hanayome-ga-saikou-no-fuufu-ni-naru-made",
+    "type": "Manga",
+    "year": "2024"
+   },
+   "cover": "https://thumbnail.komiku.org/img/upload/kokou_no_ou_to_hidamari_no_hanayome_ga_saikou_no_fuufu_ni_naru_made/img_6888854de0aea6.77168874.jpg",
+   "alt_title": "Raja Pendakian dan Pengantin Bunga di Bawah Sinar Matahari Menjadi Pasangan Terbaik",
+   "genres": [
+    "Comedy",
+    "Fantasy",
+    "Romance",
+    "Seinen"
+   ],
+   "synopsis": "Cerita ini mengikuti perjalanan seorang pendaki gunung yang dikenal dengan julukan Raja Pendakian karena keahliannya yang luar biasa dalam menaklukkan puncak-puncak tertinggi. Di tengah kesibukannya, ia bertemu dengan seorang pengantin wanita yang penuh semangat dan kehangatan, seperti sinar matahari yang menyinari hari-harinya. Mereka mulai menjalin hubungan yang tidak hanya didasari oleh kasih sayang, tetapi juga oleh saling pengertian dan dukungan dalam menghadapi tantangan hidup.\n\nSeiring waktu, pasangan ini membuktikan bahwa perbedaan di antara mereka justru memperkuat ikatan mereka. Dari latar belakang serta cara pandang yang berbeda, mereka menciptakan harmoni yang unik dan menginspirasi banyak orang di sekitar mereka. Kisah mereka menjadi contoh bagaimana cinta dan kerja sama dapat menjadikan sebuah hubungan sebagai fondasi yang kokoh untuk mencapai kebahagiaan bersama.",
+   "total_chapters": 13,
+   "missing_chapters": [],
+   "latest": {
+    "n": 13,
+    "u": "?ch=13",
+    "d": "2026-12-17"
+   },
+   "last3": [
+    {
+     "n": 11,
+     "u": "?ch=11",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 12,
+     "u": "?ch=12",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 13,
+     "u": "?ch=13",
      "d": "2026-12-17"
     }
    ],
