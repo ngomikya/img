@@ -1,5 +1,5 @@
 {
- "total": 718,
+ "total": 719,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -36339,6 +36339,53 @@
     {
      "n": 35,
      "u": "?ch=35",
+     "d": "2026-12-17"
+    }
+   ],
+   "upd": "2026-12-17"
+  },
+  {
+   "slug": "calamity-summoner",
+   "title": "Calamity Summoner",
+   "folder": "komik",
+   "komikup_slug": "calamity-summoner",
+   "mangaupdates": {
+    "series_id": 12934656565,
+    "title": "Summoner of Calamity",
+    "matched_title": "Calamity Summoner",
+    "url": "https://www.mangaupdates.com/series/5xwykvp/summoner-of-calamity",
+    "type": "Manhua",
+    "year": "2026"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/09/28/20260928080053_6f286fb792b806f0_aa721809.webp",
+   "alt_title": "Pemanggil Malapetaka",
+   "genres": [
+    "Action",
+    "Drama",
+    "Fantasy"
+   ],
+   "synopsis": "Di dunia yang dipenuhi sihir dan monster, seorang pemuda terbangun dengan kemampuan langka untuk memanggil bencana. Alih-alih menghadirkan makhluk biasa, kekuatannya dapat memicu badai, wabah, gempa, dan berbagai kehancuran yang sulit dikendalikan. Karena dianggap sebagai ancaman, ia diburu oleh kerajaan sekaligus dimanfaatkan oleh kelompok yang ingin menguasai dunia.\n\nDalam pelariannya, ia berusaha memahami asal-usul kekuatannya dan mencari cara untuk mengendalikan setiap malapetaka yang muncul. Di tengah perjalanan, ia bertemu sekutu yang membantunya melihat bahwa kemampuan tersebut tidak selalu harus digunakan untuk menghancurkan. Namun, semakin dekat ia dengan kebenaran, semakin besar pula bahaya yang mengintai dirinya dan seluruh dunia.",
+   "total_chapters": 12,
+   "missing_chapters": [],
+   "latest": {
+    "n": 12,
+    "u": "?ch=12",
+    "d": "2026-12-17"
+   },
+   "last3": [
+    {
+     "n": 10,
+     "u": "?ch=10",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 11,
+     "u": "?ch=11",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 12,
+     "u": "?ch=12",
      "d": "2026-12-17"
     }
    ],
