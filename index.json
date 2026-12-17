@@ -1,5 +1,5 @@
 {
- "total": 691,
+ "total": 692,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -34996,6 +34996,53 @@
     {
      "n": 6,
      "u": "?ch=6",
+     "d": "2026-12-17"
+    }
+   ],
+   "upd": "2026-12-17"
+  },
+  {
+   "slug": "shamoneyism",
+   "title": "Shamoneyism",
+   "folder": "komik",
+   "komikup_slug": "shamoneyism",
+   "mangaupdates": {
+    "series_id": 64506666637,
+    "title": "ShaMONEYism",
+    "matched_title": "ShaMONEYism",
+    "url": "https://www.mangaupdates.com/series/tmtlqj1/shamoneyism",
+    "type": "Manhwa",
+    "year": "2025"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/03/14/20260314030101_649fc99194880d2f_d14c5ead.webp",
+   "alt_title": "Aliran Uang Semu",
+   "genres": [
+    "Drama",
+    "Seinen",
+    "Supernatural"
+   ],
+   "synopsis": "Di kota yang segala hal dinilai dengan angka, Raka, editor lepas yang terlilit utang pendidikan, terjerat gerakan bernama Shamoneyism. Dipimpin figur karismatik yang memadukan motivasi bisnis dengan ritual digital, gerakan ini menjanjikan kebebasan finansial lewat tantangan viral, dompet kripto, dan kelas afirmasi berbayar. Raka awalnya ikut demi menutup tagihan ibunya, namun ranking, lencana, dan testimoni glamor membuatnya makin tenggelam.\n\nSaat ia naik tingkat, Raka melihat sisi lain: dasbor yang memanipulasi statistik, pengurus yang menekan anggota untuk rekrutmen, dan sahabatnya, Sani, mulai kehilangan diri. Ketika kebusukan buku besar tercium dan protes pecah, Raka harus memilih antara membocorkan data yang ia pegang atau tetap diam demi keamanan keluarganya. Keputusan itu menguji makna nilai, kepercayaan, dan apakah uang benar-benar bisa menjadi sebuah iman.",
+   "total_chapters": 70,
+   "missing_chapters": [],
+   "latest": {
+    "n": 69.5,
+    "u": "?ch=69.5",
+    "d": "2026-12-17"
+   },
+   "last3": [
+    {
+     "n": 68,
+     "u": "?ch=68",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 69,
+     "u": "?ch=69",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 69.5,
+     "u": "?ch=69.5",
      "d": "2026-12-17"
     }
    ],
