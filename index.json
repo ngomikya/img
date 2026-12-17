@@ -1,5 +1,5 @@
 {
- "total": 705,
+ "total": 706,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -35712,6 +35712,55 @@
     {
      "n": 58,
      "u": "?ch=58",
+     "d": "2026-12-17"
+    }
+   ],
+   "upd": "2026-12-17"
+  },
+  {
+   "slug": "youkoso-jitsuryoku-shijou-shugi",
+   "title": "Youkoso Jitsuryoku Shijou Shugi no Kyoushitsu e 2-nensei-hen 2nd Stage",
+   "folder": "komik",
+   "komikup_slug": "youkoso-jitsuryoku-shijou-shugi-no-kyoushitsu-e-2-nensei-hen-2nd-stage",
+   "mangaupdates": {
+    "series_id": 66844367390,
+    "title": "Youkoso Jitsuryoku Shijou Shugi no Kyoushitsu e: 2-nensei-hen 2nd Stage",
+    "matched_title": "Youkoso Jitsuryoku Shijou Shugi no Kyoushitsu e: 2-nensei-hen 2nd Stage",
+    "url": "https://www.mangaupdates.com/series/upherz2/youkoso-jitsuryoku-shijou-shugi-no-kyoushitsu-e-2-nensei-hen-2nd-stage",
+    "type": "Manga",
+    "year": "2025"
+   },
+   "cover": "https://thumbnail.komiku.org/img/upload/youkoso_jitsuryoku_shijou_shugi_no_kyoushitsu_e_2/img_6843f146bab9a7.34606551.jpg",
+   "alt_title": "Selamat Datang di Ruang Kelas dengan Prinsip Kemampuan Tertinggi Tahun Kedua Tahap Kedua",
+   "genres": [
+    "Comedy",
+    "Psychological",
+    "Romance",
+    "School life",
+    "Seinen"
+   ],
+   "synopsis": "Komik ini melanjutkan kisah di mana para siswa dari kelas unggulan yang dikenal dengan kemampuannya luar biasa menghadapi tantangan lebih berat di tahun kedua mereka. Mereka tidak hanya berkompetisi dalam akademik tetapi juga dalam berbagai aspek sosial dan psikologis, di mana strategi dan kecerdasan menjadi kunci utama untuk bertahan. Di tengah dinamika kelas yang semakin kompleks, hubungan antar siswa dan guru diuji, menyingkap sisi gelap dan motivasi tersembunyi di balik kehebatan masing-masing.\n\nDalam tahap kedua ini, tekanan untuk mempertahankan reputasi tinggi semakin meningkat. Berbagai konspirasi dan persaingan intens membawa para karakter ke dalam dilema moral dan pilihan sulit. Melalui berbagai kejadian tersebut, cerita menggambarkan bagaimana setiap individu berusaha mencari arti sejati dari kekuatan dan keberhasilan, serta bagaimana mereka berkembang menjadi pribadi yang lebih dewasa dan sadar akan tanggung jawab mereka.",
+   "total_chapters": 17,
+   "missing_chapters": [],
+   "latest": {
+    "n": 16,
+    "u": "?ch=16",
+    "d": "2026-12-17"
+   },
+   "last3": [
+    {
+     "n": 14,
+     "u": "?ch=14",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 15,
+     "u": "?ch=15",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 16,
+     "u": "?ch=16",
      "d": "2026-12-17"
     }
    ],
