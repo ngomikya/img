@@ -1,5 +1,5 @@
 {
- "total": 3090,
+ "total": 3091,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -149221,6 +149221,54 @@
     {
      "n": 104,
      "u": "?ch=104",
+     "d": "2026-12-17"
+    }
+   ],
+   "upd": "2026-12-17"
+  },
+  {
+   "slug": "gyaru-mo-yasai-mo",
+   "title": "Gyaru mo Yasai mo Kuwazugirai",
+   "folder": "komik4",
+   "komikup_slug": "gyaru-mo-yasai-mo-kuwazugirai",
+   "mangaupdates": {
+    "series_id": 16219462349,
+    "title": "Gyaru mo Yasai mo Kuwazugirai",
+    "matched_title": "Gyaru mo Yasai mo Kuwazugirai",
+    "url": "https://www.mangaupdates.com/series/7g8nd8t/gyaru-mo-yasai-mo-kuwazugirai",
+    "type": "Manga",
+    "year": "2025"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/09/28/20260928084515_2b94f0f835c93994_8f42d6d8.jpg",
+   "alt_title": "Gyaru dan Sayuran yang Sama-Sama Tak Disukai",
+   "genres": [
+    "Comedy",
+    "Gyaru",
+    "Romance",
+    "Slice of Life"
+   ],
+   "synopsis": "Seorang pemuda yang terbiasa menilai orang dari penampilan merasa tidak cocok dengan seorang gyaru di kelasnya. Baginya, gyaru sama seperti sayuran: sama-sama sesuatu yang tidak ingin ia dekati atau coba. Namun, sikap ceria dan perhatian gadis itu perlahan membuat prasangkanya mulai goyah.\n\nDi tengah interaksi sederhana di sekolah, keduanya belajar bahwa sesuatu yang terlihat tidak menyenangkan belum tentu benar-benar buruk. Lewat percakapan, kebiasaan makan, dan momen canggung yang menggemaskan, hubungan mereka berkembang secara perlahan. Komik ini mengangkat kisah romansa ringan tentang mengatasi prasangka dan berani mencoba hal baru.",
+   "total_chapters": 13,
+   "missing_chapters": [],
+   "latest": {
+    "n": 13,
+    "u": "?ch=13",
+    "d": "2026-12-17"
+   },
+   "last3": [
+    {
+     "n": 11,
+     "u": "?ch=11",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 12,
+     "u": "?ch=12",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 13,
+     "u": "?ch=13",
      "d": "2026-12-17"
     }
    ],
