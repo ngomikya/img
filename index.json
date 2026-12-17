@@ -1,5 +1,5 @@
 {
- "total": 3035,
+ "total": 3036,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -146528,6 +146528,54 @@
     {
      "n": 18,
      "u": "?ch=18",
+     "d": "2026-12-17"
+    }
+   ],
+   "upd": "2026-12-17"
+  },
+  {
+   "slug": "last-all-knowing-man",
+   "title": "The Last All-Knowing Man Collected Trillions of Stuff from Day One",
+   "folder": "komik4",
+   "komikup_slug": "the-last-all-knowing-man-collected-trillions-of-stuff-from-day-one",
+   "mangaupdates": {
+    "series_id": 17963309424,
+    "title": "Mo Ri Hen Ren: Kaiju Tunji Wan Yi Wuzi",
+    "matched_title": "The Last All-Knowing Man Collected Trillions of Stuff from Day One",
+    "url": "https://www.mangaupdates.com/series/892w29c/mo-ri-hen-ren-kaiju-tunji-wan-yi-wuzi",
+    "type": "Manhua",
+    "year": "2024"
+   },
+   "cover": "https://thumbnail.komiku.org/uploads/manga/the-last-all-knowing-man-collected-trillions-of-stuff-from-day-one/manga_thumbnail-Head-The-Last-All-Knowing-Man-Collected-Trillions-of-Stuff-from-Day-One.jpg",
+   "alt_title": "Manusia Terakhir Serba Tahu yang Mengumpulkan Triliunan Barang Sejak Hari Pertama",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Drama",
+    "Fantasy"
+   ],
+   "synopsis": "Cerita ini mengikuti perjalanan seorang pria yang dikenal sebagai manusia paling pintar dan paling serba tahu di dunia. Sejak awal perjalanannya, dia mulai mengumpulkan berbagai macam barang dengan jumlah yang sangat besar tanpa alasan yang jelas bagi orang lain. Namun setiap benda yang ia kumpulkan memiliki nilai sejarah dan memiliki kaitan dengan pengetahuan yang ingin dia miliki.\n\nSeiring berjalannya waktu, pria ini menghadapi berbagai tantangan dan konflik dari pihak lain yang menginginkan koleksinya atau mencari keuntungan pribadi. Namun dengan kecerdasannya yang luar biasa, dia mampu mengatasi masalah tersebut dan terus mengembangkan koleksinya sambil mengungkap rahasia terdalam di balik barang-barang yang dia kumpulkan.",
+   "total_chapters": 123,
+   "missing_chapters": [],
+   "latest": {
+    "n": 123,
+    "u": "?ch=123",
+    "d": "2026-12-17"
+   },
+   "last3": [
+    {
+     "n": 121,
+     "u": "?ch=121",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 122,
+     "u": "?ch=122",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 123,
+     "u": "?ch=123",
      "d": "2026-12-17"
     }
    ],
