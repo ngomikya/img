@@ -1,5 +1,5 @@
 {
- "total": 2307,
+ "total": 2308,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -111512,6 +111512,53 @@
     {
      "n": 37,
      "u": "?ch=37",
+     "d": "2026-12-17"
+    }
+   ],
+   "upd": "2026-12-17"
+  },
+  {
+   "slug": "shinjite-wa-dame-aishite",
+   "title": "Shinjite wa Dame, Aishite mo Dame",
+   "folder": "komik3",
+   "komikup_slug": "shinjite-wa-dame-aishite-mo-dame",
+   "mangaupdates": {
+    "series_id": 71263006484,
+    "title": "Shinjite wa Dame, Aishite mo Dame",
+    "matched_title": "Shinjite wa Dame, Aishite mo Dame",
+    "url": "https://www.mangaupdates.com/series/wqk5jpw/shinjite-wa-dame-aishite-mo-dame",
+    "type": "Manga",
+    "year": "2026"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/11/02/20261102231520_869a2ad91d6aadde_e121a68c.jpg",
+   "alt_title": "Jangan Percaya, Jangan Juga Mencintai",
+   "genres": [
+    "Fantasy",
+    "Josei",
+    "Romance"
+   ],
+   "synopsis": "Belum ada isi.\n\nBelum ada isi.",
+   "total_chapters": 28,
+   "missing_chapters": [],
+   "latest": {
+    "n": 28,
+    "u": "?ch=28",
+    "d": "2026-12-17"
+   },
+   "last3": [
+    {
+     "n": 26,
+     "u": "?ch=26",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 27,
+     "u": "?ch=27",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 28,
+     "u": "?ch=28",
      "d": "2026-12-17"
     }
    ],
