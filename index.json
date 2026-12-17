@@ -1,5 +1,5 @@
 {
- "total": 3083,
+ "total": 3084,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -148886,6 +148886,53 @@
     {
      "n": 40,
      "u": "?ch=40",
+     "d": "2026-12-17"
+    }
+   ],
+   "upd": "2026-12-17"
+  },
+  {
+   "slug": "tyrant-brother-bonus",
+   "title": "The Tyrant Brother is a Bonus",
+   "folder": "komik4",
+   "komikup_slug": "the-tyrant-brother-is-a-bonus",
+   "mangaupdates": {
+    "series_id": 6130010518,
+    "title": "The Tyrant Brother Is a Bonus",
+    "matched_title": "The Tyrant Brother Is a Bonus",
+    "url": "https://www.mangaupdates.com/series/2tdnedy/the-tyrant-brother-is-a-bonus",
+    "type": "Manhwa",
+    "year": "2026"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/07/31/20260731090014_3f0ec2b4b68b415a_6951874b.webp",
+   "alt_title": "Sang Kakak Tiran adalah Bonus",
+   "genres": [
+    "Fantasy",
+    "Romance",
+    "Shoujo"
+   ],
+   "synopsis": "Tiba-tiba bereinkarnasi ke dalam dunia novel, seorang gadis menyadari dirinya adalah adik perempuan dari pangeran yang ditakdirkan menjadi tiran paling menakutkan di kerajaan. Mengingat akhir cerita yang kelam, ia memutuskan misi hidupnya sederhana tapi krusial: bertahan hidup dengan menjadi adik yang manis, pintar membaca situasi, dan memanfaatkan semua pengetahuan timeline yang ia ingat.\nSaat intrik istana mulai memanas, faksi bangsawan mencoba menyingkirkannya, sementara sang kakak menunjukkan sisi protektif yang ekstrem setiap kali adiknya terseret bahaya. Di antara rencana balas siasat, latihan etiket, dan jebakan politik, tumbuh hubungan kakak-adik yang tulus sekaligus intens. Di sisi lain, benih romansa pun muncul dengan seorang pengawal muda yang setia, membuatnya harus menyeimbangkan hati, strategi, dan misi rahasia: mengubah masa depan sang kakak agar tidak lagi menjadi tiran.",
+   "total_chapters": 41,
+   "missing_chapters": [],
+   "latest": {
+    "n": 41,
+    "u": "?ch=41",
+    "d": "2026-12-17"
+   },
+   "last3": [
+    {
+     "n": 39,
+     "u": "?ch=39",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 40,
+     "u": "?ch=40",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 41,
+     "u": "?ch=41",
      "d": "2026-12-17"
     }
    ],
