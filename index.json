@@ -1,5 +1,5 @@
 {
- "total": 3067,
+ "total": 3068,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -148071,6 +148071,54 @@
     {
      "n": 139,
      "u": "?ch=139",
+     "d": "2026-12-17"
+    }
+   ],
+   "upd": "2026-12-17"
+  },
+  {
+   "slug": "abandoned-prince-ghost-bride",
+   "title": "The Abandoned Prince's Ghost Bride",
+   "folder": "komik4",
+   "komikup_slug": "the-abandoned-princes-ghost-bride",
+   "mangaupdates": {
+    "series_id": 27093576541,
+    "title": "The Abandoned Prince's Ghost Bride",
+    "matched_title": "The Abandoned Prince's Ghost Bride",
+    "url": "https://www.mangaupdates.com/series/cg2tdgd/the-abandoned-prince-s-ghost-bride",
+    "type": "Manhwa",
+    "year": "2026"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/06/19/20260619131513_547789c8bde312a3_9d430941.jpg",
+   "alt_title": "Pengantin Arwah untuk Pangeran yang Terbuang",
+   "genres": [
+    "Drama",
+    "Fantasy",
+    "Romance",
+    "Supernatural"
+   ],
+   "synopsis": "Ketika desanya dilanda kemarau berkepanjangan, Lira yang bisa melihat roh dipilih sebagai pengantin arwah untuk menenangkan jiwa seorang pangeran yang konon mati terasing dari istana. Ia dibawa ke istana musim dingin yang terkunci waktu, tempat Pangeran Caelum berkeliaran sebagai bayangan yang tidak bisa menyentuh dunia. Alih-alih takut, Lira menantangnya dengan perjanjian sederhana. Ia bersedia menjalani ritual pernikahan roh jika Caelum membantu mengakhiri kutukan yang mengikat tanah mereka. Dari sana, mereka membuka lapisan rahasia yang menautkan kemarau, kudeta lama, dan sumpah pengkhianatan yang memenjarakan jiwa sang pangeran.\nSeiring ikatan mereka menguat, Lira belajar menavigasi politik istana roh, sementara Caelum kembali mengingat siapa saja yang menelantarkannya saat hidup. Musuh muncul dari dua sisi, para bangsawan yang ingin menghapus nama Caelum selamanya dan pemburu roh yang mengincar Lira. Untuk memutus kutukan, keduanya harus menyatukan dunia manusia dan arwah melalui upacara pernikahan penuh risiko. Taruhannya bukan hanya tahta yang hilang, tetapi juga kesempatan Caelum untuk hidup kembali atau lenyap sepenuhnya. Pilihan akhir mereka akan menentukan apakah cinta bisa menjadi jembatan antara yang hidup dan yang pergi.",
+   "total_chapters": 38,
+   "missing_chapters": [],
+   "latest": {
+    "n": 38,
+    "u": "?ch=38",
+    "d": "2026-12-17"
+   },
+   "last3": [
+    {
+     "n": 36,
+     "u": "?ch=36",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 37,
+     "u": "?ch=37",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 38,
+     "u": "?ch=38",
      "d": "2026-12-17"
     }
    ],
