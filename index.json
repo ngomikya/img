@@ -1,5 +1,5 @@
 {
- "total": 617,
+ "total": 618,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -31404,6 +31404,56 @@
     {
      "n": 7.5,
      "u": "?ch=7.5",
+     "d": "2026-12-17"
+    }
+   ],
+   "upd": "2026-12-17"
+  },
+  {
+   "slug": "osananajimi-ni-kage-de",
+   "title": "Osananajimi ni Kage de Tsugou no Yoi Otoko Yobawari Sareta Ore wa, Koui o Reset Shite Futsuu ni Seishun o Okuritai",
+   "folder": "komik",
+   "komikup_slug": "osananajimi-ni-kage-de-tsugou-no-yoi-otoko-yobawari-sareta-ore-wa-koui-o-reset-shite-futsuu-ni-seishun-o-okuritai",
+   "mangaupdates": {
+    "series_id": 36861887761,
+    "title": "Osananajimi ni Kage de Tsugou no Yoi Otoko Yobawari Sareta Ore wa, Koui o Reset Shite Futsuu ni Seishun o Okuritai",
+    "matched_title": "Osananajimi ni Kage de Tsugou no Yoi Otoko Yobawari Sareta Ore wa, Koui o Reset Shite Futsuu ni Seishun o Okuritai",
+    "url": "https://www.mangaupdates.com/series/gxmm6mp/osananajimi-ni-kage-de-tsugou-no-yoi-otoko-yobawari-sareta-ore-wa-koui-o-reset-shite-futsuu-ni-seishun-o-okuritai",
+    "type": "Manga",
+    "year": "2026"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/03/15/20260315020120_f74b888477cb7dbf_793a54d4.webp",
+   "alt_title": "Disebut Cowok Serba Guna oleh Teman Masa Kecil, Aku Reset Rasa Sukaku dan Ingin Menjalani Remaja yang Normal",
+   "genres": [
+    "Comedy",
+    "Drama",
+    "Romance",
+    "School life",
+    "Shounen",
+    "Slice of Life"
+   ],
+   "synopsis": "Sejak kecil, sang tokoh utama selalu jadi penopang diam-diam untuk teman masa kecilnya: jadi alarm berjalan, tukang catat, hingga pemadam kebakaran sosial. Sampai suatu hari ia mendengar sendiri label tak enak yang disematkan padanya sebagai cowok serba guna. Tersadar bahwa rasa sukanya membuat ia mengorbankan diri, ia memutuskan untuk me-reset semua kebaikan yang selama ini mengikatnya dan menata ulang batasan pribadi.\nMulai saat itu, ia fokus ke hari-hari sekolah yang wajar: belajar, klub, nongkrong sehat, dan relasi yang setara. Keputusan itu bikin lingkaran sosialnya berubah; ia bertemu orang-orang yang menghargai usahanya tanpa modus. Di sisi lain, teman masa kecilnya gelisah melihat jarak yang tercipta dan dipaksa bercermin pada sikapnya. Cerita bergulir lewat momen slice-of-life, humor cerdas, dan ketegangan manis yang menguji apakah hubungan lama bisa tumbuh ulang dengan fondasi yang lebih sehat.",
+   "total_chapters": 28,
+   "missing_chapters": [],
+   "latest": {
+    "n": 10.2,
+    "u": "?ch=10.2",
+    "d": "2026-12-17"
+   },
+   "last3": [
+    {
+     "n": 9.4,
+     "u": "?ch=9.4",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 10.1,
+     "u": "?ch=10.1",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 10.2,
+     "u": "?ch=10.2",
      "d": "2026-12-17"
     }
    ],
