@@ -1,5 +1,5 @@
 {
- "total": 2315,
+ "total": 2316,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -111893,6 +111893,54 @@
     {
      "n": 102,
      "u": "?ch=102",
+     "d": "2026-12-17"
+    }
+   ],
+   "upd": "2026-12-17"
+  },
+  {
+   "slug": "komi-san-wa-komyushou",
+   "title": "Komi-san wa Komyushou Desu",
+   "folder": "komik3",
+   "komikup_slug": "komi-san-wa-komyushou-desu",
+   "mangaupdates": {
+    "series_id": 76377197465,
+    "title": "Komi-san wa Komyushou desu.",
+    "matched_title": "Komi-san wa Komyushou Desu",
+    "url": "https://www.mangaupdates.com/series/z350eqh/komi-san-wa-komyushou-desu",
+    "type": "Manga",
+    "year": "2016"
+   },
+   "cover": "https://thumbnail.komiku.org/uploads/manga/komi-san-wa-komyushou-desu/manga_thumbnail-Komik-Komi-san-wa-Komyushou-Desu.jpg",
+   "alt_title": "Komi Tidak Bisa Berkomunikasi",
+   "genres": [
+    "Comedy",
+    "Romance",
+    "School life",
+    "Shounen"
+   ],
+   "synopsis": "Komi-san wa Komyushou Desu menceritakan tentang Shouko Komi, seorang siswi SMA yang sangat populer karena penampilannya yang cantik dan kesan elegan yang dia pancarkan. Namun, sedikit orang yang tahu bahwa Komi-san memiliki kesulitan luar biasa dalam berkomunikasi dengan orang lain akibat gangguan komunikasi sosial. Untuk mencapai tujuan pribadinya yaitu mendapatkan seratus teman, dia harus berjuang melewati batasan dirinya dan belajar cara berinteraksi dengan orang di sekitarnya.\n\nCerita ini mengikuti perjalanan Komi-san bersama Tadano Hitohito, teman sekelasnya yang baik hati dan perhatian yang berusaha membantu Komi-san untuk membuka diri dan mengatasi rasa gugup serta kebisuan dalam berbicara. Melalui berbagai momen lucu dan mengharukan, keduanya membangun persahabatan dan memperlihatkan pentingnya memahami serta menerima kekurangan diri sendiri maupun orang lain.",
+   "total_chapters": 502,
+   "missing_chapters": [],
+   "latest": {
+    "n": 501,
+    "u": "?ch=501",
+    "d": "2026-12-17"
+   },
+   "last3": [
+    {
+     "n": 499,
+     "u": "?ch=499",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 500,
+     "u": "?ch=500",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 501,
+     "u": "?ch=501",
      "d": "2026-12-17"
     }
    ],
