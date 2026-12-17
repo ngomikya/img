@@ -1,5 +1,5 @@
 {
- "total": 3074,
+ "total": 3075,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -148455,6 +148455,41 @@
     {
      "n": 1,
      "u": "?ch=1",
+     "d": "2026-12-17"
+    }
+   ],
+   "upd": "2026-12-17"
+  },
+  {
+   "slug": "backlight-inazuma-katsura",
+   "title": "Backlight (INAZUMA Katsura)",
+   "folder": "komik4",
+   "komikup_slug": "backlight-inazuma-katsura",
+   "mangaupdates": {
+    "series_id": 29267390652,
+    "title": "Backlight (INAZUMA Katsura)",
+    "matched_title": "Backlight (INAZUMA Katsura)",
+    "url": "https://www.mangaupdates.com/series/dg11r5o/backlight-inazuma-katsura",
+    "type": "Manga",
+    "year": "2019"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/11/20/20261120014546_2b4e9da7f904cd71_e2ff87d9.jpg",
+   "alt_title": "Cahaya Latar",
+   "genres": [
+    "Shounen"
+   ],
+   "synopsis": "Belum ada isi.\n\nBelum ada isi.",
+   "total_chapters": 1,
+   "missing_chapters": [],
+   "latest": {
+    "n": 78,
+    "u": "?ch=78",
+    "d": "2026-12-17"
+   },
+   "last3": [
+    {
+     "n": 78,
+     "u": "?ch=78",
      "d": "2026-12-17"
     }
    ],
