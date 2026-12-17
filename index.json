@@ -1,5 +1,5 @@
 {
- "total": 714,
+ "total": 715,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -36153,6 +36153,53 @@
     {
      "n": 70,
      "u": "?ch=70",
+     "d": "2026-12-17"
+    }
+   ],
+   "upd": "2026-12-17"
+  },
+  {
+   "slug": "hitojichi-zuma-ha-rikon",
+   "title": "Hitojichi Zuma ha Rikon Shitai",
+   "folder": "komik",
+   "komikup_slug": "hitojichi-zuma-ha-rikon-shitai",
+   "mangaupdates": {
+    "series_id": 51416582614,
+    "title": "Hitojichi Tsuma wa Rikon Shitai",
+    "matched_title": "Hitojichi Zuma ha Rikon Shitai",
+    "url": "https://www.mangaupdates.com/series/nmc3t1y/hitojichi-tsuma-wa-rikon-shitai",
+    "type": "Manga",
+    "year": "2026"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/11/29/20261129020018_4a48a2eb4892bf6f_1c6caa7c.webp",
+   "alt_title": "Istri Sandera Ingin Bercerai",
+   "genres": [
+    "Fantasy",
+    "Josei",
+    "Romance"
+   ],
+   "synopsis": "Seorang perempuan mendapati dirinya terjebak dalam pernikahan yang tidak pernah benar-benar ia inginkan. Karena keadaan tertentu, ia menjadi seperti sandera dalam hubungan tersebut dan harus menghadapi tekanan, rahasia, serta batasan yang membuatnya sulit mengambil keputusan sendiri. Di tengah situasi yang semakin rumit, perceraian menjadi satu-satunya jalan untuk merebut kembali kebebasannya.\n\nNamun, keinginannya untuk berpisah tidak berjalan mudah. Hubungan dengan sang suami, campur tangan orang-orang di sekitar mereka, dan masa lalu yang belum terselesaikan membuat setiap langkah terasa penuh risiko. Ia pun harus mencari cara untuk keluar dari pernikahan itu sambil memahami perasaannya sendiri dan konsekuensi dari pilihan yang akan diambil.",
+   "total_chapters": 28,
+   "missing_chapters": [],
+   "latest": {
+    "n": 28,
+    "u": "?ch=28",
+    "d": "2026-12-17"
+   },
+   "last3": [
+    {
+     "n": 26,
+     "u": "?ch=26",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 27,
+     "u": "?ch=27",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 28,
+     "u": "?ch=28",
      "d": "2026-12-17"
     }
    ],
