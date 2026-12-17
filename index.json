@@ -1,5 +1,5 @@
 {
- "total": 3042,
+ "total": 3043,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -146864,6 +146864,55 @@
     {
      "n": 87,
      "u": "?ch=87",
+     "d": "2026-12-17"
+    }
+   ],
+   "upd": "2026-12-17"
+  },
+  {
+   "slug": "reborn-enemy-prince",
+   "title": "Reborn as the Enemy Prince",
+   "folder": "komik4",
+   "komikup_slug": "reborn-as-the-enemy-prince",
+   "mangaupdates": {
+    "series_id": 48095731462,
+    "title": "Reborn as the Enemy Prince",
+    "matched_title": "Reborn as the Enemy Prince",
+    "url": "https://www.mangaupdates.com/series/m3eyfwm/reborn-as-the-enemy-prince",
+    "type": "Manhwa",
+    "year": "2023"
+   },
+   "cover": "https://thumbnail.komiku.org/uploads/manga/reborn-as-the-enemy-prince/manga_thumbnail-Head-Reborn-as-the-Enemy-Prince.jpg",
+   "alt_title": "Terlahir Kembali sebagai Pangeran Musuh",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Comedy",
+    "Fantasy",
+    "Mystery"
+   ],
+   "synopsis": "Cerita ini mengisahkan tentang seorang pemuda yang bereinkarnasi menjadi pangeran dari kerajaan musuh setelah kematiannya. Dalam kehidupan barunya, dia harus menghadapi konflik internal dan eksternal yang kompleks, termasuk intrik politik dan persaingan keluarga kerajaan. Meski begitu, dia bertekad untuk menggunakan pengetahuan masa lalunya demi menyelamatkan kerajaan dan mengubah nasibnya.\n\nDengan kecerdasan dan kemampuannya yang unik, pangeran ini berusaha membangun aliansi baru sambil mempertahankan identitas rahasianya. Perjalanan penuh liku ini membuatnya memahami arti kekuasaan, pengkhianatan, dan kepercayaan di dunia yang penuh ambisi dan bahaya. Kisah ini menyajikan perpaduan antara drama kerajaan, aksi, dan perjuangan pribadi yang mendalam.",
+   "total_chapters": 127,
+   "missing_chapters": [],
+   "latest": {
+    "n": 128,
+    "u": "?ch=128",
+    "d": "2026-12-17"
+   },
+   "last3": [
+    {
+     "n": 126,
+     "u": "?ch=126",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 127,
+     "u": "?ch=127",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 128,
+     "u": "?ch=128",
      "d": "2026-12-17"
     }
    ],
