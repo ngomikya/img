@@ -1,5 +1,5 @@
 {
- "total": 4580,
+ "total": 4581,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -221107,6 +221107,55 @@
     }
    ],
    "upd": "2026-12-18"
+  },
+  {
+   "slug": "seitokai-ni-mo-ana",
+   "title": "Seitokai ni mo Ana wa Aru!",
+   "folder": "komik4",
+   "komikup_slug": "seitokai-ni-mo-ana-wa-aru",
+   "mangaupdates": {
+    "series_id": 10968548260,
+    "title": "Seitokai ni mo Ana wa Aru!",
+    "matched_title": "Seitokai ni mo Ana wa Aru!",
+    "url": "https://www.mangaupdates.com/series/51ee204/seitokai-ni-mo-ana-wa-aru",
+    "type": "Manga",
+    "year": "2022"
+   },
+   "cover": "https://thumbnail.komiku.org/img/upload/seitokai_ni_mo_ana_wa_aru_/img_68bffa21405f26.91111875.jpg",
+   "alt_title": "Bahkan Dewan Siswa Pun Memiliki Celah",
+   "genres": [
+    "Comedy",
+    "Ecchi",
+    "School life",
+    "Shounen",
+    "Slice of Life"
+   ],
+   "synopsis": "Komik ini mengangkat kisah sebuah dewan siswa di sekolah menengah yang tampak sempurna dan terorganisir dengan baik. Namun, di balik kemewahan dan kekuasaan yang mereka pegang, tersimpan berbagai konflik dan rahasia yang membuat hubungan antar anggota menjadi penuh teka-teki dan ketegangan. Tokoh utama berusaha mengungkap sisi gelap di balik kepemimpinan yang tampak ideal tersebut.\n\nDalam perjalanan cerita, pembaca diajak menelusuri bagaimana para anggota dewan siswa berjuang menghadapi tekanan internal dan eksternal sembari mempertahankan reputasi mereka. Cerita ini menampilkan dinamika emosi, intrik, dan bagaimana setiap karakter tumbuh dan berubah melalui pengalaman unik mereka di lingkungan sekolah yang penuh tantangan tersebut.",
+   "total_chapters": 3,
+   "missing_chapters": [],
+   "latest": {
+    "n": 3,
+    "u": "?ch=3",
+    "d": "2026-12-17"
+   },
+   "last3": [
+    {
+     "n": 1,
+     "u": "?ch=1",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 2,
+     "u": "?ch=2",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 3,
+     "u": "?ch=3",
+     "d": "2026-12-17"
+    }
+   ],
+   "upd": "2026-12-17"
   }
  ]
 }
