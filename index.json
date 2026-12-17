@@ -1,5 +1,5 @@
 {
- "total": 3040,
+ "total": 3041,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -146768,6 +146768,53 @@
     {
      "n": 87,
      "u": "?ch=87",
+     "d": "2026-12-17"
+    }
+   ],
+   "upd": "2026-12-17"
+  },
+  {
+   "slug": "strongest-anti",
+   "title": "Strongest Anti M.E.T.A",
+   "folder": "komik4",
+   "komikup_slug": "strongest-anti-m-e-t-a",
+   "mangaupdates": {
+    "series_id": 63183754671,
+    "title": "Zui Qiang Fan Taolu Xitong",
+    "matched_title": "Strongest Anti M.E.T.A.",
+    "url": "https://www.mangaupdates.com/series/t0xz54f/zui-qiang-fan-taolu-xitong",
+    "type": "Manhua",
+    "year": "2017"
+   },
+   "cover": "https://thumbnail.komiku.org/uploads/manga/strongest-anti-m-e-t-a/manga_thumbnail-Komik-Strongest-Anti-META.jpeg",
+   "alt_title": "Anti M.E.T.A Terkuat",
+   "genres": [
+    "Adventure",
+    "Fantasy",
+    "Martial Arts"
+   ],
+   "synopsis": "Komik ini mengisahkan petualangan seorang pahlawan yang memiliki kemampuan luar biasa dalam menghadapi berbagai ancaman teknologi dan kecerdasan buatan yang merusak tatanan masyarakat. Dengan semangat pantang menyerah, ia berjuang melawan bahaya yang kian berkembang, berupaya melindungi umat manusia dari dominasi M.E.T.A yang mengancam kebebasan dan kehidupan umum.\n\nSepanjang perjalanan, pahlawan ini tidak hanya berhadapan dengan musuh yang kuat secara fisik, namun juga menghadapi konflik batin dan tantangan moral tentang penggunaan kekuatan dan teknologi. Dengan strategi cerdas dan keberanian, cerita ini menyajikan perjuangan antara kebaikan dan kejahatan di era digital yang semakin kompleks.",
+   "total_chapters": 653,
+   "missing_chapters": [],
+   "latest": {
+    "n": 647,
+    "u": "?ch=647",
+    "d": "2026-12-17"
+   },
+   "last3": [
+    {
+     "n": 634.98,
+     "u": "?ch=634.98",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 634.99,
+     "u": "?ch=634.99",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 647,
+     "u": "?ch=647",
      "d": "2026-12-17"
     }
    ],
