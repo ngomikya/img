@@ -1,5 +1,5 @@
 {
- "total": 710,
+ "total": 711,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -35959,6 +35959,54 @@
     {
      "n": 81,
      "u": "?ch=81",
+     "d": "2026-12-17"
+    }
+   ],
+   "upd": "2026-12-17"
+  },
+  {
+   "slug": "unlimited-bacteria-magician",
+   "title": "Unlimited Bacteria Magician",
+   "folder": "komik",
+   "komikup_slug": "unlimited-bacteria-magician",
+   "mangaupdates": {
+    "series_id": 44716082142,
+    "title": "The Unlimited Bacteriomancer",
+    "matched_title": "Unlimited Bacteria Magician",
+    "url": "https://www.mangaupdates.com/series/kjistsu/the-unlimited-bacteriomancer",
+    "type": "Manhwa",
+    "year": "2026"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/09/06/20260906011507_dd7bb6a58e361b65_da465b9c.webp",
+   "alt_title": "Penyihir Bakteri Tanpa Batas",
+   "genres": [
+    "Action",
+    "Comedy",
+    "Fantasy",
+    "Shounen"
+   ],
+   "synopsis": "Seorang pemuda yang diremehkan karena memiliki kemampuan sihir berbasis bakteri menemukan bahwa kekuatannya jauh lebih fleksibel daripada yang dibayangkan. Dengan memanfaatkan mikroorganisme untuk mengurai racun, mempercepat penyembuhan, mengubah kondisi lingkungan, hingga mengganggu sihir lawan, ia mulai membuka potensi yang tidak pernah dipahami oleh para penyihir konvensional.\n\nDalam perjalanannya, ia harus menghadapi prasangka, eksperimen berbahaya, dan pihak-pihak yang ingin menguasai kekuatan unik tersebut. Sambil mempelajari batas kemampuan tubuh dan sihirnya, sang tokoh utama perlahan membuktikan bahwa kekuatan yang dianggap menjijikkan justru bisa menjadi kunci untuk mengubah tatanan dunia sihir.",
+   "total_chapters": 22,
+   "missing_chapters": [],
+   "latest": {
+    "n": 22,
+    "u": "?ch=22",
+    "d": "2026-12-17"
+   },
+   "last3": [
+    {
+     "n": 20,
+     "u": "?ch=20",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 21,
+     "u": "?ch=21",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 22,
+     "u": "?ch=22",
      "d": "2026-12-17"
     }
    ],
