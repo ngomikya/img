@@ -1,5 +1,5 @@
 {
- "total": 661,
+ "total": 662,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -33522,6 +33522,52 @@
     {
      "n": 14.1,
      "u": "?ch=14.1",
+     "d": "2026-12-17"
+    }
+   ],
+   "upd": "2026-12-17"
+  },
+  {
+   "slug": "magical-realm-shopkeeper",
+   "title": "Magical Realm Shopkeeper",
+   "folder": "komik",
+   "komikup_slug": "magical-realm-shopkeeper",
+   "mangaupdates": {
+    "series_id": 14780617430,
+    "title": "Night Shift in Another World",
+    "matched_title": "Magical Realm Shopkeeper",
+    "url": "https://www.mangaupdates.com/series/6sfzxee/night-shift-in-another-world",
+    "type": "Manhwa",
+    "year": "2024"
+   },
+   "cover": "https://thumbnail.komiku.org/uploads/manga/magical-realm-shopkeeper/manga_thumbnail-A2-Magical-Realm-Shopkeeper.jpg",
+   "alt_title": "Pemilik Toko Dunia Ajaib",
+   "genres": [
+    "Fantasy",
+    "Shounen"
+   ],
+   "synopsis": "Di dunia di mana sihir dan makhluk fantastis menjadi bagian dari kehidupan sehari-hari, seorang pemuda biasa menemukan dirinya menjadi pemilik toko ajaib yang penuh barang-barang langka dan berharga. Dengan tekad yang kuat dan kecerdasan, dia mulai membangun bisnisnya sambil menghadapi berbagai tantangan dari makhluk misterius dan pesaing yang ingin menguasai pasar sihir.\n\nPerjalanan sang pemuda tidak hanya tentang menjual barang, tetapi juga mengungkap rahasia dunia magis di sekitarnya. Perlahan-lahan, ia belajar tentang kekuatan persahabatan, kepercayaan, dan arti sebenarnya dari keberanian dalam menjalankan toko di dunia penuh keajaiban ini.",
+   "total_chapters": 124,
+   "missing_chapters": [],
+   "latest": {
+    "n": 128,
+    "u": "?ch=128",
+    "d": "2026-12-17"
+   },
+   "last3": [
+    {
+     "n": 126,
+     "u": "?ch=126",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 127,
+     "u": "?ch=127",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 128,
+     "u": "?ch=128",
      "d": "2026-12-17"
     }
    ],
