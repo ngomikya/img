@@ -1,5 +1,5 @@
 {
- "total": 721,
+ "total": 722,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -36491,6 +36491,56 @@
     {
      "n": 28,
      "u": "?ch=28",
+     "d": "2026-12-17"
+    }
+   ],
+   "upd": "2026-12-17"
+  },
+  {
+   "slug": "butcher-blade-pierces-all",
+   "title": "The Butcher Blade That Pierces All Realms",
+   "folder": "komik",
+   "komikup_slug": "the-butcher-blade-that-pierces-all-realms",
+   "mangaupdates": {
+    "series_id": 11263380232,
+    "title": "The Butcher of All Realms",
+    "matched_title": "The Butcher Blade That Pierces All Realms",
+    "url": "https://www.mangaupdates.com/series/569xbt4/the-butcher-of-all-realms",
+    "type": "Manhua",
+    "year": "2025"
+   },
+   "cover": "https://thumbnail.komiku.org/img/upload/the_butcher_blade_that_pierces_all_realms/img_68907601226860.88849701.png",
+   "alt_title": "Pedang Jagal yang Menembus Semua Alam",
+   "genres": [
+    "Action",
+    "Drama",
+    "Fantasy",
+    "Mature",
+    "Psychological",
+    "Seinen"
+   ],
+   "synopsis": "Cerita ini mengikuti perjalanan seorang pendekar muda yang menemukan pedang legendaris dikenal sebagai Pedang Jagal. Pedang ini memiliki kekuatan luar biasa yang mampu menembus batas dimensi dan melumpuhkan musuh di berbagai alam. Dalam pencariannya memahami asal usul senjata tersebut, ia harus menghadapi berbagai ancaman dari dunia lain yang mengincar kekuatan pedang tersebut.\n\nDi tengah perjalanan, sang pendekar bertemu sekutu dan musuh yang mempengaruhi jalan hidupnya. Ia harus memutuskan ke mana loyalitasnya dan bagaimana memanfaatkan Pedang Jagal demi kebaikan atau kehancuran. Konflik antar dimensi pun membawa petualangan yang memikat, menguji keberanian dan tekadnya menghadapi takdir yang telah disiapkan bagi dirinya.",
+   "total_chapters": 64,
+   "missing_chapters": [],
+   "latest": {
+    "n": 64,
+    "u": "?ch=64",
+    "d": "2026-12-17"
+   },
+   "last3": [
+    {
+     "n": 62,
+     "u": "?ch=62",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 63,
+     "u": "?ch=63",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 64,
+     "u": "?ch=64",
      "d": "2026-12-17"
     }
    ],
