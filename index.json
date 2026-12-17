@@ -1,5 +1,5 @@
 {
- "total": 639,
+ "total": 640,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -32456,6 +32456,54 @@
     {
      "n": 83,
      "u": "?ch=83",
+     "d": "2026-12-17"
+    }
+   ],
+   "upd": "2026-12-17"
+  },
+  {
+   "slug": "albus-changes-world",
+   "title": "Albus Changes the World",
+   "folder": "komik",
+   "komikup_slug": "albus-changes-the-world",
+   "mangaupdates": {
+    "series_id": 64421665345,
+    "title": "Kaiten no Albus",
+    "matched_title": "Albus Changes the World",
+    "url": "https://www.mangaupdates.com/series/tlezv41/kaiten-no-albus",
+    "type": "Manga",
+    "year": "2024"
+   },
+   "cover": "https://thumbnail.komiku.org/img/upload/albus_changes_the_world/img_682d9c56f29cb7.11670516.jpg",
+   "alt_title": "Albus Mengubah Dunia",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy",
+    "Shounen"
+   ],
+   "synopsis": "Albus adalah seorang pemuda dengan kemampuan luar biasa yang bertekad mengubah dunia melalui inovasi dan keberanian. Dalam perjalanannya, ia menghadapi berbagai tantangan mulai dari konflik pribadi hingga perjuangan melawan sistem yang korup.\n\nMelalui interaksi dengan beragam karakter dan situasi kompleks, Albus belajar tentang kekuatan harapan dan pentingnya kerja sama untuk menciptakan perubahan nyata. Komik ini menyajikan kisah inspiratif tentang bagaimana seorang individu bisa membawa dampak besar bagi masyarakat luas.",
+   "total_chapters": 110,
+   "missing_chapters": [],
+   "latest": {
+    "n": 110,
+    "u": "?ch=110",
+    "d": "2026-12-17"
+   },
+   "last3": [
+    {
+     "n": 108,
+     "u": "?ch=108",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 109,
+     "u": "?ch=109",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 110,
+     "u": "?ch=110",
      "d": "2026-12-17"
     }
    ],
