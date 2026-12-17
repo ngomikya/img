@@ -1,5 +1,5 @@
 {
- "total": 662,
+ "total": 663,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -33568,6 +33568,52 @@
     {
      "n": 128,
      "u": "?ch=128",
+     "d": "2026-12-17"
+    }
+   ],
+   "upd": "2026-12-17"
+  },
+  {
+   "slug": "faked-pregnancy-husband-returned",
+   "title": "I Faked a Pregnancy, but My Husband Returned",
+   "folder": "komik",
+   "komikup_slug": "i-faked-a-pregnancy-but-my-husband-returned",
+   "mangaupdates": {
+    "series_id": 75076878203,
+    "title": "My Fake Pregnancy Brought My Husband Back",
+    "matched_title": "I Faked a Pregnancy, but My Husband Returned",
+    "url": "https://www.mangaupdates.com/series/yhmu1yz/my-fake-pregnancy-brought-my-husband-back",
+    "type": "Manhwa",
+    "year": "2026"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/04/15/20260415161618_c9345bf64aad2f79_b8905f44.jpg",
+   "alt_title": "Aku Berpura-pura Hamil, Tapi Suamiku Kembali",
+   "genres": [
+    "Fantasy",
+    "Romance"
+   ],
+   "synopsis": "Raina sudah siap menutup bab pernikahannya yang dingin. Dengan dukungan sahabat dan sedikit nekat, ia memalsukan kehamilan agar keluarganya berhenti menekannya dan agar proses cerai berjalan mulus. Rencana terasa mulus sampai notifikasi tak terduga muncul: Davin, suami yang lama tak pulang dan nyaris ghosting, tiba-tiba kembali dengan wajah seolah tidak pernah pergi, menuntut perannya sebagai calon ayah.\nDipaksa menjalani rutinitas pura-pura harmonis, keduanya memutar otak agar kebohongan tetap terlihat rapi di mata keluarga, media, dan kolega. Di balik agenda pribadi, luka lama ikut terangkat: gaslighting ringan dari mertua, ambisi perusahaan yang toxic, serta rahasia yang membuat mereka berjarak sejak awal. Saat chemistry lama perlahan bangkit, Raina harus memilih antara jujur dan kemungkinan runtuhnya reputasi, atau lanjut membohongi semua orang dan kehilangan dirinya sendiri.",
+   "total_chapters": 48,
+   "missing_chapters": [],
+   "latest": {
+    "n": 48,
+    "u": "?ch=48",
+    "d": "2026-12-17"
+   },
+   "last3": [
+    {
+     "n": 46,
+     "u": "?ch=46",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 47,
+     "u": "?ch=47",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 48,
+     "u": "?ch=48",
      "d": "2026-12-17"
     }
    ],
