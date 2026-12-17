@@ -1,5 +1,5 @@
 {
- "total": 3039,
+ "total": 3040,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -146721,6 +146721,53 @@
     {
      "n": 7.1,
      "u": "?ch=7.1",
+     "d": "2026-12-17"
+    }
+   ],
+   "upd": "2026-12-17"
+  },
+  {
+   "slug": "umareta-chokugo-ni-suterareta",
+   "title": "Umareta Chokugo ni Suterareta kedo, Zensei ga Taikensha datta node Yoyuu de Ikitemasu",
+   "folder": "komik4",
+   "komikup_slug": "umareta-chokugo-ni-suterareta-kedo-zensei-ga-taikensha-datta-node-yoyuu-de-ikitemasu",
+   "mangaupdates": {
+    "series_id": 12309905603,
+    "title": "Umareta Chokugo ni Suterareta kedo, Zensei ga Taikensha datta node Yoyuu de Ikitemasu",
+    "matched_title": "Umareta Chokugo ni Suterareta kedo, Zensei ga Taikensha datta node Yoyuu de Ikitemasu",
+    "url": "https://www.mangaupdates.com/series/5nkzzyb/umareta-chokugo-ni-suterareta-kedo-zensei-ga-taikensha-datta-node-yoyuu-de-ikitemasu",
+    "type": "Manga",
+    "year": "2022"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/11/20/20261120014606_913a0a3036a5b19c_680ac748.jpg",
+   "alt_title": "Dibuang Sesaat Setelah Lahir, tetapi Karena Kehidupan Sebelumnya Penuh Pengalaman, Aku Bisa Hidup dengan Santai",
+   "genres": [
+    "Adventure",
+    "Comedy",
+    "Fantasy"
+   ],
+   "synopsis": "Sesaat setelah dilahirkan, sang tokoh utama dibuang oleh keluarganya dan harus menghadapi dunia tanpa perlindungan. Namun, ia segera menyadari bahwa dirinya memiliki ingatan dari kehidupan sebelumnya. Berbekal pengalaman, pengetahuan, dan ketenangan yang tidak biasa untuk seorang bayi, ia berusaha bertahan hidup sambil mencari tempat yang benar-benar bisa disebut rumah.\n\nAlih-alih meratapi nasib, ia memanfaatkan kemampuan dan wawasan dari kehidupan terdahulu untuk menghadapi berbagai masalah dengan cara yang cerdas. Dalam perjalanannya, ia bertemu orang-orang baru, menemukan rahasia tentang kelahirannya, dan perlahan membangun kehidupan yang jauh lebih nyaman daripada yang pernah dibayangkan. Meski dunia penuh konflik dan kejutan, ia tetap melangkah dengan santai karena selalu punya rencana cadangan.",
+   "total_chapters": 91,
+   "missing_chapters": [],
+   "latest": {
+    "n": 87,
+    "u": "?ch=87",
+    "d": "2026-12-17"
+   },
+   "last3": [
+    {
+     "n": 85,
+     "u": "?ch=85",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 86,
+     "u": "?ch=86",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 87,
+     "u": "?ch=87",
      "d": "2026-12-17"
     }
    ],
