@@ -1,5 +1,5 @@
 {
- "total": 3036,
+ "total": 3037,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -146576,6 +146576,55 @@
     {
      "n": 123,
      "u": "?ch=123",
+     "d": "2026-12-17"
+    }
+   ],
+   "upd": "2026-12-17"
+  },
+  {
+   "slug": "global-beast-tamer-can",
+   "title": "Global Beast Tamer: I Can See the Path of Evolution",
+   "folder": "komik4",
+   "komikup_slug": "global-beast-tamer-i-can-see-the-path-of-evolution",
+   "mangaupdates": {
+    "series_id": 54442497397,
+    "title": "Global Beast Tamer: I Can See Evolution Paths",
+    "matched_title": "Global Beast Tamer: I Can See the Path of Evolution",
+    "url": "https://www.mangaupdates.com/series/p0dnnud/global-beast-tamer-i-can-see-evolution-paths",
+    "type": "Manhua",
+    "year": "2024"
+   },
+   "cover": "https://thumbnail.komiku.org/uploads/manga/global-beast-tamer-i-can-see-the-path-of-evolution/manga_thumbnail-A2-Global-Beast-Tamer-I-Can-See-the-Path-of-Evolution.png",
+   "alt_title": "Penjinak Binatang Global: Aku Bisa Melihat Jejak Evolusi",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Drama",
+    "Fantasy",
+    "Martial Arts"
+   ],
+   "synopsis": "Cerita ini mengikuti perjalanan seorang pria yang tiba-tiba mendapatkan kemampuan unik untuk melihat dan memahami jalur evolusi makhluk di sekitarnya. Dengan kekuatan ini, dia berusaha memanfaatkan bakatnya untuk menjinakkan berbagai jenis binatang yang sebelumnya dianggap mustahil untuk dikendalikan.\n\nSeiring waktu, ia menghadapi berbagai tantangan dan musuh yang mencoba memanfaatkan atau menghentikannya. Melalui perjalanan ini, dia tidak hanya belajar tentang evolusi dan hubungan antara manusia dan makhluk lain, tetapi juga menemukan makna sebenarnya dari kekuatan dan tanggung jawab yang dimilikinya.",
+   "total_chapters": 85,
+   "missing_chapters": [],
+   "latest": {
+    "n": 85,
+    "u": "?ch=85",
+    "d": "2026-12-17"
+   },
+   "last3": [
+    {
+     "n": 83,
+     "u": "?ch=83",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 84,
+     "u": "?ch=84",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 85,
+     "u": "?ch=85",
      "d": "2026-12-17"
     }
    ],
