@@ -1,5 +1,5 @@
 {
- "total": 2323,
+ "total": 2324,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -112288,6 +112288,46 @@
     {
      "n": 98,
      "u": "?ch=98",
+     "d": "2026-12-17"
+    }
+   ],
+   "upd": "2026-12-17"
+  },
+  {
+   "slug": "fushi-tantei-reidou-momiji",
+   "title": "Fushi Tantei: Reidou Momiji",
+   "folder": "komik3",
+   "komikup_slug": "fushi-tantei-reidou-momiji",
+   "mangaupdates": {
+    "series_id": 77089894911,
+    "title": "Fushi Tantei: Reidou Momiji",
+    "matched_title": "Fushi Tantei: Reidou Momiji",
+    "url": "https://www.mangaupdates.com/series/zexbzlr/fushi-tantei-reidou-momiji",
+    "type": "Manga",
+    "year": "2026"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/11/24/20261124103008_0e9d3058d36bda66_35cf932c.jpg",
+   "alt_title": "Detektif Abadi: Reidou Momiji",
+   "genres": [
+    "Mystery"
+   ],
+   "synopsis": "Reidou Momiji adalah detektif misterius yang memiliki kemampuan untuk terus hidup melampaui batas manusia biasa. Dengan pengalaman dan naluri investigasi yang tidak biasa, ia menangani berbagai kasus yang dipenuhi teka-teki, kematian janggal, serta fenomena yang sulit dijelaskan secara logis.\n\nSetiap penyelidikan membawa Momiji berhadapan dengan pelaku yang menyembunyikan motif, saksi yang tidak bisa dipercaya, dan rahasia yang perlahan mengungkap sisi gelap manusia. Di balik keabadiannya, tersimpan pertanyaan besar tentang identitas, waktu, dan alasan dirinya tetap bertahan, menjadikan setiap kasus bukan hanya perjalanan mencari kebenaran, tetapi juga pencarian makna hidup.",
+   "total_chapters": 2,
+   "missing_chapters": [],
+   "latest": {
+    "n": 2,
+    "u": "?ch=2",
+    "d": "2026-12-17"
+   },
+   "last3": [
+    {
+     "n": 1,
+     "u": "?ch=1",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 2,
+     "u": "?ch=2",
      "d": "2026-12-17"
     }
    ],
