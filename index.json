@@ -1,5 +1,5 @@
 {
- "total": 607,
+ "total": 608,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -30916,6 +30916,54 @@
     {
      "n": 72,
      "u": "?ch=72",
+     "d": "2026-12-17"
+    }
+   ],
+   "upd": "2026-12-17"
+  },
+  {
+   "slug": "after-rebirth-used-mirror",
+   "title": "After Rebirth, I Used Mirror Reversal For Vengeance",
+   "folder": "komik",
+   "komikup_slug": "after-rebirth-i-used-mirror-reversal-for-vengeance",
+   "mangaupdates": {
+    "series_id": 23263993746,
+    "title": "Mirror World: God-Tier Revenge",
+    "matched_title": "After Rebirth, I Used Mirror Reversal For Vengeance",
+    "url": "https://www.mangaupdates.com/series/aoqs4gi/mirror-world-god-tier-revenge",
+    "type": "Manhua",
+    "year": "2025"
+   },
+   "cover": "https://thumbnail.komiku.org/img/upload/after_rebirth__i_used_mirror_reversal_for_vengeance/img_687e0296387e32.82779728.jpg",
+   "alt_title": "Setelah Reinkarnasi Aku Menggunakan Pembalikan Cermin untuk Balas Dendam",
+   "genres": [
+    "Action",
+    "Drama",
+    "Fantasy",
+    "Shounen"
+   ],
+   "synopsis": "Setelah mengalami kematian yang tragis, tokoh utama terlahir kembali dengan pengetahuan dan kekuatan baru yang tidak dimilikinya sebelumnya. Dengan kemampuan unik menggunakan cermin pembalikan, ia mulai merancang balas dendam terhadap orang-orang yang dulu menyakitinya.\n\nDalam perjalanannya, dia menghadapi berbagai rintangan dan musuh yang menghalanginya, tetapi dengan strategi dan kecerdikannya, ia terus maju untuk mendapatkan keadilan dan mengubah nasibnya yang kelam menjadi masa depan yang cerah.",
+   "total_chapters": 67,
+   "missing_chapters": [],
+   "latest": {
+    "n": 66,
+    "u": "?ch=66",
+    "d": "2026-12-17"
+   },
+   "last3": [
+    {
+     "n": 64,
+     "u": "?ch=64",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 65,
+     "u": "?ch=65",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 66,
+     "u": "?ch=66",
      "d": "2026-12-17"
     }
    ],
