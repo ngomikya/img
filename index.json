@@ -1,5 +1,5 @@
 {
- "total": 3045,
+ "total": 3046,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -147021,6 +147021,54 @@
     {
      "n": 89,
      "u": "?ch=89",
+     "d": "2026-12-17"
+    }
+   ],
+   "upd": "2026-12-17"
+  },
+  {
+   "slug": "overlord-insects",
+   "title": "Overlord of Insects",
+   "folder": "komik4",
+   "komikup_slug": "overlord-of-insects",
+   "mangaupdates": {
+    "series_id": 70102723810,
+    "title": "Zerg Ruler: I Command the Scourge",
+    "matched_title": "Overlord of Insects",
+    "url": "https://www.mangaupdates.com/series/w7dcnvm/zerg-ruler-i-command-the-scourge",
+    "type": "Manhua",
+    "year": "2024"
+   },
+   "cover": "https://thumbnail.komiku.org/uploads/manga/overlord-of-insects/manga_thumbnail-A2-Overlord-of-Insects.jpg",
+   "alt_title": "Penguasa Serangga",
+   "genres": [
+    "Action",
+    "Fantasy",
+    "Monsters",
+    "Supernatural"
+   ],
+   "synopsis": "Di dunia yang penuh dengan makhluk magis dan kekuatan dahsyat, seorang pemuda bernama Kael menemukan dirinya diberikan kekuasaan luar biasa atas serangga. Dengan kemampuan unik ini, ia harus menghadapi berbagai ancaman dan konflik, baik dari manusia maupun makhluk mistis yang ingin merebut kekuatan tersebut. Perjalanan Kael tidak hanya tentang menguasai kekuatan barunya, tapi juga memahami tanggung jawab besar yang menyertainya.\n\nSeiring waktu, Kael membentuk aliansi dengan berbagai pihak dan memperluas pengaruhnya di dunia yang luas dan penuh bahaya. Namun, kekuatan itu juga membawa konsekuensi yang kompleks dan dilema moral yang menguji karakter serta tekadnya. Dengan setiap tantangan yang datang, Kael semakin berkembang menjadi sosok yang kuat dan bijaksana di antara para penguasa magis lainnya.",
+   "total_chapters": 118,
+   "missing_chapters": [],
+   "latest": {
+    "n": 118,
+    "u": "?ch=118",
+    "d": "2026-12-17"
+   },
+   "last3": [
+    {
+     "n": 116,
+     "u": "?ch=116",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 117,
+     "u": "?ch=117",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 118,
+     "u": "?ch=118",
      "d": "2026-12-17"
     }
    ],
