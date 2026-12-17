@@ -1,5 +1,5 @@
 {
- "total": 3041,
+ "total": 3042,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -146815,6 +146815,55 @@
     {
      "n": 647,
      "u": "?ch=647",
+     "d": "2026-12-17"
+    }
+   ],
+   "upd": "2026-12-17"
+  },
+  {
+   "slug": "since-previous-life-wise",
+   "title": "Since My Previous Life Was A Wise Man I Can Afford To Live",
+   "folder": "komik4",
+   "komikup_slug": "since-my-previous-life-was-a-wise-man-i-can-afford-to-live",
+   "mangaupdates": {
+    "series_id": 12309905603,
+    "title": "Umareta Chokugo ni Suterareta kedo, Zensei ga Taikensha datta node Yoyuu de Ikitemasu",
+    "matched_title": "Since My Previous Life Was a Wise Man, I Can Afford to Live",
+    "url": "https://www.mangaupdates.com/series/5nkzzyb/umareta-chokugo-ni-suterareta-kedo-zensei-ga-taikensha-datta-node-yoyuu-de-ikitemasu",
+    "type": "Manga",
+    "year": "2022"
+   },
+   "cover": "https://thumbnail.komiku.org/uploads/manga/since-my-previous-life-was-a-wise-man-i-can-afford-to-live/manga_thumbnail-Manga-Since-My-Previous-Life-Was-A-Wise-Man-I-Can-Afford-To-Live.jpg",
+   "alt_title": "Karena Kehidupan Sebelumnya Aku Seorang Bijak, Aku Bisa Hidup Nyaman",
+   "genres": [
+    "Adventure",
+    "Fantasy",
+    "Magic",
+    "Reincarnation",
+    "Shounen"
+   ],
+   "synopsis": "Setelah meninggal dunia, seorang pria biasa bereinkarnasi sebagai sosok yang dikenal sebagai orang bijak di kehidupan sebelumnya. Berbekal pengetahuan dan kebijaksanaannya, ia memulai kehidupan barunya dengan penuh percaya diri dan ketenangan, memanfaatkan pengalaman masa lalunya untuk menyelesaikan berbagai rintangan.\nDalam dunia baru ini, ia menghadapi berbagai tantangan tidak hanya dari lingkungan sekitar, tetapi juga dari dalam dirinya sendiri. Dengan ketekunan dan kecerdasan, ia berusaha mengubah nasibnya menjadi lebih baik sambil mengungkap misteri tentang kehidupannya yang lalu.",
+   "total_chapters": 89,
+   "missing_chapters": [],
+   "latest": {
+    "n": 87,
+    "u": "?ch=87",
+    "d": "2026-12-17"
+   },
+   "last3": [
+    {
+     "n": 85,
+     "u": "?ch=85",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 86,
+     "u": "?ch=86",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 87,
+     "u": "?ch=87",
      "d": "2026-12-17"
     }
    ],
