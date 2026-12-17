@@ -1,5 +1,5 @@
 {
- "total": 2311,
+ "total": 2312,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -111706,6 +111706,49 @@
     {
      "n": 6,
      "u": "?ch=6",
+     "d": "2026-12-17"
+    }
+   ],
+   "upd": "2026-12-17"
+  },
+  {
+   "slug": "re-teen-mayu-no",
+   "title": "Re:teen – Mayu no Naka de Mou Ichido 10-dai no Kimi to Au",
+   "folder": "komik3",
+   "komikup_slug": "reteen-mayu-no-naka-de-mou-ichido-10-dai-no-kimi-to-au",
+   "mangaupdates": {
+    "series_id": 13336515182,
+    "title": "Re:teen - Mayu no Naka de Mou Ichido 10-dai no Kimi to Au",
+    "matched_title": "Re:teen - Mayu no Naka de Mou Ichido 10-dai no Kimi to Au",
+    "url": "https://www.mangaupdates.com/series/64k7sz2/re-teen-mayu-no-naka-de-mou-ichido-10-dai-no-kimi-to-au",
+    "type": "Manga",
+    "year": "2015"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/11/18/20261118211510_7dcf262cf2a6fed2_e9a1e8d2.webp",
+   "alt_title": "Re:teen: Bertemu Lagi dengan Dirimu di Usia Belasan Tahun",
+   "genres": [
+    "Ecchi",
+    "Shounen",
+    "Supernatural",
+    "Time Travel"
+   ],
+   "synopsis": "Seorang tokoh utama yang telah meninggalkan masa remajanya tiba-tiba berhadapan kembali dengan sosok penting dari masa lalu. Dalam situasi yang terasa seperti terkurung di dalam kepompong, ia mendapat kesempatan untuk menelusuri kembali kenangan, pilihan, dan perasaan yang dulu belum sempat diselesaikan.\n\nPertemuan itu membuat tokoh utama mempertanyakan arti kedewasaan serta kemungkinan untuk memperbaiki hubungan yang pernah retak. Di antara nostalgia, penyesalan, dan harapan baru, kisah ini mengikuti perjalanan emosional untuk memahami diri sendiri dan melihat masa muda dari sudut pandang yang lebih matang.",
+   "total_chapters": 2,
+   "missing_chapters": [],
+   "latest": {
+    "n": 2,
+    "u": "?ch=2",
+    "d": "2026-12-17"
+   },
+   "last3": [
+    {
+     "n": 1,
+     "u": "?ch=1",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 2,
+     "u": "?ch=2",
      "d": "2026-12-17"
     }
    ],
