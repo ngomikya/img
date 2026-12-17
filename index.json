@@ -1,5 +1,5 @@
 {
- "total": 3044,
+ "total": 3045,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -146971,6 +146971,56 @@
     {
      "n": 120,
      "u": "?ch=120",
+     "d": "2026-12-17"
+    }
+   ],
+   "upd": "2026-12-17"
+  },
+  {
+   "slug": "ascension-water-spirit-deity",
+   "title": "Ascension: From Water Spirit to Deity",
+   "folder": "komik4",
+   "komikup_slug": "ascension-from-water-spirit-to-deity",
+   "mangaupdates": {
+    "series_id": 21076148357,
+    "title": "From Water Monkey to Godhood",
+    "matched_title": "Ascension: From Water Spirit to Deity",
+    "url": "https://www.mangaupdates.com/series/9ok705h/from-water-monkey-to-godhood",
+    "type": "Manhua",
+    "year": "2025"
+   },
+   "cover": "https://thumbnail.komiku.org/img/upload/ascension__from_water_spirit_to_deity/img_682ef4a7ba1048.32533578.jpg",
+   "alt_title": "Kebangkitan: Dari Roh Air Menjadi Dewa",
+   "genres": [
+    "Action",
+    "Drama",
+    "Fantasy",
+    "Martial Arts",
+    "Shounen",
+    "Supernatural"
+   ],
+   "synopsis": "Cerita ini mengikuti perjalanan seorang roh air yang penuh semangat dalam dunia mistis yang luas dan penuh tantangan. Ia memulai hidupnya sebagai entitas air biasa namun memiliki impian besar untuk mencapai tingkat dewa yang disegani. Dalam prosesnya, ia harus menghadapi berbagai rintangan dari makhluk kuat dan musuh yang berambisi tinggi. \n\nSelama perjalanan, sang roh air belajar dan bertumbuh dengan menguasai kekuatan alam serta membangun hubungan dengan entitas lain yang memiliki tujuan serupa. Konflik antara dunia roh dan manusia semakin memanas, dan sang protagonis harus memilih jalannya sendiri demi melindungi dunia yang dipercayainya serta mewujudkan takdirnya sebagai dewa sejati.",
+   "total_chapters": 87,
+   "missing_chapters": [],
+   "latest": {
+    "n": 89,
+    "u": "?ch=89",
+    "d": "2026-12-17"
+   },
+   "last3": [
+    {
+     "n": 87,
+     "u": "?ch=87",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 88,
+     "u": "?ch=88",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 89,
+     "u": "?ch=89",
      "d": "2026-12-17"
     }
    ],
