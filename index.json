@@ -1,5 +1,5 @@
 {
- "total": 622,
+ "total": 623,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -31650,6 +31650,55 @@
     {
      "n": 52,
      "u": "?ch=52",
+     "d": "2026-12-17"
+    }
+   ],
+   "upd": "2026-12-17"
+  },
+  {
+   "slug": "disciples-cultivate-while-slack",
+   "title": "My Disciples Cultivate, While I Slack Off!",
+   "folder": "komik",
+   "komikup_slug": "my-disciples-cultivate-while-i-slack-off",
+   "mangaupdates": {
+    "series_id": 19883069504,
+    "title": "My Disciples Cultivate, While I Slack Off!",
+    "matched_title": "My Disciples Cultivate, While I Slack Off!",
+    "url": "https://www.mangaupdates.com/series/94tv6m8/my-disciples-cultivate-while-i-slack-off",
+    "type": "Manhua",
+    "year": "2023"
+   },
+   "cover": "https://thumbnail.komiku.org/uploads/manga/my-disciples-cultivate-while-i-slack-off/manga_thumbnail-A2-My-Disciples-Cultivate-While-I-Slack-Off.png",
+   "alt_title": "Muridku Berkembang Sementara Aku Santai",
+   "genres": [
+    "Action",
+    "Fantasy",
+    "Harem",
+    "Martial Arts",
+    "Shounen"
+   ],
+   "synopsis": "Cerita ini mengisahkan tentang seorang guru muda yang tanpa sengaja memberikan murid-muridnya kebebasan untuk belajar dan berkembang sendiri. Sementara sang guru lebih memilih untuk bersantai, murid-muridnya secara perlahan menunjukkan kemajuan yang mengejutkan dalam kemampuan mereka. Di tengah proses ini, sang guru mulai menyadari dampak yang luar biasa dari pendekatan belajar yang tidak konvensional ini.\n\nSeiring berjalannya waktu, hubungan antara guru dan murid semakin erat, dan mereka bersama menemukan cara baru dalam menumbuhkan potensi diri. Tema tentang kepercayaan, kebebasan belajar, serta pentingnya memberi ruang bagi kreativitas menjadi inti dari cerita ini, yang dikemas dengan gaya santai namun penuh makna bagi generasi muda masa kini.",
+   "total_chapters": 118,
+   "missing_chapters": [],
+   "latest": {
+    "n": 116,
+    "u": "?ch=116",
+    "d": "2026-12-17"
+   },
+   "last3": [
+    {
+     "n": 114,
+     "u": "?ch=114",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 115,
+     "u": "?ch=115",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 116,
+     "u": "?ch=116",
      "d": "2026-12-17"
     }
    ],
