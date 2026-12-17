@@ -1,5 +1,5 @@
 {
- "total": 700,
+ "total": 701,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -35426,6 +35426,55 @@
     {
      "n": 42,
      "u": "?ch=42",
+     "d": "2026-12-17"
+    }
+   ],
+   "upd": "2026-12-17"
+  },
+  {
+   "slug": "mood-disorder",
+   "title": "Mood Disorder",
+   "folder": "komik",
+   "komikup_slug": "mood-disorder",
+   "mangaupdates": {
+    "series_id": 63217058939,
+    "title": "Mood Disorder",
+    "matched_title": "Mood Disorder",
+    "url": "https://www.mangaupdates.com/series/t1hsyuz/mood-disorder",
+    "type": "Manhua",
+    "year": "2025"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/04/15/20260415164508_7416770607586738_d85ae03d.jpg",
+   "alt_title": "Gangguan Suasana Hati",
+   "genres": [
+    "Action",
+    "Drama",
+    "Horror",
+    "Shounen",
+    "Supernatural"
+   ],
+   "synopsis": "Nara, mahasiswa desain berusia 20 tahun, hidup dengan gangguan suasana hati yang bikin harinya terasa seperti naik-turun tanpa pola. Ia mengandalkan jurnal warna untuk merekam emosi, kerja paruh waktu di kafe agar tetap terstruktur, dan lingkar pertemanan kecil yang paham ritmenya. Ketika kampus mengumumkan pameran akhir semester, Nara melihat kesempatan untuk bikin karya paling jujur tentang dirinya, tapi juga takut disalahpahami sebagai mencari simpati semata.\nDi tengah persiapan, ledakan euforia mendorongnya bikin keputusan impulsif, lalu kelelahan emosional datang dan membuatnya ingin mundur. Dengan dukungan sahabatnya, Arga, serta bimbingan terapis Bu Tania, Nara belajar mengatur tempo, menetapkan batas, dan berani minta bantuan. Malam puncak pameran, instalasi interaktifnya mengajak pengunjung menyelami spektrum emosi yang berubah-ubah. Cerita ditutup dengan nada realistis: bukan soal sembuh total, melainkan tumbuh, memahami diri, dan menantang stigma.",
+   "total_chapters": 103,
+   "missing_chapters": [],
+   "latest": {
+    "n": 101,
+    "u": "?ch=101",
+    "d": "2026-12-17"
+   },
+   "last3": [
+    {
+     "n": 99,
+     "u": "?ch=99",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 100,
+     "u": "?ch=100",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 101,
+     "u": "?ch=101",
      "d": "2026-12-17"
     }
    ],
