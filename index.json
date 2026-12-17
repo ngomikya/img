@@ -1,5 +1,5 @@
 {
- "total": 686,
+ "total": 687,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -34748,6 +34748,56 @@
     {
      "n": 22,
      "u": "?ch=22",
+     "d": "2026-12-17"
+    }
+   ],
+   "upd": "2026-12-17"
+  },
+  {
+   "slug": "monogatari-no-kuromaku-ni",
+   "title": "Monogatari no Kuromaku ni Tensei shite",
+   "folder": "komik",
+   "komikup_slug": "monogatari-no-kuromaku-ni-tensei-shite",
+   "mangaupdates": {
+    "series_id": 13552961046,
+    "title": "Monogatari no Kuromaku ni Tensei Shite",
+    "matched_title": "Monogatari no Kuromaku ni Tensei Shite",
+    "url": "https://www.mangaupdates.com/series/6852zo6/monogatari-no-kuromaku-ni-tensei-shite",
+    "type": "Manga",
+    "year": "2022"
+   },
+   "cover": "https://thumbnail.komiku.org/uploads/manga/monogatari-no-kuromaku-ni-tensei-shite/manga_thumbnail-Reincarnated-as-the-Mastermind-of-the-Story-1.jpg",
+   "alt_title": "Reinkarnasi sebagai Tokoh Antagonis dalam Kisah Monogatari",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy",
+    "Isekai",
+    "Romance",
+    "Shounen"
+   ],
+   "synopsis": "Cerita ini mengisahkan tentang seorang protagonis yang bereinkarnasi menjadi tokoh antagonis dalam dunia Monogatari. Kini, dia harus menjalani hidup dengan peran yang biasanya dianggap jahat dan mengubah nasibnya agar tidak mengalami akhir yang tragis seperti dalam cerita aslinya. Sepanjang perjalanan, ia menghadapi berbagai konflik internal dan eksternal yang menantang pemahamannya tentang kebaikan dan kejahatan.\n\nDalam usahanya untuk memperbaiki jalannya cerita, sang protagonis bertemu dengan tokoh-tokoh lain dalam dunia Monogatari yang memegang peranan penting. Hubungan yang terbentuk memperlihatkan sisi lain dari kisah yang selama ini hanya diceritakan dari perspektif yang sempit, sehingga pembaca diajak merenungkan kembali konsep moral dalam dunia fiksi ini.",
+   "total_chapters": 52,
+   "missing_chapters": [],
+   "latest": {
+    "n": 47,
+    "u": "?ch=47",
+    "d": "2026-12-17"
+   },
+   "last3": [
+    {
+     "n": 45,
+     "u": "?ch=45",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 46,
+     "u": "?ch=46",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 47,
+     "u": "?ch=47",
      "d": "2026-12-17"
     }
    ],
