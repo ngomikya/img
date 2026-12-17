@@ -1,5 +1,5 @@
 {
- "total": 3062,
+ "total": 3063,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -147833,6 +147833,56 @@
     {
      "n": 14,
      "u": "?ch=14",
+     "d": "2026-12-17"
+    }
+   ],
+   "upd": "2026-12-17"
+  },
+  {
+   "slug": "saenai-ossan-jitsu-wa",
+   "title": "Saenai Ossan, Jitsu wa Saikyou",
+   "folder": "komik4",
+   "komikup_slug": "saenai-ossan-jitsu-wa-saikyou",
+   "mangaupdates": {
+    "series_id": 27830501188,
+    "title": "Saenai Ossan, Jitsu wa Saikyou",
+    "matched_title": "Saenai Ossan, Jitsu wa Saikyou",
+    "url": "https://www.mangaupdates.com/series/cs9k85g/saenai-ossan-jitsu-wa-saikyou",
+    "type": "Manga",
+    "year": "2026"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/06/16/20260616130012_a8585ab7dd88dce9_6f914f94.jpg",
+   "alt_title": "Om Biasa Aja, Ternyata Paling Kuat",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Comedy",
+    "Fantasy",
+    "Romance",
+    "Shounen"
+   ],
+   "synopsis": "Di mata semua orang, ia cuma om yang tampangnya datar, kerja rapi, dan hidup tanpa sensasi. Namun di balik rutinitas yang tampak sepi, ia menyimpan kekuatan yang tidak masuk akal. Ketika insiden berbahaya mulai mengganggu keseharian warga, ia turun tangan diam-diam, menuntaskan masalah dalam hitungan detik sebelum kembali berbaur seolah tak terjadi apa-apa.\nAlih-alih mengejar ketenaran, ia memilih tetap low profile. Dalam prosesnya, ia bertemu orang-orang baru yang perlahan menyadari ada sesuatu yang aneh pada kemampuan om ini. Dari komedi situasi sampai baku hantam yang memuaskan, kisahnya menyeimbangkan keseharian yang hangat dengan aksi yang serba cepat, sambil mengulik alasan kenapa ia memilih bersembunyi dari sorotan.",
+   "total_chapters": 8,
+   "missing_chapters": [],
+   "latest": {
+    "n": 8,
+    "u": "?ch=8",
+    "d": "2026-12-17"
+   },
+   "last3": [
+    {
+     "n": 6,
+     "u": "?ch=6",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 7,
+     "u": "?ch=7",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 8,
+     "u": "?ch=8",
      "d": "2026-12-17"
     }
    ],
