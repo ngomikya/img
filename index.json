@@ -1,5 +1,5 @@
 {
- "total": 699,
+ "total": 700,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -35378,6 +35378,54 @@
     {
      "n": 528,
      "u": "?ch=528",
+     "d": "2026-12-17"
+    }
+   ],
+   "upd": "2026-12-17"
+  },
+  {
+   "slug": "became-terminally-ill-princess",
+   "title": "I Became the Terminally Ill Princess With No Tomorrow",
+   "folder": "komik",
+   "komikup_slug": "i-became-the-terminally-ill-princess-with-no-tomorrow",
+   "mangaupdates": {
+    "series_id": 47462148390,
+    "title": "I'm a Terminally Ill Princess With No Tomorrow",
+    "matched_title": "I Became the Terminally Ill Princess With No Tomorrow",
+    "url": "https://www.mangaupdates.com/series/lsxqk2u/i-m-a-terminally-ill-princess-with-no-tomorrow",
+    "type": "Manhwa",
+    "year": "2026"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/07/08/20260708144618_a452b85186c3daa1_8b6bc318.webp",
+   "alt_title": "Aku Menjadi Putri Sakit Parah Tanpa Hari Esok",
+   "genres": [
+    "Drama",
+    "Fantasy",
+    "Romance",
+    "Shoujo"
+   ],
+   "synopsis": "Seorang gadis terbangun di tubuh putri bungsu kekaisaran yang mengidap penyakit mematikan dan dihitung tidak punya hari esok. Alih-alih pasrah, ia memilih hidup all out: merombak rutinitas istana, menuntut kebebasan belajar, dan mencuri waktu di antara serangan penyakit untuk mengejar hal-hal yang selama ini dilarang. Di balik senyumnya yang tenang, ia menandai setiap gejala seperti jarum jam yang terus berdetak, sambil menyusun rencana untuk mengubah akhir kisahnya.\nSaat menyisir jejak masa lalu, ia menemukan bahwa sakitnya bukan sekadar vonis medis, melainkan kutukan yang terkait perebutan tahta. Bersama tabib muda yang brilian dan komandan ksatria yang skeptis, ia menelusuri sihir terlarang, membuka rahasia keluarga, dan menantang korupsi istana. Ketika waktu kian menipis, sang putri harus memilih: mengejar obat demi dirinya sendiri atau mengguncang sistem demi masa depan rakyat. Keputusannya akan menentukan apakah esok benar-benar tidak ada, atau justru baru dimulai.",
+   "total_chapters": 42,
+   "missing_chapters": [],
+   "latest": {
+    "n": 42,
+    "u": "?ch=42",
+    "d": "2026-12-17"
+   },
+   "last3": [
+    {
+     "n": 40,
+     "u": "?ch=40",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 41,
+     "u": "?ch=41",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 42,
+     "u": "?ch=42",
      "d": "2026-12-17"
     }
    ],
