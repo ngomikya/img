@@ -1,5 +1,5 @@
 {
- "total": 2339,
+ "total": 2340,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -113072,6 +113072,58 @@
     {
      "n": 91,
      "u": "?ch=91",
+     "d": "2026-12-17"
+    }
+   ],
+   "upd": "2026-12-17"
+  },
+  {
+   "slug": "tachinomi-izakaya-de-kuudere",
+   "title": "Tachinomi Izakaya de Kuudere Downer-kei Joshidaisei ga Tonari ni Kuru Hanashi",
+   "folder": "komik3",
+   "komikup_slug": "tachinomi-izakaya-de-kuudere-downer-kei-joshidaisei-ga-tonari-ni-kuru-hanashi",
+   "mangaupdates": {
+    "series_id": 78357836359,
+    "title": "Tachinomi Izakaya de Kuudere Downer-kei Joshidaisei ga Tonari ni Kuru Hanashi",
+    "matched_title": "Tachinomi Izakaya de Kuudere Downer-kei Joshidaisei ga Tonari ni Kuru Hanashi",
+    "url": "https://www.mangaupdates.com/series/zzw8dhj/tachinomi-izakaya-de-kuudere-downer-kei-joshidaisei-ga-tonari-ni-kuru-hanashi",
+    "type": "Manga",
+    "year": "2025"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/11/23/20261123064558_91b8bef4cdde8d8b_a58e8123.webp",
+   "alt_title": "Kisah Mahasiswi Kuudere Tipe Downer yang Duduk di Sebelahku di Izakaya Berdiri",
+   "genres": [
+    "Adaptation",
+    "Age Gap",
+    "College life",
+    "Comedy",
+    "Office Workers",
+    "Romance",
+    "Shounen",
+    "Slice of Life"
+   ],
+   "synopsis": "Seorang pria biasa rutin mampir ke izakaya berdiri untuk melepas penat setelah menjalani hari yang melelahkan. Suatu malam, tempat duduk di sebelahnya ditempati oleh seorang mahasiswi dengan sikap kuudere dan aura downer yang terlihat dingin, pendiam, serta sulit didekati. Meski awalnya canggung, kebiasaan makan dan minum bersama perlahan membuat mereka semakin sering berbincang.\n\nDi balik ekspresi datarnya, sang mahasiswi ternyata memiliki sisi unik dan perhatian yang tidak terduga. Percakapan sederhana di antara hidangan murah dan minuman malam mulai membangun hubungan yang hangat, lucu, serta sedikit romantis. Komik ini menyajikan interaksi sehari-hari dua orang berbeda usia dan kepribadian yang menemukan kenyamanan melalui pertemuan rutin di sebuah izakaya sederhana.",
+   "total_chapters": 26,
+   "missing_chapters": [],
+   "latest": {
+    "n": 21.2,
+    "u": "?ch=21.2",
+    "d": "2026-12-17"
+   },
+   "last3": [
+    {
+     "n": 20,
+     "u": "?ch=20",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 21.1,
+     "u": "?ch=21.1",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 21.2,
+     "u": "?ch=21.2",
      "d": "2026-12-17"
     }
    ],
