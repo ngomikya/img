@@ -1,5 +1,5 @@
 {
- "total": 734,
+ "total": 735,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -37118,6 +37118,55 @@
     {
      "n": 9.5,
      "u": "?ch=9.5",
+     "d": "2026-12-17"
+    }
+   ],
+   "upd": "2026-12-17"
+  },
+  {
+   "slug": "gal-dungeon-shuukai-okure",
+   "title": "Gal to Dungeon to Shuukai Okure no Tansaku Eiyuutan ~Moto Legend Ima wa Wakeari tei Rank Tansakushana Ore ga, S-Kyuu Gal ni Natsukare Makutte Ikusei wo Makase Sareta~",
+   "folder": "komik",
+   "komikup_slug": "gal-to-dungeon-to-shuukai-okure-no-tansaku-eiyuutan-moto-legend-ima-wa-wakeari-tei-rank-tansakushana-ore-ga-s-kyuu-gal-ni-natsukare-makutte-ikusei-wo-makase-sareta",
+   "mangaupdates": {
+    "series_id": 38243302057,
+    "title": "Gal to Dungeon to Shuukai Okure no Tansaku Eiyuutan ~Moto Legend Ima wa Wakeari tei Rank Tansakushana Ore ga, S-Kyuu Gal ni Natsukare Makutte Ikusei wo Makase Sareta~",
+    "matched_title": "Gal to Dungeon to Shuukai Okure no Tansaku Eiyuutan ~Moto Legend Ima wa Wakeari tei Rank Tansakushana Ore ga, S-Kyuu Gal ni Natsukare Makutte Ikusei wo Makase Sareta~",
+    "url": "https://www.mangaupdates.com/series/hkh2oq1/gal-to-dungeon-to-shuukai-okure-no-tansaku-eiyuutan-moto-legend-ima-wa-wakeari-tei-rank-tansakushana-ore-ga-s-kyuu-gal-ni-natsukare-makutte-ikusei-wo-makase-sareta",
+    "type": "Manga",
+    "year": "2025"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/03/20/20260320000023_ac0ea1d1fa68d930_779da281.png",
+   "alt_title": "Gal, Dungeon, dan Kisah Pahlawan Penjelajah yang Selalu Telat ~Mantan Legenda Kini Peringkat Rendah; Aku Disukai Gal S-Kelas dan Diminta Melatihnya~",
+   "genres": [
+    "Action",
+    "Adult",
+    "Adventure",
+    "Fantasy",
+    "Gyaru"
+   ],
+   "synopsis": "Di sebuah kota yang hidup dari bisnis penjelajahan dungeon, seorang mantan legenda memilih jalur low profile dan turun jadi penjelajah peringkat rendah karena alasan pribadi. Hari-harinya yang datar berubah total ketika seorang gal S-kelas yang ceria, kuat, dan punya insting tajam tiba-tiba menempel padanya. Ia menyadari teknik kelas atas yang disembunyikan sang mantan legenda, lalu memaksa minta dilatih. Mau tidak mau, keduanya membentuk duo yang aneh: mentor berpengalaman yang enggan tampil dan murid superberbakat yang ngebut ingin berkembang.\n\nLatihan dasar yang ketat, taktik tim yang terstruktur, dan manajemen risiko jadi menu harian. Dari lantai-lantai awal sampai koridor mematikan, mereka mengeksekusi strategi yang detail sambil membangun rasa percaya. Rumor tentang “penjelajah lemah yang menggendong S-kelas” menyebar, pelan-pelan menguak masa lalu sang tokoh utama. Seiring tantangan naik kelas dan anggota baru bermunculan, perjalanan mereka berubah jadi kisah comeback yang memadukan aksi intens, komedi khas gal, serta proses pendewasaan yang bikin nagih.",
+   "total_chapters": 15,
+   "missing_chapters": [],
+   "latest": {
+    "n": 14,
+    "u": "?ch=14",
+    "d": "2026-12-17"
+   },
+   "last3": [
+    {
+     "n": 12,
+     "u": "?ch=12",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 13,
+     "u": "?ch=13",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 14,
+     "u": "?ch=14",
      "d": "2026-12-17"
     }
    ],
