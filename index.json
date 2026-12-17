@@ -1,5 +1,5 @@
 {
- "total": 733,
+ "total": 734,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -37071,6 +37071,53 @@
     {
      "n": 50,
      "u": "?ch=50",
+     "d": "2026-12-17"
+    }
+   ],
+   "upd": "2026-12-17"
+  },
+  {
+   "slug": "aisai-no-ura-aka",
+   "title": "Aisai no Ura Aka",
+   "folder": "komik",
+   "komikup_slug": "aisai-no-ura-aka",
+   "mangaupdates": {
+    "series_id": 73963316677,
+    "title": "Aisai no Ura Aka",
+    "matched_title": "Aisai no Ura Aka",
+    "url": "https://www.mangaupdates.com/series/xz7uked/aisai-no-ura-aka",
+    "type": "Manga",
+    "year": "2024"
+   },
+   "cover": "https://thumbnail.komiku.org/uploads/manga/aisai-no-ura-aka/manga_thumbnail-A2-Aisai-no-Ura-Aka.jpg",
+   "alt_title": "Cinta Rahasia Dibelakang",
+   "genres": [
+    "Drama",
+    "Horror",
+    "Mystery"
+   ],
+   "synopsis": "Aisai no Ura Aka mengisahkan tentang hubungan dua remaja yang saling menyembunyikan perasaan mereka di balik senyum dan kesibukan sehari-hari. Meski mereka dekat dan saling mengerti, keduanya takut mengungkapkan cinta karena khawatir merusak persahabatan yang sudah lama terjalin. Cerita ini menggambarkan dinamika emosional, kebingungan, dan kegugupan saat mencoba memahami arti cinta sejati.\n\nDalam perjalanan mereka, berbagai situasi lucu dan mengharukan mempertemukan mereka dengan teman dan keluarga yang memberikan perspektif baru soal cinta dan keberanian. Konflik batin kedua tokoh utama membawa pembaca ke dalam perjalanan penuh harap dan kesedihan yang menggugah hati, menunjukkan bahwa cinta adalah sesuatu yang perlu diperjuangkan walau terasa sulit.",
+   "total_chapters": 10,
+   "missing_chapters": [],
+   "latest": {
+    "n": 9.5,
+    "u": "?ch=9.5",
+    "d": "2026-12-17"
+   },
+   "last3": [
+    {
+     "n": 8,
+     "u": "?ch=8",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 9,
+     "u": "?ch=9",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 9.5,
+     "u": "?ch=9.5",
      "d": "2026-12-17"
     }
    ],
