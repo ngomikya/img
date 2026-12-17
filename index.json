@@ -1,5 +1,5 @@
 {
- "total": 3028,
+ "total": 3029,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -146182,6 +146182,58 @@
     {
      "n": 82,
      "u": "?ch=82",
+     "d": "2026-12-17"
+    }
+   ],
+   "upd": "2026-12-17"
+  },
+  {
+   "slug": "oukoku-tsuzuku-michi",
+   "title": "Oukoku E Tsuzuku Michi",
+   "folder": "komik4",
+   "komikup_slug": "oukoku-e-tsuzuku-michi",
+   "mangaupdates": {
+    "series_id": 31613193125,
+    "title": "Oukoku e Tsuzuku Michi - Dorei Kenshi no Nariagari Eiyuutan",
+    "matched_title": "Oukoku e Tsuzuku Michi",
+    "url": "https://www.mangaupdates.com/series/eitofxh/oukoku-e-tsuzuku-michi-dorei-kenshi-no-nariagari-eiyuutan",
+    "type": "Manga",
+    "year": "2019"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/03/19/20260319234602_c014daa7d4e2f37a_e03d8f2f.webp",
+   "alt_title": "Jalan Menuju Kerajaan",
+   "genres": [
+    "Action",
+    "Adult",
+    "Adventure",
+    "Ecchi",
+    "Fantasy",
+    "Harem",
+    "Mature",
+    "Seinen"
+   ],
+   "synopsis": "Di benua yang terus bergolak, seorang komandan muda dengan insting taktis melihat peluang saat konflik perbatasan memuncak. Berbekal pasukan kecil dan keberanian yang realistis, ia menyelamatkan sebuah kota, menegosiasikan status, lalu mulai membangun fondasi kekuasaannya. Ia merangkul orang-orang dari latar berbeda—kesatria yang tersisih, ahli logistik, pemanah cekatan, hingga diplomat cerdas—membentuk tim yang solid untuk menata wilayah: gudang pangan, jalan raya, dan pelatihan milisi.\nSaat reputasinya melonjak, mata para bangsawan dan kerajaan tetangga ikut tertuju padanya. Intrik istana, sabotase, dan perang perbatasan menuntut strategi berlapis yang memadukan diplomasi, reformasi, dan kemenangan di medan tempur. Setiap langkah menuju impian mendirikan kerajaan dibayar dengan kompromi, kegagalan yang mengajar, dan tanggung jawab yang makin berat. Di persimpangan ambisi dan harapan rakyat, ia belajar bahwa jalan menuju kerajaan adalah maraton yang menuntut visi jangka panjang.",
+   "total_chapters": 127,
+   "missing_chapters": [],
+   "latest": {
+    "n": 119,
+    "u": "?ch=119",
+    "d": "2026-12-17"
+   },
+   "last3": [
+    {
+     "n": 117,
+     "u": "?ch=117",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 118,
+     "u": "?ch=118",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 119,
+     "u": "?ch=119",
      "d": "2026-12-17"
     }
    ],
