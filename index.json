@@ -1,5 +1,5 @@
 {
- "total": 2304,
+ "total": 2305,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -111365,6 +111365,55 @@
     {
      "n": 68,
      "u": "?ch=68",
+     "d": "2026-12-17"
+    }
+   ],
+   "upd": "2026-12-17"
+  },
+  {
+   "slug": "tensei-shitara-dai-nana",
+   "title": "Tensei Shitara dai Nana Ouji dattanode, Kimamani Majutsu o Kiwamemasu",
+   "folder": "komik3",
+   "komikup_slug": "tensei-shitara-dai-nana-ouji-dattanode-kimamani-majutsu-o-kiwamemasu",
+   "mangaupdates": {
+    "series_id": 54055212670,
+    "title": "Tensei Shitara Dainana Ouji datta node, Kimama ni Majutsu o Kiwamemasu",
+    "matched_title": "Tensei Shitara dai Nana Ouji dattanode, Kimamani Majutsu o Kiwamemasu",
+    "url": "https://www.mangaupdates.com/series/otz2t1a/tensei-shitara-dainana-ouji-datta-node-kimama-ni-majutsu-o-kiwamemasu",
+    "type": "Manga",
+    "year": "2020"
+   },
+   "cover": "https://thumbnail.komiku.org/uploads/manga/tensei-shitara-dai-nana-ouji-dattanode-kimamani-majutsu-o-kiwamemasu/manga_thumbnail-Manga-Tensei-Shitara-dai-Nana-Ouji-dattanode-Kimamani-Majutsu-o-Kiwamemasu.jpg",
+   "alt_title": "Reinkarnasi Menjadi Pangeran Ketujuh, Aku Akan Menguasai Sihir Sesuka Hatiku",
+   "genres": [
+    "Adventure",
+    "Fantasy",
+    "Isekai",
+    "Shounen",
+    "Slice of Life"
+   ],
+   "synopsis": "Setelah mengalami kematian tragis, seorang pemuda bereinkarnasi sebagai pangeran termuda dalam keluarga kerajaan di dunia fantasi. Dengan ingatan kehidupannya sebelumnya, ia memutuskan untuk mengejar ilmu sihir tanpa batas, menggabungkan kemampuan dan ide-ide baru yang belum pernah ditemukan di dunia barunya. \n\nDalam perjalanannya, ia menghadapi berbagai tantangan mulai dari konflik politik hingga bahaya sihir yang mengancam kerajaannya. Dengan pendekatan santai namun penuh tekad, ia berusaha mengasah dan mengembangkan ilmu sihirnya, membuktikan bahwa dengan kebebasan berekspresi, seseorang bisa meraih kekuatan sejati tanpa terikat aturan kaku biasa.",
+   "total_chapters": 234,
+   "missing_chapters": [],
+   "latest": {
+    "n": 228,
+    "u": "?ch=228",
+    "d": "2026-12-17"
+   },
+   "last3": [
+    {
+     "n": 226,
+     "u": "?ch=226",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 227,
+     "u": "?ch=227",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 228,
+     "u": "?ch=228",
      "d": "2026-12-17"
     }
    ],
