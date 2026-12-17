@@ -1,5 +1,5 @@
 {
- "total": 4584,
+ "total": 4585,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -221294,6 +221294,54 @@
     {
      "n": 52,
      "u": "?ch=52",
+     "d": "2026-12-17"
+    }
+   ],
+   "upd": "2026-12-17"
+  },
+  {
+   "slug": "pearl-albrecht",
+   "title": "The Pearl of Albrecht",
+   "folder": "komik5",
+   "komikup_slug": "the-pearl-of-albrecht",
+   "mangaupdates": {
+    "series_id": 66480754945,
+    "title": "The Pearl of Albrecht",
+    "matched_title": "The Pearl of Albrecht",
+    "url": "https://www.mangaupdates.com/series/ujgxatd/the-pearl-of-albrecht",
+    "type": "Manhwa",
+    "year": "2026"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/10/27/20261027210019_e30a9049eb1223b8_7c11c61c.webp",
+   "alt_title": "Mutiara Albrecht",
+   "genres": [
+    "Drama",
+    "Fantasy",
+    "Historical",
+    "Romance"
+   ],
+   "synopsis": "Di sebuah kerajaan pesisir yang mulai kehilangan kejayaannya, seorang gadis muda bernama Elara menemukan mutiara misterius yang dipercaya sebagai peninggalan terakhir keluarga Albrecht. Benda itu bukan sekadar harta berharga, tetapi menyimpan ingatan tentang perjanjian lama yang dapat mengubah nasib seluruh kerajaan.\n\nSaat kekuatan gelap mulai memburu mutiara tersebut, Elara terpaksa bekerja sama dengan pewaris Albrecht yang hidup dalam pengasingan. Perjalanan mereka membuka rahasia tentang pengkhianatan, warisan keluarga, dan harga yang harus dibayar untuk menyelamatkan orang-orang yang mereka cintai.",
+   "total_chapters": 50,
+   "missing_chapters": [],
+   "latest": {
+    "n": 49.2,
+    "u": "?ch=49.2",
+    "d": "2026-12-17"
+   },
+   "last3": [
+    {
+     "n": 48,
+     "u": "?ch=48",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 49,
+     "u": "?ch=49",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 49.2,
+     "u": "?ch=49.2",
      "d": "2026-12-17"
     }
    ],
