@@ -1,5 +1,5 @@
 {
- "total": 2338,
+ "total": 2339,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -113023,6 +113023,55 @@
     {
      "n": 27,
      "u": "?ch=27",
+     "d": "2026-12-17"
+    }
+   ],
+   "upd": "2026-12-17"
+  },
+  {
+   "slug": "marriage-older-brother",
+   "title": "My Marriage Is With Your Older Brother",
+   "folder": "komik3",
+   "komikup_slug": "my-marriage-is-with-your-older-brother",
+   "mangaupdates": {
+    "series_id": 30919979661,
+    "title": "I'll Marry Your Brother",
+    "matched_title": "My Marriage Is With Your Older Brother",
+    "url": "https://www.mangaupdates.com/series/e7cygzx/i-ll-marry-your-brother",
+    "type": "Manhwa",
+    "year": "2025"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/11/23/20261123070025_f7cc18210e455ab0_cfd9a46e.webp",
+   "alt_title": "Aku Menikah dengan Kakak Lelakimu",
+   "genres": [
+    "Adaptation",
+    "Drama",
+    "Josei",
+    "Romance",
+    "Slice of Life"
+   ],
+   "synopsis": "Pernikahan yang seharusnya menjadi awal kehidupan bahagia justru berubah menjadi situasi rumit ketika sang tokoh utama mendapati dirinya terikat dengan kakak laki-laki dari pria yang selama ini ia kenal. Hubungan tersebut bermula dari keadaan yang tidak terduga, penuh kesalahpahaman, dan keputusan keluarga yang sulit ditolak.\n\nDi tengah tekanan keluarga, rahasia masa lalu, serta perasaan yang perlahan tumbuh, mereka harus belajar memahami satu sama lain. Apa yang awalnya terlihat seperti pernikahan tanpa cinta mulai berkembang menjadi hubungan yang penuh perhatian, konflik emosional, dan kemungkinan cinta sejati.",
+   "total_chapters": 90,
+   "missing_chapters": [],
+   "latest": {
+    "n": 91,
+    "u": "?ch=91",
+    "d": "2026-12-17"
+   },
+   "last3": [
+    {
+     "n": 89,
+     "u": "?ch=89",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 90,
+     "u": "?ch=90",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 91,
+     "u": "?ch=91",
      "d": "2026-12-17"
     }
    ],
