@@ -1,5 +1,5 @@
 {
- "total": 659,
+ "total": 660,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -33427,6 +33427,53 @@
     {
      "n": 44,
      "u": "?ch=44",
+     "d": "2026-12-17"
+    }
+   ],
+   "upd": "2026-12-17"
+  },
+  {
+   "slug": "black-killer-whale-baby",
+   "title": "Black Killer Whale Baby",
+   "folder": "komik",
+   "komikup_slug": "black-killer-whale-baby",
+   "mangaupdates": {
+    "series_id": 51735053118,
+    "title": "'Cause Calypso Can",
+    "matched_title": "Black Killer Whale Baby",
+    "url": "https://www.mangaupdates.com/series/nrlpqgu/cause-calypso-can",
+    "type": "Manhwa",
+    "year": "2024"
+   },
+   "cover": "https://thumbnail.komiku.org/uploads/manga/black-killer-whale-baby/manga_thumbnail-A2-Black-Killer-Whale-Baby.jpg",
+   "alt_title": "Bayi Paus Pembunuh Hitam",
+   "genres": [
+    "Drama",
+    "Fantasy",
+    "Romance"
+   ],
+   "synopsis": "Cerita mengikuti petualangan seorang bayi paus pembunuh hitam yang unik dan penuh semangat dalam menjelajahi dunia lautan yang luas. Bayi paus ini memiliki naluri bertahan hidup yang kuat dan berusaha melindungi dirinya serta teman-temannya dari bahaya yang mengancam di dasar laut.\n\nDi tengah perjalanannya, ia bertemu dengan berbagai makhluk laut yang membantu dan mengajarinya tentang pentingnya persahabatan, keberanian, dan kepercayaan diri. Perjalanan ini tidak hanya penuh dengan tantangan tapi juga momen-momen hangat yang menguatkan ikatan antar penghuni laut.",
+   "total_chapters": 132,
+   "missing_chapters": [],
+   "latest": {
+    "n": 132,
+    "u": "?ch=132",
+    "d": "2026-12-17"
+   },
+   "last3": [
+    {
+     "n": 130,
+     "u": "?ch=130",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 131,
+     "u": "?ch=131",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 132,
+     "u": "?ch=132",
      "d": "2026-12-17"
     }
    ],
