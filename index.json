@@ -1,5 +1,5 @@
 {
- "total": 672,
+ "total": 673,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -34047,6 +34047,55 @@
     {
      "n": 49,
      "u": "?ch=49",
+     "d": "2026-12-17"
+    }
+   ],
+   "upd": "2026-12-17"
+  },
+  {
+   "slug": "max-leveled-hero-will",
+   "title": "The MAX leveled hero will return!",
+   "folder": "komik",
+   "komikup_slug": "the-max-leveled-hero-will-return",
+   "mangaupdates": {
+    "series_id": 67956501448,
+    "title": "The Max Level Hero Strikes Back",
+    "matched_title": "The Max Leveled Hero Will Return!",
+    "url": "https://www.mangaupdates.com/series/v7vjo3s/the-max-level-hero-strikes-back",
+    "type": "Manhwa",
+    "year": "2020"
+   },
+   "cover": "https://thumbnail.komiku.org/uploads/manga/the-max-leveled-hero-will-return/manga_thumbnail-Komik-The-MAX-leveled-hero-will-return.jpg",
+   "alt_title": "Pahlawan Level Maksimal Akan Kembali",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy",
+    "Isekai",
+    "Shounen"
+   ],
+   "synopsis": "Cerita ini mengikuti perjalanan seorang pahlawan yang pernah mencapai level maksimal, namun menghilang dari dunia petualangan. Setelah lama menghilang, ia memutuskan untuk kembali menghadapi tantangan baru di dunia yang penuh dengan bahaya dan rahasia yang belum terungkap, sambil berusaha melindungi orang-orang yang dicintainya. \n\nDalam perjalanan kembalinya, sang pahlawan harus berhadapan dengan musuh-musuh kuat dan kekuatan misterius yang mengancam kedamaian. Ia tidak hanya mengandalkan kekuatan masa lalunya, tetapi juga harus belajar beradaptasi dengan perubahan dan menemukan cara baru untuk memperkuat dirinya demi menyelamatkan dunia.",
+   "total_chapters": 264,
+   "missing_chapters": [],
+   "latest": {
+    "n": 257,
+    "u": "?ch=257",
+    "d": "2026-12-17"
+   },
+   "last3": [
+    {
+     "n": 255,
+     "u": "?ch=255",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 256,
+     "u": "?ch=256",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 257,
+     "u": "?ch=257",
      "d": "2026-12-17"
     }
    ],
