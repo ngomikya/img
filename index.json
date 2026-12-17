@@ -1,5 +1,5 @@
 {
- "total": 667,
+ "total": 668,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -33803,6 +33803,58 @@
     {
      "n": 48,
      "u": "?ch=48",
+     "d": "2026-12-17"
+    }
+   ],
+   "upd": "2026-12-17"
+  },
+  {
+   "slug": "seirei-tachi-no-rakuen",
+   "title": "Seirei-tachi no Rakuen to Risou no Isekai Seikatsu",
+   "folder": "komik",
+   "komikup_slug": "seirei-tachi-no-rakuen-to-risou-no-isekai-seikatsu",
+   "mangaupdates": {
+    "series_id": 3333875026,
+    "title": "Seirei-tachi no Rakuen to Risou no Isekai Seikatsu",
+    "matched_title": "Seirei-tachi no Rakuen to Risou no Isekai Seikatsu",
+    "url": "https://www.mangaupdates.com/series/1j4wifm/seirei-tachi-no-rakuen-to-risou-no-isekai-seikatsu",
+    "type": "Manga",
+    "year": "2018"
+   },
+   "cover": "https://thumbnail.komiku.org/uploads/manga/seirei-tachi-no-rakuen-to-risou-no-isekai-seikatsu/manga_thumbnail-Komik-Seirei-tachi-no-Rakuen-to-Risou-no-Isekai-Seikatsu.jpg",
+   "alt_title": "Surga Para Roh dan Kehidupan Ideal di Dunia Lain",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Comedy",
+    "Ecchi",
+    "Fantasy",
+    "Isekai",
+    "Romance",
+    "Seinen"
+   ],
+   "synopsis": "Komik ini menceritakan kisah seorang pemuda yang tiba-tiba terjebak di dunia lain penuh makhluk roh yang berbeda dari dunia asalnya. Di dunia baru ini, ia bertemu dengan berbagai roh yang unik dan saling membantu untuk menciptakan kehidupan yang harmonis dan damai.\n\nSeiring berjalannya waktu, sang tokoh utama mulai memahami peran pentingnya dalam menjaga keseimbangan antara roh dan manusia serta membangun surga kecilnya di dunia asing ini. Petualangan dan tantangan yang ia hadapi membuka mata tentang arti sebuah kehidupan ideal di dunia lain yang penuh keajaiban.",
+   "total_chapters": 80,
+   "missing_chapters": [],
+   "latest": {
+    "n": 81,
+    "u": "?ch=81",
+    "d": "2026-12-17"
+   },
+   "last3": [
+    {
+     "n": 79,
+     "u": "?ch=79",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 80,
+     "u": "?ch=80",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 81,
+     "u": "?ch=81",
      "d": "2026-12-17"
     }
    ],
