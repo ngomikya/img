@@ -1,5 +1,5 @@
 {
- "total": 687,
+ "total": 688,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -34798,6 +34798,56 @@
     {
      "n": 47,
      "u": "?ch=47",
+     "d": "2026-12-17"
+    }
+   ],
+   "upd": "2026-12-17"
+  },
+  {
+   "slug": "ore-yuusha-janai-desu",
+   "title": "Ore, Yuusha janai desu kara. – VR Sekai no Chouten ni Kunrin Seshi Otoko. Tenseishi, Level 1 no Mushoku kara Restart suru",
+   "folder": "komik",
+   "komikup_slug": "ore-yuusha-janai-desu-kara-vr-sekai-no-chouten-ni-kunrin-seshi-otoko-tenseishi-level-1-no-mushoku-kara-restart-suru",
+   "mangaupdates": {
+    "series_id": 61693181042,
+    "title": "Ore, Yuusha ja Nai desukara.: VR Sekai no Chouten ni Kunrin Seshi Otoko. Tensei shi, Level 1 no Mushoku kara Restart Suru",
+    "matched_title": "Ore, Yuusha janai desu kara. - VR Sekai no Chouten ni Kunrin Seshi Otoko. Tenseishi, Level 1 no Mushoku kara Restart suru",
+    "url": "https://www.mangaupdates.com/series/scaiz5e/ore-yuusha-ja-nai-desukara-vr-sekai-no-chouten-ni-kunrin-seshi-otoko-tensei-shi-level-1-no-mushoku-kara-restart-suru",
+    "type": "Manga",
+    "year": "2021"
+   },
+   "cover": "https://thumbnail.komiku.org/img/upload/ore__yuusha_janai_desu_kara/img_682d9ef55d1a33.67978655.jpg",
+   "alt_title": "Aku Bukan Pahlawan Tapi, Pria yang Mengelilingi Titik Tertinggi Dunia VR",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy",
+    "Reincarnation",
+    "Romance",
+    "Seinen"
+   ],
+   "synopsis": "Di dunia virtual reality terdepan, seorang pria yang dulunya adalah pahlawan kelas rendah di kehidupan sebelumnya memulai kembali sebagai Tenseishi atau roh langit dengan level satu. Dia menggunakan pengalaman dan pengetahuan masa lalunya untuk bertahan dan berkembang di dunia baru yang penuh tantangan ini. Dengan tekad kuat, dia mengelilingi pegunungan tertinggi dunia VR sambil menghadapi berbagai rintangan dan musuh yang kuat.\n\nPerjalanan ini bukan sekadar petualangan biasa melainkan upaya untuk menemukan jati diri dan tujuan hidup setelah restart yang tak terduga. Setiap langkah yang diambilnya membawa perubahan besar baik bagi dirinya maupun dunia VR di sekitarnya, membuktikan bahwa walau bukan pahlawan yang diharapkan, seseorang tetap bisa menciptakan jejak yang berarti di dunia baru ini.",
+   "total_chapters": 57,
+   "missing_chapters": [],
+   "latest": {
+    "n": 57,
+    "u": "?ch=57",
+    "d": "2026-12-17"
+   },
+   "last3": [
+    {
+     "n": 55,
+     "u": "?ch=55",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 56,
+     "u": "?ch=56",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 57,
+     "u": "?ch=57",
      "d": "2026-12-17"
     }
    ],
