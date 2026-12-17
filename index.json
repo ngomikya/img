@@ -1,5 +1,5 @@
 {
- "total": 643,
+ "total": 644,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -32647,6 +32647,54 @@
     {
      "n": 27,
      "u": "?ch=27",
+     "d": "2026-12-17"
+    }
+   ],
+   "upd": "2026-12-17"
+  },
+  {
+   "slug": "legendary-youngest-son-marquis",
+   "title": "Legendary Youngest Son of the Marquis House",
+   "folder": "komik",
+   "komikup_slug": "legendary-youngest-son-of-the-marquis-house",
+   "mangaupdates": {
+    "series_id": 56620565348,
+    "title": "Jack Be Invincible",
+    "matched_title": "Legendary Youngest Son of the Marquis House",
+    "url": "https://www.mangaupdates.com/series/q0ef7tw/jack-be-invincible",
+    "type": "Manhwa",
+    "year": "2021"
+   },
+   "cover": "https://thumbnail.komiku.org/uploads/manga/legendary-youngest-son-of-the-marquis-house/manga_thumbnail-Manhwa-Legendary-Youngest-Son-of-the-Marquis-House.jpg",
+   "alt_title": "Anak Termuda Legendaris dari Keluarga Marquis",
+   "genres": [
+    "Action",
+    "Drama",
+    "Fantasy",
+    "Shounen"
+   ],
+   "synopsis": "Komik ini mengisahkan tentang petualangan seorang anak termuda yang tumbuh dalam keluarga Marquis yang terkenal. Dengan bakat luar biasa dan semangat pantang menyerah, ia menghadapi berbagai tantangan dalam politik serta intrik di lingkungan aristokrasi, sambil mencari jati dirinya dan cara membuktikan nilainya. \n\nDi tengah perjuangannya, ia menemukan rahasia kelam keluarganya yang mengancam masa depan mereka. Dengan kecerdasan dan keberanian, ia berusaha mengungkap kebenaran dan melindungi orang-orang yang dicintainya, membuktikan bahwa meski muda, ia bisa menjadi legenda yang diakui oleh semua.",
+   "total_chapters": 187,
+   "missing_chapters": [],
+   "latest": {
+    "n": 187,
+    "u": "?ch=187",
+    "d": "2026-12-17"
+   },
+   "last3": [
+    {
+     "n": 185,
+     "u": "?ch=185",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 186,
+     "u": "?ch=186",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 187,
+     "u": "?ch=187",
      "d": "2026-12-17"
     }
    ],
