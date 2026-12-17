@@ -1,5 +1,5 @@
 {
- "total": 702,
+ "total": 703,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -35521,6 +35521,53 @@
     {
      "n": 127,
      "u": "?ch=127",
+     "d": "2026-12-17"
+    }
+   ],
+   "upd": "2026-12-17"
+  },
+  {
+   "slug": "maid-wa-koisuru-hachiya",
+   "title": "Maid wa Koisuru Hachiya-kun",
+   "folder": "komik",
+   "komikup_slug": "maid-wa-koisuru-hachiya-kun",
+   "mangaupdates": {
+    "series_id": 21017295593,
+    "title": "Maid wa Koisuru Hachiya-kun",
+    "matched_title": "Maid wa Koisuru Hachiya-kun",
+    "url": "https://www.mangaupdates.com/series/9nl5l2h/maid-wa-koisuru-hachiya-kun",
+    "type": "Manga",
+    "year": "2022"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/03/19/20260319234558_d7c32791b65299dc_266ac72a.jpg",
+   "alt_title": "Maid yang Jatuh Cinta pada Hachiya-kun",
+   "genres": [
+    "Comedy",
+    "Romance",
+    "Shoujo"
+   ],
+   "synopsis": "Hachiya-kun adalah siswa SMA yang perfeksionis dan low profile. Hidupnya serba terjadwal sampai seorang maid baru direkrut keluarganya untuk membantunya fokus pada sekolah. Maid ini sangat profesional, cool, dan nyaris tak pernah lengah. Namun semakin lama ia mendampingi Hachiya, dari menyiapkan sarapan hingga memaksa Hachiya istirahat saat begadang, ia mulai menyadari ada rasa yang tumbuh diam-diam.\nMereka sepakat menetapkan batas agar tetap profesional. Sayangnya, keseharian justru menghadirkan momen awkward yang manis. Saat rumor di sekolah muncul dan aturan kerja menekan, keduanya diuji untuk jujur pada perasaan masing-masing. Pada akhirnya, mereka memilih jalan slow burn yang sehat, mencoba mendefinisikan ulang hubungan tanpa melanggar kepercayaan yang sudah dibangun.",
+   "total_chapters": 41,
+   "missing_chapters": [],
+   "latest": {
+    "n": 32.1,
+    "u": "?ch=32.1",
+    "d": "2026-12-17"
+   },
+   "last3": [
+    {
+     "n": 31.1,
+     "u": "?ch=31.1",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 31.2,
+     "u": "?ch=31.2",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 32.1,
+     "u": "?ch=32.1",
      "d": "2026-12-17"
     }
    ],
