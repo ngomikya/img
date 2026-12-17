@@ -1,5 +1,5 @@
 {
- "total": 3061,
+ "total": 3062,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -147785,6 +147785,54 @@
     {
      "n": 15,
      "u": "?ch=15",
+     "d": "2026-12-17"
+    }
+   ],
+   "upd": "2026-12-17"
+  },
+  {
+   "slug": "ogamida-san-wa-hetare",
+   "title": "Ogamida-san wa Hetare-Gao ga Mitai",
+   "folder": "komik4",
+   "komikup_slug": "ogamida-san-wa-hetare-gao-ga-mitai",
+   "mangaupdates": {
+    "series_id": 8526254368,
+    "title": "Ogamida-san wa Hetaregao ga Mitai",
+    "matched_title": "Ogamida-san wa Hetare-Gao ga Mitai",
+    "url": "https://www.mangaupdates.com/series/3x0b7z4/ogamida-san-wa-hetaregao-ga-mitai",
+    "type": "Manga",
+    "year": "2026"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/07/08/20260708150050_dc3027a4683b20b0_d9a0c7ae.webp",
+   "alt_title": "Ogamida-san Ingin Melihat Wajah Tak Berdayamu",
+   "genres": [
+    "Comedy",
+    "Ecchi",
+    "Romance",
+    "Slice of Life"
+   ],
+   "synopsis": "Di sekolah, Ogamida-san yang tampak garang namun elegan punya hobi unik: ia ingin melihat hetare-gao, yaitu wajah paling kikuk dan kelabakan, dari seorang cowok pendiam yang selalu terlihat tenang. Demi misi itu, ia melancarkan godaan frontal, skenario kejutan, dan pertanyaan mendadak yang memancing rasa malu. Setiap upaya jadi komedi karena targetnya super tahan banting dan hampir tidak bereaksi.\nSemakin sering berinteraksi, topeng keduanya mulai retak. Si cowok belajar mengekspresikan diri, sementara Ogamida-san ketahuan punya sisi rapuh yang sama menggemaskannya. Dari latihan klub, belajar kelompok, sampai festival sekolah, mereka makin akrab dan sepakat menjaga batas yang sehat. Obsesi melihat wajah tak berdaya perlahan bergeser jadi keinginan untuk benar-benar memahami satu sama lain.",
+   "total_chapters": 14,
+   "missing_chapters": [],
+   "latest": {
+    "n": 14,
+    "u": "?ch=14",
+    "d": "2026-12-17"
+   },
+   "last3": [
+    {
+     "n": 12,
+     "u": "?ch=12",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 13,
+     "u": "?ch=13",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 14,
+     "u": "?ch=14",
      "d": "2026-12-17"
     }
    ],
