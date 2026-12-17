@@ -1,5 +1,5 @@
 {
- "total": 666,
+ "total": 667,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -33756,6 +33756,53 @@
     {
      "n": 9,
      "u": "?ch=9",
+     "d": "2026-12-17"
+    }
+   ],
+   "upd": "2026-12-17"
+  },
+  {
+   "slug": "saint-levels-up-through",
+   "title": "The Saint Levels Up Through Necromancy",
+   "folder": "komik",
+   "komikup_slug": "the-saint-levels-up-through-necromancy",
+   "mangaupdates": {
+    "series_id": 49374112874,
+    "title": "The Necromancer Saint",
+    "matched_title": "The Saint Levels up Through Necromancy",
+    "url": "https://www.mangaupdates.com/series/mok2lbe/the-necromancer-saint",
+    "type": "Manhwa",
+    "year": "2026"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/03/28/20260328134512_f10db7f422b85fc7_c33f5c6b.webp",
+   "alt_title": "Sang Suci Naik Level Lewat Nekromansi",
+   "genres": [
+    "Action",
+    "Drama",
+    "Fantasy"
+   ],
+   "synopsis": "Dipuji karena mukjizatnya, Sang Suci kehilangan semuanya ketika bencana menelan satu kota dan para petinggi gereja menjadikannya kambing hitam. Terdesak di lorong bawah tanah, ia menemukan grimoire terlarang dan mendengar bisikan arwah. Saat mantra pertamanya membangunkan tulang-belulang, jendela status muncul dan levelnya naik. Ternyata, jalan tercepat untuk menjadi lebih kuat justru terbuka lewat nekromansi.\nMemilih menapaki jalur tabu, ia menyembunyikan identitas sambil membersihkan dungeon, membangun pasukan undead yang loyal, dan menenangkan jiwa-jiwa gelisah agar benar-benar beristirahat. Di satu sisi ada Inkuisitor yang memburu, di sisi lain kultus iblis yang ingin merekrut. Dengan sinergi unik antara kemampuan penyembuh dan kendali kematian, ia menantang dogma lama, membongkar konspirasi gereja, dan membuktikan bahwa kesucian tidak selalu berarti tangan tetap bersih.",
+   "total_chapters": 49,
+   "missing_chapters": [],
+   "latest": {
+    "n": 48,
+    "u": "?ch=48",
+    "d": "2026-12-17"
+   },
+   "last3": [
+    {
+     "n": 46,
+     "u": "?ch=46",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 47,
+     "u": "?ch=47",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 48,
+     "u": "?ch=48",
      "d": "2026-12-17"
     }
    ],
