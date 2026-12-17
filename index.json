@@ -1,5 +1,5 @@
 {
- "total": 683,
+ "total": 684,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -34574,6 +34574,84 @@
     {
      "n": 790,
      "u": "?ch=790",
+     "d": "2026-12-17"
+    }
+   ],
+   "upd": "2026-12-17"
+  },
+  {
+   "slug": "tomb-raider-king-end",
+   "title": "Tomb Raider King: End Line",
+   "folder": "komik",
+   "komikup_slug": "tomb-raider-king-end-line",
+   "mangaupdates": {
+    "series_id": 54208894421,
+    "title": "Tomb Raider King: End Line",
+    "matched_title": "Tomb Raider King: End Line",
+    "url": "https://www.mangaupdates.com/series/owikqmt/tomb-raider-king-end-line",
+    "type": "Manhwa",
+    "year": "2026"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/07/08/20260708144514_202bc77a2b341969_7e1e56b9.jpg",
+   "alt_title": "Raja Penjarah Makam: Garis Akhir",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Comedy",
+    "Fantasy",
+    "Mystery",
+    "Romance",
+    "Shounen",
+    "Supernatural"
+   ],
+   "synopsis": "Dunia diguncang kemunculan Relik, artefak yang bisa menulis ulang hukum realitas. Ketika fenomena misterius bernama End Line mulai memutus kontrak dan menghapus jejak para pengguna Relik, seorang perampok makam kelas atas menolak pasrah. Ia memburu kunci di balik mekanisme akhir itu, meretas makam berbahaya, dan merangkai aliansi rapuh demi menunda reset yang mengancam masa depan umat manusia.\nDi tengah intrik korporasi Relik, kultus yang memuja dewa-dewa pemilik, dan persaingan antarraider, rahasia End Line akhirnya menampakkan bentuknya. Batas antara manusia, Relik, dan entitas ilahi makin kabur. Dengan waktu yang terus menipis, tim ini harus menaklukkan makam terakhir dan memilih: menutup siklus kekuasaan Relik untuk selamanya atau membuka jalur baru yang bisa mengubah dunia selamanya.",
+   "total_chapters": 11,
+   "missing_chapters": [
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30
+   ],
+   "latest": {
+    "n": 36,
+    "u": "?ch=36",
+    "d": "2026-12-17"
+   },
+   "last3": [
+    {
+     "n": 34,
+     "u": "?ch=34",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 35,
+     "u": "?ch=35",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 36,
+     "u": "?ch=36",
      "d": "2026-12-17"
     }
    ],
