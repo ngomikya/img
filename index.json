@@ -1,5 +1,5 @@
 {
- "total": 2334,
+ "total": 2335,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -112823,6 +112823,57 @@
     {
      "n": 81,
      "u": "?ch=81",
+     "d": "2026-12-17"
+    }
+   ],
+   "upd": "2026-12-17"
+  },
+  {
+   "slug": "creepy-pharmacist-all-patients",
+   "title": "Creepy Pharmacist: All My Patients Are Horrific",
+   "folder": "komik3",
+   "komikup_slug": "creepy-pharmacist-all-my-patients-are-horrific",
+   "mangaupdates": {
+    "series_id": 71309113396,
+    "title": "Guiyi Yaoji Shi: Wo De Bingren Jie Wei Kongbu",
+    "matched_title": "Creepy Pharmacist: All My Patients Are Horrific",
+    "url": "https://www.mangaupdates.com/series/wrbls1g/guiyi-yaoji-shi-wo-de-bingren-jie-wei-kongbu",
+    "type": "Manhua",
+    "year": "2022"
+   },
+   "cover": "https://thumbnail.komiku.org/uploads/manga/creepy-pharmacist-all-my-patients-are-horrific/manga_thumbnail-A2-Creepy-Pharmacist-All-My-Patients-Are-Horrific.jpg",
+   "alt_title": "Apoteker Menyeramkan: Semua Pasienku Mengerikan",
+   "genres": [
+    "Action",
+    "Drama",
+    "Fantasy",
+    "Horror",
+    "Martial Arts",
+    "Seinen",
+    "Supernatural"
+   ],
+   "synopsis": "Komik ini mengisahkan seorang apoteker yang menghadapi berbagai pasien dengan sifat dan masalah yang sangat aneh dan menakutkan. Setiap hari, ia harus menghadapi situasi yang tidak biasa dan terkadang berbahaya yang terjadi dalam praktiknya, sambil berusaha memberikan obat dan nasihat yang tepat. \n\nWalaupun lingkungan kerjanya penuh dengan kejadian yang tidak nyaman, sang apoteker tetap berdedikasi pada pekerjaannya dan menunjukkan ketenangan yang luar biasa. Cerita ini memberikan pandangan unik tentang sisi menegangkan dan lucu dari dunia medis, terutama di balik kaca apotek yang seringkali menjadi saksi berbagai kejadian aneh.",
+   "total_chapters": 169,
+   "missing_chapters": [],
+   "latest": {
+    "n": 170,
+    "u": "?ch=170",
+    "d": "2026-12-17"
+   },
+   "last3": [
+    {
+     "n": 168,
+     "u": "?ch=168",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 169,
+     "u": "?ch=169",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 170,
+     "u": "?ch=170",
      "d": "2026-12-17"
     }
    ],
