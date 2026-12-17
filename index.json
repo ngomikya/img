@@ -1,5 +1,5 @@
 {
- "total": 631,
+ "total": 632,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -32078,6 +32078,54 @@
     {
      "n": 92.5,
      "u": "?ch=92.5",
+     "d": "2026-12-17"
+    }
+   ],
+   "upd": "2026-12-17"
+  },
+  {
+   "slug": "kaoru-hana-wa-rin",
+   "title": "Kaoru Hana wa Rin to Saku",
+   "folder": "komik",
+   "komikup_slug": "kaoru-hana-wa-rin-to-saku",
+   "mangaupdates": {
+    "series_id": 31409091299,
+    "title": "Kaoru Hana wa Rin to Saku",
+    "matched_title": "Kaoru Hana wa Rin to Saku",
+    "url": "https://www.mangaupdates.com/series/efg5tyb/kaoru-hana-wa-rin-to-saku",
+    "type": "Manga",
+    "year": "2021"
+   },
+   "cover": "https://thumbnail.komiku.org/uploads/manga/kaoru-hana-wa-rin-to-saku/manga_thumbnail-Manga-Kaoru-Hana-wa-Rin-to-Saku.jpg",
+   "alt_title": "Kaoru Bunga yang Mekar dengan Tegas",
+   "genres": [
+    "Comedy",
+    "Drama",
+    "Romance",
+    "Shounen"
+   ],
+   "synopsis": "Kaoru hidup dengan ketegasan yang menjadi ciri khasnya, dimana dia selalu menunjukkan sikap kuat dan tegas dalam setiap langkahnya. Kehidupan sehari-harinya penuh dengan perjuangan menjaga kehormatan dan membuktikan bahwa kelembutan tidak berarti kelemahan. Kisah ini mengikuti perjalanan Kaoru dalam menghadapi tantangan dan orang-orang di sekitarnya, termasuk konflik internal dan hubungan sosial yang penuh warna.\n\nDalam prosesnya, Kaoru belajar bahwa menjadi tegas tidak harus keras, dan kelembutan dapat menjadi kekuatan yang sebenarnya. Melalui berbagai pengalaman, ia tumbuh menjadi pribadi yang lebih bijaksana dan memahami pentingnya keseimbangan antara hati dan pikiran dalam menjalani hidup.",
+   "total_chapters": 216,
+   "missing_chapters": [],
+   "latest": {
+    "n": 209,
+    "u": "?ch=209",
+    "d": "2026-12-17"
+   },
+   "last3": [
+    {
+     "n": 207,
+     "u": "?ch=207",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 208,
+     "u": "?ch=208",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 209,
+     "u": "?ch=209",
      "d": "2026-12-17"
     }
    ],
