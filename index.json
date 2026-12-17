@@ -1,5 +1,5 @@
 {
- "total": 605,
+ "total": 606,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -30818,6 +30818,54 @@
     {
      "n": 101,
      "u": "?ch=101",
+     "d": "2026-12-17"
+    }
+   ],
+   "upd": "2026-12-17"
+  },
+  {
+   "slug": "after-novel-villains-heard",
+   "title": "After the Novel Villains Heard My Inner Voice",
+   "folder": "komik",
+   "komikup_slug": "after-the-novel-villains-heard-my-inner-voice",
+   "mangaupdates": {
+    "series_id": 76195395140,
+    "title": "Oops... The Villains Heard My Thoughts",
+    "matched_title": "After the Novel Villains Heard My Inner Voice",
+    "url": "https://www.mangaupdates.com/series/z04rr5w/oops-the-villains-heard-my-thoughts",
+    "type": "Manhua",
+    "year": "2025"
+   },
+   "cover": "https://thumbnail.komiku.org/img/upload/after_the_novel_villains_heard_my_inner_voice/img_682d9e42317617.43541136.jpg",
+   "alt_title": "Setelah Para Penjahat Novel Mendengar Suara Batinku",
+   "genres": [
+    "Fantasy",
+    "Romance",
+    "Shoujo",
+    "Supernatural"
+   ],
+   "synopsis": "Komik ini mengikuti kisah seorang tokoh utama yang secara misterius dapat mendengar suara batin para penjahat dalam novel yang sedang dibacanya. Dengan kemampuan unik ini, dia mulai mempengaruhi alur cerita yang semula kelam agar berujung pada hasil yang lebih baik dan adil. Namun, kehadirannya tidak selalu disambut baik oleh para penjahat yang mulai curiga dan berusaha untuk mengungkap serta menghentikannya.\n\nDalam perjalanan ceritanya, tokoh utama juga menghadapi berbagai konflik internal dan eksternal. Ia belajar memahami motivasi para penjahat serta menyeimbangkan antara membantu mereka menemukan penebusan dan menjaga keselamatan diri sendiri. Komik ini memadukan unsur fantasi dan psikologi, menyuguhkan dinamika karakter yang kompleks dengan alur yang penuh kejutan dan emosi mendalam.",
+   "total_chapters": 80,
+   "missing_chapters": [],
+   "latest": {
+    "n": 81,
+    "u": "?ch=81",
+    "d": "2026-12-17"
+   },
+   "last3": [
+    {
+     "n": 79,
+     "u": "?ch=79",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 80,
+     "u": "?ch=80",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 81,
+     "u": "?ch=81",
      "d": "2026-12-17"
     }
    ],
