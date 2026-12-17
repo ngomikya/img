@@ -1,5 +1,5 @@
 {
- "total": 3089,
+ "total": 3090,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -149172,6 +149172,55 @@
     {
      "n": 96,
      "u": "?ch=96",
+     "d": "2026-12-17"
+    }
+   ],
+   "upd": "2026-12-17"
+  },
+  {
+   "slug": "nin-no-nemuri-hime",
+   "title": "7-Nin no Nemuri Hime",
+   "folder": "komik4",
+   "komikup_slug": "7-nin-no-nemuri-hime",
+   "mangaupdates": {
+    "series_id": 2776454984,
+    "title": "7-nin no Nemuri Hime",
+    "matched_title": "7-nin no Nemuri Hime",
+    "url": "https://www.mangaupdates.com/series/19x12dk/7-nin-no-nemuri-hime",
+    "type": "Manga",
+    "year": "2023"
+   },
+   "cover": "https://thumbnail.komiku.org/uploads/manga/7-nin-no-nemuri-hime/manga_thumbnail-Head-7-Nin-no-Nemuri-Hime.jpg",
+   "alt_title": "Putri Tidur Tujuh",
+   "genres": [
+    "Comedy",
+    "Fantasy",
+    "Harem",
+    "Romance",
+    "Seinen"
+   ],
+   "synopsis": "Cerita ini mengikuti petualangan seorang putri yang terjebak dalam tidur panjang akibat kutukan misterius. Tujuh pangeran dari berbagai kerajaan bertekad untuk membangunkannya dengan keberanian dan kebijaksanaan masing-masing, menghadapi berbagai rintangan magis dan konflik internal dalam perjalanan mereka.\n\nDi tengah perjuangan tersebut, terungkap rahasia kuno yang mengikat takdir ketujuh pangeran dan sang putri. Mereka harus bersatu dan menggali kekuatan persahabatan agar bisa memecahkan kutukan sekaligus menyelamatkan kerajaan dari ancaman kegelapan yang semakin mendekat.",
+   "total_chapters": 106,
+   "missing_chapters": [],
+   "latest": {
+    "n": 104,
+    "u": "?ch=104",
+    "d": "2026-12-17"
+   },
+   "last3": [
+    {
+     "n": 102,
+     "u": "?ch=102",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 103,
+     "u": "?ch=103",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 104,
+     "u": "?ch=104",
      "d": "2026-12-17"
     }
    ],
