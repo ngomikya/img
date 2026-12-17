@@ -1,5 +1,5 @@
 {
- "total": 2328,
+ "total": 2329,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -112530,6 +112530,53 @@
     {
      "n": 145,
      "u": "?ch=145",
+     "d": "2026-12-17"
+    }
+   ],
+   "upd": "2026-12-17"
+  },
+  {
+   "slug": "ore-no-shoukan-mahou",
+   "title": "Ore no Shoukan Mahou ga Okashii. ~Zako Sugiru to Tsuihou sareta Shoukan Mahoutsukai no Ore wa, Gendai Heiki wo Shoukan shite Ikusei Cheat de Musou suru~",
+   "folder": "komik3",
+   "komikup_slug": "ore-no-shoukan-mahou-ga-okashii-zako-sugiru-to-tsuihou-sareta-shoukan-mahoutsukai-no-ore-wa-gendai-heiki-wo-shoukan-shite-ikusei-cheat-de-musou-suru",
+   "mangaupdates": {
+    "series_id": 59869695609,
+    "title": "Ore no Shoukan Mahou ga Okashii.: Zako Sugiru to Tsuihou Sareta Shoukan Mahoutsukai no Ore wa, Gendai Heiki o Shoukan Shite Ikusei Cheat de Musou Suru",
+    "matched_title": "Ore no Shoukan Mahou ga Okashii. ~Zako Sugiru to Tsuihou sareta Shoukan Mahoutsukai no Ore wa, Gendai Heiki wo Shoukan shite Ikusei Cheat de Musou suru~",
+    "url": "https://www.mangaupdates.com/series/ri4vcs9/ore-no-shoukan-mahou-ga-okashii-zako-sugiru-to-tsuihou-sareta-shoukan-mahoutsukai-no-ore-wa-gendai-heiki-o-shoukan-shite-ikusei-cheat-de-musou-suru",
+    "type": "Manga",
+    "year": "2025"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/11/22/20261122224513_1a685bda52f5c15e_ccb1b833.jpg",
+   "alt_title": "Sihir Pemanggilanku Aneh. Aku, Penyihir Pemanggil yang Diusir karena Terlalu Lemah, Memanggil Senjata Modern dan Menjadi Tak Terkalahkan dengan Cheat Pengembangan",
+   "genres": [
+    "Action",
+    "Fantasy",
+    "Isekai"
+   ],
+   "synopsis": "Di dunia yang mengukur kemampuan penyihir pemanggil berdasarkan makhluk atau benda yang bisa mereka hadirkan, seorang pemuda dianggap tidak berguna karena sihirnya hanya mampu memanggil benda-benda aneh. Karena dinilai terlalu lemah, ia diusir dari kelompoknya dan harus bertahan hidup seorang diri.\n\nNamun, kemampuan pemanggilannya ternyata memiliki potensi luar biasa. Ia dapat menghadirkan senjata modern dari dunia lain, lalu mengembangkan kekuatan dan kemampuannya melalui sistem pertumbuhan yang tidak wajar. Dengan memanfaatkan teknologi, strategi, serta kekuatan pemanggilan yang terus berkembang, sang penyihir mulai membuktikan bahwa dirinya bukan pecundang, melainkan ancaman besar bagi siapa pun yang meremehkannya.",
+   "total_chapters": 5,
+   "missing_chapters": [],
+   "latest": {
+    "n": 4.5,
+    "u": "?ch=4.5",
+    "d": "2026-12-17"
+   },
+   "last3": [
+    {
+     "n": 3,
+     "u": "?ch=3",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 4,
+     "u": "?ch=4",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 4.5,
+     "u": "?ch=4.5",
      "d": "2026-12-17"
     }
    ],
