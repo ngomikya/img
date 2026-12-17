@@ -1,5 +1,5 @@
 {
- "total": 609,
+ "total": 610,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -31013,6 +31013,57 @@
     {
      "n": 6,
      "u": "?ch=6",
+     "d": "2026-12-17"
+    }
+   ],
+   "upd": "2026-12-17"
+  },
+  {
+   "slug": "cosmic-heavenly-demon-3077",
+   "title": "Cosmic Heavenly Demon 3077",
+   "folder": "komik",
+   "komikup_slug": "cosmic-heavenly-demon-3077",
+   "mangaupdates": {
+    "series_id": 54143727045,
+    "title": "Space Cheon-ma 3077",
+    "matched_title": "Cosmic Heavenly Demon 3077",
+    "url": "https://www.mangaupdates.com/series/ovfrz5x/space-cheon-ma-3077",
+    "type": "Manhwa",
+    "year": "2024"
+   },
+   "cover": "https://thumbnail.komiku.org/img/upload/cosmic_heavenly_demon_3077/img_682ef6528046f5.18367565.jpg",
+   "alt_title": "Dewa Iblis Kosmik Surgawi 3077",
+   "genres": [
+    "Action",
+    "Comedy",
+    "Fantasy",
+    "Magic",
+    "Martial Arts",
+    "Sci-fi",
+    "Supernatural"
+   ],
+   "synopsis": "Cerita ini berlatar di tahun 3077 ketika dunia telah mengalami kemajuan teknologi luar biasa, namun kekuatan supranatural masih mengintai di balik kemajuan itu. Tokoh utama adalah seorang pemuda yang tiba-tiba terlahir kembali sebagai Dewa Iblis Kosmik dari zaman lampau dan harus menavigasi dunia baru yang penuh konflik antara teknologi dan kekuatan magis.\n\nDalam perjalanannya, ia bertemu dengan berbagai sekutu dan musuh yang juga memiliki kekuatan luar biasa. Melalui pertarungan epik dan misteri yang terungkap, dia berusaha memulihkan keseimbangan antara dimensi manusia dan alam kosmik yang terus berkembang, sambil mencari jati dirinya sebagai Dewa dan penyelamat dunia.",
+   "total_chapters": 119,
+   "missing_chapters": [],
+   "latest": {
+    "n": 119,
+    "u": "?ch=119",
+    "d": "2026-12-17"
+   },
+   "last3": [
+    {
+     "n": 117,
+     "u": "?ch=117",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 118,
+     "u": "?ch=118",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 119,
+     "u": "?ch=119",
      "d": "2026-12-17"
     }
    ],
