@@ -1,5 +1,5 @@
 {
- "total": 640,
+ "total": 641,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -32504,6 +32504,56 @@
     {
      "n": 110,
      "u": "?ch=110",
+     "d": "2026-12-17"
+    }
+   ],
+   "upd": "2026-12-17"
+  },
+  {
+   "slug": "gachiakuta",
+   "title": "Gachiakuta",
+   "folder": "komik",
+   "komikup_slug": "gachiakuta",
+   "mangaupdates": {
+    "series_id": 25659772773,
+    "title": "GACHIAKUTA",
+    "matched_title": "GACHIAKUTA",
+    "url": "https://www.mangaupdates.com/series/bsd5zdx/gachiakuta",
+    "type": "Manga",
+    "year": "2022"
+   },
+   "cover": "https://thumbnail.komiku.org/uploads/manga/gachiakuta/manga_thumbnail-Gachiakuta-Cover.jpg",
+   "alt_title": "Gachiakuta: Cerita Petualangan dan Pertarungan",
+   "genres": [
+    "Action",
+    "Drama",
+    "Fantasy",
+    "Psychological",
+    "Shounen",
+    "Tragedy"
+   ],
+   "synopsis": "Gachiakuta mengikuti kisah sekelompok petarung muda yang berusaha membuktikan kemampuan mereka di dunia penuh tantangan dan konflik. Mereka menghadapi berbagai musuh yang kuat sambil mencari arti sejati dari kekuatan dan persahabatan. Dalam perjalanan mereka, para karakter utama mengalami banyak rintangan yang menguji tekad dan loyalitas mereka.\n\nSeiring berjalannya cerita, hubungan antar tokoh semakin kuat dan rapuh seiring hadirnya ancaman yang lebih besar. Gachiakuta tidak hanya menonjolkan aksi dan pertarungan, tetapi juga menunjukkan perkembangan karakter dari sisi emosi dan moral, memberikan warna yang mendalam dalam setiap babak petualangan mereka.",
+   "total_chapters": 180,
+   "missing_chapters": [],
+   "latest": {
+    "n": 177,
+    "u": "?ch=177",
+    "d": "2026-12-17"
+   },
+   "last3": [
+    {
+     "n": 175,
+     "u": "?ch=175",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 176,
+     "u": "?ch=176",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 177,
+     "u": "?ch=177",
      "d": "2026-12-17"
     }
    ],
