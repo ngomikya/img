@@ -1,5 +1,5 @@
 {
- "total": 677,
+ "total": 678,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -34290,6 +34290,54 @@
     {
      "n": 96,
      "u": "?ch=96",
+     "d": "2026-12-17"
+    }
+   ],
+   "upd": "2026-12-17"
+  },
+  {
+   "slug": "inma-mo-nigedasu-kuroe",
+   "title": "Inma mo Nigedasu Kuroe-san",
+   "folder": "komik",
+   "komikup_slug": "inma-mo-nigedasu-kuroe-san",
+   "mangaupdates": {
+    "series_id": 3028581103,
+    "title": "Even an Incubus Runs Away from Kuroe-san",
+    "matched_title": "Inma mo Nigedasu Kuroe-san",
+    "url": "https://www.mangaupdates.com/series/1e3504v/even-an-incubus-runs-away-from-kuroe-san",
+    "type": "Manga",
+    "year": "2026"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/08/30/20260830181506_5a55e69cf244c9f5_d7fd1635.webp",
+   "alt_title": "Bahkan Succubus Pun Kabur dari Kuroe-san",
+   "genres": [
+    "Comedy",
+    "Romance",
+    "Seinen",
+    "Supernatural"
+   ],
+   "synopsis": "Kuroe adalah siswi SMA yang kelihatannya biasa saja, tapi auranya benar-benar unik. Alih-alih menarik makhluk gaib, keberadaannya justru jadi repelan alami bagi inma dan semua hal mesum. Hasilnya, rumor aneh bermunculan di sekolah, dari pintu loker yang tiba-tiba tertutup sendiri sampai poster iklan nakal yang rontok saat Kuroe lewat. Padahal Kuroe cuma ingin hidup normal dan mendekati teman sekelas yang ia sukai tanpa bikin orang salah paham.\nMasalahnya, dunia gaib ikut terseret. Seorang succubus yang kelaparan malah trauma setiap bertemu Kuroe, lalu berakhir jadi rekan curhat tak terduga demi belajar soal cinta tanpa trik. Di tengah kekacauan kocak, Kuroe perlahan belajar menerima dirinya, menjaga batasan, dan jujur pada perasaannya. Setiap insiden absurd berubah jadi momen hangat yang mendorong Kuroe untuk melangkah maju, meski auranya tetap auto-scare bagi para makhluk penggoda.",
+   "total_chapters": 11,
+   "missing_chapters": [],
+   "latest": {
+    "n": 9,
+    "u": "?ch=9",
+    "d": "2026-12-17"
+   },
+   "last3": [
+    {
+     "n": 7,
+     "u": "?ch=7",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 8,
+     "u": "?ch=8",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 9,
+     "u": "?ch=9",
      "d": "2026-12-17"
     }
    ],
