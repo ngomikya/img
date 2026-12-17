@@ -1,5 +1,5 @@
 {
- "total": 717,
+ "total": 718,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -36290,6 +36290,55 @@
     {
      "n": 4,
      "u": "?ch=4",
+     "d": "2026-12-17"
+    }
+   ],
+   "upd": "2026-12-17"
+  },
+  {
+   "slug": "jojolands",
+   "title": "Jojolands",
+   "folder": "komik",
+   "komikup_slug": "jojolands",
+   "mangaupdates": {
+    "series_id": 39475021878,
+    "title": "JoJo no Kimyou na Bouken Part 9: The JOJOLands",
+    "matched_title": "The JOJOLands",
+    "url": "https://www.mangaupdates.com/series/i4uepti/jojo-no-kimyou-na-bouken-part-9-the-jojolands",
+    "type": "Manga",
+    "year": "2023"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/11/29/20261129014546_e3e3af2a5d602f75_1906f42a.jpg",
+   "alt_title": "JoJoLands: Negeri JoJo",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Drama",
+    "Seinen",
+    "Supernatural"
+   ],
+   "synopsis": "Jodio Joestar adalah remaja yang hidup di Hawaii bersama kakaknya, Dragona, dan terlibat dalam berbagai pekerjaan berisiko demi mendapatkan kekayaan. Suatu hari, mereka menerima misi untuk membantu seorang penyanyi terkenal menyelundupkan berlian. Tugas tersebut mempertemukan mereka dengan jaringan kriminal, pengguna Stand, dan situasi yang jauh lebih berbahaya dari perkiraan.\n\nDalam perjalanan, Jodio dan kelompoknya harus menghadapi kekuatan misterius, persaingan antarkelompok, serta rahasia yang tersembunyi di balik kehidupan mewah Hawaii. Dengan kemampuan Stand yang unik dan hubungan tim yang penuh dinamika, mereka berusaha bertahan hidup sambil mengejar ambisi untuk menjadi kaya.",
+   "total_chapters": 35,
+   "missing_chapters": [],
+   "latest": {
+    "n": 35,
+    "u": "?ch=35",
+    "d": "2026-12-17"
+   },
+   "last3": [
+    {
+     "n": 33,
+     "u": "?ch=33",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 34,
+     "u": "?ch=34",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 35,
+     "u": "?ch=35",
      "d": "2026-12-17"
     }
    ],
