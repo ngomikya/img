@@ -1,5 +1,5 @@
 {
- "total": 665,
+ "total": 666,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -33708,6 +33708,54 @@
     {
      "n": 19,
      "u": "?ch=19",
+     "d": "2026-12-17"
+    }
+   ],
+   "upd": "2026-12-17"
+  },
+  {
+   "slug": "uchi-no-maid-ga",
+   "title": "Uchi no Maid ga Class no Suki na Ko ni Nite Iru",
+   "folder": "komik",
+   "komikup_slug": "uchi-no-maid-ga-class-no-suki-na-ko-ni-nite-iru",
+   "mangaupdates": {
+    "series_id": 41035559284,
+    "title": "Uchi no Maid ga Class no Suki na Ko ni Nite Iru",
+    "matched_title": "Uchi no Maid ga Class no Suki na Ko ni Nite Iru",
+    "url": "https://www.mangaupdates.com/series/iunig6s/uchi-no-maid-ga-class-no-suki-na-ko-ni-nite-iru",
+    "type": "Manga",
+    "year": "2026"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/05/13/20260513170004_f620a6a04a59aa84_09c3c29d.jpg",
+   "alt_title": "Pembantu Rumahku Mirip dengan Cewek yang Kusuka di Kelas",
+   "genres": [
+    "Comedy",
+    "Romance",
+    "School life",
+    "Slice of Life"
+   ],
+   "synopsis": "Seorang siswa SMA yang canggung dalam urusan cinta mendadak punya masalah baru di rumah: keluarga mempekerjakan pembantu baru yang wajah, aura, dan gesturnya mirip banget dengan cewek yang ia taksir di kelas. Sejak itu, hari-harinya dipenuhi momen kikuk dan salah tingkah, karena ia terus-terusan kebawa perasaan setiap kali bertemu sang maid. Di satu sisi ia ingin percaya itu cuma kebetulan, di sisi lain rasa penasarannya bikin batas antara kenyamanan di rumah dan deg-degan ala masa remaja jadi kabur.\n\nDi sekolah, ia berjuang mendekati gebetan aslinya sambil belajar membaca sinyal, sedangkan di rumah ia berusaha menjaga jarak sopan dengan pembantu yang ramah dan profesional. Rangkaian komedi situasi, salah paham, dan percakapan jujur perlahan menuntunnya memahami bahwa rasa suka tidak boleh berhenti di permukaan. Kemiripan wajah ternyata membuka diskusi tentang kejujuran, batas, dan apa artinya benar-benar mengenal seseorang, baik sebagai teman sekelas maupun sebagai orang yang berbagi atap dalam keseharian.",
+   "total_chapters": 9,
+   "missing_chapters": [],
+   "latest": {
+    "n": 9,
+    "u": "?ch=9",
+    "d": "2026-12-17"
+   },
+   "last3": [
+    {
+     "n": 7,
+     "u": "?ch=7",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 8,
+     "u": "?ch=8",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 9,
+     "u": "?ch=9",
      "d": "2026-12-17"
     }
    ],
