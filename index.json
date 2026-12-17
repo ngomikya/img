@@ -1,5 +1,5 @@
 {
- "total": 757,
+ "total": 758,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -38241,6 +38241,56 @@
     {
      "n": 147,
      "u": "?ch=147",
+     "d": "2026-12-17"
+    }
+   ],
+   "upd": "2026-12-17"
+  },
+  {
+   "slug": "second-eunuch-regains-manhood",
+   "title": "The Second Eunuch Regains His Manhood",
+   "folder": "komik",
+   "komikup_slug": "the-second-eunuch-regains-his-manhood",
+   "mangaupdates": {
+    "series_id": 75918849760,
+    "title": "The Second Eunuch Regains His Manhood",
+    "matched_title": "The Second Eunuch Regains His Manhood",
+    "url": "https://www.mangaupdates.com/series/yvk4fds/the-second-eunuch-regains-his-manhood",
+    "type": "Manhwa",
+    "year": "2024"
+   },
+   "cover": "https://thumbnail.komiku.org/img/upload/the_second_eunuch_regains_his_manhood/img_68318e6093a707.07759305.png",
+   "alt_title": "Eunuch Kedua Memulihkan Kejantanan",
+   "genres": [
+    "Action",
+    "Comedy",
+    "Fantasy",
+    "Historical",
+    "Shounen",
+    "Supernatural"
+   ],
+   "synopsis": "Komik ini mengisahkan tentang seorang kasim kedua yang secara ajaib mendapatkan kembali kejantannya setelah mengalami berbagai rintangan dan pengkhianatan dalam istana. Ia harus belajar menyesuaikan diri dengan kehidupan barunya yang penuh dengan konflik dan intrik politik demi mempertahankan posisinya dan membalas dendam pada mereka yang telah menghancurkan masa lalunya. Di tengah perjuangannya, ia juga menemukan sisi kemanusiaan dan kekuatan dalam dirinya yang sebelumnya tersembunyi. \n\nPerjalanan sang kasim membawa pembaca melalui berbagai pergulatan emosional dan aksi yang menarik, serta menunjukkan bagaimana ia berusaha membangun kembali identitasnya di tengah tekanan sosial yang besar. Konflik internal dan eksternal menjadi pendorong utama cerita, membuat komik ini tidak hanya tentang petualangan, tetapi juga tentang penerimaan diri dan perjuangan mencari keadilan di dunia yang keras.",
+   "total_chapters": 117,
+   "missing_chapters": [],
+   "latest": {
+    "n": 117,
+    "u": "?ch=117",
+    "d": "2026-12-17"
+   },
+   "last3": [
+    {
+     "n": 115,
+     "u": "?ch=115",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 116,
+     "u": "?ch=116",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 117,
+     "u": "?ch=117",
      "d": "2026-12-17"
     }
    ],
