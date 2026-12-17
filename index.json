@@ -1,5 +1,5 @@
 {
- "total": 3100,
+ "total": 3101,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -149708,6 +149708,56 @@
     {
      "n": 82,
      "u": "?ch=82",
+     "d": "2026-12-17"
+    }
+   ],
+   "upd": "2026-12-17"
+  },
+  {
+   "slug": "hiiragi-san-chi-no",
+   "title": "Hiiragi-san Chi no Kyuuketsu Jijou",
+   "folder": "komik4",
+   "komikup_slug": "hiiragi-san-chi-no-kyuuketsu-jijou",
+   "mangaupdates": {
+    "series_id": 60442404426,
+    "title": "Hiiragi-san Chi no Kyuuketsu Jijou",
+    "matched_title": "Hiiragi-san Chi no Kyuuketsu Jijou",
+    "url": "https://www.mangaupdates.com/series/rrluhqi/hiiragi-san-chi-no-kyuuketsu-jijou",
+    "type": "Manga",
+    "year": "2021"
+   },
+   "cover": "https://thumbnail.komiku.org/uploads/manga/hiiragi-san-chi-no-kyuuketsu-jijou/manga_thumbnail-Manga-Hiiragi-san-Chi-no-Kyuuketsu-Jijou.jpg",
+   "alt_title": "Kisah Hidup Keluarga Hiiragi yang Vampir",
+   "genres": [
+    "Comedy",
+    "Harem",
+    "Romance",
+    "Shounen",
+    "Slice of Life",
+    "Supernatural"
+   ],
+   "synopsis": "Komik ini bercerita tentang keluarga Hiiragi yang terdiri dari vampir dan kehidupan sehari-hari mereka di dunia modern. Meskipun mereka adalah vampir, keluarga ini menjalani kehidupan biasa seperti manusia pada umumnya, menghadapi tantangan dan kejadian lucu yang terjadi di sekitar rumah mereka. Tokoh utama, Hiiragi-san, berusaha menjaga rahasia mereka dari orang luar dan menjalani aktivitas sehari-hari dengan penuh rintangan yang khas bagi vampir berdampingan dengan manusia.\n\nDalam ceritanya, komik ini menampilkan bagaimana anggota keluarga Hiiragi menghadapi berbagai situasi unik dan menghibur, sambil menampilkan hubungan hangat antar anggota keluarga. Selain itu, tema persahabatan dan penerimaan juga sangat kental hadir dalam setiap kisah yang diangkat, membuat pembaca diajak memahami sisi lain dari dunia vampir yang biasanya dianggap menakutkan, namun di sini justru penuh kehangatan dan kelucuan.",
+   "total_chapters": 42,
+   "missing_chapters": [],
+   "latest": {
+    "n": 41,
+    "u": "?ch=41",
+    "d": "2026-12-17"
+   },
+   "last3": [
+    {
+     "n": 39,
+     "u": "?ch=39",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 40,
+     "u": "?ch=40",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 41,
+     "u": "?ch=41",
      "d": "2026-12-17"
     }
    ],
