@@ -1,5 +1,5 @@
 {
- "total": 3084,
+ "total": 3085,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -148933,6 +148933,53 @@
     {
      "n": 41,
      "u": "?ch=41",
+     "d": "2026-12-17"
+    }
+   ],
+   "upd": "2026-12-17"
+  },
+  {
+   "slug": "eldest-daughter-walks-down",
+   "title": "The Eldest Daughter Walks Down The Flower Path",
+   "folder": "komik4",
+   "komikup_slug": "the-eldest-daughter-walks-down-the-flower-path",
+   "mangaupdates": {
+    "series_id": 27074923377,
+    "title": "The Eldest Daughter's Path to Peace",
+    "matched_title": "The Eldest Daughter Walks Down the Flower Path",
+    "url": "https://www.mangaupdates.com/series/cfrpkkx/the-eldest-daughter-s-path-to-peace",
+    "type": "Manhwa",
+    "year": "2026"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/04/15/20260415154552_49b6ea59bd40dc35_5e4d3b59.webp",
+   "alt_title": "Putri Sulung Menapaki Jalan Bunga",
+   "genres": [
+    "Fantasy",
+    "Romance",
+    "Shoujo"
+   ],
+   "synopsis": "Sebagai putri sulung, ia menghabiskan tahun-tahun mudanya menanggung utang keluarga, menutup skandal, dan mengorbankan mimpi demi kestabilan rumah tangga bangsawan yang rapuh. Akhirnya, hidupnya tamat dengan pahit. Saat mata terbuka kembali ke masa sebelum semua kesalahan terjadi, ia bertekad untuk berhenti jadi penyangga semua orang dan mulai hidup untuk dirinya sendiri.\nBermodalkan pengetahuan tentang masa depan, ia menyusun strategi baru: mengamankan aset, membangun usaha berbasis bunga dan ramuan, serta menegakkan batasan sehat pada keluarga yang manipulatif. Di tengah intrik sosial dan permainan reputasi, hadir sosok yang menghormati pilihannya, namun romansa bukan lagi jalan pintas. Kini, setiap langkahnya di jalan bunga adalah keputusan sadar untuk meraih martabat, kebebasan, dan kebahagiaan yang dulu direnggut.",
+   "total_chapters": 43,
+   "missing_chapters": [],
+   "latest": {
+    "n": 49,
+    "u": "?ch=49",
+    "d": "2026-12-17"
+   },
+   "last3": [
+    {
+     "n": 44,
+     "u": "?ch=44",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 48,
+     "u": "?ch=48",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 49,
+     "u": "?ch=49",
      "d": "2026-12-17"
     }
    ],
