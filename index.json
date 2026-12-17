@@ -1,5 +1,5 @@
 {
- "total": 621,
+ "total": 622,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -31598,6 +31598,58 @@
     {
      "n": 22,
      "u": "?ch=22",
+     "d": "2026-12-17"
+    }
+   ],
+   "upd": "2026-12-17"
+  },
+  {
+   "slug": "koudou-ni-hattatsu-shita",
+   "title": "Koudou ni Hattatsu Shita Igaku wa Mahou to Kubetsu ga Tsukanai",
+   "folder": "komik",
+   "komikup_slug": "koudou-ni-hattatsu-shita-igaku-wa-mahou-to-kubetsu-ga-tsukanai",
+   "mangaupdates": {
+    "series_id": 62041829579,
+    "title": "Koudou ni Hattatsu Shita Igaku wa Mahou to Kubetsu ga Tsukanai",
+    "matched_title": "Koudou ni Hattatsu Shita Igaku wa Mahou to Kubetsu ga Tsukanai",
+    "url": "https://www.mangaupdates.com/series/si23q2z/koudou-ni-hattatsu-shita-igaku-wa-mahou-to-kubetsu-ga-tsukanai",
+    "type": "Manga",
+    "year": "2021"
+   },
+   "cover": "https://thumbnail.komiku.org/uploads/manga/koudou-ni-hattatsu-shita-igaku-wa-mahou-to-kubetsu-ga-tsukanai/manga_thumbnail-Head-Koudou-ni-Hattatsu-Shita-Igaku-wa.jpg",
+   "alt_title": "Ilmu Kedokteran yang Berkembang Secara Instan Tidak Bisa Dibedakan dari Sihir",
+   "genres": [
+    "Adventure",
+    "Demons",
+    "Fantasy",
+    "Isekai",
+    "Magic",
+    "Medical",
+    "Reincarnation",
+    "Slice of Life"
+   ],
+   "synopsis": "Di sebuah dunia di mana ilmu pengetahuan dan sihir sering kali bertentangan, seorang dokter muda yang memiliki kemampuan medis yang luar biasa tiba-tiba menemukan dirinya mampu melakukan hal-hal yang dianggap mustahil secara ilmiah. Kemampuan uniknya tersebut membuatnya dicurigai oleh para ilmuwan konvensional sekaligus dikagumi oleh para praktisi sihir. Konflik antara ilmu kedokteran dan sihir pun muncul ketika ia mencoba memperkenalkan metode pengobatan baru yang tidak bisa dijelaskan hanya dengan ilmu biasa.\n\nCerita ini mengikuti perjalanan sang protagonis yang berusaha menggabungkan pengetahuan kedokteran dengan fenomena yang menyerupai keajaiban. Dalam prosesnya, ia menghadapi berbagai tantangan, mulai dari skeptisisme hingga tekanan sosial. Namun semangatnya untuk menyembuhkan dan menyatukan kedua dunia tersebut memberi warna baru bagi masyarakat yang selama ini terkotak-kotak antara ilmu dan keajaiban.",
+   "total_chapters": 52,
+   "missing_chapters": [],
+   "latest": {
+    "n": 52,
+    "u": "?ch=52",
+    "d": "2026-12-17"
+   },
+   "last3": [
+    {
+     "n": 50,
+     "u": "?ch=50",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 51,
+     "u": "?ch=51",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 52,
+     "u": "?ch=52",
      "d": "2026-12-17"
     }
    ],
