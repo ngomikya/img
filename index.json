@@ -1,5 +1,5 @@
 {
- "total": 4581,
+ "total": 4582,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -221152,6 +221152,52 @@
     {
      "n": 3,
      "u": "?ch=3",
+     "d": "2026-12-17"
+    }
+   ],
+   "upd": "2026-12-17"
+  },
+  {
+   "slug": "baby-tyrant",
+   "title": "Baby Tyrant",
+   "folder": "komik5",
+   "komikup_slug": "baby-tyrant",
+   "mangaupdates": {
+    "series_id": 60246276448,
+    "title": "Baby Tyrant",
+    "matched_title": "Baby Tyrant",
+    "url": "https://www.mangaupdates.com/series/rod2sf4/baby-tyrant",
+    "type": "Manhwa",
+    "year": "2023"
+   },
+   "cover": "https://thumbnail.komiku.org/uploads/manga/baby-tyrant/manga_thumbnail-Head-Baby-Tyrant.png",
+   "alt_title": "Bayi Tirani",
+   "genres": [
+    "Fantasy",
+    "Romance"
+   ],
+   "synopsis": "Komik ini mengisahkan tentang seorang bayi kecil yang memiliki kepribadian tiran dan tak segan membuat kekacauan di sekitarnya. Meskipun usianya masih sangat muda, bayi ini menunjukkan sifat keras kepala dan dominan yang membuat orang di sekitarnya harus selalu waspada. \n\nDalam perjalanan ceritanya, bayi tiran ini berinteraksi dengan keluarga dan teman-temannya, menghadapi berbagai situasi yang menguji kesabaran serta kebijaksanaan mereka. Melalui humor dan cerita yang ringan, komik ini menggambarkan dinamika unik antara bayi yang mengendalikan lingkungannya dan orang-orang yang berusaha memahami serta menerimanya.",
+   "total_chapters": 132,
+   "missing_chapters": [],
+   "latest": {
+    "n": 131,
+    "u": "?ch=131",
+    "d": "2026-12-17"
+   },
+   "last3": [
+    {
+     "n": 129,
+     "u": "?ch=129",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 130,
+     "u": "?ch=130",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 131,
+     "u": "?ch=131",
      "d": "2026-12-17"
     }
    ],
