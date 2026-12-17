@@ -1,5 +1,5 @@
 {
- "total": 3103,
+ "total": 3104,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -149856,6 +149856,52 @@
     {
      "n": 10,
      "u": "?ch=10",
+     "d": "2026-12-17"
+    }
+   ],
+   "upd": "2026-12-17"
+  },
+  {
+   "slug": "fabulous-beasts",
+   "title": "Fabulous Beasts",
+   "folder": "komik4",
+   "komikup_slug": "fabulous-beasts",
+   "mangaupdates": {
+    "series_id": 5048337993,
+    "title": "You Shou Yan",
+    "matched_title": "Fabulous Beasts",
+    "url": "https://www.mangaupdates.com/series/2bhneix/you-shou-yan",
+    "type": "Manhua",
+    "year": "2017"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/11/01/20261101013028_3ea1f09fc6b98a04_49c6e04d.png",
+   "alt_title": "Makhluk-Makhluk Fantastis",
+   "genres": [
+    "Comedy",
+    "Fantasy"
+   ],
+   "synopsis": "Di balik dunia manusia yang tampak biasa, hidup berbagai makhluk luar biasa dengan kemampuan, kebiasaan, dan rahasia mereka sendiri. Pertemuan antara manusia dan para makhluk fantastis ini membuka petualangan penuh keajaiban, konflik, serta kejadian tak terduga.\n\nSeiring perjalanan berlangsung, para tokohnya belajar bahwa perbedaan bukan alasan untuk saling menjauh. Dengan keberanian, rasa ingin tahu, dan kerja sama, mereka menghadapi ancaman yang dapat mengubah keseimbangan antara dunia manusia dan dunia para makhluk.",
+   "total_chapters": 25,
+   "missing_chapters": [],
+   "latest": {
+    "n": 26,
+    "u": "?ch=26",
+    "d": "2026-12-17"
+   },
+   "last3": [
+    {
+     "n": 22,
+     "u": "?ch=22",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 23,
+     "u": "?ch=23",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 26,
+     "u": "?ch=26",
      "d": "2026-12-17"
     }
    ],
