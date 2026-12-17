@@ -1,5 +1,5 @@
 {
- "total": 603,
+ "total": 604,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -30721,6 +30721,53 @@
     {
      "n": 162,
      "u": "?ch=162",
+     "d": "2026-12-17"
+    }
+   ],
+   "upd": "2026-12-17"
+  },
+  {
+   "slug": "after-breaking-off-relationship",
+   "title": "After Breaking off the Relationship, All my Summoned Beasts Were Dark Creatures",
+   "folder": "komik",
+   "komikup_slug": "after-breaking-off-the-relationship-all-my-summoned-beasts-were-dark-creatures",
+   "mangaupdates": {
+    "series_id": 69488315453,
+    "title": "After Severing Our Ties, All My Summons Became Dark Creatures",
+    "matched_title": "After Breaking Off the Relationship, All My Summoned Beasts Were Dark Creatures",
+    "url": "https://www.mangaupdates.com/series/vx7jrct/after-severing-our-ties-all-my-summons-became-dark-creatures",
+    "type": "Manhua",
+    "year": "2026"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/07/08/20260708150025_63c72b1f9a11d61e_ccc33bd4.webp",
+   "alt_title": "Setelah Putus, Semua Familiar Panggilanku Makhluk Kegelapan",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy"
+   ],
+   "synopsis": "Di hari pertunangannya diputus sepihak oleh keluarga bangsawan, seorang pemanggil muda yang diremehkan tiba-tiba membangkitkan talenta yang tidak lazim. Alih-alih memanggil peri atau beast suci, lingkaran sihirnya hanya merespons makhluk kegelapan: serigala bayangan, banshee, ksatria tulang, hingga slime abyssal. Cap terkutuk langsung ditempelkan padanya, namun ia menyadari ada sistem kontrak unik yang memperkuat ikatan, memberi skill sinergi gelap, dan membuka jalur evolusi yang orang lain tidak punya.\nDianggap ancaman oleh gereja dan serikat, ia memilih bergerak diam-diam, menyelesaikan misi malam, membersihkan dungeon yang dihindari, dan perlahan membalik stigma dengan membuat para familiar gelapnya melindungi warga. Sembari naik level dan menumbuhkan kepercayaan tim, ia mengungkap jaringan korupsi yang melibatkan keluarga mantan tunangan serta kultus bayangan yang selama ini memanipulasi kerajaan. Pada akhirnya, ia harus menentukan apakah akan terus bersembunyi di balik topeng anonim atau berdiri terang-terangan sebagai penguasa kegelapan yang adil.",
+   "total_chapters": 24,
+   "missing_chapters": [],
+   "latest": {
+    "n": 23,
+    "u": "?ch=23",
+    "d": "2026-12-17"
+   },
+   "last3": [
+    {
+     "n": 21,
+     "u": "?ch=21",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 22,
+     "u": "?ch=22",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 23,
+     "u": "?ch=23",
      "d": "2026-12-17"
     }
    ],
