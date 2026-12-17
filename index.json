@@ -1,5 +1,5 @@
 {
- "total": 638,
+ "total": 639,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -32406,6 +32406,56 @@
     {
      "n": 12,
      "u": "?ch=12",
+     "d": "2026-12-17"
+    }
+   ],
+   "upd": "2026-12-17"
+  },
+  {
+   "slug": "save-seven-villainesses-went",
+   "title": "To Save Seven Villainesses, I Went Full Harem!",
+   "folder": "komik",
+   "komikup_slug": "to-save-seven-villainesses-i-went-full-harem",
+   "mangaupdates": {
+    "series_id": 76726458568,
+    "title": "Hen Hen Hou Gong Liao Zhi Zhengjiu Qi Ge Nv Fanpai",
+    "matched_title": "To Save Seven Villainesses, I Went Full Harem!",
+    "url": "https://www.mangaupdates.com/series/z8wyabs/hen-hen-hou-gong-liao-zhi-zhengjiu-qi-ge-nv-fanpai",
+    "type": "Manhua",
+    "year": "2025"
+   },
+   "cover": "https://thumbnail.komiku.org/img/upload/to_save_seven_villainesses__i_went_full_harem_/img_69315371dff2b2.64401362.jpg",
+   "alt_title": "Untuk Menyelamatkan Tujuh Penjahat Wanita, Aku Memilih Harem!",
+   "genres": [
+    "Action",
+    "Drama",
+    "Fantasy",
+    "Harem",
+    "Martial Arts",
+    "Shounen"
+   ],
+   "synopsis": "Cerita ini mengikuti seorang pria yang tiba-tiba terjebak dalam dunia komik romantis di mana tujuh penjahat wanita menghadapi nasib buruk. Untuk mengubah nasib mereka, dia memutuskan mengumpulkan hati ketujuh wanita tersebut demi mencegah kematian atau kesialan yang menimpa mereka.\n\nDengan pendekatan yang unik dan penuh strategi, tokoh utama berusaha menjalin hubungan dengan masing-masing penjahat wanita sambil menghadapi konflik dan dinamika kehidupan dalam dunia komik. Perjalanan ini tidak hanya menguji kemampuannya dalam mengatur hati, tapi juga bagaimana dia mempertahankan perdamaian dan kesatuan dalam harem barunya.",
+   "total_chapters": 83,
+   "missing_chapters": [],
+   "latest": {
+    "n": 83,
+    "u": "?ch=83",
+    "d": "2026-12-17"
+   },
+   "last3": [
+    {
+     "n": 81,
+     "u": "?ch=81",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 82,
+     "u": "?ch=82",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 83,
+     "u": "?ch=83",
      "d": "2026-12-17"
     }
    ],
