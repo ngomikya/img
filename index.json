@@ -1,5 +1,5 @@
 {
- "total": 3099,
+ "total": 3100,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -149657,6 +149657,57 @@
     {
      "n": 26,
      "u": "?ch=26",
+     "d": "2026-12-17"
+    }
+   ],
+   "upd": "2026-12-17"
+  },
+  {
+   "slug": "shiunji-ke-no-kodomo",
+   "title": "Shiunji-ke no Kodomo-Tachi",
+   "folder": "komik4",
+   "komikup_slug": "shiunji-ke-no-kodomo-tachi",
+   "mangaupdates": {
+    "series_id": 37357170055,
+    "title": "Shiunji-ke no Kodomotachi",
+    "matched_title": "Shiunji-ke no Kodomo-tachi",
+    "url": "https://www.mangaupdates.com/series/h5thsw7/shiunji-ke-no-kodomotachi",
+    "type": "Manga",
+    "year": "2022"
+   },
+   "cover": "https://thumbnail.komiku.org/uploads/manga/shiunji-ke-no-kodomo-tachi/manga_thumbnail-Manga-Shiunji-ke-no-Kodomo-Tachi.jpg",
+   "alt_title": "Anak-anak Keluarga Shiunji",
+   "genres": [
+    "Comedy",
+    "Ecchi",
+    "Harem",
+    "Romance",
+    "School life",
+    "Seinen",
+    "Slice of Life"
+   ],
+   "synopsis": "Komik ini mengisahkan kehidupan sehari-hari anak-anak dari keluarga Shiunji yang penuh dengan dinamika dan kehangatan keluarga. Masing-masing dari mereka menghadapi tantangan serta petualangan unik yang menguji persahabatan dan ikatan keluarga mereka. Seiring berjalannya waktu, mereka belajar tentang pentingnya dukungan, pengertian, dan kerja sama di tengah berbagai situasi. Dalam prosesnya, para karakter tumbuh secara emosional dan memperkuat hubungan satu sama lain. Cerita ini menawarkan gambaran mendalam tentang bagaimana keluarga bisa menjadi sumber kekuatan terbesar dalam menghadapi masalah hidup. Dengan suasana yang hangat dan penuh makna, pembaca diajak untuk menyelami keindahan kebersamaan dan nilai-nilai kekeluargaan yang universal.",
+   "total_chapters": 82,
+   "missing_chapters": [],
+   "latest": {
+    "n": 82,
+    "u": "?ch=82",
+    "d": "2026-12-17"
+   },
+   "last3": [
+    {
+     "n": 80,
+     "u": "?ch=80",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 81,
+     "u": "?ch=81",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 82,
+     "u": "?ch=82",
      "d": "2026-12-17"
     }
    ],
