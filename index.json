@@ -1,5 +1,5 @@
 {
- "total": 2342,
+ "total": 2343,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -113211,6 +113211,54 @@
     {
      "n": 18,
      "u": "?ch=18",
+     "d": "2026-12-17"
+    }
+   ],
+   "upd": "2026-12-17"
+  },
+  {
+   "slug": "cang-feng",
+   "title": "Cang Feng",
+   "folder": "komik3",
+   "komikup_slug": "cang-feng",
+   "mangaupdates": {
+    "series_id": 46669287547,
+    "title": "Cang Feng",
+    "matched_title": "Cang Feng",
+    "url": "https://www.mangaupdates.com/series/lftosqj/cang-feng",
+    "type": "Manhua",
+    "year": "2021"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/11/23/20261123063007_f4ad1bb38a6b6a57_2d8159d3.jpg",
+   "alt_title": "Mata Pedang Tersembunyi",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy",
+    "Shounen"
+   ],
+   "synopsis": "Di tengah dunia yang dipenuhi konflik dan perebutan kekuasaan, seorang pemuda berusaha menyembunyikan identitas serta kemampuan bertarungnya. Ia memilih hidup dalam ketenangan, tetapi masa lalu yang kelam perlahan kembali mengejarnya dan memaksanya menghadapi berbagai ancaman berbahaya.\n\nSaat intrik antar-kelompok semakin dalam, sang tokoh utama harus menentukan sikap. Ia dapat terus menutupi ketajamannya atau bangkit untuk melindungi orang-orang yang berarti baginya. Perjalanan tersebut membawanya pada rahasia besar, pertarungan sengit, dan pemahaman baru tentang harga sebuah kekuatan.",
+   "total_chapters": 10,
+   "missing_chapters": [],
+   "latest": {
+    "n": 10,
+    "u": "?ch=10",
+    "d": "2026-12-17"
+   },
+   "last3": [
+    {
+     "n": 8,
+     "u": "?ch=8",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 9,
+     "u": "?ch=9",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 10,
+     "u": "?ch=10",
      "d": "2026-12-17"
     }
    ],
