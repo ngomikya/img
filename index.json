@@ -1,5 +1,5 @@
 {
- "total": 732,
+ "total": 733,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -37024,6 +37024,53 @@
     {
      "n": 77,
      "u": "?ch=77",
+     "d": "2026-12-17"
+    }
+   ],
+   "upd": "2026-12-17"
+  },
+  {
+   "slug": "sword-emperor-who-surpasses",
+   "title": "The Sword Emperor Who Surpasses His Previous Life",
+   "folder": "komik",
+   "komikup_slug": "the-sword-emperor-who-surpasses-his-previous-life",
+   "mangaupdates": {
+    "series_id": 45709675084,
+    "title": "The Sword Emperor Transmigrates",
+    "matched_title": "The Sword Emperor Who Surpasses His Previous Life",
+    "url": "https://www.mangaupdates.com/series/kzycz0s/the-sword-emperor-transmigrates",
+    "type": "Manhwa",
+    "year": "2026"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/04/30/20260430144544_c4bf199573b49cba_607c4519.jpg",
+   "alt_title": "Kaisar Pedang yang Melampaui Kehidupan Sebelumnya",
+   "genres": [
+    "Action",
+    "Drama",
+    "Fantasy"
+   ],
+   "synopsis": "Di kehidupan lamanya, ia adalah Kaisar Pedang yang nyaris tak terkalahkan, namun tumbang oleh pengkhianatan yang tidak ia duga. Lahir kembali sebagai putra tidak diakui dari keluarga bangsawan kecil, ia membawa memori teknik tertinggi, luka batin yang belum sembuh, dan tekad baru untuk tidak sekadar mengulang, melainkan melampaui segala batas yang pernah ia capai. Dengan kecerdasan taktis dan intuisi tempur dari pengalaman lampau, ia menyusun ulang fondasi pedangnya, menolak jalan instan, dan memilih menempuh proses yang lebih murni demi hasil yang benar-benar solid.\nDi tengah latihan ekstrem dan duel yang terasa seperti ujian hidup, ia terseret ke arus intrik antar sekte, pergeseran kekuatan kerajaan, serta jejak lawan lama yang ternyata juga bereinkarnasi. Fokusnya bergeser dari balas dendam semata menjadi misi yang lebih besar: membongkar akar korupsi dalam dunia bela diri dan mendefinisikan ulang arti pedang yang melindungi, bukan menaklukkan. Saat bencana kuno kembali bangkit dan standar dunia naik, ia harus membuktikan bahwa versi dirinya sekarang bukan hanya replika, melainkan evolusi yang jauh lebih berbahaya.",
+   "total_chapters": 50,
+   "missing_chapters": [],
+   "latest": {
+    "n": 50,
+    "u": "?ch=50",
+    "d": "2026-12-17"
+   },
+   "last3": [
+    {
+     "n": 48,
+     "u": "?ch=48",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 49,
+     "u": "?ch=49",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 50,
+     "u": "?ch=50",
      "d": "2026-12-17"
     }
    ],
