@@ -1,5 +1,5 @@
 {
- "total": 2343,
+ "total": 2344,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -113259,6 +113259,53 @@
     {
      "n": 10,
      "u": "?ch=10",
+     "d": "2026-12-17"
+    }
+   ],
+   "upd": "2026-12-17"
+  },
+  {
+   "slug": "villainess-reborn-24-hours",
+   "title": "Villainess Reborn: 24 Hours",
+   "folder": "komik3",
+   "komikup_slug": "villainess-reborn-24-hours",
+   "mangaupdates": {
+    "series_id": 47818832141,
+    "title": "Villainess Reborn: 24 Hours",
+    "matched_title": "Villainess Reborn: 24 Hours",
+    "url": "https://www.mangaupdates.com/series/lyu3j0t/villainess-reborn-24-hours",
+    "type": "Manhwa",
+    "year": "2024"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/11/23/20261123063027_351ee7aab492e63b_0db175aa.jpg",
+   "alt_title": "Reinkarnasi Sang Villainess: 24 Jam",
+   "genres": [
+    "Fantasy",
+    "Romance",
+    "Shoujo"
+   ],
+   "synopsis": "Setelah menjalani hidup sebagai villainess yang dibenci semua orang, seorang bangsawan perempuan akhirnya menemui akhir tragis akibat tuduhan, pengkhianatan, dan hukuman yang tidak pernah benar-benar layak ia terima. Namun, ketika membuka mata, ia kembali ke dua puluh empat jam sebelum seluruh kehancurannya dimulai. Dengan waktu yang sangat terbatas, ia harus memahami siapa yang menjebaknya dan mengubah takdir sebelum semuanya terlambat.\n\nBerbekal ingatan dari kehidupan sebelumnya, sang villainess mulai memainkan peran yang berbeda. Ia memperbaiki hubungan yang pernah ia rusak, mengungkap rahasia di balik konspirasi istana, dan menghadapi orang-orang yang dulu ia percaya. Setiap keputusan membawa konsekuensi baru, sementara batas waktu terus mendekat dan membuatnya harus memilih antara menyelamatkan diri, membalas dendam, atau memperjuangkan masa depan yang benar-benar ia inginkan.",
+   "total_chapters": 3,
+   "missing_chapters": [],
+   "latest": {
+    "n": 3,
+    "u": "?ch=3",
+    "d": "2026-12-17"
+   },
+   "last3": [
+    {
+     "n": 1,
+     "u": "?ch=1",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 2,
+     "u": "?ch=2",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 3,
+     "u": "?ch=3",
      "d": "2026-12-17"
     }
    ],
