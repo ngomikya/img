@@ -1,5 +1,5 @@
 {
- "total": 2318,
+ "total": 2319,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -112048,6 +112048,54 @@
     {
      "n": 44,
      "u": "?ch=44",
+     "d": "2026-12-17"
+    }
+   ],
+   "upd": "2026-12-17"
+  },
+  {
+   "slug": "girl-who-bad-expressing",
+   "title": "A Girl Who's Bad at Expressing Herself",
+   "folder": "komik3",
+   "komikup_slug": "a-girl-whos-bad-at-expressing-herself",
+   "mangaupdates": {
+    "series_id": 36774897834,
+    "title": "A Girl Clumsy With Her Words",
+    "matched_title": "The Girl Who's Bad at Expressing Herself",
+    "url": "https://www.mangaupdates.com/series/gw6toru/a-girl-clumsy-with-her-words",
+    "type": "Manhwa",
+    "year": "2026"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/10/01/20261001133038_7edda28d6ae3cf7a_f41c68cd.webp",
+   "alt_title": "Gadis yang Sulit Mengekspresikan Perasaannya",
+   "genres": [
+    "Comedy",
+    "Romance",
+    "School life",
+    "Webtoons"
+   ],
+   "synopsis": "Komik ini mengikuti seorang gadis yang sebenarnya memiliki banyak hal untuk disampaikan, tetapi selalu kesulitan menunjukkan emosi melalui kata-kata maupun ekspresi wajah. Sikapnya yang canggung dan terlihat dingin sering membuat orang lain salah memahami perasaannya, padahal ia hanya tidak tahu cara berkomunikasi dengan baik.\n\nDalam kesehariannya, ia perlahan belajar membuka diri melalui interaksi dengan orang-orang di sekitarnya. Momen-momen sederhana, mulai dari percakapan singkat hingga situasi memalukan, menjadi bagian dari prosesnya untuk memahami perasaan sendiri dan menyampaikannya dengan lebih jujur. Ceritanya menghadirkan humor ringan, suasana hangat, serta perkembangan karakter yang relatable bagi siapa saja yang pernah merasa sulit mengungkapkan diri.",
+   "total_chapters": 13,
+   "missing_chapters": [],
+   "latest": {
+    "n": 13,
+    "u": "?ch=13",
+    "d": "2026-12-17"
+   },
+   "last3": [
+    {
+     "n": 11,
+     "u": "?ch=11",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 12,
+     "u": "?ch=12",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 13,
+     "u": "?ch=13",
      "d": "2026-12-17"
     }
    ],
