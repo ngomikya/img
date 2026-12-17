@@ -1,5 +1,5 @@
 {
- "total": 3078,
+ "total": 3079,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -148637,6 +148637,55 @@
     {
      "n": 8.2,
      "u": "?ch=8.2",
+     "d": "2026-12-17"
+    }
+   ],
+   "upd": "2026-12-17"
+  },
+  {
+   "slug": "mobile-suit-gundam-wing",
+   "title": "Mobile Suit Gundam Wing 0.5 Point Half Preventer-7",
+   "folder": "komik4",
+   "komikup_slug": "mobile-suit-gundam-wing-0-5-point-half-preventer-7",
+   "mangaupdates": {
+    "series_id": 64234678840,
+    "title": "Shin Kidou Senki Gundam Wing: 0.5 Point Half Preventer-7",
+    "matched_title": "Mobile Suit Gundam Wing 0.5 Point Half Preventer-7",
+    "url": "https://www.mangaupdates.com/series/tibo3eg/shin-kidou-senki-gundam-wing-0-5-point-half-preventer-7",
+    "type": "Manga",
+    "year": "2025"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/10/01/20261001133031_2d2284ff5dac9cc7_bfa52419.jpg",
+   "alt_title": "Mobile Suit Gundam Wing 0.5: Titik Setengah Preventer-7",
+   "genres": [
+    "Action",
+    "Drama",
+    "Mecha",
+    "Sci-fi",
+    "Shounen"
+   ],
+   "synopsis": "Kisah ini membawa pembaca kembali ke dunia Mobile Suit Gundam Wing melalui sudut pandang Preventer, organisasi rahasia yang bertugas menjaga perdamaian setelah perang besar berakhir. Di tengah situasi politik yang masih rapuh, sebuah ancaman baru memaksa para mantan pilot Gundam dan agen Preventer menghadapi kembali konflik yang mereka kira telah selesai.\n\nOperasi tersebut tidak hanya menguji kemampuan tempur, tetapi juga keyakinan para tokohnya tentang arti perdamaian. Dengan nuansa spionase, konspirasi, dan drama antarmanusia, cerita ini memperlihatkan bagaimana masa lalu perang terus memengaruhi keputusan generasi yang berusaha membangun masa depan lebih aman.",
+   "total_chapters": 10,
+   "missing_chapters": [],
+   "latest": {
+    "n": 9,
+    "u": "?ch=9",
+    "d": "2026-12-17"
+   },
+   "last3": [
+    {
+     "n": 7,
+     "u": "?ch=7",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 8,
+     "u": "?ch=8",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 9,
+     "u": "?ch=9",
      "d": "2026-12-17"
     }
    ],
