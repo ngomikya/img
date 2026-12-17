@@ -1,5 +1,5 @@
 {
- "total": 4582,
+ "total": 4583,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -221198,6 +221198,54 @@
     {
      "n": 131,
      "u": "?ch=131",
+     "d": "2026-12-17"
+    }
+   ],
+   "upd": "2026-12-17"
+  },
+  {
+   "slug": "class-de-ichiban-kawaii",
+   "title": "Class de Ichiban Kawaii Gal wo Ezuke Shiteiru Hanashi",
+   "folder": "komik5",
+   "komikup_slug": "class-de-ichiban-kawaii-gal-wo-ezuke-shiteiru-hanashi",
+   "mangaupdates": {
+    "series_id": 71941744986,
+    "title": "Class de Ichiban Kawaii Gal o Ezuke Shiteiru Hanashi",
+    "matched_title": "Class de Ichiban Kawaii Gal wo Ezuke Shiteiru Hanashi",
+    "url": "https://www.mangaupdates.com/series/x1s99p6/class-de-ichiban-kawaii-gal-o-ezuke-shiteiru-hanashi",
+    "type": "Manga",
+    "year": "2025"
+   },
+   "cover": "https://thumbnail.komiku.org/img/upload/class_de_ichiban_kawaii_gal_wo_ezuke/img_683412db2350e5.46315088.jpg",
+   "alt_title": "Kisah Menggaet Cewek Paling Imut di Kelas",
+   "genres": [
+    "Comedy",
+    "Cooking",
+    "Romance",
+    "Slice of Life"
+   ],
+   "synopsis": "Cerita ini berkisah tentang seorang siswa SMA yang tiba-tiba mendapat perhatian dari gadis paling imut di kelasnya. Awalnya mereka hanya teman biasa, tapi seiring waktu hubungan mereka berkembang menjadi lebih dekat. Konflik dan dinamika sekolah menjadi latar yang menarik dalam perjalanan mereka mengenal satu sama lain. \n\nDi tengah kesibukan sekolah dan berbagai peristiwa, mereka berdua mulai belajar arti persahabatan dan cinta yang sejati. Kisah ini memperlihatkan bagaimana dua pribadi yang berbeda bisa saling melengkapi dan tumbuh bersama melalui pengalaman sehari-hari di lingkungan sekolah.",
+   "total_chapters": 40,
+   "missing_chapters": [],
+   "latest": {
+    "n": 18.1,
+    "u": "?ch=18.1",
+    "d": "2026-12-17"
+   },
+   "last3": [
+    {
+     "n": 17.1,
+     "u": "?ch=17.1",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 17.2,
+     "u": "?ch=17.2",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 18.1,
+     "u": "?ch=18.1",
      "d": "2026-12-17"
     }
    ],
