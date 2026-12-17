@@ -1,5 +1,5 @@
 {
- "total": 763,
+ "total": 764,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -38532,6 +38532,55 @@
     {
      "n": 55,
      "u": "?ch=55",
+     "d": "2026-12-17"
+    }
+   ],
+   "upd": "2026-12-17"
+  },
+  {
+   "slug": "junjou-gyaru-wa-kanojo",
+   "title": "Junjou gyaru wa kanojo janai no ni",
+   "folder": "komik",
+   "komikup_slug": "junjou-gyaru-wa-kanojo-janai-no-ni",
+   "mangaupdates": {
+    "series_id": 2503405530,
+    "title": "Junjou Gyaru wa Kanojo ja Nai noni",
+    "matched_title": "Junjou Gyaru wa Kanojo Janai no ni",
+    "url": "https://www.mangaupdates.com/series/15ego2i/junjou-gyaru-wa-kanojo-ja-nai-noni",
+    "type": "Manga",
+    "year": "2026"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/07/02/20260702080011_a49c7790af7f73b9_6d7531d7.jpg",
+   "alt_title": "Padahal Si Gyaru Polos Bukan Pacarku",
+   "genres": [
+    "Comedy",
+    "Gyaru",
+    "Romance",
+    "Shounen",
+    "Slice of Life"
+   ],
+   "synopsis": "Seorang siswa biasa mendadak jadi pusat sorotan setelah seorang gyaru berpenampilan mencolok namun berhati polos mulai sering mengajaknya ngobrol, makan bareng, dan pulang searah. Keduanya sama-sama menegaskan bahwa mereka bukan pacaran, tetapi kebersamaan kecil yang terus berulang membuat batasan jadi samar. Rumor sekolah melesat, rasa canggung datang dan pergi, namun perhatian tulus yang ditunjukkan si gyaru membuatnya sulit dianggap sekadar teman.\n\nDi tengah tugas kelas, festival budaya, dan drama remaja khas sekolah, mereka belajar menata jarak yang sehat sambil jujur pada diri sendiri. Cerita bergerak lewat momen sederhana yang hangat dan komedi salah paham, menyorot kontras antara citra luar si gyaru dengan niat baiknya. Perlahan, keduanya dihadapkan pada pertanyaan klasik: perlu label untuk menyebut perasaan, atau cukup saling mengerti tanpa status?",
+   "total_chapters": 7,
+   "missing_chapters": [],
+   "latest": {
+    "n": 5,
+    "u": "?ch=5",
+    "d": "2026-12-17"
+   },
+   "last3": [
+    {
+     "n": 3,
+     "u": "?ch=3",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 4,
+     "u": "?ch=4",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 5,
+     "u": "?ch=5",
      "d": "2026-12-17"
     }
    ],
