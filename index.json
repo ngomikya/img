@@ -1,5 +1,5 @@
 {
- "total": 3053,
+ "total": 3054,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -147401,6 +147401,53 @@
     {
      "n": 14,
      "u": "?ch=14",
+     "d": "2026-12-17"
+    }
+   ],
+   "upd": "2026-12-17"
+  },
+  {
+   "slug": "kesa-mo-yuraretemasu",
+   "title": "Kesa Mo Yuraretemasu",
+   "folder": "komik4",
+   "komikup_slug": "kesa-mo-yuraretemasu",
+   "mangaupdates": {
+    "series_id": 22311080173,
+    "title": "Kessa mo Yuraretemasu",
+    "matched_title": "Kesa mo Yuraretemasu",
+    "url": "https://www.mangaupdates.com/series/a8zfvn1/kessa-mo-yuraretemasu",
+    "type": "Manga",
+    "year": "2024"
+   },
+   "cover": "https://thumbnail.komiku.org/img/upload/kesa_mo_yuraretemasu/img_689b09979c0a98.18391758.jpg",
+   "alt_title": "Aku Terus Ditindas",
+   "genres": [
+    "Comedy",
+    "Romance",
+    "Shounen"
+   ],
+   "synopsis": "Kesa Mo Yuraretemasu mengisahkan tentang seorang remaja bernama Kesa yang selalu menghadapi berbagai bentuk tekanan dari lingkungan sekitar baik di sekolah maupun di rumah. Ia merasa terus-menerus dijadikan sasaran bully yang membuat hidupnya jadi penuh ketegangan dan rasa takut, namun di balik itu semua Kesa berusaha untuk tetap kuat dan mencari cara agar bisa keluar dari situasi sulit tersebut.\n\nDalam perjalanan ceritanya, Kesa mulai menemukan dukungan dari beberapa teman yang peduli dan belajar melawan ketidakadilan yang ia hadapi. Selain itu, Kesa juga harus menghadapi konflik internal yang membuatnya berkembang menjadi pribadi yang lebih tegar dan percaya diri untuk menghadapi masa depannya dengan harapan dan keberanian baru.",
+   "total_chapters": 55,
+   "missing_chapters": [],
+   "latest": {
+    "n": 54,
+    "u": "?ch=54",
+    "d": "2026-12-17"
+   },
+   "last3": [
+    {
+     "n": 53,
+     "u": "?ch=53",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 53.5,
+     "u": "?ch=53.5",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 54,
+     "u": "?ch=54",
      "d": "2026-12-17"
     }
    ],
