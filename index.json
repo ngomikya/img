@@ -1,5 +1,5 @@
 {
- "total": 4583,
+ "total": 4584,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -221246,6 +221246,54 @@
     {
      "n": 18.1,
      "u": "?ch=18.1",
+     "d": "2026-12-17"
+    }
+   ],
+   "upd": "2026-12-17"
+  },
+  {
+   "slug": "villainess-streamer",
+   "title": "Villainess Streamer",
+   "folder": "komik5",
+   "komikup_slug": "villainess-streamer",
+   "mangaupdates": {
+    "series_id": 60097568519,
+    "title": "Villainess Streamer",
+    "matched_title": "Villainess Streamer",
+    "url": "https://www.mangaupdates.com/series/rlwjgnb/villainess-streamer",
+    "type": "Manhwa",
+    "year": "2025"
+   },
+   "cover": "https://thumbnail.komiku.org/img/upload/villainess_streamer/img_69217e65a1bf90.59868717.png",
+   "alt_title": "Si Penjahat Streaming",
+   "genres": [
+    "Drama",
+    "Fantasy",
+    "Romance",
+    "Shoujo"
+   ],
+   "synopsis": "Komik ini menceritakan kisah seorang wanita muda yang terlahir kembali sebagai tokoh penjahat dalam dunia fantasi game populer. Kali ini dia harus beradaptasi dengan kehidupan barunya sambil mencoba mengubah jalan cerita yang biasanya berakhir buruk untuknya. Dengan pengetahuan tentang plot asli, dia mulai menggunakan keterampilan streaming dan media sosial untuk membangun dukungan dan mengubah persepsi orang terhadapnya. \n\nNamun tantangan tidak berhenti di situ, karena dia harus menghadapi berbagai intrik dan konflik yang muncul dari pihak lain yang tidak ingin perubahan terjadi. Melalui perjuangan dan kreativitas, dia berusaha mengubah nasibnya sekaligus meraih kebebasan dalam dunia yang penuh dengan aturan ketat dan ekspektasi sosial.",
+   "total_chapters": 52,
+   "missing_chapters": [],
+   "latest": {
+    "n": 52,
+    "u": "?ch=52",
+    "d": "2026-12-17"
+   },
+   "last3": [
+    {
+     "n": 50,
+     "u": "?ch=50",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 51,
+     "u": "?ch=51",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 52,
+     "u": "?ch=52",
      "d": "2026-12-17"
     }
    ],
