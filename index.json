@@ -1,5 +1,5 @@
 {
- "total": 749,
+ "total": 750,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -37850,6 +37850,57 @@
     {
      "n": 22.2,
      "u": "?ch=22.2",
+     "d": "2026-12-17"
+    }
+   ],
+   "upd": "2026-12-17"
+  },
+  {
+   "slug": "daily-life-ts-school",
+   "title": "Daily Life In TS School",
+   "folder": "komik",
+   "komikup_slug": "daily-life-in-ts-school",
+   "mangaupdates": {
+    "series_id": 21824812197,
+    "title": "TS Gakuen no Nichijou",
+    "matched_title": "Daily Life in TS School",
+    "url": "https://www.mangaupdates.com/series/a0xxgv9/ts-gakuen-no-nichijou",
+    "type": "Manga",
+    "year": "2020"
+   },
+   "cover": "https://thumbnail.komiku.org/uploads/manga/daily-life-in-ts-school/manga_thumbnail-Manga-Daily-Life-In-TS-School.jpg",
+   "alt_title": "Kehidupan Sehari-hari di Sekolah TS",
+   "genres": [
+    "Comedy",
+    "Ecchi",
+    "Gender Bender",
+    "Romance",
+    "School life",
+    "Seinen",
+    "Slice of Life"
+   ],
+   "synopsis": "Komik ini mengisahkan keseharian para siswa di Sekolah TS yang penuh dengan dinamika dan interaksi menarik. Setiap karakter memiliki keunikan dan cerita sendiri yang menggambarkan berbagai aspek kehidupan sekolah mulai dari persahabatan, tantangan belajar, hingga momen-momen lucu yang mengisi hari mereka.\n\nDi tengah kesibukan belajar dan aktivitas sekolah, para siswa juga menghadapi berbagai masalah personal dan sosial. Lewat cerita-cerita pendek yang ringan namun bermakna, komik ini menyajikan gambaran nyata tentang kehidupan remaja yang penuh warna dan pembelajaran.",
+   "total_chapters": 8,
+   "missing_chapters": [],
+   "latest": {
+    "n": 8,
+    "u": "?ch=8",
+    "d": "2026-12-17"
+   },
+   "last3": [
+    {
+     "n": 6,
+     "u": "?ch=6",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 7,
+     "u": "?ch=7",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 8,
+     "u": "?ch=8",
      "d": "2026-12-17"
     }
    ],
