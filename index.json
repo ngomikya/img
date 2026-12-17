@@ -1,5 +1,5 @@
 {
- "total": 3066,
+ "total": 3067,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -148023,6 +148023,54 @@
     {
      "n": 11,
      "u": "?ch=11",
+     "d": "2026-12-17"
+    }
+   ],
+   "upd": "2026-12-17"
+  },
+  {
+   "slug": "reincarnation-veteran-soldier",
+   "title": "Reincarnation Of The Veteran Soldier",
+   "folder": "komik4",
+   "komikup_slug": "reincarnation-of-the-veteran-soldier",
+   "mangaupdates": {
+    "series_id": 61372596014,
+    "title": "Reincarnation of the Veteran Soldier",
+    "matched_title": "Reincarnation of the Veteran Soldier",
+    "url": "https://www.mangaupdates.com/series/s6znq5q/reincarnation-of-the-veteran-soldier",
+    "type": "Manhwa",
+    "year": "2021"
+   },
+   "cover": "https://thumbnail.komiku.org/uploads/manga/reincarnation-of-the-veteran-soldier/manga_thumbnail-ReincarnationCover.png",
+   "alt_title": "Reinkarnasi Prajurit Veteran",
+   "genres": [
+    "Action",
+    "Drama",
+    "Fantasy",
+    "Shounen"
+   ],
+   "synopsis": "Komik ini mengisahkan seorang prajurit veteran yang meninggal dunia dan terlahir kembali di dunia yang berbeda dengan kemampuan bertarung yang luar biasa. Ia bertekad untuk menggunakan pengalaman dan kekuatannya agar dapat melindungi orang-orang yang dicintainya serta menghadapi berbagai ancaman baru yang menguji keberanian dan ketangguhannya.\n\nDalam perjalanannya, sang prajurit menghadapi berbagai konflik mulai dari peperangan antar kerajaan hingga intrik politik yang rumit. Dengan keahlian militer yang mumpuni dan strategi jitu, ia berusaha mengubah nasibnya dan dunia di sekitarnya demi menciptakan kedamaian yang sejati.",
+   "total_chapters": 139,
+   "missing_chapters": [],
+   "latest": {
+    "n": 139,
+    "u": "?ch=139",
+    "d": "2026-12-17"
+   },
+   "last3": [
+    {
+     "n": 137,
+     "u": "?ch=137",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 138,
+     "u": "?ch=138",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 139,
+     "u": "?ch=139",
      "d": "2026-12-17"
     }
    ],
