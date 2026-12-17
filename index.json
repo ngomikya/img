@@ -1,5 +1,5 @@
 {
- "total": 657,
+ "total": 658,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -33326,6 +33326,53 @@
     {
      "n": 31,
      "u": "?ch=31",
+     "d": "2026-12-17"
+    }
+   ],
+   "upd": "2026-12-17"
+  },
+  {
+   "slug": "fog-land",
+   "title": "Fog Land",
+   "folder": "komik",
+   "komikup_slug": "fog-land",
+   "mangaupdates": {
+    "series_id": 19968656062,
+    "title": "Fog Land",
+    "matched_title": "Fog Land",
+    "url": "https://www.mangaupdates.com/series/968tlmm/fog-land",
+    "type": "Manhwa",
+    "year": "2025"
+   },
+   "cover": "https://thumbnail.komiku.org/img/upload/fog_land/img_69859d934a65e0.42684756.jpg",
+   "alt_title": "Tanah Berkabut",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Gore"
+   ],
+   "synopsis": "Fog Land mengisahkan seorang pemuda yang terjebak di sebuah dunia misterius yang diliputi kabut tebal. Dalam perjalanan mencari jalan pulang, ia bertemu dengan berbagai makhluk aneh dan menghadapi bahaya yang menguji keberanian serta tekadnya.\n\nSeiring waktu, sang pemuda mulai mengungkap rahasia di balik kabut yang menyelimuti dunia tersebut. Dia menyadari bahwa kunci untuk menyelamatkan dirinya dan dunia Fog Land terletak pada pemahaman akan masa lalu dan kerja sama dengan para penghuni dunia berkabut itu.",
+   "total_chapters": 48,
+   "missing_chapters": [],
+   "latest": {
+    "n": 51,
+    "u": "?ch=51",
+    "d": "2026-12-17"
+   },
+   "last3": [
+    {
+     "n": 46,
+     "u": "?ch=46",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 47,
+     "u": "?ch=47",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 51,
+     "u": "?ch=51",
      "d": "2026-12-17"
     }
    ],
