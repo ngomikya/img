@@ -1,5 +1,5 @@
 {
- "total": 678,
+ "total": 679,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -34338,6 +34338,52 @@
     {
      "n": 9,
      "u": "?ch=9",
+     "d": "2026-12-17"
+    }
+   ],
+   "upd": "2026-12-17"
+  },
+  {
+   "slug": "dignity-chaebol",
+   "title": "The Dignity of a Chaebol",
+   "folder": "komik",
+   "komikup_slug": "the-dignity-of-a-chaebol",
+   "mangaupdates": {
+    "series_id": 49864422576,
+    "title": "The Dignity of a Chaebol",
+    "matched_title": "The Dignity of a Chaebol",
+    "url": "https://www.mangaupdates.com/series/mwnzmpc/the-dignity-of-a-chaebol",
+    "type": "Manhwa",
+    "year": "2024"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/11/23/20261123063052_6e9d626b03381249_1e866df7.webp",
+   "alt_title": "Martabat Seorang Chaebol",
+   "genres": [
+    "Drama",
+    "Shounen"
+   ],
+   "synopsis": "Seorang pewaris keluarga chaebol tumbuh di tengah kemewahan, tetapi hidupnya tidak pernah benar-benar bebas. Di balik nama besar dan kekayaan keluarganya, ia harus menghadapi tuntutan untuk meneruskan perusahaan, persaingan antarkerabat, serta orang-orang yang mendekat demi kepentingan pribadi. Setiap keputusan menjadi ujian untuk membuktikan apakah ia hanya anak orang kaya atau benar-benar layak menyandang nama keluarganya.\n\nKetika konflik bisnis dan rahasia keluarga mulai terbongkar, sang tokoh utama dipaksa memilih antara mengikuti aturan lama atau menciptakan jalannya sendiri. Dengan kecerdikan, keberanian, dan hubungan yang perlahan mengubah pandangannya, ia berusaha merebut kendali atas masa depan sekaligus memahami arti sebenarnya dari kehormatan, tanggung jawab, dan martabat seorang chaebol.",
+   "total_chapters": 28,
+   "missing_chapters": [],
+   "latest": {
+    "n": 30,
+    "u": "?ch=30",
+    "d": "2026-12-17"
+   },
+   "last3": [
+    {
+     "n": 27,
+     "u": "?ch=27",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 28,
+     "u": "?ch=28",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 30,
+     "u": "?ch=30",
      "d": "2026-12-17"
     }
    ],
