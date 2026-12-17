@@ -1,5 +1,5 @@
 {
- "total": 3030,
+ "total": 3031,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -146282,6 +146282,55 @@
     {
      "n": 94,
      "u": "?ch=94",
+     "d": "2026-12-17"
+    }
+   ],
+   "upd": "2026-12-17"
+  },
+  {
+   "slug": "court-magician-who-focused",
+   "title": "A Court Magician, Who Was Focused On Supportive Magic Because His Allies Were Too Weak, Aims To Become The Strongest After Being Banished",
+   "folder": "komik4",
+   "komikup_slug": "a-court-magician-who-was-focused-on-supportive-magic-because-his-allies-were-too-weak-aims-to-become-the-strongest-after-being-banished",
+   "mangaupdates": {
+    "series_id": 8040319212,
+    "title": "Mikata ga Yowasugite Hojo Mahou ni Tesshiteita Kyuutei Mahoushi, Tsuihou Sarete Saikyou o Mezasu",
+    "matched_title": "A Court Magician, Who Was Focused on Supportive Magic Because His Allies Were Too Weak, Aims to Become the Strongest After Being Banished",
+    "url": "https://www.mangaupdates.com/series/3oyzy0c/mikata-ga-yowasugite-hojo-mahou-ni-tesshiteita-kyuutei-mahoushi-tsuihou-sarete-saikyou-o-mezasu",
+    "type": "Manga",
+    "year": "2021"
+   },
+   "cover": "https://thumbnail.komiku.org/uploads/manga/a-court-magician-who-was-focused-on-supportive-magic-because-his-allies-were-too-weak-aims-to-become-the-strongest-after-being-banished/manga_thumbnail-Manga-A-Court-Magician-Who-Was-Focused-On-Supportive-Magic-Because-His-Allies-Were-Too-Weak-Aims-To-Become-The-Strongest-After-Being-Banished.jpg",
+   "alt_title": "Sihir Pengadilan yang Fokus pada Dukungan, Bertekad Menjadi Terkuat Setelah Diusir",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy",
+    "Magic",
+    "Shounen"
+   ],
+   "synopsis": "Cerita ini mengikuti seorang penyihir pengadilan yang selama ini mengandalkan sihir pendukung untuk melindungi sekutunya yang lemah. Karena kelemahan teman-temannya, ia sering diremehkan dan akhirnya diusir dari istana. Tidak terima dengan perlakuan tersebut, ia memutuskan untuk membuktikan kekuatannya dengan menjadi penyihir terkuat.\n\nDalam perjalanan baru setelah pengusiran, ia menghadapi berbagai tantangan dan bertemu dengan berbagai tokoh yang memperkuat kemampuannya. Dengan tekad yang kuat dan pengalaman dari masa lalunya, ia berjuang untuk meraih kekuatan tanpa batas dan membuktikan bahwa dukungan sekaligus kekuatan adalah kombinasi yang tak terkalahkan.",
+   "total_chapters": 222,
+   "missing_chapters": [],
+   "latest": {
+    "n": 221,
+    "u": "?ch=221",
+    "d": "2026-12-17"
+   },
+   "last3": [
+    {
+     "n": 219,
+     "u": "?ch=219",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 220,
+     "u": "?ch=220",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 221,
+     "u": "?ch=221",
      "d": "2026-12-17"
     }
    ],
