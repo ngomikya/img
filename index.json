@@ -1,5 +1,5 @@
 {
- "total": 766,
+ "total": 767,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -38677,6 +38677,53 @@
     {
      "n": 65,
      "u": "?ch=65",
+     "d": "2026-12-17"
+    }
+   ],
+   "upd": "2026-12-17"
+  },
+  {
+   "slug": "tensei-shitara-slime-datta",
+   "title": "Tensei Shitara Slime Datta Ken",
+   "folder": "komik",
+   "komikup_slug": "tensei-shitara-slime-datta-ken-indo",
+   "mangaupdates": {
+    "series_id": 270105846,
+    "title": "Tensei Shitara Slime datta Ken",
+    "matched_title": "Tensei Shitara Slime datta Ken",
+    "url": "https://www.mangaupdates.com/series/04gtb06/tensei-shitara-slime-datta-ken",
+    "type": "Manga",
+    "year": "2015"
+   },
+   "cover": "https://thumbnail.komiku.org/uploads/manga/tensei-shitara-slime-datta-ken-indo/manga_thumbnail-Manga-Tensei-Shitara-Slime-Datta-Ken.jpg",
+   "alt_title": "Reinkarnasi Menjadi Slime",
+   "genres": [
+    "Fantasy",
+    "Isekai",
+    "Shounen"
+   ],
+   "synopsis": "Cerita ini mengikuti perjalanan seorang pria bernama Satoru Mikami yang meninggal dunia secara tragis dan terlahir kembali dalam dunia fantasi sebagai slime. Dengan kemampuan unik yang disebut Predator, ia mampu menyerap dan meniru kekuatan makhluk lain. Dalam wujud barunya, ia memulai petualangan untuk membangun komunitas yang damai dan kuat, sambil menghadapi berbagai tantangan dan musuh yang mengancam dunia barunya.\n\nSeiring waktu, Satoru yang kini dipanggil Rimuru Tempest bertemu dengan berbagai ras dan makhluk, membentuk aliansi yang kokoh. Kisah ini menggambarkan bagaimana Rimuru berusaha menjaga perdamaian sambil memperkuat kekuasaannya, serta mengungkap misteri dunia di sekitarnya yang penuh dengan sihir dan ancaman besar yang menantinya di masa depan.",
+   "total_chapters": 150,
+   "missing_chapters": [],
+   "latest": {
+    "n": 148,
+    "u": "?ch=148",
+    "d": "2026-12-17"
+   },
+   "last3": [
+    {
+     "n": 146,
+     "u": "?ch=146",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 147,
+     "u": "?ch=147",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 148,
+     "u": "?ch=148",
      "d": "2026-12-17"
     }
    ],
