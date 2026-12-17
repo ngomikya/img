@@ -1,5 +1,5 @@
 {
- "total": 3098,
+ "total": 3099,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -149607,6 +149607,56 @@
     {
      "n": 31,
      "u": "?ch=31",
+     "d": "2026-12-17"
+    }
+   ],
+   "upd": "2026-12-17"
+  },
+  {
+   "slug": "marika-chan-no-koukando",
+   "title": "Marika-chan no Koukando wa Bukkowarete iru",
+   "folder": "komik4",
+   "komikup_slug": "marika-chan-no-koukando-wa-bukkowarete-iru",
+   "mangaupdates": {
+    "series_id": 16126233405,
+    "title": "Marika-chan no Koukando wa Bukkowareteiru",
+    "matched_title": "Marika-chan no Koukando wa Bukkowarete iru",
+    "url": "https://www.mangaupdates.com/series/7ep55bx/marika-chan-no-koukando-wa-bukkowareteiru",
+    "type": "Manga",
+    "year": "2024"
+   },
+   "cover": "https://thumbnail.komiku.org/img/upload/marika-chan_no_koukando_wa_bukkowarete_iru/img_695b213a9ff4a6.65167499.jpg",
+   "alt_title": "Tingkat Kepopuleran Marika-chan Sedang Meledak",
+   "genres": [
+    "Comedy",
+    "Drama",
+    "Romance",
+    "School life",
+    "Shounen",
+    "Supernatural"
+   ],
+   "synopsis": "Marika-chan adalah gadis remaja yang tiba-tiba merasakan perubahan besar dalam kehidupannya ketika popularitasnya di sekolah mulai melejit secara drastis. Setiap langkahnya kini menjadi sorotan, membawa berbagai tantangan sekaligus peluang yang membuatnya harus belajar menangani perhatian yang berlebihan dengan bijaksana. Kehidupan sosial Marika yang dulu biasa berubah menjadi penuh intrik dan dinamika yang memaksa dirinya untuk tumbuh lebih dewasa dan memahami pentingnya diri sendiri. \n\nDi tengah hiruk-pikuk popularitas, Marika berusaha menjaga hubungan pertemanan dan keluarganya agar tetap hangat dan kuat. Konflik batin serta tekanan dari berbagai pihak membuatnya harus menemukan keseimbangan antara menjadi dirinya sendiri dan memenuhi ekspektasi orang lain. Kisah ini menggambarkan perjalanan Marika dalam menemukan identitas dan kekuatan pribadi di tengah sorotan yang tak pernah berhenti.",
+   "total_chapters": 26,
+   "missing_chapters": [],
+   "latest": {
+    "n": 26,
+    "u": "?ch=26",
+    "d": "2026-12-17"
+   },
+   "last3": [
+    {
+     "n": 24,
+     "u": "?ch=24",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 25,
+     "u": "?ch=25",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 26,
+     "u": "?ch=26",
      "d": "2026-12-17"
     }
    ],
