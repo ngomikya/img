@@ -1,5 +1,5 @@
 {
- "total": 652,
+ "total": 653,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -33082,6 +33082,57 @@
     {
      "n": 211,
      "u": "?ch=211",
+     "d": "2026-12-17"
+    }
+   ],
+   "upd": "2026-12-17"
+  },
+  {
+   "slug": "risou-no-himo-seikatsu",
+   "title": "Risou no Himo Seikatsu",
+   "folder": "komik",
+   "komikup_slug": "risou-no-himo-seikatsu",
+   "mangaupdates": {
+    "series_id": 68913506819,
+    "title": "Risou no Himo Seikatsu",
+    "matched_title": "Risou no Himo Seikatsu",
+    "url": "https://www.mangaupdates.com/series/vnpbm6b/risou-no-himo-seikatsu",
+    "type": "Manga",
+    "year": "2017"
+   },
+   "cover": "https://thumbnail.komiku.org/uploads/manga/risou-no-himo-seikatsu/manga_thumbnail-Komik--Risou-no-Himo-Seikatsu.jpg",
+   "alt_title": "Kehidupan Suami Ideal",
+   "genres": [
+    "Comedy",
+    "Ecchi",
+    "Fantasy",
+    "Isekai",
+    "Romance",
+    "Seinen",
+    "Slice of Life"
+   ],
+   "synopsis": "Komik ini mengisahkan kisah pria bernama Haruto yang tiba-tiba menemukan dirinya terlahir kembali di dunia lain sebagai suami dari seorang putri kerajaan. Dalam dunia barunya, Haruto menjalani kehidupan yang damai dan nyaman sebagai pasangan yang ideal sambil menghadapi berbagai tantangan politik dan sosial di sekelilingnya. Ia harus belajar beradaptasi dengan gaya hidup yang serba mewah sekaligus menjaga hubungannya dengan sang istri yang penuh kasih.\n\nSelama perjalanan ceritanya, Haruto juga berusaha membantu istrinya yang memiliki tanggung jawab besar terhadap kerajaan untuk mencapai kesejahteraan bagi rakyatnya. Bersama-sama mereka melewati berbagai ujian, baik dari ancaman luar maupun konflik internal, sehingga memperkuat ikatan cinta dan komitmen mereka dalam membangun masa depan yang lebih baik dan harmonis.",
+   "total_chapters": 116,
+   "missing_chapters": [],
+   "latest": {
+    "n": 112,
+    "u": "?ch=112",
+    "d": "2026-12-17"
+   },
+   "last3": [
+    {
+     "n": 110,
+     "u": "?ch=110",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 111,
+     "u": "?ch=111",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 112,
+     "u": "?ch=112",
      "d": "2026-12-17"
     }
    ],
