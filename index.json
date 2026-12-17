@@ -1,5 +1,5 @@
 {
- "total": 750,
+ "total": 751,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -37901,6 +37901,55 @@
     {
      "n": 8,
      "u": "?ch=8",
+     "d": "2026-12-17"
+    }
+   ],
+   "upd": "2026-12-17"
+  },
+  {
+   "slug": "ore-ga-inai-sugu",
+   "title": "Ore ga Inai to Sugu Chomeru Hakanagi Kasumi",
+   "folder": "komik",
+   "komikup_slug": "ore-ga-inai-to-sugu-chomeru-hakanagi-kasumi",
+   "mangaupdates": {
+    "series_id": 28663629981,
+    "title": "Ore ga Inai to Sugu Chomeru Hakanagi Kasumi",
+    "matched_title": "Ore ga Inai to Sugu Chomeru Hakanagi Kasumi",
+    "url": "https://www.mangaupdates.com/series/d61l2fx/ore-ga-inai-to-sugu-chomeru-hakanagi-kasumi",
+    "type": "Manga",
+    "year": "2025"
+   },
+   "cover": "https://thumbnail.komiku.org/img/upload/ore_ga_inai_to_sugu_chomeru_hakanagi_kasumi/img_69788526348479.73308387.jpg",
+   "alt_title": "Kasumi Hakanagi yang Langsung Marah Saat Aku Tidak Ada",
+   "genres": [
+    "Comedy",
+    "Ecchi",
+    "Romance",
+    "School life",
+    "Seinen"
+   ],
+   "synopsis": "Kasumi Hakanagi adalah sosok yang dikenal sangat gampang marah terutama jika temannya, yang selalu siap membantunya, tidak ada di sekitarnya. Hubungan mereka dipenuhi dengan interaksi lucu dan penuh kehangatan meskipun Kasumi kerap menunjukkan sikap cepat marah. Namun, di balik kemarahannya, tersimpan perhatian mendalam dan rasa peduli yang tulus terhadap orang-orang di sekitarnya.\n\nCerita ini menggambarkan bagaimana kisah persahabatan dan dinamika emosional Kasumi berkembang seiring waktu. Kami diajak menyelami momen-momen yang menunjukkan sisi lembut dan penyayang dari Kasumi, serta bagaimana dia belajar menghadapi perasaannya sendiri dan orang lain di sekelilingnya melalui situasi sehari-hari yang sederhana namun bermakna.",
+   "total_chapters": 31,
+   "missing_chapters": [],
+   "latest": {
+    "n": 31,
+    "u": "?ch=31",
+    "d": "2026-12-17"
+   },
+   "last3": [
+    {
+     "n": 29,
+     "u": "?ch=29",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 30,
+     "u": "?ch=30",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 31,
+     "u": "?ch=31",
      "d": "2026-12-17"
     }
    ],
