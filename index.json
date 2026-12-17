@@ -1,5 +1,5 @@
 {
- "total": 663,
+ "total": 664,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -33614,6 +33614,53 @@
     {
      "n": 48,
      "u": "?ch=48",
+     "d": "2026-12-17"
+    }
+   ],
+   "upd": "2026-12-17"
+  },
+  {
+   "slug": "survival-supremacy",
+   "title": "Survival Supremacy",
+   "folder": "komik",
+   "komikup_slug": "survival-supremacy",
+   "mangaupdates": {
+    "series_id": 36369638259,
+    "title": "Survivalism",
+    "matched_title": "Survival Supremacy",
+    "url": "https://www.mangaupdates.com/series/gphjkhf/survivalism",
+    "type": "Manhwa",
+    "year": "2026"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/08/18/20260818143012_50935e2687d636ed_5a6a3093.jpg",
+   "alt_title": "Supremasi Bertahan Hidup",
+   "genres": [
+    "Action",
+    "Fantasy",
+    "Seinen"
+   ],
+   "synopsis": "Di kota megapolis yang dikunci sistem total, sebuah aplikasi misterius mengubah jalanan menjadi arena survival real time. Raka, eks relawan SAR yang kini bekerja serabutan, terseret ke turnamen bernama Survival Supremacy setelah adiknya hilang saat uji coba tertutup. Dengan skill pertolongan pertama dan naluri navigasi bencana, ia membentuk tim kecil bersama Nayla, mantan analis data, dan Damar, teknisi drone. Mereka berburu suplainya, meretas sensor lingkungan, dan menangkis tim profesional yang disponsori korporasi, sambil mengejar petunjuk tentang keberadaan sang adik.\nSaat ronde demi ronde makin brutal, sponsor menaikkan tingkat bahaya lewat perubahan aturan mendadak dan manipulasi rating penonton. Aliansi runtuh, pengkhianatan muncul, dan setiap keputusan menuntut harga. Raka menyadari kemenangan pribadi tidak cukup. Ia menargetkan pusat komando untuk membongkar algoritma permainan dan memutus siaran. Pilihannya sederhana tapi berat. Menjadi juara tunggal, atau meruntuhkan sistem agar semua orang bisa pulang hidup-hidup.",
+   "total_chapters": 21,
+   "missing_chapters": [],
+   "latest": {
+    "n": 21,
+    "u": "?ch=21",
+    "d": "2026-12-17"
+   },
+   "last3": [
+    {
+     "n": 19,
+     "u": "?ch=19",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 20,
+     "u": "?ch=20",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 21,
+     "u": "?ch=21",
      "d": "2026-12-17"
     }
    ],
