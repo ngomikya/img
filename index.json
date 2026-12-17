@@ -1,5 +1,5 @@
 {
- "total": 3091,
+ "total": 3092,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -149269,6 +149269,54 @@
     {
      "n": 13,
      "u": "?ch=13",
+     "d": "2026-12-17"
+    }
+   ],
+   "upd": "2026-12-17"
+  },
+  {
+   "slug": "rebellious-apostle-harvest",
+   "title": "The Rebellious Apostle of the Harvest Goddess",
+   "folder": "komik4",
+   "komikup_slug": "the-rebellious-apostle-of-the-harvest-goddess",
+   "mangaupdates": {
+    "series_id": 62392165852,
+    "title": "The Goddess of Abundance and Her Troublemaker Apostle",
+    "matched_title": "The Rebellious Apostle of the Harvest Goddess",
+    "url": "https://www.mangaupdates.com/series/snuona4/the-goddess-of-abundance-and-her-troublemaker-apostle",
+    "type": "Manhwa",
+    "year": "2025"
+   },
+   "cover": "https://thumbnail.komiku.org/img/upload/the_rebellious_apostle_of_the_harvest_goddess/img_68c148dc7796f7.81392591.png",
+   "alt_title": "Rasul Pemberontak Dewa Panen",
+   "genres": [
+    "Comedy",
+    "Fantasy",
+    "Slice of Life",
+    "Supernatural"
+   ],
+   "synopsis": "Di sebuah dunia di mana dewa panen memegang kendali atas kesuburan tanah dan hasil panen, seorang rasul muda bernama Kael menentang tradisi yang telah lama dijunjung tinggi. Kael merasa bahwa cara lama yang dilakukan oleh para penyembah dewa panen tidak lagi sesuai dengan perkembangan zaman dan menimbulkan penderitaan bagi rakyat kecil. Dengan tekad kuat, ia berusaha mengubah sistem dan memperjuangkan keadilan bagi petani serta warga desa yang terpinggirkan.\n\nPerjalanannya penuh dengan konflik dan tantangan dari para pemuka agama dan penguasa yang mempertahankan status quo. Namun, Kael menemukan harapan baru melalui hubungan dengan teman-teman seperjuangan dan kekuatan magis yang tersembunyi, yang perlahan membuka jalan bagi reformasi dan kebangkitan baru yang membawa perubahan bagi dunia mereka.",
+   "total_chapters": 69,
+   "missing_chapters": [],
+   "latest": {
+    "n": 69,
+    "u": "?ch=69",
+    "d": "2026-12-17"
+   },
+   "last3": [
+    {
+     "n": 67,
+     "u": "?ch=67",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 68,
+     "u": "?ch=68",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 69,
+     "u": "?ch=69",
      "d": "2026-12-17"
     }
    ],
