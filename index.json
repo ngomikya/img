@@ -1,5 +1,5 @@
 {
- "total": 743,
+ "total": 744,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -37556,6 +37556,55 @@
     {
      "n": 4,
      "u": "?ch=4",
+     "d": "2026-12-17"
+    }
+   ],
+   "upd": "2026-12-17"
+  },
+  {
+   "slug": "class-de-banme-ni",
+   "title": "Class de 2 Banme ni Kawaii Onna no Ko to Tomodachi ni Natta",
+   "folder": "komik",
+   "komikup_slug": "class-de-2-banme-ni-kawaii-onna-no-ko-to-tomodachi-ni-natta",
+   "mangaupdates": {
+    "series_id": 60141649317,
+    "title": "Class de 2-banme ni Kawaii Onnanoko to Tomodachi ni Natta",
+    "matched_title": "Class de 2 Banme ni Kawaii Onna no Ko to Tomodachi ni Natta",
+    "url": "https://www.mangaupdates.com/series/rmms9lx/class-de-2-banme-ni-kawaii-onnanoko-to-tomodachi-ni-natta",
+    "type": "Manga",
+    "year": "2022"
+   },
+   "cover": "https://thumbnail.komiku.org/uploads/manga/class-de-2-banme-ni-kawaii-onna-no-ko-to-tomodachi-ni-natta/manga_thumbnail-Class-de-2-Cover.jpg",
+   "alt_title": "Kelas Dua dengan Gadis Imut yang Menjadi Teman",
+   "genres": [
+    "Comedy",
+    "Romance",
+    "School life",
+    "Seinen",
+    "Slice of Life"
+   ],
+   "synopsis": "Cerita ini berfokus pada seorang siswa kelas dua yang secara tak terduga menjalin persahabatan dengan seorang gadis yang sangat imut dan menarik ala anak muda di sekolahnya. Permulaan hubungan mereka yang awalnya canggung kini berkembang menjadi ikatan yang erat, membantu keduanya menghadapi berbagai tantangan dalam kehidupan sekolah dan pertemanan.\n\nSeiring waktu, kedekatan mereka diuji oleh berbagai masalah, mulai dari tekanan akademik hingga dinamika sosial yang kompleks. Namun, dengan saling mendukung dan memahami, mereka belajar pentingnya kejujuran, keberanian, dan kesetiaan dalam menjaga persahabatan sejati di tengah lingkungan sekolah yang penuh perubahan.",
+   "total_chapters": 52,
+   "missing_chapters": [],
+   "latest": {
+    "n": 46.2,
+    "u": "?ch=46.2",
+    "d": "2026-12-17"
+   },
+   "last3": [
+    {
+     "n": 45.2,
+     "u": "?ch=45.2",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 46.1,
+     "u": "?ch=46.1",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 46.2,
+     "u": "?ch=46.2",
      "d": "2026-12-17"
     }
    ],
