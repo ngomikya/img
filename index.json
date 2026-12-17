@@ -1,5 +1,5 @@
 {
- "total": 680,
+ "total": 681,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -34431,6 +34431,53 @@
     {
      "n": 45,
      "u": "?ch=45",
+     "d": "2026-12-17"
+    }
+   ],
+   "upd": "2026-12-17"
+  },
+  {
+   "slug": "dog-eat-dog",
+   "title": "Dog Eat Dog",
+   "folder": "komik",
+   "komikup_slug": "dog-eat-dog",
+   "mangaupdates": {
+    "series_id": 65255536941,
+    "title": "Dog Bite Dog",
+    "matched_title": "Dog Eat Dog",
+    "url": "https://www.mangaupdates.com/series/tz7gmjx/dog-bite-dog",
+    "type": "Manhua",
+    "year": "2026"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/08/22/20260822203011_2baadb6ec2cd0103_a3f72025.webp",
+   "alt_title": "Hukum Rimba",
+   "genres": [
+    "Action",
+    "Drama",
+    "Martial Arts"
+   ],
+   "synopsis": "Di megapolitan yang selalu online, Naya, kurir motor berperingkat tinggi, hidup dari notifikasi dan bonus kilat. Saat seorang rekan tiba-tiba hilang usai menerima order misterius, Naya menemukan bahwa sistem peringkat aplikasi dimanipulasi sindikat bernama Kennel. Setiap misi bernilai tinggi ternyata diubah jadi permainan eliminasi yang memaksa para kurir saling menyingkirkan. Ketika Naya mengambil paket yang seharusnya aman, ia sadar dirinya dijadikan umpan untuk ronde berikutnya.\n\nBersama Daus, seorang peretas idealis, Naya menyusup ke jantung perusahaan demi memutus rantai permainan. Namun semakin dekat ke pusat kendali, semakin banyak pengkhianatan yang terkuak. Teman berubah jadi lawan, dan rumor di feed memutar balikkan fakta. Naya harus memilih antara memainkan aturan kejam untuk bertahan atau menghancurkannya meski berisiko. Keputusan finalnya menyalakan percikan perubahan yang memperlihatkan wajah asli kota: hanya yang berani mengubah aturan yang bisa keluar hidup-hidup.",
+   "total_chapters": 10,
+   "missing_chapters": [],
+   "latest": {
+    "n": 10,
+    "u": "?ch=10",
+    "d": "2026-12-17"
+   },
+   "last3": [
+    {
+     "n": 8,
+     "u": "?ch=8",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 9,
+     "u": "?ch=9",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 10,
+     "u": "?ch=10",
      "d": "2026-12-17"
     }
    ],
