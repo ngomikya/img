@@ -1,5 +1,5 @@
 {
- "total": 767,
+ "total": 768,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -38724,6 +38724,54 @@
     {
      "n": 148,
      "u": "?ch=148",
+     "d": "2026-12-17"
+    }
+   ],
+   "upd": "2026-12-17"
+  },
+  {
+   "slug": "marriage-will-surely-succeed",
+   "title": "This Marriage Will Surely Succeed",
+   "folder": "komik",
+   "komikup_slug": "this-marriage-will-surely-succeed",
+   "mangaupdates": {
+    "series_id": 28356094192,
+    "title": "This Marriage Will Surely Succeed",
+    "matched_title": "This Marriage Will Surely Succeed",
+    "url": "https://www.mangaupdates.com/series/d0yhib4/this-marriage-will-surely-succeed",
+    "type": "Manhwa",
+    "year": "2025"
+   },
+   "cover": "https://thumbnail.komiku.org/img/upload/this_marriage_will_surely_succeed/img_683415e8074c34.09251341.jpg",
+   "alt_title": "Pernikahan Ini Pasti Berhasil",
+   "genres": [
+    "Drama",
+    "Fantasy",
+    "Historical",
+    "Romance"
+   ],
+   "synopsis": "Komik ini mengisahkan perjalanan sebuah pernikahan yang dijalin oleh dua individu dengan latar belakang berbeda. Tantangan dan konflik yang muncul tidak hanya menguji cinta mereka, tetapi juga mempererat hubungan melalui pemahaman dan kompromi. Dalam perjalanan tersebut, kedua tokoh utama belajar untuk menghargai perbedaan dan tumbuh bersama secara emosional. \n\nSelain konflik internal, mereka juga menghadapi tekanan dari keluarga dan lingkungan sekitar yang membuat pernikahan mereka semakin kompleks. Namun dengan tekad kuat serta komunikasi yang terbuka, keduanya berusaha mempertahankan hubungan yang harmonis dan membangun masa depan yang cerah bersama.",
+   "total_chapters": 77,
+   "missing_chapters": [],
+   "latest": {
+    "n": 77,
+    "u": "?ch=77",
+    "d": "2026-12-17"
+   },
+   "last3": [
+    {
+     "n": 75,
+     "u": "?ch=75",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 76,
+     "u": "?ch=76",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 77,
+     "u": "?ch=77",
      "d": "2026-12-17"
     }
    ],
