@@ -1,5 +1,5 @@
 {
- "total": 2302,
+ "total": 2303,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -111271,6 +111271,54 @@
     {
      "n": 13,
      "u": "?ch=13",
+     "d": "2026-12-17"
+    }
+   ],
+   "upd": "2026-12-17"
+  },
+  {
+   "slug": "gained-power-post-apocalyptic",
+   "title": "I Gained Power in a Post-Apocalyptic World and Became Unrivaled in the Real World",
+   "folder": "komik3",
+   "komikup_slug": "i-gained-power-in-a-post-apocalyptic-world-and-became-unrivaled-in-the-real-world",
+   "mangaupdates": {
+    "series_id": 38438220710,
+    "title": "I Gained Power in a Post-Apocalyptic World and Became Unrivaled in the Real World",
+    "matched_title": "I Gained Power in a Post-Apocalyptic World and Became Unrivaled in the Real World",
+    "url": "https://www.mangaupdates.com/series/hnp4gx2/i-gained-power-in-a-post-apocalyptic-world-and-became-unrivaled-in-the-real-world",
+    "type": "Manhua",
+    "year": "2026"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/08/18/20260818223750_fdc7b03f0370c6d6_06734493.png",
+   "alt_title": "Aku Mendapat Kekuatan di Dunia Pasca-Kiamat dan Menjadi Tak Tertandingi di Dunia Nyata",
+   "genres": [
+    "Action",
+    "Fantasy",
+    "Long Strip",
+    "Shounen"
+   ],
+   "synopsis": "Selama bertahun-tahun, sang tokoh utama terlempar ke dunia pasca-kiamat yang hancur total. Di sana ia belajar bertahan hidup melawan mutan, bandit, dan entitas gelap sambil mengasah kemampuan unik yang menempel seperti sistem game. Saat akhirnya ia kembali ke dunia nyata, waktu ternyata hampir tidak bergerak. Dengan refleks tempur, kecerdikan, dan skill yang sudah level dewa, ia menyadari bahwa keseharian modern terasa seperti mode mudah.\nNamun kekuatan besar selalu datang dengan masalah baru. Rahasia antara dua dunia mulai bocor, organisasi misterius memburu sumber daya supranatural, dan bencana yang pernah ia hadapi perlahan merayap menuju kota. Bersama sekutu yang ia rekrut diam-diam, ia menata ulang hidup, membangun jaringan, dan menantang elit korporat serakah, sembari menggali kebenaran mengapa dirinya dipilih. Targetnya sederhana tapi gila: menjaga bumi tetap normal, sekaligus menutup pintu kiamat sebelum semuanya telanjur runtuh.",
+   "total_chapters": 35,
+   "missing_chapters": [],
+   "latest": {
+    "n": 35,
+    "u": "?ch=35",
+    "d": "2026-12-17"
+   },
+   "last3": [
+    {
+     "n": 33,
+     "u": "?ch=33",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 34,
+     "u": "?ch=34",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 35,
+     "u": "?ch=35",
      "d": "2026-12-17"
     }
    ],
