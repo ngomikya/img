@@ -1,5 +1,5 @@
 {
- "total": 2305,
+ "total": 2306,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -111414,6 +111414,56 @@
     {
      "n": 228,
      "u": "?ch=228",
+     "d": "2026-12-17"
+    }
+   ],
+   "upd": "2026-12-17"
+  },
+  {
+   "slug": "game-obu-familia-family",
+   "title": "Game obu Familia - Family Senki",
+   "folder": "komik3",
+   "komikup_slug": "game-obu-familia-family-senki",
+   "mangaupdates": {
+    "series_id": 23815260829,
+    "title": "Game of Familia: Kazoku Senki",
+    "matched_title": "Game obu Familia - Family Senki",
+    "url": "https://www.mangaupdates.com/series/axuzov1/game-of-familia-kazoku-senki",
+    "type": "Manga",
+    "year": "2018"
+   },
+   "cover": "https://thumbnail.komiku.org/uploads/manga/game-obu-familia-family-senki/manga_thumbnail-Komik-Game-obu-Familia---Family-Senki.jpg",
+   "alt_title": "Game Keluarga - Perang Keluarga",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Ecchi",
+    "Fantasy",
+    "Harem",
+    "Isekai"
+   ],
+   "synopsis": "Game obu Familia mengisahkan petualangan sebuah keluarga yang terlibat dalam konflik dan persaingan antar klan dengan latar belakang dunia game yang penuh tantangan. Tokoh utama berusaha menyatukan anggotanya sambil menghadapi berbagai rintangan dan musuh yang mencoba menguasai kekuatan keluarga mereka. Dalam setiap episode, ketegangan dan strategi perang keluarga digambarkan secara menarik dengan berbagai twist yang membuat cerita semakin hidup. \n\nSelain itu, cerita juga menyoroti pentingnya kekompakan dan rasa percaya di antara anggota keluarga, yang menjadi kunci dalam menghadapi konflik besar yang mengancam eksistensi mereka. Dengan campuran drama dan aksi, komik ini berhasil membawa pembaca masuk ke dalam dunia yang penuh intrik dan nilai kekeluargaan yang kuat.",
+   "total_chapters": 89,
+   "missing_chapters": [],
+   "latest": {
+    "n": 88,
+    "u": "?ch=88",
+    "d": "2026-12-17"
+   },
+   "last3": [
+    {
+     "n": 86,
+     "u": "?ch=86",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 87,
+     "u": "?ch=87",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 88,
+     "u": "?ch=88",
      "d": "2026-12-17"
     }
    ],
