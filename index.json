@@ -1,5 +1,5 @@
 {
- "total": 3093,
+ "total": 3094,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -149367,6 +149367,57 @@
     {
      "n": 8.2,
      "u": "?ch=8.2",
+     "d": "2026-12-17"
+    }
+   ],
+   "upd": "2026-12-17"
+  },
+  {
+   "slug": "yomi-no-tsugai",
+   "title": "Yomi no Tsugai",
+   "folder": "komik4",
+   "komikup_slug": "yomi-no-tsugai",
+   "mangaupdates": {
+    "series_id": 52298652309,
+    "title": "Yomi no Tsugai",
+    "matched_title": "Yomi no Tsugai",
+    "url": "https://www.mangaupdates.com/series/o0x9mdx/yomi-no-tsugai",
+    "type": "Manga",
+    "year": "2021"
+   },
+   "cover": "https://thumbnail.komiku.org/img/upload/yomi_no_tsugai/img_682a5e3c8c76f5.50106915.jpg",
+   "alt_title": "Pertemanan Dunia Kematian",
+   "genres": [
+    "Action",
+    "Drama",
+    "Fantasy",
+    "Mystery",
+    "Shounen",
+    "Supernatural",
+    "Tragedy"
+   ],
+   "synopsis": "Komik ini mengikuti perjalanan seorang remaja yang tiba-tiba menemukan dirinya terjebak antara dunia hidup dan mati. Dalam pencariannya untuk kembali ke kehidupan, ia bertemu dengan makhluk-makhluk supranatural yang penuh teka-teki dan belajar tentang hubungan antar roh yang tak terduga. \n\nSepanjang kisah, protagonis harus menghadapi berbagai tantangan dan memilih antara ikatan emosionalnya dengan dunia fana maupun dunia akhirat. Cerita ini mengeksplorasi tema persahabatan, kehilangan, dan makna kehidupan dari sudut pandang yang unik dan menginspirasi.",
+   "total_chapters": 59,
+   "missing_chapters": [],
+   "latest": {
+    "n": 59,
+    "u": "?ch=59",
+    "d": "2026-12-17"
+   },
+   "last3": [
+    {
+     "n": 57,
+     "u": "?ch=57",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 58,
+     "u": "?ch=58",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 59,
+     "u": "?ch=59",
      "d": "2026-12-17"
     }
    ],
