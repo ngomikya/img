@@ -1,5 +1,5 @@
 {
- "total": 646,
+ "total": 647,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -32797,6 +32797,53 @@
     {
      "n": 2492,
      "u": "?ch=2492",
+     "d": "2026-12-17"
+    }
+   ],
+   "upd": "2026-12-17"
+  },
+  {
+   "slug": "terminally-ill-lady-fakes",
+   "title": "The Terminally Ill Lady Fakes a Job with the Villain Family",
+   "folder": "komik",
+   "komikup_slug": "the-terminally-ill-lady-fakes-a-job-with-the-villain-family",
+   "mangaupdates": {
+    "series_id": 59674472441,
+    "title": "The Terminal Teacher in the Doomed Duke's House",
+    "matched_title": "The Terminally Ill Lady Fakes a Job With the Villain Family",
+    "url": "https://www.mangaupdates.com/series/rewn1mh/the-terminal-teacher-in-the-doomed-duke-s-house",
+    "type": "Manhwa",
+    "year": "2025"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/10/10/20261010233022_a7031aaac96cc365_398ec6b9.png",
+   "alt_title": "Nona Sekarat Berpura-pura Bekerja untuk Keluarga Penjahat",
+   "genres": [
+    "Fantasy",
+    "Romance",
+    "Shoujo"
+   ],
+   "synopsis": "Seorang perempuan yang divonis mengidap penyakit mematikan tiba-tiba terbangun di dalam dunia novel sebagai tokoh pendukung yang nasibnya sudah ditentukan. Waktu hidupnya terbatas, sementara keluarganya sendiri tidak benar-benar peduli. Demi mendapatkan tempat tinggal, perlindungan, dan kesempatan menjalani sisa hidup dengan tenang, ia memutuskan melamar pekerjaan di kediaman keluarga yang dikenal sebagai pihak paling berbahaya dalam cerita.\n\nNamun, pekerjaan itu tidak sesederhana yang ia bayangkan. Keluarga penjahat tersebut menyimpan banyak rahasia, dan setiap anggotanya memiliki sikap yang sulit ditebak. Dengan berpura-pura menjadi orang biasa yang tidak tahu apa-apa, sang tokoh utama berusaha bertahan sambil mencari cara mengubah akhir tragisnya. Di tengah intrik, hubungan yang perlahan menghangat, dan perhatian dari sosok berbahaya, rencananya untuk hidup tenang mulai berantakan.",
+   "total_chapters": 35,
+   "missing_chapters": [],
+   "latest": {
+    "n": 35,
+    "u": "?ch=35",
+    "d": "2026-12-17"
+   },
+   "last3": [
+    {
+     "n": 33,
+     "u": "?ch=33",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 34,
+     "u": "?ch=34",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 35,
+     "u": "?ch=35",
      "d": "2026-12-17"
     }
    ],
