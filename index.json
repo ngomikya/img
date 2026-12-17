@@ -1,5 +1,5 @@
 {
- "total": 690,
+ "total": 691,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -34947,6 +34947,55 @@
     {
      "n": 49,
      "u": "?ch=49",
+     "d": "2026-12-17"
+    }
+   ],
+   "upd": "2026-12-17"
+  },
+  {
+   "slug": "shujinkou-no-osananajimi-ga",
+   "title": "Shujinkou no Osananajimi ga, Wakiyaku no Ore ni Gui Gui Kuru",
+   "folder": "komik",
+   "komikup_slug": "shujinkou-no-osananajimi-ga-wakiyaku-no-ore-ni-gui-gui-kuru",
+   "mangaupdates": {
+    "series_id": 28081560230,
+    "title": "Shujinkou no Osananajimi ga, Wakiyaku no Ore ni Guigui Kuru",
+    "matched_title": "Shujinkou no Osananajimi ga, Wakiyaku no Ore ni Gui Gui Kuru",
+    "url": "https://www.mangaupdates.com/series/cwf1ajq/shujinkou-no-osananajimi-ga-wakiyaku-no-ore-ni-guigui-kuru",
+    "type": "Manga",
+    "year": "2026"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/06/29/20260629194517_8001e773041626df_7a6d2d77.jpg",
+   "alt_title": "Teman Masa Kecil Sang Protagonis Terus Nempel ke Aku, Si Peran Pendukung",
+   "genres": [
+    "Drama",
+    "Romance",
+    "School life",
+    "Shounen",
+    "Time Travel"
+   ],
+   "synopsis": "Di sekolah, aku selalu menganggap diri ini cuma figuran yang lewat di panel belakang. Tugasku sederhana, hidup damai, menghindari flag, dan menonton kisah cinta sang protagonis dari kejauhan. Rencana itu hancur saat teman masa kecil si protagonis mulai nempel ke aku. Dia rame, pede, dan tiba-tiba ngajak makan bareng, duduk sebangku, sampai menarikku ke kegiatan sepulang sekolah. Aku yang tadinya pengamat jadi pusat perhatian dadakan, sementara si protagonis cuma senyum kecut seolah ikut menonton drama yang salah rute.\nSeiring kami makin dekat, rumor pun bertebaran. Teman-teman mulai salah paham, klub sekolah jadi panggung slapstick, dan setiap acara seperti festival budaya berubah jadi momen penentu. Di tengah hebohnya situasi, aku sadar tidak ada naskah yang wajib diikuti. Alih-alih kabur dari sorotan, aku mulai mempertanyakan peranku sendiri, dan dia pun jujur tentang alasan kenapa terus mendekatiku. Bukannya jadi rute sampingan, hubungan kami pelan-pelan menulis cerita baru yang tidak lagi tunduk pada label tokoh utama dan peran pendukung.",
+   "total_chapters": 6,
+   "missing_chapters": [],
+   "latest": {
+    "n": 6,
+    "u": "?ch=6",
+    "d": "2026-12-17"
+   },
+   "last3": [
+    {
+     "n": 4,
+     "u": "?ch=4",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 5,
+     "u": "?ch=5",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 6,
+     "u": "?ch=6",
      "d": "2026-12-17"
     }
    ],
