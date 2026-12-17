@@ -1,5 +1,5 @@
 {
- "total": 3101,
+ "total": 3102,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -149758,6 +149758,55 @@
     {
      "n": 41,
      "u": "?ch=41",
+     "d": "2026-12-17"
+    }
+   ],
+   "upd": "2026-12-17"
+  },
+  {
+   "slug": "namaiki-asahi-chan-wo",
+   "title": "Namaiki Asahi-chan wo Wakarasetai",
+   "folder": "komik4",
+   "komikup_slug": "namaiki-asahi-chan-wo-wakarasetai",
+   "mangaupdates": {
+    "series_id": 65753989448,
+    "title": "Namaiki Asahi-chan o Wakarasetai",
+    "matched_title": "Namaiki Asahi-chan wo Wakarasetai",
+    "url": "https://www.mangaupdates.com/series/u7g86yw/namaiki-asahi-chan-o-wakarasetai",
+    "type": "Manga",
+    "year": "2025"
+   },
+   "cover": "https://thumbnail.komiku.org/img/upload/namaiki_asahi-chan_wo_wakarasetai/img_684bdaaff0dda2.22663497.jpg",
+   "alt_title": "Mengenal Asahi-chan Si Pemarah",
+   "genres": [
+    "Comedy",
+    "Romance",
+    "School life",
+    "Shounen",
+    "Slice of Life"
+   ],
+   "synopsis": "Asahi-chan adalah gadis dengan karakter yang cepat marah dan susah diatur, membuat orang di sekitarnya sering kebingungan menghadapi sikapnya. Namun di balik kemarahannya, dia sebenarnya memiliki hati yang lembut dan penuh perhatian bagi teman-temannya. Cerita ini mengajak pembaca menyelami berbagai situasi di mana Asahi-chan harus belajar memahami perasaan orang lain serta mengendalikan emosinya.\n\nDalam perjalanan ceritanya, Asahi-chan menghadapi beragam tantangan yang menguji kesabarannya dan kemampuan bersosialisasi. Melalui interaksi dengan karakter lain yang unik, ia perlahan menemukan cara untuk mengatasi kekurangannya dan membangun hubungan yang lebih harmonis. Komik ini tidak hanya menghibur tapi juga mengajarkan pentingnya empati dan kendali diri dalam kehidupan sehari-hari.",
+   "total_chapters": 18,
+   "missing_chapters": [],
+   "latest": {
+    "n": 18,
+    "u": "?ch=18",
+    "d": "2026-12-17"
+   },
+   "last3": [
+    {
+     "n": 16,
+     "u": "?ch=16",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 17,
+     "u": "?ch=17",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 18,
+     "u": "?ch=18",
      "d": "2026-12-17"
     }
    ],
