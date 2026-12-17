@@ -1,5 +1,5 @@
 {
- "total": 697,
+ "total": 698,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -35290,6 +35290,44 @@
     {
      "n": 8,
      "u": "?ch=8",
+     "d": "2026-12-17"
+    }
+   ],
+   "upd": "2026-12-17"
+  },
+  {
+   "slug": "banken-hero",
+   "title": "Banken Hero",
+   "folder": "komik",
+   "komikup_slug": "banken-hero",
+   "mangaupdates": {
+    "series_id": 35207444297,
+    "title": "Banken Hero",
+    "matched_title": "Banken Hero",
+    "url": "https://www.mangaupdates.com/series/g69lpvt/banken-hero",
+    "type": "Manga",
+    "year": "2014"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/11/29/20261129211526_14ad99d385109623_65ae2dde.jpg",
+   "alt_title": "Pahlawan Anjing Penjaga",
+   "genres": [
+    "Comedy",
+    "Romance",
+    "School life",
+    "Shoujo"
+   ],
+   "synopsis": "Informasi terverifikasi mengenai jalan cerita komik Banken Hero belum tersedia. Berdasarkan judulnya, karya ini kemungkinan mengangkat tema kepahlawanan dengan sosok penjaga yang berperan melindungi orang-orang di sekitarnya, tetapi detail karakter, konflik, dan latar ceritanya belum dapat dipastikan.\n\nTanpa sumber resmi atau ringkasan penerbit, alur lengkap komik ini belum bisa dijelaskan secara akurat. Pembaca disarankan merujuk pada halaman resmi, keterangan penerbit, atau edisi komiknya untuk memperoleh sinopsis yang sesuai.",
+   "total_chapters": 1,
+   "missing_chapters": [],
+   "latest": {
+    "n": 1,
+    "u": "?ch=1",
+    "d": "2026-12-17"
+   },
+   "last3": [
+    {
+     "n": 1,
+     "u": "?ch=1",
      "d": "2026-12-17"
     }
    ],
