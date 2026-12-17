@@ -1,5 +1,5 @@
 {
- "total": 650,
+ "total": 651,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -32985,6 +32985,53 @@
     {
      "n": 26,
      "u": "?ch=26",
+     "d": "2026-12-17"
+    }
+   ],
+   "upd": "2026-12-17"
+  },
+  {
+   "slug": "tonari-no-kurokawa-san",
+   "title": "Tonari no Kurokawa-san",
+   "folder": "komik",
+   "komikup_slug": "tonari-no-kurokawa-san",
+   "mangaupdates": {
+    "series_id": 76995594327,
+    "title": "Tonari no Kurokawa-san",
+    "matched_title": "Tonari no Kurokawa-san",
+    "url": "https://www.mangaupdates.com/series/zdd6st3/tonari-no-kurokawa-san",
+    "type": "Manga",
+    "year": "2024"
+   },
+   "cover": "https://thumbnail.komiku.org/img/upload/tonari_no_kurokawa-san/img_685cfbf739aef8.31801706.jpg",
+   "alt_title": "Tetangga Saya Kurokawa-san",
+   "genres": [
+    "Comedy",
+    "Romance",
+    "Slice of Life"
+   ],
+   "synopsis": "Komik ini berkisah tentang kehidupan sehari-hari Kurokawa-san, seorang gadis yang selalu tampil ceria dan penuh semangat. Dia merupakan sosok yang mudah dekat dengan orang lain meskipun memiliki sisi misterius yang membuat banyak orang penasaran. Cerita ini mengikuti interaksinya dengan tetangganya yang baru pindah, seorang pemuda pendiam yang mulai membuka diri berkat kehadiran Kurokawa-san.\n\nSeiring berjalannya waktu, hubungan mereka berkembang menjadi persahabatan yang hangat dan penuh makna. Komik ini menampilkan berbagai momen lucu dan menyentuh yang menggambarkan bagaimana hubungan antar tetangga bisa menjadi sumber kebahagiaan dan dukungan dalam kehidupan sehari-hari. Tonari no Kurokawa-san juga mengangkat tema tentang pentingnya memahami dan menerima perbedaan antar individu.",
+   "total_chapters": 31,
+   "missing_chapters": [],
+   "latest": {
+    "n": 31,
+    "u": "?ch=31",
+    "d": "2026-12-17"
+   },
+   "last3": [
+    {
+     "n": 29,
+     "u": "?ch=29",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 30,
+     "u": "?ch=30",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 31,
+     "u": "?ch=31",
      "d": "2026-12-17"
     }
    ],
