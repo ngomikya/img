@@ -1,5 +1,5 @@
 {
- "total": 684,
+ "total": 685,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -34652,6 +34652,55 @@
     {
      "n": 36,
      "u": "?ch=36",
+     "d": "2026-12-17"
+    }
+   ],
+   "upd": "2026-12-17"
+  },
+  {
+   "slug": "kusunoki-san-wa-koukou",
+   "title": "Kusunoki-san wa Koukou Debut ni Shippai shite Iru",
+   "folder": "komik",
+   "komikup_slug": "kusunoki-san-wa-koukou-debut-ni-shippai-shite-iru",
+   "mangaupdates": {
+    "series_id": 60257346801,
+    "title": "Kusunoki-san wa Koukou Debut ni Shippai shite Iru",
+    "matched_title": "Kusunoki-san wa Koukou Debut ni Shippai shite Iru",
+    "url": "https://www.mangaupdates.com/series/rojo2cx/kusunoki-san-wa-koukou-debut-ni-shippai-shite-iru",
+    "type": "Manga",
+    "year": "2022"
+   },
+   "cover": "https://thumbnail.komiku.org/img/upload/kusunoki-san_wa_koukou_debut_ni_shippai_shite_iru/img_6846a332217990.43714303.jpg",
+   "alt_title": "Kusunoki-san Gagal Debut di SMA",
+   "genres": [
+    "Comedy",
+    "Josei",
+    "Romance",
+    "School life",
+    "Slice of Life"
+   ],
+   "synopsis": "Kusunoki-san adalah seorang siswi yang sangat bercita-cita untuk menjalani kehidupan SMA-nya dengan penuh semangat dan kesuksesan. Namun, ia mengalami berbagai tantangan dan kegagalan saat mencoba beradaptasi dengan lingkungan baru dan menemukan jati dirinya. Dalam perjalanan ini, Kusunoki-san belajar banyak tentang nilai persahabatan, ketekunan, dan pentingnya tetap menjadi diri sendiri di tengah tekanan sosial.\nCerita ini menggambarkan perjuangan Kusunoki-san menghadapi kegagalan debut yang ia alami di masa SMA, sambil membangun hubungan yang tulus dengan teman-teman barunya. Melalui kisah ini, pembaca diajak untuk memahami bahwa kegagalan adalah bagian dari proses belajar dan bukan akhir dari segalanya, serta bagaimana semangat untuk terus mencoba bisa membawa perubahan positif dalam hidup seseorang.",
+   "total_chapters": 73,
+   "missing_chapters": [],
+   "latest": {
+    "n": 60,
+    "u": "?ch=60",
+    "d": "2026-12-17"
+   },
+   "last3": [
+    {
+     "n": 59,
+     "u": "?ch=59",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 59.2,
+     "u": "?ch=59.2",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 60,
+     "u": "?ch=60",
      "d": "2026-12-17"
     }
    ],
