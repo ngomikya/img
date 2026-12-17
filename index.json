@@ -1,5 +1,5 @@
 {
- "total": 674,
+ "total": 675,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -34143,6 +34143,56 @@
     {
      "n": 10,
      "u": "?ch=10",
+     "d": "2026-12-17"
+    }
+   ],
+   "upd": "2026-12-17"
+  },
+  {
+   "slug": "sacchi-sarenai-saikyou-shoku",
+   "title": "Sacchi Sarenai Saikyou Shoku Rule Breaker",
+   "folder": "komik",
+   "komikup_slug": "sacchi-sarenai-saikyou-shoku-rule-breaker",
+   "mangaupdates": {
+    "series_id": 16332182015,
+    "title": "Sacchi Sarenai Saikyou Shoku Rule Breaker",
+    "matched_title": "Sacchi Sarenai Saikyou Shoku Rule Breaker",
+    "url": "https://www.mangaupdates.com/series/7i3rcan/sacchi-sarenai-saikyou-shoku-rule-breaker",
+    "type": "Manga",
+    "year": "2021"
+   },
+   "cover": "https://thumbnail.komiku.org/uploads/manga/sacchi-sarenai-saikyou-shoku-rule-breaker/manga_thumbnail-Sacchi-Sarenai-Saikyou-Cover.jpg",
+   "alt_title": "Sacchi Tidak Saling Menyukai Aturan Pekerja Terkuat yang Pembangkang",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy",
+    "Harem",
+    "Isekai",
+    "Romance"
+   ],
+   "synopsis": "Cerita ini mengikuti kehidupan Sacchi, seorang pekerja terkuat yang memiliki aturan unik dalam bekerja. Ia dikenal sebagai sosok yang keras kepala dan sering melanggar aturan perusahaan demi mencapai hasil terbaik. Meskipun begitu, caranya bekerja justru membuatnya berbeda dari yang lain dan menarik perhatian rekan-rekannya.\n\nSeiring waktu, Sacchi menghadapi berbagai tantangan yang menguji kemampuannya dalam mempertahankan prinsip dan aturan yang ia pegang. Kontradiksi antara kekuatan dan kebebasan menjadi tema utama yang menggambarkan konflik batin dan perkembangan karakter Sacchi sepanjang cerita.",
+   "total_chapters": 62,
+   "missing_chapters": [],
+   "latest": {
+    "n": 58,
+    "u": "?ch=58",
+    "d": "2026-12-17"
+   },
+   "last3": [
+    {
+     "n": 56,
+     "u": "?ch=56",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 57,
+     "u": "?ch=57",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 58,
+     "u": "?ch=58",
      "d": "2026-12-17"
     }
    ],
