@@ -1,5 +1,5 @@
 {
- "total": 627,
+ "total": 628,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -31886,6 +31886,53 @@
     {
      "n": 10,
      "u": "?ch=10",
+     "d": "2026-12-17"
+    }
+   ],
+   "upd": "2026-12-17"
+  },
+  {
+   "slug": "amamori-junna-wa-shitsudo",
+   "title": "Amamori Junna wa Shitsudo ga Takai",
+   "folder": "komik",
+   "komikup_slug": "amamori-junna-wa-shitsudo-ga-takai",
+   "mangaupdates": {
+    "series_id": 217229173,
+    "title": "Amamori Junna wa Shitsudo ga Takai",
+    "matched_title": "Amamori Junna wa Shitsudo ga Takai",
+    "url": "https://www.mangaupdates.com/series/03lbz3p/amamori-junna-wa-shitsudo-ga-takai",
+    "type": "Manga",
+    "year": "2026"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/05/22/20260522121511_a5aa64f034eb2048_b289f5b5.jpg",
+   "alt_title": "Junna Amamori Memiliki Kelembapan Tinggi",
+   "genres": [
+    "Comedy",
+    "Romance",
+    "School life"
+   ],
+   "synopsis": "Junna Amamori terlihat seperti siswi biasa, tetapi setiap kali gugup atau excited, udara di sekitarnya langsung jadi super lembap. Rambut orang lain mengembang, kacamata berembun, bahkan dinding kelas terasa dingin. Untuk menjaga jarak dari drama, Junna selalu membawa paket penyerap lembap dan menghindari keramaian. Semuanya berubah saat ia sekelompok dengan Haruto, teman sekelas yang chill, suka tanaman indoor, dan justru merasa nyaman dengan suasana lembap ciptaan Junna.\nSeiring proyek kelompok dan momen after school, Junna belajar berdamai dengan dirinya. Hari hujan yang ekstrem memicu insiden lucu, dari payung dalam ruangan sampai alarm detektor kelembapan yang berbunyi. Di balik komedinya, hubungan Junna dan Haruto tumbuh pelan tapi pasti. Mereka mencoba mengatur batas, ngobrol jujur tentang rasa takut, dan menemukan bahwa kadang hati paling hangat muncul dari hawa yang paling lembap.",
+   "total_chapters": 6,
+   "missing_chapters": [],
+   "latest": {
+    "n": 5.5,
+    "u": "?ch=5.5",
+    "d": "2026-12-17"
+   },
+   "last3": [
+    {
+     "n": 4,
+     "u": "?ch=4",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 5,
+     "u": "?ch=5",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 5.5,
+     "u": "?ch=5.5",
      "d": "2026-12-17"
     }
    ],
