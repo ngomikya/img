@@ -1,5 +1,5 @@
 {
- "total": 2310,
+ "total": 2311,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -111659,6 +111659,53 @@
     {
      "n": 5,
      "u": "?ch=5",
+     "d": "2026-12-17"
+    }
+   ],
+   "upd": "2026-12-17"
+  },
+  {
+   "slug": "time-limited-villainess-who",
+   "title": "The Time-Limited Villainess Who Makes Medicine",
+   "folder": "komik3",
+   "komikup_slug": "the-time-limited-villainess-who-makes-medicine",
+   "mangaupdates": {
+    "series_id": 53622784589,
+    "title": "The Terminal Villainess's Cure",
+    "matched_title": "The Time-Limited Villainess Who Makes Medicine",
+    "url": "https://www.mangaupdates.com/series/omtmde5/the-terminal-villainess-s-cure",
+    "type": "Manhwa",
+    "year": "2025"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/11/24/20261124221519_38508ca8ab4d7447_9b7c3d33.webp",
+   "alt_title": "Sang Penjahat Wanita Berbatas Waktu yang Meracik Obat",
+   "genres": [
+    "Fantasy",
+    "Romance",
+    "Shoujo"
+   ],
+   "synopsis": "Seorang perempuan tiba-tiba terbangun dalam tubuh tokoh antagonis di sebuah novel. Ia mengetahui bahwa hidupnya tidak akan berlangsung lama, sementara akhir cerita telah menetapkannya sebagai penjahat yang dibenci semua orang. Berbekal pengetahuan tentang pengobatan dan kemampuan meracik obat, ia memutuskan untuk mengubah nasibnya sebelum waktu yang tersisa habis.\n\nDalam usahanya bertahan hidup, ia mulai membuat berbagai ramuan yang menarik perhatian bangsawan, tabib, dan orang-orang berpengaruh. Namun, semakin banyak ia membantu orang lain, semakin rumit pula hubungan serta konflik yang mengelilinginya. Di tengah intrik politik, rahasia keluarga, dan ancaman dari alur cerita asli, sang villainess harus menemukan cara untuk menyelamatkan dirinya tanpa kehilangan kesempatan menjalani kehidupan baru.",
+   "total_chapters": 6,
+   "missing_chapters": [],
+   "latest": {
+    "n": 6,
+    "u": "?ch=6",
+    "d": "2026-12-17"
+   },
+   "last3": [
+    {
+     "n": 4,
+     "u": "?ch=4",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 5,
+     "u": "?ch=5",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 6,
+     "u": "?ch=6",
      "d": "2026-12-17"
     }
    ],
