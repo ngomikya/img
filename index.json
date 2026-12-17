@@ -1,5 +1,5 @@
 {
- "total": 3064,
+ "total": 3065,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -147927,6 +147927,55 @@
     {
      "n": 2,
      "u": "?ch=2",
+     "d": "2026-12-17"
+    }
+   ],
+   "upd": "2026-12-17"
+  },
+  {
+   "slug": "houkago-kitaku-biyori",
+   "title": "Houkago Kitaku Biyori",
+   "folder": "komik4",
+   "komikup_slug": "houkago-kitaku-biyori",
+   "mangaupdates": {
+    "series_id": 2299416720,
+    "title": "Houkago Kitaku Biyori",
+    "matched_title": "Houkago Kitaku Biyori",
+    "url": "https://www.mangaupdates.com/series/1210hao/houkago-kitaku-biyori",
+    "type": "Manga",
+    "year": "2023"
+   },
+   "cover": "https://thumbnail.komiku.org/uploads/manga/houkago-kitaku-biyori/manga_thumbnail-A2-Houkago-Kitaku-Biyori.jpg",
+   "alt_title": "Hari-Hari Pulang Sekolah yang Menyenangkan",
+   "genres": [
+    "Comedy",
+    "Romance",
+    "School life",
+    "Seinen",
+    "Slice of Life"
+   ],
+   "synopsis": "Houkago Kitaku Biyori mengisahkan kehidupan sehari-hari sekelompok siswa setelah pulang sekolah. Mereka menavigasi masa remaja dengan segala suka duka, menemukan persahabatan sejati dan belajar menghadapi masalah pribadi di tengah dinamika kehidupan kampus.\n\nCerita ini menampilkan momen hangat dan lucu yang sering terjadi setelah sekolah usai, memberi gambaran tentang pentingnya kebersamaan dan dukungan antar teman dalam melewati masa-masa penting pertumbuhan mereka.",
+   "total_chapters": 69,
+   "missing_chapters": [],
+   "latest": {
+    "n": 69,
+    "u": "?ch=69",
+    "d": "2026-12-17"
+   },
+   "last3": [
+    {
+     "n": 67,
+     "u": "?ch=67",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 68,
+     "u": "?ch=68",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 69,
+     "u": "?ch=69",
      "d": "2026-12-17"
     }
    ],
