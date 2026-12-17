@@ -1,5 +1,5 @@
 {
- "total": 604,
+ "total": 605,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -30768,6 +30768,56 @@
     {
      "n": 23,
      "u": "?ch=23",
+     "d": "2026-12-17"
+    }
+   ],
+   "upd": "2026-12-17"
+  },
+  {
+   "slug": "created-urban-legend",
+   "title": "I Created an Urban Legend!",
+   "folder": "komik",
+   "komikup_slug": "i-created-an-urban-legend",
+   "mangaupdates": {
+    "series_id": 31638009239,
+    "title": "I, the Urban Legend Creator!",
+    "matched_title": "I Created an Urban Legend!",
+    "url": "https://www.mangaupdates.com/series/ej8gc5z/i-the-urban-legend-creator",
+    "type": "Manhua",
+    "year": "2023"
+   },
+   "cover": "https://thumbnail.komiku.org/uploads/manga/i-created-an-urban-legend/manga_thumbnail-Head-I-Created-an-Urban-Legend.jpg",
+   "alt_title": "Aku Menciptakan Sebuah Mitos Kota",
+   "genres": [
+    "Action",
+    "Drama",
+    "Fantasy",
+    "Horror",
+    "Shounen",
+    "Supernatural"
+   ],
+   "synopsis": "Cerita ini mengikuti seorang remaja yang tanpa sengaja menjadi pusat dari sebuah legenda urban yang berkembang di kotanya. Awalnya hanya bercanda, namun kisah yang ia ciptakan mulai berdampak besar dan memengaruhi kehidupan sehari-harinya serta orang-orang di sekitarnya. Ia berjuang untuk mengendalikan konsekuensi tak terduga dari ciptaannya dan menjaga rahasia tersebut.\nDalam perjalanan menghadapi berbagai tantangan, sang tokoh utama belajar banyak tentang pengaruh cerita dalam masyarakat dan bagaimana mitos bisa menjadi kenyataan jika dipercaya cukup banyak orang. Konflik semakin memuncak saat legenda itu mulai menimbulkan ketegangan sosial dan ancaman nyata, memaksa sang tokoh untuk mengambil langkah berani demi kebaikan bersama.",
+   "total_chapters": 102,
+   "missing_chapters": [],
+   "latest": {
+    "n": 101,
+    "u": "?ch=101",
+    "d": "2026-12-17"
+   },
+   "last3": [
+    {
+     "n": 99,
+     "u": "?ch=99",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 100,
+     "u": "?ch=100",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 101,
+     "u": "?ch=101",
      "d": "2026-12-17"
     }
    ],
