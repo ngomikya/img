@@ -1,5 +1,5 @@
 {
- "total": 676,
+ "total": 677,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -34243,6 +34243,53 @@
     {
      "n": 351,
      "u": "?ch=351",
+     "d": "2026-12-17"
+    }
+   ],
+   "upd": "2026-12-17"
+  },
+  {
+   "slug": "rookie-one-million-actor",
+   "title": "Rookie but One-In-A-Million Actor",
+   "folder": "komik",
+   "komikup_slug": "rookie-but-one-in-a-million-actor",
+   "mangaupdates": {
+    "series_id": 408095860,
+    "title": "Even Though He's a Rookie, He's an Actor With 10+ Million Views",
+    "matched_title": "Rookie but One-in-a-Million Actor",
+    "url": "https://www.mangaupdates.com/series/06qyws4/even-though-he-s-a-rookie-he-s-an-actor-with-10-million-views",
+    "type": "Manhwa",
+    "year": "2024"
+   },
+   "cover": "https://thumbnail.komiku.org/uploads/manga/rookie-but-one-in-a-million-actor/manga_thumbnail-A2-Rookie-but-One-In-A-Million-Actor.jpg",
+   "alt_title": "Pendatang Baru Tapi Aktor yang Luar Biasa",
+   "genres": [
+    "Drama",
+    "Shounen",
+    "Supernatural"
+   ],
+   "synopsis": "Cerita ini mengikuti perjalanan seorang aktor pemula yang memiliki bakat luar biasa dan tekad kuat untuk menembus dunia hiburan yang penuh tantangan. Dalam usahanya meraih impian, ia menghadapi berbagai rintangan mulai dari persaingan ketat hingga tekanan dari lingkungan sekitar yang meragukan kemampuannya. \nDi balik ketegangan dan perjuangan itu, ia juga menemukan makna persahabatan dan dukungan yang membuatnya semakin kuat dalam menjalani karier. Kehadirannya yang unik dan gaya akting yang autentik akhirnya mulai menarik perhatian para produser dan penonton, membuka peluang besar baginya untuk meraih kesuksesan yang selama ini ia impikan.",
+   "total_chapters": 96,
+   "missing_chapters": [],
+   "latest": {
+    "n": 96,
+    "u": "?ch=96",
+    "d": "2026-12-17"
+   },
+   "last3": [
+    {
+     "n": 94,
+     "u": "?ch=94",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 95,
+     "u": "?ch=95",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 96,
+     "u": "?ch=96",
      "d": "2026-12-17"
     }
    ],
