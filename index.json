@@ -1,5 +1,5 @@
 {
- "total": 3046,
+ "total": 3047,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -147069,6 +147069,53 @@
     {
      "n": 118,
      "u": "?ch=118",
+     "d": "2026-12-17"
+    }
+   ],
+   "upd": "2026-12-17"
+  },
+  {
+   "slug": "demon-king-friend",
+   "title": "The Demon King's Friend",
+   "folder": "komik4",
+   "komikup_slug": "the-demon-kings-friend",
+   "mangaupdates": {
+    "series_id": 16834340306,
+    "title": "The Demon King's Friend",
+    "matched_title": "The Demon King's Friend",
+    "url": "https://www.mangaupdates.com/series/7qeqc42/the-demon-king-s-friend",
+    "type": "Manhwa",
+    "year": "2026"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/09/09/20260909020012_87aa131b2e68814d_2e6d0a23.webp",
+   "alt_title": "Teman Sang Raja Iblis",
+   "genres": [
+    "Action",
+    "Fantasy",
+    "Shounen"
+   ],
+   "synopsis": "Di sebuah dunia yang terbagi antara manusia dan iblis, seorang pemuda biasa tanpa kekuatan istimewa justru terikat dengan Raja Iblis yang ditakuti oleh seluruh kerajaan. Pertemuan mereka bermula dari sebuah kejadian tak terduga, tetapi perlahan berkembang menjadi hubungan yang penuh kepercayaan, rahasia, dan konflik kepentingan. Sang pemuda mulai menyadari bahwa sosok yang disebut sebagai monster ternyata menyimpan sisi manusiawi yang tidak pernah diketahui siapa pun.\n\nSaat perang besar antara manusia dan iblis semakin dekat, keduanya harus menghadapi prasangka, pengkhianatan, serta masa lalu yang menghubungkan kedua ras. Di tengah situasi yang makin kacau, persahabatan mereka menjadi kunci untuk mengungkap kebenaran di balik konflik tersebut. Namun, semakin dekat mereka dengan jawaban, semakin besar pula risiko yang harus ditanggung oleh sang teman Raja Iblis.",
+   "total_chapters": 18,
+   "missing_chapters": [],
+   "latest": {
+    "n": 18,
+    "u": "?ch=18",
+    "d": "2026-12-17"
+   },
+   "last3": [
+    {
+     "n": 16,
+     "u": "?ch=16",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 17,
+     "u": "?ch=17",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 18,
+     "u": "?ch=18",
      "d": "2026-12-17"
     }
    ],
