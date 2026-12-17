@@ -1,5 +1,5 @@
 {
- "total": 3077,
+ "total": 3078,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -148589,6 +148589,54 @@
     {
      "n": 40,
      "u": "?ch=40",
+     "d": "2026-12-17"
+    }
+   ],
+   "upd": "2026-12-17"
+  },
+  {
+   "slug": "akuyaku-reijou-tte-no",
+   "title": "Akuyaku Reijou tte no wa Kou Yaru no yo",
+   "folder": "komik4",
+   "komikup_slug": "akuyaku-reijou-tte-no-wa-kou-yaru-no-yo",
+   "mangaupdates": {
+    "series_id": 74042392760,
+    "title": "Akuyaku Reijou tte no wa Kou Yaru no yo",
+    "matched_title": "Akuyaku Reijou tte no wa Kou Yaru no yo",
+    "url": "https://www.mangaupdates.com/series/y0ixfw8/akuyaku-reijou-tte-no-wa-kou-yaru-no-yo",
+    "type": "Manga",
+    "year": "2026"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/06/13/20260613154542_b0c6b3fe0fd2ed3e_6e7aefc0.webp",
+   "alt_title": "Begini Cara Menjadi Nona Jahat",
+   "genres": [
+    "Drama",
+    "Fantasy",
+    "Isekai",
+    "Magic"
+   ],
+   "synopsis": "Seorang putri bangsawan tiba-tiba mengingat kehidupan lamanya dan sadar bahwa ia adalah tokoh antagonis dalam game otome favoritnya. Alih-alih panik menanti akhir tragis, ia memutuskan bermain sesuai peran dengan caranya sendiri: tajam dalam etiket, lihai berpolitik, dan lihai membangun jaringan. Dengan pikiran yang selalu satu langkah di depan, ia menyusun rencana untuk mengubah citra sang nona jahat menjadi sosok yang elegan, efektif, dan sulit dijatuhkan.\nDi balik senyum sopan dan langkah anggun, ia menulis ulang naskah takdir. Skandal sosial dijadikan panggung, rumor ia kelola jadi alat, dan setiap acara high society berubah menjadi arena strategi. Saat status quo mulai retak, sang heroine bersinar pun tak luput dari sorotan kritisnya. Di tengah intrik istana dan canda meta ala buku panduan, tumbuh hubungan yang jujur dengan seseorang yang melihat nilai dirinya lebih dari sekadar label antagonis.",
+   "total_chapters": 15,
+   "missing_chapters": [],
+   "latest": {
+    "n": 8.2,
+    "u": "?ch=8.2",
+    "d": "2026-12-17"
+   },
+   "last3": [
+    {
+     "n": 7.3,
+     "u": "?ch=7.3",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 8.1,
+     "u": "?ch=8.1",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 8.2,
+     "u": "?ch=8.2",
      "d": "2026-12-17"
     }
    ],
