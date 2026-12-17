@@ -1,5 +1,5 @@
 {
- "total": 3102,
+ "total": 3103,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -149807,6 +149807,55 @@
     {
      "n": 18,
      "u": "?ch=18",
+     "d": "2026-12-17"
+    }
+   ],
+   "upd": "2026-12-17"
+  },
+  {
+   "slug": "yane-no-shita-no",
+   "title": "Yane no Shita no Artemis",
+   "folder": "komik4",
+   "komikup_slug": "yane-no-shita-no-artemis",
+   "mangaupdates": {
+    "series_id": 44883549828,
+    "title": "Yane no Shita no Artemis",
+    "matched_title": "Yane no Shita no Artemis",
+    "url": "https://www.mangaupdates.com/series/kmai8p0/yane-no-shita-no-artemis",
+    "type": "Manga",
+    "year": "2025"
+   },
+   "cover": "https://thumbnail.komiku.org/img/upload/yane_no_shita_no_artemis/img_691ee44ba71ac2.86732816.jpg",
+   "alt_title": "Artemis di Bawah Atap",
+   "genres": [
+    "Comedy",
+    "Harem",
+    "Romance",
+    "School life",
+    "Shounen"
+   ],
+   "synopsis": "Yuki adalah seorang remaja yang tinggal di sebuah kota kecil dan menemukan sebuah patung tua yang mengeluarkan energi misterius. Ketika patung itu ternyata adalah wujud dari dewi Artemis, Yuki harus membantu Artemis menghadapi ancaman yang membayangi dunia mereka. Dalam perjalanan ini, Yuki belajar tentang keberanian, persahabatan, dan tanggung jawab besar yang harus dia pikul.\n\nSementara itu, konflik semakin memanas dengan munculnya musuh-musuh tersembunyi yang ingin memanfaatkan kekuatan Artemis untuk keuntungan pribadi. Yuki dan Artemis harus bekerja sama melewati berbagai rintangan dan rahasia masa lalu yang kelam, demi menjaga perdamaian dan keharmonisan dunia mereka.",
+   "total_chapters": 10,
+   "missing_chapters": [],
+   "latest": {
+    "n": 10,
+    "u": "?ch=10",
+    "d": "2026-12-17"
+   },
+   "last3": [
+    {
+     "n": 8,
+     "u": "?ch=8",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 9,
+     "u": "?ch=9",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 10,
+     "u": "?ch=10",
      "d": "2026-12-17"
     }
    ],
