@@ -1,5 +1,5 @@
 {
- "total": 709,
+ "total": 710,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -35904,6 +35904,61 @@
     {
      "n": 80,
      "u": "?ch=80",
+     "d": "2026-12-17"
+    }
+   ],
+   "upd": "2026-12-17"
+  },
+  {
+   "slug": "kamen-rider-fuuto-tantei",
+   "title": "Kamen Rider W: Fuuto Tantei",
+   "folder": "komik",
+   "komikup_slug": "kamen-rider-w-fuuto-tantei",
+   "mangaupdates": {
+    "series_id": 71611227735,
+    "title": "Kamen Rider W: Fuuto Tantei",
+    "matched_title": "Kamen Rider W: Fuuto Tantei",
+    "url": "https://www.mangaupdates.com/series/wwbh4yf/kamen-rider-w-fuuto-tantei",
+    "type": "Manga",
+    "year": "2017"
+   },
+   "cover": "https://thumbnail.komiku.org/uploads/manga/kamen-rider-w-fuuto-tantei/manga_thumbnail-Manga-Kamen-Rider-W-Fuuto-Tantei.jpg",
+   "alt_title": "Kamen Rider W Detektif Fuuto",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Comedy",
+    "Drama",
+    "Ecchi",
+    "Mystery",
+    "Psychological",
+    "Romance",
+    "Sci-fi",
+    "Seinen",
+    "Supernatural"
+   ],
+   "synopsis": "Cerita ini mengikuti dua detektif swasta, Shotaro Hidari dan Philip, yang bekerja sama untuk mengungkap kejahatan di kota Fuuto dengan memanfaatkan kekuatan Kamen Rider W. Mereka menghadapi berbagai kasus yang terkait dengan Fenomena Dopant, makhluk berbahaya yang muncul akibat penggunaan Gaia Memories ilegal.\n\nDengan metode penyelidikan unik dan kekuatan transformasi mereka, Shotaro dan Philip tidak hanya berusaha melindungi warga Fuuto, tetapi juga mengungkap misteri gelap di balik sumber kekuatan Dopant. Perjalanan mereka penuh dengan tantangan yang menguji persahabatan serta keadilan yang mereka perjuangkan.",
+   "total_chapters": 80,
+   "missing_chapters": [],
+   "latest": {
+    "n": 81,
+    "u": "?ch=81",
+    "d": "2026-12-17"
+   },
+   "last3": [
+    {
+     "n": 79,
+     "u": "?ch=79",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 80,
+     "u": "?ch=80",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 81,
+     "u": "?ch=81",
      "d": "2026-12-17"
     }
    ],
