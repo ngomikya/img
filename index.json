@@ -1,5 +1,5 @@
 {
- "total": 719,
+ "total": 720,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -36386,6 +36386,60 @@
     {
      "n": 12,
      "u": "?ch=12",
+     "d": "2026-12-17"
+    }
+   ],
+   "upd": "2026-12-17"
+  },
+  {
+   "slug": "mieruko-chan",
+   "title": "Mieruko-chan",
+   "folder": "komik",
+   "komikup_slug": "mieruko-chan",
+   "mangaupdates": {
+    "series_id": 8707663977,
+    "title": "Mieruko-chan",
+    "matched_title": "Mieruko-chan",
+    "url": "https://www.mangaupdates.com/series/400bgix/mieruko-chan",
+    "type": "Manga",
+    "year": "2018"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/03/14/20260314010018_0317b6543dca425e_590c352f.webp",
+   "alt_title": "Mieruko-chan: Gadis yang Bisa Melihat Hantu",
+   "genres": [
+    "Comedy",
+    "Drama",
+    "Horror",
+    "School life",
+    "Slice of Life",
+    "Supernatural"
+   ],
+   "synopsis": "Miko Yotsuya adalah siswi SMA yang hidupnya berubah total saat tiba-tiba mampu melihat makhluk gaib berwujud grotesk yang berkeliaran di sekelilingnya. Tidak ada orang lain yang menyadari keberadaan mereka, dan satu-satunya strategi aman yang Miko temukan adalah bersikap seolah tidak melihat apa pun. Dengan ekspresi setenang mungkin, ia berusaha menjalani hari-hari biasa di sekolah dan di rumah sambil menahan takut, karena sedikit saja reaksi bisa memancing bahaya.\n\nSituasinya rumit ketika sahabatnya, Hana, ternyata menjadi magnet bagi roh lapar karena energinya yang besar. Demi melindungi Hana tanpa menakut-nakutinya, Miko mencari celah melalui petunjuk dari seorang peramal, bertemu dengan Yuria yang juga peka terhadap hal gaib, dan terseret ke misteri seputar seorang guru yang mencurigakan. Di balik itu semua, ada kuil dan sosok pelindung yang menolong Miko dengan syarat yang tidak gratis, memaksanya menimbang batas keberanian, harga sebuah perlindungan, dan arti pura-pura kuat di hadapan ketakutan.",
+   "total_chapters": 82,
+   "missing_chapters": [
+    53,
+    54,
+    55
+   ],
+   "latest": {
+    "n": 74,
+    "u": "?ch=74",
+    "d": "2026-12-17"
+   },
+   "last3": [
+    {
+     "n": 72,
+     "u": "?ch=72",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 73,
+     "u": "?ch=73",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 74,
+     "u": "?ch=74",
      "d": "2026-12-17"
     }
    ],
