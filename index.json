@@ -1,5 +1,5 @@
 {
- "total": 764,
+ "total": 765,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -38581,6 +38581,54 @@
     {
      "n": 5,
      "u": "?ch=5",
+     "d": "2026-12-17"
+    }
+   ],
+   "upd": "2026-12-17"
+  },
+  {
+   "slug": "baek-xx",
+   "title": "Baek XX",
+   "folder": "komik",
+   "komikup_slug": "baek-xx",
+   "mangaupdates": {
+    "series_id": 4377907782,
+    "title": "Mr. Baek",
+    "matched_title": "Baek XX",
+    "url": "https://www.mangaupdates.com/series/20ehr9i/mr-baek",
+    "type": "Manhwa",
+    "year": "2023"
+   },
+   "cover": "https://thumbnail.komiku.org/uploads/manga/baek-xx/manga_thumbnail-Baek-XX-1.jpg",
+   "alt_title": "Baek XX",
+   "genres": [
+    "Action",
+    "Drama",
+    "Mature",
+    "Seinen"
+   ],
+   "synopsis": "Komik Baek XX mengikuti perjalanan seorang pemuda bernama Baek yang hidup di dunia modern yang penuh dengan tantangan dan tekanan sosial. Ia berusaha menemukan jati dirinya sambil menghadapi berbagai konflik pribadi dan sosial yang menguji keteguhan hatinya.\n\nDi tengah perjalanan tersebut, Baek bertemu dengan berbagai karakter yang membentuk pandangannya tentang kehidupan dan persahabatan. Cerita ini menggambarkan proses pertumbuhan dan pencarian makna hidup secara mendalam dan menyentuh hati pembaca dari berbagai kalangan.",
+   "total_chapters": 206,
+   "missing_chapters": [],
+   "latest": {
+    "n": 206,
+    "u": "?ch=206",
+    "d": "2026-12-17"
+   },
+   "last3": [
+    {
+     "n": 204,
+     "u": "?ch=204",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 205,
+     "u": "?ch=205",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 206,
+     "u": "?ch=206",
      "d": "2026-12-17"
     }
    ],
