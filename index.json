@@ -1,5 +1,5 @@
 {
- "total": 747,
+ "total": 748,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -37753,6 +37753,55 @@
     {
      "n": 16,
      "u": "?ch=16",
+     "d": "2026-12-17"
+    }
+   ],
+   "upd": "2026-12-17"
+  },
+  {
+   "slug": "living-villainess-starting-gold",
+   "title": "Living as a Villainess, Starting With 0 Gold",
+   "folder": "komik",
+   "komikup_slug": "living-as-a-villainess-starting-with-0-gold",
+   "mangaupdates": {
+    "series_id": 54713447158,
+    "title": "The Villainess Starts from Scratch",
+    "matched_title": "Living as a Villainess, Starting With 0 Gold",
+    "url": "https://www.mangaupdates.com/series/p4uz20m/the-villainess-starts-from-scratch",
+    "type": "Manhwa",
+    "year": "2026"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/11/01/20261101181517_546951d37f301592_04d78099.webp",
+   "alt_title": "Hidup sebagai Villainess, Dimulai dengan Nol Emas",
+   "genres": [
+    "Comedy",
+    "Drama",
+    "Fantasy",
+    "Romance",
+    "Shoujo"
+   ],
+   "synopsis": "Seorang perempuan tiba-tiba terbangun di dalam dunia novel sebagai tokoh antagonis yang terkenal kejam. Masalahnya, ia tidak hanya mewarisi reputasi buruk, tetapi juga harus memulai hidup barunya tanpa uang, koneksi, maupun perlindungan. Dengan nasib buruk yang terus mengintai, ia harus mencari cara untuk bertahan sebelum alur cerita membawanya menuju kehancuran.\n\nMengandalkan kecerdikan, keberanian, dan kemampuan membaca situasi, sang villainess perlahan membangun kembali kehidupannya dari titik paling rendah. Ia mulai mengumpulkan sumber daya, menghadapi karakter-karakter berbahaya, serta mengubah hubungan yang semula dipenuhi permusuhan. Namun, semakin jauh ia menyimpang dari alur asli, semakin besar pula misteri dan risiko yang harus dihadapinya.",
+   "total_chapters": 24,
+   "missing_chapters": [],
+   "latest": {
+    "n": 24,
+    "u": "?ch=24",
+    "d": "2026-12-17"
+   },
+   "last3": [
+    {
+     "n": 22,
+     "u": "?ch=22",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 23,
+     "u": "?ch=23",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 24,
+     "u": "?ch=24",
      "d": "2026-12-17"
     }
    ],
