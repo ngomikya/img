@@ -1,5 +1,5 @@
 {
- "total": 618,
+ "total": 619,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -31454,6 +31454,54 @@
     {
      "n": 10.2,
      "u": "?ch=10.2",
+     "d": "2026-12-17"
+    }
+   ],
+   "upd": "2026-12-17"
+  },
+  {
+   "slug": "yuumei-vtuber-no-ani",
+   "title": "Yuumei VTuber no Ani Dakedo Nazeka Ore ga Yuumei ni Natteita",
+   "folder": "komik",
+   "komikup_slug": "yuumei-vtuber-no-ani-dakedo-nazeka-ore-ga-yuumei-ni-natteita",
+   "mangaupdates": {
+    "series_id": 18778476462,
+    "title": "Yuumei VTuber no Ani Dakedo, Nazeka Ore ga Yuumei ni Natteita",
+    "matched_title": "Yuumei VTuber no Ani Dakedo, Nazeka Ore ga Yuumei ni Natteita",
+    "url": "https://www.mangaupdates.com/series/8mk7x66/yuumei-vtuber-no-ani-dakedo-nazeka-ore-ga-yuumei-ni-natteita",
+    "type": "Manga",
+    "year": "2024"
+   },
+   "cover": "https://thumbnail.komiku.org/img/upload/yuumei_vtuber_no_ani_dakedo/img_6834130c6f6570.36958760.jpg",
+   "alt_title": "VTuber Populer Tapi Ternyata Aku yang Jadi Populer",
+   "genres": [
+    "Comedy",
+    "Romance",
+    "School life",
+    "Slice of Life"
+   ],
+   "synopsis": "Cerita ini berpusat pada seorang pria yang tiba-tiba menyadari bahwa dirinya menjadi sosok VTuber terkenal, padahal ia hanyalah kakak dari seorang VTuber yang sebenarnya. Kejadian ini membawanya ke dunia teknologi dan hiburan virtual yang penuh dengan dinamika dan keseruan. Ia harus belajar untuk menyesuaikan diri dengan identitas baru serta meraih popularitas sambil menjaga hubungan dengan adiknya.\n\nDalam perjalanannya, sang protagonis menghadapi berbagai tantangan, dari persaingan di dunia VTuber hingga hal-hal personal yang tersembunyi di balik layar. Kisah ini mengajak pembaca menggali arti sebenarnya dari identitas dan popularitas di era digital, melalui refleksi dan perjuangan sang tokoh utama dalam menemukan jati dirinya yang baru.",
+   "total_chapters": 42,
+   "missing_chapters": [],
+   "latest": {
+    "n": 26.2,
+    "u": "?ch=26.2",
+    "d": "2026-12-17"
+   },
+   "last3": [
+    {
+     "n": 25.2,
+     "u": "?ch=25.2",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 26.1,
+     "u": "?ch=26.1",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 26.2,
+     "u": "?ch=26.2",
      "d": "2026-12-17"
     }
    ],
