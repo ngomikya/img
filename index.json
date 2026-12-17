@@ -1,5 +1,5 @@
 {
- "total": 3052,
+ "total": 3053,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -147353,6 +147353,54 @@
     {
      "n": 71,
      "u": "?ch=71",
+     "d": "2026-12-17"
+    }
+   ],
+   "upd": "2026-12-17"
+  },
+  {
+   "slug": "konyaku-haki-made-10",
+   "title": "Konyaku Haki made 10-Nikkan",
+   "folder": "komik4",
+   "komikup_slug": "konyaku-haki-made-10-nikkan",
+   "mangaupdates": {
+    "series_id": 32380358222,
+    "title": "Konyaku Haki made 10-Nikkan",
+    "matched_title": "Konyaku Haki made 10-Nikkan",
+    "url": "https://www.mangaupdates.com/series/evifgb2/konyaku-haki-made-10-nikkan",
+    "type": "Manga",
+    "year": "2024"
+   },
+   "cover": "https://thumbnail.komiku.to/img/upload/konyaku_haki_made_10-nikkan/img_684cfdbddfd8b0.59461716.jpg",
+   "alt_title": "Risiko Menikah Setelah Sepuluh Hari Berhubungan",
+   "genres": [
+    "Comedy",
+    "Drama",
+    "Fantasy",
+    "Romance"
+   ],
+   "synopsis": "Konyaku Haki made 10-Nikkan mengisahkan tentang seorang pria yang menjalani hidupnya dengan prinsip ketat menghindari komitmen serius. Namun, semuanya berubah ketika dia harus menghadapi konsekuensi setelah sepuluh hari menjalin hubungan dengan seorang wanita yang bukan hanya menarik tapi juga memiliki tekad kuat untuk menikah. Saat waktu berjalan, perasaan mereka mulai berkembang meskipun banyak ketegangan dan konflik terjadi karena perbedaan pandangan mengenai masa depan hubungan mereka.\nDalam perjalanan mereka, kedua karakter utama saling belajar untuk membuka diri dan memahami arti cinta serta tanggung jawab yang sesungguhnya. Mereka melalui berbagai rintangan termasuk keluarga, teman, dan keraguan dalam hati sendiri. Komik ini menampilkan dinamika hubungan yang realistis dengan sentuhan drama dan romansa yang membuat pembaca terikat dengan cerita mereka sejak awal sampai akhir.",
+   "total_chapters": 14,
+   "missing_chapters": [],
+   "latest": {
+    "n": 14,
+    "u": "?ch=14",
+    "d": "2026-12-17"
+   },
+   "last3": [
+    {
+     "n": 12,
+     "u": "?ch=12",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 13,
+     "u": "?ch=13",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 14,
+     "u": "?ch=14",
      "d": "2026-12-17"
     }
    ],
