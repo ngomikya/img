@@ -1,5 +1,5 @@
 {
- "total": 3054,
+ "total": 3055,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -147448,6 +147448,51 @@
     {
      "n": 54,
      "u": "?ch=54",
+     "d": "2026-12-17"
+    }
+   ],
+   "upd": "2026-12-17"
+  },
+  {
+   "slug": "healing-agency",
+   "title": "Healing Agency",
+   "folder": "komik4",
+   "komikup_slug": "healing-agency",
+   "mangaupdates": {
+    "series_id": 30323030374,
+    "title": "Healing Agency",
+    "matched_title": "Healing Agency",
+    "url": "https://www.mangaupdates.com/series/dxhjrza/healing-agency",
+    "type": "Manhwa",
+    "year": "2026"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/03/28/20260328060023_5c1ba0638cadc6bc_fce6df92.webp",
+   "alt_title": "Biro Penyembuhan",
+   "genres": [
+    "Action"
+   ],
+   "synopsis": "Setelah gagal menyelamatkan seorang pasien di ruang gawat darurat, Raka menemukan bahwa ia memiliki empati somatik, kemampuan merasakan dan menyalurkan nyeri orang lain. Ia direkrut ke Biro Penyembuhan, unit semi publik yang menangani krisis ketika luka batin menjelma menjadi anomali di dunia nyata. Bersama Naya, analis pola trauma, dan Oji, teknisi lapangan, Raka menyelami ruang mental klien yang termaterialisasi menjadi tempat aneh dan berbahaya. Setiap kasus memaksa mereka menyeimbangkan tindakan medis, intervensi psikologis, dan pilihan etis yang tidak selalu hitam putih.\n\nKeberhasilan tim menarik perhatian sebuah korporasi kesehatan yang ingin memonetisasi data emosi kota. Ketika gelombang kambuh serentak melanda, mereka menemukan pihak yang memicu duka kolektif demi keuntungan. Raka harus berdamai dengan rasa bersalah masa lalu agar mampu memutus siklus ini, sementara Biro menghadapi tekanan politik yang mengancam keberadaannya. Di titik genting, mereka menyiapkan jaringan penyembuh komunitas yang dapat berdiri meski agensi tumbang.",
+   "total_chapters": 23,
+   "missing_chapters": [],
+   "latest": {
+    "n": 23,
+    "u": "?ch=23",
+    "d": "2026-12-17"
+   },
+   "last3": [
+    {
+     "n": 21,
+     "u": "?ch=21",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 22,
+     "u": "?ch=22",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 23,
+     "u": "?ch=23",
      "d": "2026-12-17"
     }
    ],
