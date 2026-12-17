@@ -1,5 +1,5 @@
 {
- "total": 629,
+ "total": 630,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -31980,6 +31980,53 @@
     {
      "n": 61,
      "u": "?ch=61",
+     "d": "2026-12-17"
+    }
+   ],
+   "upd": "2026-12-17"
+  },
+  {
+   "slug": "bought-villains-money",
+   "title": "I Bought the Villains With Money",
+   "folder": "komik",
+   "komikup_slug": "i-bought-the-villains-with-money",
+   "mangaupdates": {
+    "series_id": 74683073753,
+    "title": "I Bought the Villains With Money",
+    "matched_title": "I Bought the Villains With Money",
+    "url": "https://www.mangaupdates.com/series/yb4dgih/i-bought-the-villains-with-money",
+    "type": "Manhwa",
+    "year": "2026"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/10/10/20261010194525_45c26582a0a93534_15491be7.jpg",
+   "alt_title": "Aku Membeli Para Penjahat dengan Uang",
+   "genres": [
+    "Comedy",
+    "Drama",
+    "Romance"
+   ],
+   "synopsis": "Seorang perempuan terbangun di dalam dunia novel sebagai tokoh yang berada di posisi berbahaya. Ia mengetahui bahwa para penjahat dalam cerita akan menjadi ancaman besar bagi semua orang, termasuk dirinya sendiri. Berbeda dari karakter lain yang memilih menjauh atau melawan mereka, ia memanfaatkan kekayaan yang dimilikinya untuk membuat kesepakatan dan membeli dukungan mereka satu per satu.\n\nNamun, para penjahat itu bukan sekadar pion yang bisa dikendalikan dengan harta. Di balik sikap dingin dan reputasi buruk mereka, masing-masing menyimpan luka, ambisi, serta rahasia yang dapat mengubah jalan cerita. Saat hubungan mereka berkembang semakin rumit, sang tokoh utama harus mencari tahu apakah uang benar-benar cukup untuk mengendalikan takdir dan memenangkan hati orang-orang yang seharusnya menjadi musuhnya.",
+   "total_chapters": 28,
+   "missing_chapters": [],
+   "latest": {
+    "n": 28,
+    "u": "?ch=28",
+    "d": "2026-12-17"
+   },
+   "last3": [
+    {
+     "n": 26,
+     "u": "?ch=26",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 27,
+     "u": "?ch=27",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 28,
+     "u": "?ch=28",
      "d": "2026-12-17"
     }
    ],
