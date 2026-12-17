@@ -1,5 +1,5 @@
 {
- "total": 647,
+ "total": 648,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -32844,6 +32844,52 @@
     {
      "n": 35,
      "u": "?ch=35",
+     "d": "2026-12-17"
+    }
+   ],
+   "upd": "2026-12-17"
+  },
+  {
+   "slug": "chronicles-taoist-masters",
+   "title": "Chronicles of the Taoist Masters",
+   "folder": "komik",
+   "komikup_slug": "chronicles-of-the-taoist-masters",
+   "mangaupdates": {
+    "series_id": 17397696055,
+    "title": "Chronicles of the Taoist Masters",
+    "matched_title": "Chronicles of the Taoist Masters",
+    "url": "https://www.mangaupdates.com/series/7zq506v/chronicles-of-the-taoist-masters",
+    "type": "Manhwa",
+    "year": "2026"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/11/01/20261101013112_289abc357b64f99a_ac5b0109.png",
+   "alt_title": "Kronik Para Master Taois",
+   "genres": [
+    "Action",
+    "Fantasy"
+   ],
+   "synopsis": "Kisah ini mengikuti perjalanan para ahli Taoisme yang menjalani hidup di antara dunia manusia, alam gaib, dan kekuatan kuno yang sulit dikendalikan. Dengan berbekal ilmu bela diri, teknik spiritual, serta pemahaman tentang keseimbangan alam, mereka menghadapi ancaman yang terus muncul dari kelompok ambisius dan makhluk berbahaya. Setiap guru memiliki prinsip, masa lalu, dan cara berbeda dalam memahami jalan Tao.\n\nDi tengah konflik tersebut, generasi muda mulai mewarisi tanggung jawab besar untuk menjaga keseimbangan dunia. Mereka harus belajar dari para master, mengungkap rahasia ajaran kuno, dan menentukan apakah kekuatan sejati berasal dari kemampuan bertarung atau dari kejernihan hati. Perjalanan ini dipenuhi duel intens, misteri spiritual, persahabatan, serta pilihan yang menguji keyakinan setiap tokohnya.",
+   "total_chapters": 23,
+   "missing_chapters": [],
+   "latest": {
+    "n": 23,
+    "u": "?ch=23",
+    "d": "2026-12-17"
+   },
+   "last3": [
+    {
+     "n": 21,
+     "u": "?ch=21",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 22,
+     "u": "?ch=22",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 23,
+     "u": "?ch=23",
      "d": "2026-12-17"
     }
    ],
