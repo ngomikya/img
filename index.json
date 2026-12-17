@@ -1,5 +1,5 @@
 {
- "total": 679,
+ "total": 680,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -34384,6 +34384,53 @@
     {
      "n": 30,
      "u": "?ch=30",
+     "d": "2026-12-17"
+    }
+   ],
+   "upd": "2026-12-17"
+  },
+  {
+   "slug": "state-level-labyrinth-designer",
+   "title": "State-Level Labyrinth Designer",
+   "folder": "komik",
+   "komikup_slug": "state-level-labyrinth-designer",
+   "mangaupdates": {
+    "series_id": 28230888512,
+    "title": "The Unrivaled Labyrinth Architect",
+    "matched_title": "State-Level Labyrinth Designer",
+    "url": "https://www.mangaupdates.com/series/cyvxwzk/the-unrivaled-labyrinth-architect",
+    "type": "Manhwa",
+    "year": "2026"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/03/28/20260328194510_f383ac7e1091c013_f7d2482d.webp",
+   "alt_title": "Perancang Labirin Tingkat Negara",
+   "genres": [
+    "Action",
+    "Fantasy",
+    "Shounen"
+   ],
+   "synopsis": "Di era ketika labirin berdiri sebagai fasilitas negara untuk mitigasi bencana, pelatihan, dan pariwisata, Nara Pratama, perancang muda yang karyanya sempat viral di komunitas game, direkrut menjadi arsitek labirin tingkat negara. Tugasnya tidak sekadar menggambar koridor, melainkan menyeimbangkan keselamatan publik, sensasi tantangan, dan kepentingan politik. Dengan simulasi AI, data arus manusia, serta ekologi jebakan yang terkurasi, Nara bersama tim membangun prototipe yang wajib lolos audit ekstrem sebelum dibuka untuk publik.\n\nNamun saat vendor nakal dan rival ambisius menyisipkan algoritma jebakan tak etis demi mengejar engagement, Nara terseret ke pusaran tender, sorotan media, dan risiko nyata di lapangan. Ia harus memilih antara kompromi karier atau membongkar sistem yang cacat, sembari merancang protokol transparan yang bisa diperiksa siapa pun. Puncaknya, ia mendesain labirin publik pertama dengan fail-safe berlapis dan aksesibilitas inklusif, membuktikan bahwa keamanan dan adrenalin bisa berjalan berdampingan tanpa mengorbankan kemanusiaan.",
+   "total_chapters": 44,
+   "missing_chapters": [],
+   "latest": {
+    "n": 45,
+    "u": "?ch=45",
+    "d": "2026-12-17"
+   },
+   "last3": [
+    {
+     "n": 43,
+     "u": "?ch=43",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 44,
+     "u": "?ch=44",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 45,
+     "u": "?ch=45",
      "d": "2026-12-17"
     }
    ],
