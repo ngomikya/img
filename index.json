@@ -1,5 +1,5 @@
 {
- "total": 655,
+ "total": 656,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -33229,6 +33229,54 @@
     {
      "n": 29,
      "u": "?ch=29",
+     "d": "2026-12-17"
+    }
+   ],
+   "upd": "2026-12-17"
+  },
+  {
+   "slug": "youngest-daughter-snake-family",
+   "title": "The Youngest Daughter of the Snake Family",
+   "folder": "komik",
+   "komikup_slug": "the-youngest-daughter-of-the-snake-family",
+   "mangaupdates": {
+    "series_id": 36768993191,
+    "title": "The Youngest Daughter of the Snake Family",
+    "matched_title": "The Youngest Daughter of the Snake Family",
+    "url": "https://www.mangaupdates.com/series/gw3b4pz/the-youngest-daughter-of-the-snake-family",
+    "type": "Manhwa",
+    "year": "2026"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/09/20/20260920154525_a9f28b631c425767_9620987c.webp",
+   "alt_title": "Putri Bungsu Keluarga Ular",
+   "genres": [
+    "Comedy",
+    "Fantasy",
+    "Romance",
+    "Shoujo"
+   ],
+   "synopsis": "Seorang gadis terbangun dalam tubuh putri bungsu dari keluarga ular yang terkenal berbahaya dan penuh rahasia. Alih-alih menikmati kehidupan bangsawan, ia justru mendapati dirinya berada di tengah keluarga yang saling mencurigai, intrik politik, serta ancaman yang dapat menghancurkan seluruh garis keturunan mereka. Dengan ingatan dari kehidupan sebelumnya, ia berusaha memahami aturan dunia barunya dan mencari cara untuk bertahan hidup.\n\nNamun, menjadi anggota keluarga ular bukan sekadar soal menghindari kematian. Sang tokoh utama perlahan menemukan bahwa dirinya memiliki hubungan penting dengan masa lalu keluarga tersebut dan kekuatan yang belum sepenuhnya terbangun. Sambil membangun ikatan dengan orang-orang di sekitarnya, ia harus menentukan apakah akan mengikuti takdir yang telah disiapkan untuknya atau mengubah masa depan dengan caranya sendiri.",
+   "total_chapters": 26,
+   "missing_chapters": [],
+   "latest": {
+    "n": 26,
+    "u": "?ch=26",
+    "d": "2026-12-17"
+   },
+   "last3": [
+    {
+     "n": 24,
+     "u": "?ch=24",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 25,
+     "u": "?ch=25",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 26,
+     "u": "?ch=26",
      "d": "2026-12-17"
     }
    ],
