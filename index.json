@@ -1,5 +1,5 @@
 {
- "total": 611,
+ "total": 612,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -31112,6 +31112,54 @@
     {
      "n": 6.3,
      "u": "?ch=6.3",
+     "d": "2026-12-17"
+    }
+   ],
+   "upd": "2026-12-17"
+  },
+  {
+   "slug": "don-act-like-re",
+   "title": "Don't Act Like We're Strangers",
+   "folder": "komik",
+   "komikup_slug": "dont-act-like-were-strangers",
+   "mangaupdates": {
+    "series_id": 51443926829,
+    "title": "Don't Pretend It's Your First Time",
+    "matched_title": "Don't Act Like We're Strangers",
+    "url": "https://www.mangaupdates.com/series/nmsdvzh/don-t-pretend-it-s-your-first-time",
+    "type": "Manhwa",
+    "year": "2026"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/11/29/20261129014511_91da12c600bf745a_a53caedc.jpg",
+   "alt_title": "Jangan Bersikap Seolah Kita Orang Asing",
+   "genres": [
+    "Drama",
+    "Fantasy",
+    "Romance",
+    "Shoujo"
+   ],
+   "synopsis": "Setelah lama berpisah, dua orang yang pernah sangat dekat kembali dipertemukan dalam situasi yang tidak mereka duga. Keduanya berusaha bersikap biasa dan menjaga jarak, seolah tidak pernah berbagi kenangan, rahasia, serta perasaan yang begitu dalam. Namun, setiap pertemuan justru membuat masa lalu kembali muncul ke permukaan.\n\nDi balik sikap dingin dan percakapan singkat, masih ada luka yang belum terselesaikan. Saat batas antara pura-pura tidak peduli dan keinginan untuk kembali dekat mulai kabur, mereka harus memilih antara terus mempertahankan jarak atau menghadapi perasaan yang selama ini disembunyikan.",
+   "total_chapters": 6,
+   "missing_chapters": [],
+   "latest": {
+    "n": 6,
+    "u": "?ch=6",
+    "d": "2026-12-17"
+   },
+   "last3": [
+    {
+     "n": 4,
+     "u": "?ch=4",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 5,
+     "u": "?ch=5",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 6,
+     "u": "?ch=6",
      "d": "2026-12-17"
     }
    ],
