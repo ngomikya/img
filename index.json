@@ -1,5 +1,5 @@
 {
- "total": 728,
+ "total": 729,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -36833,6 +36833,55 @@
     {
      "n": 228,
      "u": "?ch=228",
+     "d": "2026-12-17"
+    }
+   ],
+   "upd": "2026-12-17"
+  },
+  {
+   "slug": "boku-no-kanojo-wa",
+   "title": "Boku no Kanojo wa Dekkawaii",
+   "folder": "komik",
+   "komikup_slug": "boku-no-kanojo-wa-dekkawaii",
+   "mangaupdates": {
+    "series_id": 3816945172,
+    "title": "Boku no Kanojo wa Dekkawaii",
+    "matched_title": "Boku no Kanojo wa Dekkawaii",
+    "url": "https://www.mangaupdates.com/series/1r4idqs/boku-no-kanojo-wa-dekkawaii",
+    "type": "Manga",
+    "year": "2024"
+   },
+   "cover": "https://thumbnail.komiku.org/img/upload/boku_no_kanojo_wa_dekkawaii/img_690c4b9c159985.60563193.jpg",
+   "alt_title": "Pacarku Super Besar",
+   "genres": [
+    "Comedy",
+    "Romance",
+    "School life",
+    "Shounen",
+    "Slice of Life"
+   ],
+   "synopsis": "Cerita ini mengikuti kehidupan seorang remaja laki-laki yang tiba-tiba dikelilingi oleh gadis perempuan dengan keunikan fisik yang mencuri perhatian semua orang. Hubungan mereka berkembang secara alami seiring waktu, menghadirkan momen-momen lucu hingga emosional yang membuat kisah ini semakin menarik untuk diikuti.\n\nMelalui berbagai dinamika hubungan dan tantangan yang dihadapi, tokoh utama belajar banyak tentang arti cinta dan penerimaan diri. Cerita ini berhasil menyuguhkan keseimbangan antara humor dan drama yang menggambarkan realitas hubungan muda dengan cara yang ringan dan menyenangkan.",
+   "total_chapters": 22,
+   "missing_chapters": [],
+   "latest": {
+    "n": 22,
+    "u": "?ch=22",
+    "d": "2026-12-17"
+   },
+   "last3": [
+    {
+     "n": 20,
+     "u": "?ch=20",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 21,
+     "u": "?ch=21",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 22,
+     "u": "?ch=22",
      "d": "2026-12-17"
     }
    ],
