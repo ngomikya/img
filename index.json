@@ -1,5 +1,5 @@
 {
- "total": 681,
+ "total": 682,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -34478,6 +34478,53 @@
     {
      "n": 10,
      "u": "?ch=10",
+     "d": "2026-12-17"
+    }
+   ],
+   "upd": "2026-12-17"
+  },
+  {
+   "slug": "oops-raised-world-destroyer",
+   "title": "Oops, I Raised the World Destroyer Wrongly",
+   "folder": "komik",
+   "komikup_slug": "oops-i-raised-the-world-destroyer-wrongly",
+   "mangaupdates": {
+    "series_id": 25940184534,
+    "title": "I May Have Raised the World Destroyer Wrong",
+    "matched_title": "Oops, I Raised the World Destroyer Wrongly",
+    "url": "https://www.mangaupdates.com/series/bx046hi/i-may-have-raised-the-world-destroyer-wrong",
+    "type": "Manhua",
+    "year": "2025"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/11/23/20261123064545_eaa4a454bee4f693_13e54150.png",
+   "alt_title": "Ups, Aku Salah Membesarkan Sang Penghancur Dunia",
+   "genres": [
+    "Fantasy",
+    "Romance",
+    "Shoujo"
+   ],
+   "synopsis": "Seorang tokoh utama terbangun di dunia fantasi dan mendapati dirinya memiliki tugas besar: membesarkan anak yang kelak dikenal sebagai penghancur dunia. Demi mencegah kehancuran yang telah diramalkan, ia berusaha mendidiknya dengan penuh perhatian, mengajarinya kasih sayang, serta menjauhkannya dari pengaruh buruk. Namun, rencana itu perlahan melenceng karena pendekatan yang ia gunakan justru menghasilkan sosok yang jauh lebih kuat dan sulit dikendalikan.\n\nSaat berbagai tanda kehancuran mulai muncul, tokoh utama menyadari bahwa ia mungkin telah membesarkan sang penghancur dengan cara yang salah. Di tengah konflik politik, rahasia masa lalu, dan hubungan yang semakin rumit, ia harus mencari cara untuk memperbaiki kesalahannya sebelum dunia benar-benar berada di ambang kehancuran.",
+   "total_chapters": 15,
+   "missing_chapters": [],
+   "latest": {
+    "n": 15,
+    "u": "?ch=15",
+    "d": "2026-12-17"
+   },
+   "last3": [
+    {
+     "n": 13,
+     "u": "?ch=13",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 14,
+     "u": "?ch=14",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 15,
+     "u": "?ch=15",
      "d": "2026-12-17"
     }
    ],
