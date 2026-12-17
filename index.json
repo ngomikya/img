@@ -1,5 +1,5 @@
 {
- "total": 2320,
+ "total": 2321,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -112145,6 +112145,53 @@
     {
      "n": 3,
      "u": "?ch=3",
+     "d": "2026-12-17"
+    }
+   ],
+   "upd": "2026-12-17"
+  },
+  {
+   "slug": "kakushite-kisetsu-wa-ao",
+   "title": "Kakushite Kisetsu wa Ao wo Shiru",
+   "folder": "komik3",
+   "komikup_slug": "kakushite-kisetsu-wa-ao-wo-shiru",
+   "mangaupdates": {
+    "series_id": 66295854292,
+    "title": "Kakushite Kisetsu wa Ao o Shiru",
+    "matched_title": "Kakushite Kisetsu wa Ao wo Shiru",
+    "url": "https://www.mangaupdates.com/series/ugeu8k4/kakushite-kisetsu-wa-ao-o-shiru",
+    "type": "Manga",
+    "year": "2026"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/08/25/20260825143020_b1625726f05358a3_a3585d7b.webp",
+   "alt_title": "Tersembunyi, Musim Mengenal Biru",
+   "genres": [
+    "Comedy",
+    "Romance",
+    "School life"
+   ],
+   "synopsis": "Haru, siswa pendiam yang selalu menyimpan perasaannya rapat, melihat dunia dalam berbagai nuansa biru. Di klub fotografi, ia bertemu Riko, murid baru yang cerah namun juga memikul rahasia. Mereka sepakat membuat proyek foto bertema empat musim, mencoba menangkap warna biru yang muncul di langit, laut, dan tatapan satu sama lain. Seiring pergantian musim dari semi ke panas, batas antara karya dan perasaan makin kabur, memaksa keduanya menghadapi hal yang selama ini mereka sembunyikan.\nSaat musim gugur datang, kenyataan menuntut pilihan: Riko mungkin harus pindah, sementara Haru terbentur ekspektasi keluarga. Proyek yang awalnya hanya tugas menjadi ruang aman untuk jujur, tetapi kejujuran juga punya harga. Di musim dingin, di bawah cahaya kota yang redup, mereka memamerkan seri foto terakhir yang menyingkap cerita yang tak pernah terucap. Di sana, Haru dan Riko belajar bahwa biru bukan sekadar warna, melainkan cara hati bertahan, tumbuh, dan akhirnya berani berkata apa adanya.",
+   "total_chapters": 12,
+   "missing_chapters": [],
+   "latest": {
+    "n": 12,
+    "u": "?ch=12",
+    "d": "2026-12-17"
+   },
+   "last3": [
+    {
+     "n": 10,
+     "u": "?ch=10",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 11,
+     "u": "?ch=11",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 12,
+     "u": "?ch=12",
      "d": "2026-12-17"
     }
    ],
