@@ -1,5 +1,5 @@
 {
- "total": 716,
+ "total": 717,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -36243,6 +36243,53 @@
     {
      "n": 2,
      "u": "?ch=2",
+     "d": "2026-12-17"
+    }
+   ],
+   "upd": "2026-12-17"
+  },
+  {
+   "slug": "buddy-monetize",
+   "title": "Buddy Monetize",
+   "folder": "komik",
+   "komikup_slug": "buddy-monetize",
+   "mangaupdates": {
+    "series_id": 64211372798,
+    "title": "Badi Manetaizu",
+    "matched_title": "Buddy Monetize",
+    "url": "https://www.mangaupdates.com/series/thxskce/badi-manetaizu",
+    "type": "Manga",
+    "year": "2026"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/11/29/20261129013011_a34ec8f78dd2bd6d_929c1b11.png",
+   "alt_title": "Monetisasi Sahabat",
+   "genres": [
+    "Drama",
+    "Ecchi",
+    "Romance"
+   ],
+   "synopsis": "Belum ada isi.\n\nBelum ada isi.",
+   "total_chapters": 4,
+   "missing_chapters": [],
+   "latest": {
+    "n": 4,
+    "u": "?ch=4",
+    "d": "2026-12-17"
+   },
+   "last3": [
+    {
+     "n": 2,
+     "u": "?ch=2",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 3,
+     "u": "?ch=3",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 4,
+     "u": "?ch=4",
      "d": "2026-12-17"
     }
    ],
