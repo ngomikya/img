@@ -1,5 +1,5 @@
 {
- "total": 2312,
+ "total": 2313,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -111749,6 +111749,53 @@
     {
      "n": 2,
      "u": "?ch=2",
+     "d": "2026-12-17"
+    }
+   ],
+   "upd": "2026-12-17"
+  },
+  {
+   "slug": "will-try-save-dad",
+   "title": "I Will Try to Save My Dad",
+   "folder": "komik3",
+   "komikup_slug": "i-will-try-to-save-my-dad",
+   "mangaupdates": {
+    "series_id": 52759500902,
+    "title": "Appa-reul Saryeobogetseumnida",
+    "matched_title": "I Will Try to Save My Dad",
+    "url": "https://www.mangaupdates.com/series/o8jn7fq/appa-reul-saryeobogetseumnida",
+    "type": "Manhwa",
+    "year": "2026"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/05/24/20260524181531_923a563e3b49f14d_66d9dcc4.jpg",
+   "alt_title": "Aku Akan Mencoba Menyelamatkan Ayah",
+   "genres": [
+    "Fantasy",
+    "Romance",
+    "Shoujo"
+   ],
+   "synopsis": "Raka kehilangan ayahnya dalam sebuah kecelakaan yang terasa tidak wajar. Di tengah rasa bersalah yang menghantui, ia tiba-tiba terbangun satu tahun sebelum tragedi terjadi. Dengan kesempatan kedua ini, Raka bertekad mengubah takdir. Ia mulai menyelami rutinitas sang ayah, mengamati pola yang janggal, dan menyusun rencana untuk mematahkan skenario terburuk yang sudah ia ketahui akan datang.\n\nNamun perjalanan tidak sesederhana itu. Raka harus menyeimbangkan sekolah, keluarga, dan penyelidikan rahasia yang kian berbahaya. Sembari memperbaiki jarak di antara mereka, ia menghimpun sekutu dan petunjuk yang berserakan. Setiap langkah mendekatkannya pada kebenaran yang berlapis, hingga ia dihadapkan pada pilihan sulit antara membongkar semuanya atau menjaga orang yang paling ia sayang tetap aman. Di hari penentuan, Raka belajar bahwa menyelamatkan ayah berarti juga menyelamatkan dirinya sendiri.",
+   "total_chapters": 40,
+   "missing_chapters": [],
+   "latest": {
+    "n": 40,
+    "u": "?ch=40",
+    "d": "2026-12-17"
+   },
+   "last3": [
+    {
+     "n": 38,
+     "u": "?ch=38",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 39,
+     "u": "?ch=39",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 40,
+     "u": "?ch=40",
      "d": "2026-12-17"
     }
    ],
