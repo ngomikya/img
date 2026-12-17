@@ -1,5 +1,5 @@
 {
- "total": 3055,
+ "total": 3056,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -147493,6 +147493,54 @@
     {
      "n": 23,
      "u": "?ch=23",
+     "d": "2026-12-17"
+    }
+   ],
+   "upd": "2026-12-17"
+  },
+  {
+   "slug": "dragon-kunlun",
+   "title": "The Dragon of Kunlun",
+   "folder": "komik4",
+   "komikup_slug": "the-dragon-of-kunlun",
+   "mangaupdates": {
+    "series_id": 50237038517,
+    "title": "A Dragon Lives in Kunlun",
+    "matched_title": "The Dragon of Kunlun",
+    "url": "https://www.mangaupdates.com/series/n2tu305/a-dragon-lives-in-kunlun",
+    "type": "Manhwa",
+    "year": "2026"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/07/25/20260725034511_3d2b6b3dd4c54cde_95c7e253.webp",
+   "alt_title": "Naga dari Kunlun",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Comedy",
+    "Fantasy"
+   ],
+   "synopsis": "Di tengah badai salju yang tak pernah reda, Liang Shen, seorang kurir gunung yang lincah, menemukan serpihan sisik berpendar di celah es Kunlun. Saat menyentuhnya, ia terhubung dengan roh naga purba yang selama berabad-abad menjaga aliran qi bumi. Ikatan itu membangunkan indera keenam Liang, membuatnya mampu membaca getaran gunung, namun sekaligus menarik perhatian sekte yang memburu kekuatan naga untuk menguasai jalur perdagangan lintas dataran tinggi.\nDidampingi Qiao Yue, ahli herbal yang jenius, dan Hanzi, biksu muda yang cerdas tapi nyentrik, Liang menapaki rute berbahaya dari gletser hingga oasis gurun untuk menyatukan peta vena naga. Sementara itu, Pemimpin Sekte Obor Gelap memanen qi dengan ritual terlarang yang merusak ekosistem pegunungan. Ketika bentrokan terakhir terjadi di danau es yang menjadi sarang naga, Liang harus memilih antara menggunakan kekuatan naga demi balas dendam atau memulihkan keseimbangan alam yang nyaris runtuh.",
+   "total_chapters": 22,
+   "missing_chapters": [],
+   "latest": {
+    "n": 22,
+    "u": "?ch=22",
+    "d": "2026-12-17"
+   },
+   "last3": [
+    {
+     "n": 20,
+     "u": "?ch=20",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 21,
+     "u": "?ch=21",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 22,
+     "u": "?ch=22",
      "d": "2026-12-17"
     }
    ],
