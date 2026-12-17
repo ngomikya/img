@@ -1,5 +1,5 @@
 {
- "total": 746,
+ "total": 747,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -37705,6 +37705,54 @@
     {
      "n": 51,
      "u": "?ch=51",
+     "d": "2026-12-17"
+    }
+   ],
+   "upd": "2026-12-17"
+  },
+  {
+   "slug": "ani-ni-koisuru-watashitachi",
+   "title": "Ani ni Koisuru Watashitachi",
+   "folder": "komik",
+   "komikup_slug": "ani-ni-koisuru-watashitachi",
+   "mangaupdates": {
+    "series_id": 42486282245,
+    "title": "Ani ni Koisuru Watashitachi",
+    "matched_title": "Ani ni Koisuru Watashitachi",
+    "url": "https://www.mangaupdates.com/series/jin8h6t/ani-ni-koisuru-watashitachi",
+    "type": "Manga",
+    "year": "2025"
+   },
+   "cover": "https://thumbnail.komiku.org/img/upload/ani_ni_koisuru_watashitachi/img_695cbda0532166.30784583.jpg",
+   "alt_title": "Aku yang Jatuh Cinta pada Kakakku",
+   "genres": [
+    "Drama",
+    "Romance",
+    "Shounen",
+    "Slice of Life"
+   ],
+   "synopsis": "Cerita ini mengisahkan tentang hubungan rumit antara dua saudara tiri yang tinggal bersama setelah orang tua mereka menikah kembali. Perasaan yang awalnya hanya rasa sayang perlahan berubah menjadi cinta yang sulit mereka ungkapkan karena status mereka sebagai keluarga tiri. Kedekatan mereka menimbulkan konflik batin dan dilema moral yang dalam.\n\nSeiring waktu, kedua tokoh utama berjuang mengatasi kebingungan dan tekanan dari lingkungan sekitar yang tidak mudah menerima hubungan mereka. Mereka saling mendukung untuk menghadapi stigma sosial dan menemukan cara untuk menjalani perasaan mereka tanpa merusak ikatan keluarga yang telah terjalin.",
+   "total_chapters": 16,
+   "missing_chapters": [],
+   "latest": {
+    "n": 16,
+    "u": "?ch=16",
+    "d": "2026-12-17"
+   },
+   "last3": [
+    {
+     "n": 14,
+     "u": "?ch=14",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 15,
+     "u": "?ch=15",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 16,
+     "u": "?ch=16",
      "d": "2026-12-17"
     }
    ],
