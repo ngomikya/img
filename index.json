@@ -1,5 +1,5 @@
 {
- "total": 2326,
+ "total": 2327,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -112427,6 +112427,59 @@
     {
      "n": 14,
      "u": "?ch=14",
+     "d": "2026-12-17"
+    }
+   ],
+   "upd": "2026-12-17"
+  },
+  {
+   "slug": "damn-reincarnation-2",
+   "title": "Damn Reincarnation",
+   "folder": "komik3",
+   "komikup_slug": "damn-reincarnation",
+   "mangaupdates": {
+    "series_id": 41837581597,
+    "title": "My Blasted Reincarnated Life",
+    "matched_title": "Damn Reincarnation",
+    "url": "https://www.mangaupdates.com/series/j7x0kkd/my-blasted-reincarnated-life",
+    "type": "Manhwa",
+    "year": "2022"
+   },
+   "cover": "https://thumbnail.komiku.org/uploads/manga/damn-reincarnation/manga_thumbnail-Manhwa-Damn-Reincarnation.jpg",
+   "alt_title": "Kutukan Reinkarnasi",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Demons",
+    "Drama",
+    "Fantasy",
+    "Harem",
+    "Magic",
+    "Reincarnation",
+    "Shounen"
+   ],
+   "synopsis": "Damn Reincarnation bercerita tentang seorang pria yang terbangun di dunia baru setelah kematiannya, hanya untuk menyadari bahwa dia kembali dalam tubuh seseorang yang telah dicap sebagai kutukan. Dengan ingatan hidup dari kehidupan sebelumnya, dia harus menghadapi berbagai rintangan dan ancaman di dunia yang penuh dengan kekuatan mistis dan intrik politik. Dalam perjalanannya, ia berusaha membersihkan namanya dan mencari makna sebenarnya dari reinkarnasinya.\n\nNamun, semakin jauh ia menggali masa lalunya dan rahasia dunia ini, semakin banyak bahaya yang mengintai. Dia bertemu dengan sekutu dan musuh yang tak terduga, serta menemukan bahwa takdirnya lebih rumit daripada yang ia bayangkan. Pertarungan antara nasib dan kehendak bebas menjadi inti dari perjalanannya untuk mengubah masa depan dan mengatasi kutukan yang melekat padanya.",
+   "total_chapters": 82,
+   "missing_chapters": [],
+   "latest": {
+    "n": 81.5,
+    "u": "?ch=81.5",
+    "d": "2026-12-17"
+   },
+   "last3": [
+    {
+     "n": 80,
+     "u": "?ch=80",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 81,
+     "u": "?ch=81",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 81.5,
+     "u": "?ch=81.5",
      "d": "2026-12-17"
     }
    ],
