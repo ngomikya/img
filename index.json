@@ -1,5 +1,5 @@
 {
- "total": 738,
+ "total": 739,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -37310,6 +37310,55 @@
     {
      "n": 20,
      "u": "?ch=20",
+     "d": "2026-12-17"
+    }
+   ],
+   "upd": "2026-12-17"
+  },
+  {
+   "slug": "yotaka-futatabi",
+   "title": "Yotaka Futatabi",
+   "folder": "komik",
+   "komikup_slug": "yotaka-futatabi",
+   "mangaupdates": {
+    "series_id": 10487104575,
+    "title": "Yotaka Futatabi",
+    "matched_title": "Yotaka Futatabi",
+    "url": "https://www.mangaupdates.com/series/4tfr1of/yotaka-futatabi",
+    "type": "Manga",
+    "year": "2025"
+   },
+   "cover": "https://thumbnail.komiku.org/img/upload/yotaka_futatabi/img_6921f65a1910c2.73443153.jpg",
+   "alt_title": "Yotaka Kembali",
+   "genres": [
+    "Action",
+    "Comedy",
+    "Drama",
+    "Ecchi",
+    "Slice of Life"
+   ],
+   "synopsis": "Yotaka Futatabi mengikuti perjalanan seorang pemuda yang kembali ke kampung halamannya setelah bertahun-tahun merantau. Dia dihadapkan pada berbagai perubahan yang terjadi di desanya serta konflik batin mengenai masa lalunya dan masa depannya. Di sana, Yotaka juga berusaha memperbaiki hubungan dengan keluarganya dan menghadapi tantangan yang belum pernah ia hadapi sebelumnya. \n\nDengan latar belakang yang kuat dan karakter yang mendalam, cerita ini membawa pembaca menelusuri perjuangan Yotaka dalam mencari jati diri serta arti sejati dari sebuah rumah dan keluarga. Setiap langkah yang diambil Yotaka membuktikan bahwa perjalanan kembali bukan hanya tentang fisik tapi juga perjalanan emosional yang penuh makna.",
+   "total_chapters": 36,
+   "missing_chapters": [],
+   "latest": {
+    "n": 104,
+    "u": "?ch=104",
+    "d": "2026-12-17"
+   },
+   "last3": [
+    {
+     "n": 36,
+     "u": "?ch=36",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 37,
+     "u": "?ch=37",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 104,
+     "u": "?ch=104",
      "d": "2026-12-17"
     }
    ],
