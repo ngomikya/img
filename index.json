@@ -1,5 +1,5 @@
 {
- "total": 3026,
+ "total": 3027,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -146086,6 +146086,53 @@
     {
      "n": 3,
      "u": "?ch=3",
+     "d": "2026-12-17"
+    }
+   ],
+   "upd": "2026-12-17"
+  },
+  {
+   "slug": "academy-saikyou-no-mob",
+   "title": "Academy Saikyou no Mob Healer: Shinigee Sekai no Mob ni Tensei Shita Ore wa, Hazure Job [Healer] to Gensaku Chishiki de Musou Suru",
+   "folder": "komik4",
+   "komikup_slug": "academy-saikyou-no-mob-healer-shinigee-sekai-no-mob-ni-tensei-shita-ore-wa-hazure-job-healer-to-gensaku-chishiki-de-musou-suru",
+   "mangaupdates": {
+    "series_id": 9119757697,
+    "title": "Academy Saikyou no Mob Healer ~Shinigee Sekai no Mob ni Tensei Shita Ore wa, Hazure Job [Healer] to Gensaku Chishiki de Musou Suru~",
+    "matched_title": "Academy Saikyou no Mob Healer: Shinigee Sekai no Mob ni Tensei Shita Ore wa, Hazure Job [Healer] to Gensaku Chishiki de Musou Suru",
+    "url": "https://www.mangaupdates.com/series/46to22p/academy-saikyou-no-mob-healer-shinigee-sekai-no-mob-ni-tensei-shita-ore-wa-hazure-job-healer-to-gensaku-chishiki-de-musou-suru",
+    "type": "Manga",
+    "year": "2026"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/06/13/20260613151543_5ae6c089a52c9976_ba8a820c.jpg",
+   "alt_title": "Mob Healer Terkuat di Akademi: Reinkarnasi di Dunia Mematikan, Job 'Healer' yang Dianggap Gagal, Menggila dengan Pengetahuan Karya Asli",
+   "genres": [
+    "Action",
+    "Fantasy",
+    "Shounen"
+   ],
+   "synopsis": "Seorang gamer yang hafal luar dalam karya aslinya tiba-tiba bereinkarnasi sebagai karakter mob di dunia akademi yang penuh rute kematian. Job-nya cuma Healer, profesi yang diremehkan karena dianggap tidak punya daya dobrak. Tapi berbekal pengetahuan meta tentang skill path, kelemahan monster, dan event tersembunyi, ia meracik build konyol yang membuat penyembuhan jadi senjata. Targetnya sederhana: bertahan hidup, hindari bendera kematian, dan tetap low profile sembari mematahkan asumsi semua orang.\nMasalahnya, akademi ini dipenuhi kompetisi, intrik, dan ancaman yang meledak-ledak jauh lebih cepat dari skenario asli. Saat namanya mulai mencuat berkat taktik buff-debuff dan strat kombo yang tidak ortodoks, ia terseret ke lingkaran para protagonis, membuka rahasia event yang seharusnya belum terjadi. Kini ia harus menyeimbangkan citra sebagai mob dengan kekuatan yang makin OP, menjaga teman-temannya, dan mengarahkan ulang jalur cerita agar dunia tidak jatuh ke ending terburuk.",
+   "total_chapters": 13,
+   "missing_chapters": [],
+   "latest": {
+    "n": 7.2,
+    "u": "?ch=7.2",
+    "d": "2026-12-17"
+   },
+   "last3": [
+    {
+     "n": 6.2,
+     "u": "?ch=6.2",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 7.1,
+     "u": "?ch=7.1",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 7.2,
+     "u": "?ch=7.2",
      "d": "2026-12-17"
     }
    ],
