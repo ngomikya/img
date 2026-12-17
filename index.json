@@ -1,5 +1,5 @@
 {
- "total": 610,
+ "total": 611,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -31064,6 +31064,54 @@
     {
      "n": 119,
      "u": "?ch=119",
+     "d": "2026-12-17"
+    }
+   ],
+   "upd": "2026-12-17"
+  },
+  {
+   "slug": "sore-wa-furitsumoru-yuki",
+   "title": "Sore wa, Furitsumoru Yuki no You na.",
+   "folder": "komik",
+   "komikup_slug": "sore-wa-furitsumoru-yuki-no-you-na",
+   "mangaupdates": {
+    "series_id": 70233376309,
+    "title": "Sore wa, Furitsumoru Yuki no You na.",
+    "matched_title": "Sore wa, Furitsumoru Yuki no You na.",
+    "url": "https://www.mangaupdates.com/series/w9j4zzp/sore-wa-furitsumoru-yuki-no-you-na",
+    "type": "Manga",
+    "year": "2026"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/09/29/20260929201520_2bc904b2919943d9_218f345d.webp",
+   "alt_title": "Seperti Salju yang Menumpuk",
+   "genres": [
+    "Drama",
+    "Romance",
+    "School life",
+    "Slice of Life"
+   ],
+   "synopsis": "Belum ada isi.\n\nBelum ada isi.",
+   "total_chapters": 12,
+   "missing_chapters": [],
+   "latest": {
+    "n": 6.3,
+    "u": "?ch=6.3",
+    "d": "2026-12-17"
+   },
+   "last3": [
+    {
+     "n": 6.1,
+     "u": "?ch=6.1",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 6.2,
+     "u": "?ch=6.2",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 6.3,
+     "u": "?ch=6.3",
      "d": "2026-12-17"
     }
    ],
