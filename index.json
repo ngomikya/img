@@ -1,5 +1,5 @@
 {
- "total": 769,
+ "total": 770,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -38820,6 +38820,60 @@
     {
      "n": 70,
      "u": "?ch=70",
+     "d": "2026-12-17"
+    }
+   ],
+   "upd": "2026-12-17"
+  },
+  {
+   "slug": "tono-no-kanri-shite",
+   "title": "Tono no Kanri o Shite Miyou",
+   "folder": "komik",
+   "komikup_slug": "tono-no-kanri-o-shite-miyou",
+   "mangaupdates": {
+    "series_id": 34176100707,
+    "title": "Tou no Kanri o Shitemiyou",
+    "matched_title": "Tono no Kanri o Shite Miyou",
+    "url": "https://www.mangaupdates.com/series/fp7kg2r/tou-no-kanri-o-shitemiyou",
+    "type": "Manga",
+    "year": "2018"
+   },
+   "cover": "https://thumbnail.komiku.org/uploads/manga/tono-no-kanri-o-shite-miyou/manga_thumbnail-Komik-Tono-no-Kanri-o-Shite-Miyou.jpg",
+   "alt_title": "Mengelola Keuangan Tono",
+   "genres": [
+    "Action",
+    "Adult",
+    "Adventure",
+    "Drama",
+    "Ecchi",
+    "Fantasy",
+    "Harem",
+    "Isekai",
+    "Romance",
+    "Shounen"
+   ],
+   "synopsis": "Komik ini mengisahkan tentang Tono, seorang pria muda yang baru mulai belajar mengatur keuangannya. Di tengah berbagai tantangan finansial sehari-hari, Tono mencoba memahami pentingnya perencanaan anggaran dan mengelola pengeluaran dengan bijak agar tidak terjerat dalam hutang.\n\nDalam perjalanannya, Tono bertemu berbagai karakter yang memberikan pandangan berbeda tentang uang dan pengelolaan keuangan. Melalui pengalaman dan pembelajaran tersebut, Tono semakin matang dalam mengatur keuangannya dan membangun kebiasaan finansial yang sehat untuk masa depan yang lebih stabil.",
+   "total_chapters": 103,
+   "missing_chapters": [],
+   "latest": {
+    "n": 99,
+    "u": "?ch=99",
+    "d": "2026-12-17"
+   },
+   "last3": [
+    {
+     "n": 97,
+     "u": "?ch=97",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 98,
+     "u": "?ch=98",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 99,
+     "u": "?ch=99",
      "d": "2026-12-17"
     }
    ],
