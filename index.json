@@ -1,5 +1,5 @@
 {
- "total": 2319,
+ "total": 2320,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -112096,6 +112096,55 @@
     {
      "n": 13,
      "u": "?ch=13",
+     "d": "2026-12-17"
+    }
+   ],
+   "upd": "2026-12-17"
+  },
+  {
+   "slug": "watashi-de-doutei-suteta",
+   "title": "Watashi de Doutei Suteta Kuse ni",
+   "folder": "komik3",
+   "komikup_slug": "watashi-de-doutei-suteta-kuse-ni",
+   "mangaupdates": {
+    "series_id": 20353709101,
+    "title": "Watashi de Doutei Suteta Kuse ni",
+    "matched_title": "Watashi de Doutei Suteta Kuse ni",
+    "url": "https://www.mangaupdates.com/series/9cm2mgd/watashi-de-doutei-suteta-kuse-ni",
+    "type": "Manga",
+    "year": "2026"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/09/30/20260930191517_b76ab631ff5a4399_3fe09de9.webp",
+   "alt_title": "Padahal Kamu Kehilangan Keperjakaan Bersamaku",
+   "genres": [
+    "Comedy",
+    "Drama",
+    "Romance",
+    "School life",
+    "Shounen"
+   ],
+   "synopsis": "Hubungan dua tokoh utama berubah setelah sang pria menjalani pengalaman pertamanya bersama perempuan yang sudah lama dekat dengannya. Meski momen itu seharusnya membuat mereka semakin akrab, ia justru bersikap canggung dan berusaha menjaga jarak, seolah kejadian tersebut tidak memiliki arti khusus. Sikap itu membuat sang perempuan merasa bingung sekaligus kesal karena ia yakin hubungan mereka tidak sesederhana itu.\n\nDi tengah salah paham, perasaan yang selama ini disembunyikan mulai muncul ke permukaan. Keduanya harus menghadapi rasa malu, kecemburuan, dan ketakutan untuk mengakui hubungan mereka yang sebenarnya. Cerita ini berfokus pada dinamika romansa yang penuh tarik ulur, ketika pengalaman pertama menjadi awal dari konflik sekaligus kesempatan untuk membangun hubungan yang lebih jujur.",
+   "total_chapters": 3,
+   "missing_chapters": [],
+   "latest": {
+    "n": 3,
+    "u": "?ch=3",
+    "d": "2026-12-17"
+   },
+   "last3": [
+    {
+     "n": 1.2,
+     "u": "?ch=1.2",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 2,
+     "u": "?ch=2",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 3,
+     "u": "?ch=3",
      "d": "2026-12-17"
     }
    ],
