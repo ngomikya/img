@@ -1,5 +1,5 @@
 {
- "total": 616,
+ "total": 617,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -31357,6 +31357,53 @@
     {
      "n": 32.2,
      "u": "?ch=32.2",
+     "d": "2026-12-17"
+    }
+   ],
+   "upd": "2026-12-17"
+  },
+  {
+   "slug": "moto-oshiego-no-ninose",
+   "title": "Moto Oshiego no Ninose-san",
+   "folder": "komik",
+   "komikup_slug": "moto-oshiego-no-ninose-san",
+   "mangaupdates": {
+    "series_id": 4303313250,
+    "title": "Moto Oshiego no Ninose-san",
+    "matched_title": "Moto Oshiego no Ninose-san",
+    "url": "https://www.mangaupdates.com/series/1z62xr6/moto-oshiego-no-ninose-san",
+    "type": "Manga",
+    "year": "2026"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/11/23/20261123070008_e17586639175d1f3_e8971fbf.webp",
+   "alt_title": "Ninose, Mantan Muridku",
+   "genres": [
+    "Romance",
+    "Seinen",
+    "Slice of Life"
+   ],
+   "synopsis": "Kisah ini mengikuti hubungan canggung antara seorang pria dan Ninose, perempuan yang pernah menjadi muridnya. Setelah waktu berlalu, mereka kembali bertemu dalam situasi yang tidak terduga. Pertemuan itu membuat kenangan lama muncul lagi, sekaligus membuka kemungkinan baru yang belum pernah mereka pikirkan sebelumnya.\n\nDi tengah perubahan hubungan dari guru dan murid menjadi dua orang dewasa yang setara, keduanya harus menghadapi rasa malu, kesalahpahaman, serta batasan dari masa lalu. Dengan nuansa romantis dan komedi ringan, cerita ini mengeksplorasi bagaimana perasaan dapat berkembang ketika seseorang hadir kembali dalam hidup kita setelah sekian lama.",
+   "total_chapters": 9,
+   "missing_chapters": [],
+   "latest": {
+    "n": 7.5,
+    "u": "?ch=7.5",
+    "d": "2026-12-17"
+   },
+   "last3": [
+    {
+     "n": 6.5,
+     "u": "?ch=6.5",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 7,
+     "u": "?ch=7",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 7.5,
+     "u": "?ch=7.5",
      "d": "2026-12-17"
     }
    ],
