@@ -1,5 +1,5 @@
 {
- "total": 736,
+ "total": 737,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -37216,6 +37216,52 @@
     {
      "n": 24,
      "u": "?ch=24",
+     "d": "2026-12-17"
+    }
+   ],
+   "upd": "2026-12-17"
+  },
+  {
+   "slug": "fate-reroll-toppler-kings",
+   "title": "Fate Reroll: Toppler of Kings",
+   "folder": "komik",
+   "komikup_slug": "fate-reroll-toppler-of-kings",
+   "mangaupdates": {
+    "series_id": 51249148893,
+    "title": "Fate Reroll: Toppler of Kings",
+    "matched_title": "Fate Reroll: Toppler of Kings",
+    "url": "https://www.mangaupdates.com/series/njkf4d9/fate-reroll-toppler-of-kings",
+    "type": "Manhua",
+    "year": "2026"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/11/24/20261124194527_79df1e62c0c8a29b_367ee647.jpg",
+   "alt_title": "Reroll Takdir: Penumbang Para Raja",
+   "genres": [
+    "Action",
+    "Fantasy"
+   ],
+   "synopsis": "Setelah dikhianati dan dibunuh oleh kerajaan yang pernah ia lindungi, Kael terbangun kembali pada hari ketika takdirnya mulai berubah. Ia memperoleh kemampuan untuk mengulang pilihan tertentu dan memindahkan peluang keberuntungan, tetapi setiap penggunaan kekuatan itu membawa konsekuensi yang semakin besar. Dengan ingatan dari kehidupan sebelumnya, Kael bertekad membongkar sistem kekuasaan yang membuat rakyat terus menjadi korban.\n\nDalam perjalanannya, Kael harus menghadapi para raja, bangsawan, dan pahlawan yang ternyata menyimpan agenda masing-masing. Ia tidak hanya mengandalkan kekuatan tempur, tetapi juga strategi, aliansi, dan keberanian untuk mengubah masa depan. Namun, semakin sering ia melakukan reroll, semakin kabur batas antara takdir yang ingin ia selamatkan dan dunia yang ingin ia hancurkan.",
+   "total_chapters": 23,
+   "missing_chapters": [],
+   "latest": {
+    "n": 23,
+    "u": "?ch=23",
+    "d": "2026-12-17"
+   },
+   "last3": [
+    {
+     "n": 21,
+     "u": "?ch=21",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 22,
+     "u": "?ch=22",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 23,
+     "u": "?ch=23",
      "d": "2026-12-17"
     }
    ],
