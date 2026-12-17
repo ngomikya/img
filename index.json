@@ -1,5 +1,5 @@
 {
- "total": 744,
+ "total": 745,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -37605,6 +37605,54 @@
     {
      "n": 46.2,
      "u": "?ch=46.2",
+     "d": "2026-12-17"
+    }
+   ],
+   "upd": "2026-12-17"
+  },
+  {
+   "slug": "reincarnation-martial-prodigy",
+   "title": "Reincarnation of a Martial Prodigy",
+   "folder": "komik",
+   "komikup_slug": "reincarnation-of-a-martial-prodigy",
+   "mangaupdates": {
+    "series_id": 60408989095,
+    "title": "Reincarnated Warrior",
+    "matched_title": "Reincarnation of a Martial Prodigy",
+    "url": "https://www.mangaupdates.com/series/rr1yaav/reincarnated-warrior",
+    "type": "Manhwa",
+    "year": "2024"
+   },
+   "cover": "https://thumbnail.komiku.org/uploads/manga/reincarnation-of-a-martial-prodigy/manga_thumbnail-A2-Reincarnation-of-a-Martial-Prodigy.jpg",
+   "alt_title": "Reinkarnasi Sang Jenius Bela Diri",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Martial Arts",
+    "Shounen"
+   ],
+   "synopsis": "Cerita ini mengikuti seorang ahli bela diri muda yang bereinkarnasi ke tubuhnya saat masih kecil setelah mengalami kematian yang tragis. Dengan ingatan dan kemampuan bela diri dari kehidupan sebelumnya, ia bertekad untuk mengubah nasibnya dan melindungi orang-orang yang dicintainya. Dalam perjalanan barunya, berbagai tantangan dan musuh kuat muncul, menguji kemampuan dan tekadnya.\n\nSelain mengasah kekuatan fisik, tokoh utama juga harus menghadapi intrik politik dan konflik internal yang rumit. Ia belajar arti sebenarnya dari kekuatan sejati, bukan hanya melalui pertarungan, tapi juga melalui hubungan dan pemahaman terhadap dunia di sekitarnya.",
+   "total_chapters": 50,
+   "missing_chapters": [],
+   "latest": {
+    "n": 50,
+    "u": "?ch=50",
+    "d": "2026-12-17"
+   },
+   "last3": [
+    {
+     "n": 48,
+     "u": "?ch=48",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 49,
+     "u": "?ch=49",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 50,
+     "u": "?ch=50",
      "d": "2026-12-17"
     }
    ],
