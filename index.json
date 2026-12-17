@@ -1,5 +1,5 @@
 {
- "total": 675,
+ "total": 676,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -34193,6 +34193,56 @@
     {
      "n": 58,
      "u": "?ch=58",
+     "d": "2026-12-17"
+    }
+   ],
+   "upd": "2026-12-17"
+  },
+  {
+   "slug": "after-improperly-licking-dog",
+   "title": "After Improperly Licking a Dog, I Became a Billionaire",
+   "folder": "komik",
+   "komikup_slug": "after-improperly-licking-a-dog-i-became-a-billionaire",
+   "mangaupdates": {
+    "series_id": 37353677323,
+    "title": "From Simp to Billionaire: The Rise of a Divine Tycoon",
+    "matched_title": "After Improperly Licking a Dog, I Became a Billionaire",
+    "url": "https://www.mangaupdates.com/series/h5rexvv/from-simp-to-billionaire-the-rise-of-a-divine-tycoon",
+    "type": "Manhua",
+    "year": "2023"
+   },
+   "cover": "https://thumbnail.komiku.org/uploads/manga/after-improperly-licking-a-dog-i-became-a-billionaire/manga_thumbnail-Head-After-Improperly-Licking-a-Dog-I-Became-a-Billionaire-scaled.jpg",
+   "alt_title": "Setelah Menjilat Anjing dengan Tidak Semestinya, Saya Menjadi Miliarder",
+   "genres": [
+    "Action",
+    "Adult",
+    "Drama",
+    "Harem",
+    "Shounen",
+    "Violence"
+   ],
+   "synopsis": "Kisah ini mengisahkan seorang pria yang kehidupan biasa-biasanya berubah drastis setelah melakukan tindakan yang tidak lazim yaitu menjilat seekor anjing. Kejadian tersebut secara misterius memberinya kemampuan dan kesempatan yang membawanya ke puncak kesuksesan dan kekayaan melimpah. \n\nDalam perjalanannya menjadi miliarder, tokoh utama menghadapi berbagai tantangan dan rintangan yang menguji tekadnya. Selain itu, cerita juga menggali bagaimana perubahan tak terduga ini mempengaruhi kehidupan pribadi dan hubungannya dengan orang-orang di sekitarnya.",
+   "total_chapters": 356,
+   "missing_chapters": [],
+   "latest": {
+    "n": 351,
+    "u": "?ch=351",
+    "d": "2026-12-17"
+   },
+   "last3": [
+    {
+     "n": 349,
+     "u": "?ch=349",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 350,
+     "u": "?ch=350",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 351,
+     "u": "?ch=351",
      "d": "2026-12-17"
     }
    ],
