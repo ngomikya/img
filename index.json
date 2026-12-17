@@ -1,5 +1,5 @@
 {
- "total": 2325,
+ "total": 2326,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -112378,6 +112378,55 @@
     {
      "n": 24,
      "u": "?ch=24",
+     "d": "2026-12-17"
+    }
+   ],
+   "upd": "2026-12-17"
+  },
+  {
+   "slug": "tsurizao-hitotsu-de-isekai",
+   "title": "Tsurizao Hitotsu de Isekai Hourou",
+   "folder": "komik3",
+   "komikup_slug": "tsurizao-hitotsu-de-isekai-hourou",
+   "mangaupdates": {
+    "series_id": 33383382153,
+    "title": "Tsurizao Hitotsu de Isekai Hourou",
+    "matched_title": "Tsurizao Hitotsu de Isekai Hourou",
+    "url": "https://www.mangaupdates.com/series/fc3lqix/tsurizao-hitotsu-de-isekai-hourou",
+    "type": "Manga",
+    "year": "2026"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/03/24/20260324061525_ffd0726505359878_8635a909.jpg",
+   "alt_title": "Berkelana di Dunia Lain dengan Sebatang Joran",
+   "genres": [
+    "Adventure",
+    "Comedy",
+    "Fantasy",
+    "Isekai",
+    "Slice of Life"
+   ],
+   "synopsis": "Seorang pria biasa tiba-tiba terpental ke dunia fantasi dengan satu benda yang ikut terbawa: joran pancing kesayangannya. Tanpa sihir overpower atau senjata legendaris, ia mengandalkan teknik mancing, membaca arus, dan akal jalanan untuk bertahan. Sungai, danau, hingga kanal kota menjadi ladang rezeki; ikan, monster air, dan material langka ia pancing untuk dijual ke guild sekaligus untuk kebutuhan harian. Dari meracik umpan improvisasi sampai merangkai tali dan kail multifungsi, joran berubah jadi alat serbaguna yang bisa mencari nafkah sekaligus melindungi diri.\n\nPerjalanannya membawanya dari desa tepian sungai ke pelabuhan ramai dan aliran pegunungan yang perawan. Sepanjang jalan, ia berjejaring dengan pedagang keliling, petualang pemula, dan pengrajin yang membantu meng-upgrade peralatannya; mereka bersama menuntaskan request unik seperti memancing pengganggu rawa, menenangkan danau tercemar, hingga memasok pangan untuk festival. Nuansanya chill tapi fokus, dengan ritme slow life, eksplorasi ekologi, dan momen clutch saat harus menarik makhluk raksasa yang bisa membalik keadaan.",
+   "total_chapters": 16,
+   "missing_chapters": [],
+   "latest": {
+    "n": 14,
+    "u": "?ch=14",
+    "d": "2026-12-17"
+   },
+   "last3": [
+    {
+     "n": 12,
+     "u": "?ch=12",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 13,
+     "u": "?ch=13",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 14,
+     "u": "?ch=14",
      "d": "2026-12-17"
     }
    ],
