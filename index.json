@@ -1,5 +1,5 @@
 {
- "total": 735,
+ "total": 736,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -37167,6 +37167,55 @@
     {
      "n": 14,
      "u": "?ch=14",
+     "d": "2026-12-17"
+    }
+   ],
+   "upd": "2026-12-17"
+  },
+  {
+   "slug": "blind-avenger-divine-eye",
+   "title": "The Blind Avenger With A Divine Eye",
+   "folder": "komik",
+   "komikup_slug": "the-blind-avenger-with-a-divine-eye",
+   "mangaupdates": {
+    "series_id": 65488715417,
+    "title": "Shingan no Licht ~Zenmou no Saikyou Fukushuusha~",
+    "matched_title": "The Blind Avenger With a Divine Eye",
+    "url": "https://www.mangaupdates.com/series/u32ag7t/shingan-no-licht-zenmou-no-saikyou-fukushuusha",
+    "type": "Manga",
+    "year": "2026"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/09/29/20260929141513_c41919b0e203a427_7218a255.webp",
+   "alt_title": "Pembalas Buta dengan Mata Ilahi",
+   "genres": [
+    "Action",
+    "Demon",
+    "Fantasy",
+    "Magic",
+    "Revenge"
+   ],
+   "synopsis": "Seorang pria yang kehilangan penglihatannya harus menjalani hidup dalam bayang-bayang setelah mengalami tragedi besar. Meski dianggap tidak berdaya, ia ternyata memiliki kemampuan misterius yang membuatnya mampu melihat kebenaran di balik dunia, mengenali kelemahan lawan, serta menemukan jejak kekuatan yang tidak dapat dilihat manusia biasa.\n\nDengan mata ilahi yang perlahan terbangun, ia memulai perjalanan untuk mengungkap orang-orang yang bertanggung jawab atas kehancuran hidupnya. Dalam prosesnya, ia harus menghadapi musuh berbahaya, intrik kekuasaan, dan rahasia tentang kemampuan yang dimilikinya. Setiap pertarungan membawanya semakin dekat pada kebenaran, sekaligus menguji apakah ia akan menjadi pembalas dendam atau sosok yang mampu mengubah takdirnya sendiri.",
+   "total_chapters": 24,
+   "missing_chapters": [],
+   "latest": {
+    "n": 24,
+    "u": "?ch=24",
+    "d": "2026-12-17"
+   },
+   "last3": [
+    {
+     "n": 22,
+     "u": "?ch=22",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 23,
+     "u": "?ch=23",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 24,
+     "u": "?ch=24",
      "d": "2026-12-17"
     }
    ],
