@@ -1,5 +1,5 @@
 {
- "total": 668,
+ "total": 669,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -33855,6 +33855,54 @@
     {
      "n": 81,
      "u": "?ch=81",
+     "d": "2026-12-17"
+    }
+   ],
+   "upd": "2026-12-17"
+  },
+  {
+   "slug": "boku-no-ikezuna-konyakusha",
+   "title": "Boku no Ikezuna Konyakusha",
+   "folder": "komik",
+   "komikup_slug": "boku-no-ikezuna-konyakusha",
+   "mangaupdates": {
+    "series_id": 58280851800,
+    "title": "Boku no Ikezuna Konyakusha",
+    "matched_title": "Boku no Ikezuna Konyakusha",
+    "url": "https://www.mangaupdates.com/series/qruwx20/boku-no-ikezuna-konyakusha",
+    "type": "Manga",
+    "year": "2024"
+   },
+   "cover": "https://thumbnail.komiku.org/uploads/manga/boku-no-ikezuna-konyakusha/manga_thumbnail-A2-Boku-no-Ikezuna-Konyakusha.jpg",
+   "alt_title": "Tunangan Tampanku yang Pesolek",
+   "genres": [
+    "Comedy",
+    "Romance",
+    "Seinen",
+    "Slice of Life"
+   ],
+   "synopsis": "Boku no Ikezuna Konyakusha mengisahkan petualangan seorang gadis muda yang tiba-tiba bertunangan dengan pria tampan namun sangat perawatan dengan penampilannya. Meski awalnya ia merasa canggung dan bingung dengan kebiasaan tunangannya yang eksentrik, lama-kelamaan ia mulai melihat sisi lain yang manis dan perhatian. Kisah ini menggambarkan dinamika hubungan dua pribadi yang berlawanan namun saling melengkapi.\n\nDi tengah konflik dan perbedaan, mereka berusaha memahami satu sama lain sambil menghadapi berbagai tantangan dari lingkungan sekitar dan keluarga. Cerita ini menyajikan bagaimana cinta dan penerimaan mampu mengubah perspektif dan menyatukan dua sosok berbeda dalam satu ikatan yang kuat dan tulus.",
+   "total_chapters": 26,
+   "missing_chapters": [],
+   "latest": {
+    "n": 24,
+    "u": "?ch=24",
+    "d": "2026-12-17"
+   },
+   "last3": [
+    {
+     "n": 22,
+     "u": "?ch=22",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 23,
+     "u": "?ch=23",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 24,
+     "u": "?ch=24",
      "d": "2026-12-17"
     }
    ],
