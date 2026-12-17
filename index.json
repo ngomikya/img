@@ -1,5 +1,5 @@
 {
- "total": 3024,
+ "total": 3025,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -145986,6 +145986,56 @@
     {
      "n": 190,
      "u": "?ch=190",
+     "d": "2026-12-17"
+    }
+   ],
+   "upd": "2026-12-17"
+  },
+  {
+   "slug": "baito-saki-no-net",
+   "title": "Baito-saki no Net Café ga, Nazeka Class no Bishoujo-tachi no Tamariba ni Natta Ken",
+   "folder": "komik4",
+   "komikup_slug": "baito-saki-no-net-cafe-ga-nazeka-class-no-bishoujo-tachi-no-tamariba-ni-natta-ken",
+   "mangaupdates": {
+    "series_id": 57306417895,
+    "title": "Baito-saki no Net Café ga, Nazeka Class no Bishoujo-tachi no Tamariba ni Natta Ken",
+    "matched_title": "Baito-saki no Net Café ga, Nazeka Class no Bishoujo-tachi no Tamariba ni Natta Ken",
+    "url": "https://www.mangaupdates.com/series/qbqrf1j/baito-saki-no-net-cafe-ga-nazeka-class-no-bishoujo-tachi-no-tamariba-ni-natta-ken",
+    "type": "Manga",
+    "year": "2026"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/07/03/20260703140009_8c8359a00f52e6d0_de4c97c3.jpg",
+   "alt_title": "Warnet Tempat Kerjaku Entah Kenapa Jadi Tongkrongan Para Gadis Tercantik di Kelas",
+   "genres": [
+    "Adult",
+    "Comedy",
+    "Ecchi",
+    "Harem",
+    "Romance",
+    "School life"
+   ],
+   "synopsis": "Seorang siswa SMA yang introvert mengambil kerja paruh waktu di sebuah warnet dengan harapan shift yang sepi dan tanpa drama. Rencananya buyar ketika gadis-gadis paling populer di kelasnya mulai berdatangan, satu per satu, dan menjadikan warnet itu sebagai tempat nongkrong pilihan. Ada yang datang untuk belajar, ada yang bermain game, ada yang sekadar kabur dari hiruk pikuk rumah. Dari balik konter, ia tiba-tiba jadi barista dadakan, teknisi komputer, sekaligus penjaga rahasia.\nSeiring pertemuan harian yang hangat dan kocak, jarak di antara mereka mengecil dan sisi manusiawi tiap gadis pelan-pelan terungkap. Batas antara pekerjaan, pertemanan, dan benih romansa makin kabur, apalagi ketika rumor di sekolah mulai beredar. Di tengah diskon malam, kursi beanbag, dan monitor yang selalu menyala, sang tokoh utama belajar mengambil inisiatif dan berkata jujur pada dirinya sendiri. Ini adalah kisah slice-of-life yang nyaman, dengan komedi ringan dan perkembangan perasaan yang terasa natural.",
+   "total_chapters": 10,
+   "missing_chapters": [],
+   "latest": {
+    "n": 10,
+    "u": "?ch=10",
+    "d": "2026-12-17"
+   },
+   "last3": [
+    {
+     "n": 8,
+     "u": "?ch=8",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 9,
+     "u": "?ch=9",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 10,
+     "u": "?ch=10",
      "d": "2026-12-17"
     }
    ],
