@@ -1,5 +1,5 @@
 {
- "total": 2336,
+ "total": 2337,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -112926,6 +112926,54 @@
     {
      "n": 109,
      "u": "?ch=109",
+     "d": "2026-12-17"
+    }
+   ],
+   "upd": "2026-12-17"
+  },
+  {
+   "slug": "tadokoro-san",
+   "title": "Tadokoro-san",
+   "folder": "komik3",
+   "komikup_slug": "tadokoro-san",
+   "mangaupdates": {
+    "series_id": 62774648527,
+    "title": "Tadokoro-san",
+    "matched_title": "Tadokoro-san",
+    "url": "https://www.mangaupdates.com/series/su6eksv/tadokoro-san",
+    "type": "Manga",
+    "year": "2010"
+   },
+   "cover": "https://thumbnail.komiku.org/uploads/manga/tadokoro-san/manga_thumbnail-Tadokoro-san-1.png",
+   "alt_title": "Tadokoro-san",
+   "genres": [
+    "Comedy",
+    "Romance",
+    "School life",
+    "Shoujo Ai"
+   ],
+   "synopsis": "Tadokoro-san mengisahkan tentang seorang gadis yang menjalani kehidupan sehari-harinya dengan segala tantangan dan kejutan. Cerita ini menggambarkan perjalanan emosional dan perkembangan dirinya melalui interaksi dengan orang-orang di sekitarnya.\n\nDalam perjalanan ini, Tadokoro-san menemukan berbagai pengalaman yang membentuk pandangannya tentang persahabatan, cinta, dan mimpi. Setiap bab memberikan wawasan baru tentang bagaimana dia menghadapi situasi sulit dan tumbuh menjadi pribadi yang lebih kuat.",
+   "total_chapters": 46,
+   "missing_chapters": [],
+   "latest": {
+    "n": 43,
+    "u": "?ch=43",
+    "d": "2026-12-17"
+   },
+   "last3": [
+    {
+     "n": 41,
+     "u": "?ch=41",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 42,
+     "u": "?ch=42",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 43,
+     "u": "?ch=43",
      "d": "2026-12-17"
     }
    ],
