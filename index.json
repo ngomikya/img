@@ -1,5 +1,5 @@
 {
- "total": 3031,
+ "total": 3032,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -146331,6 +146331,57 @@
     {
      "n": 221,
      "u": "?ch=221",
+     "d": "2026-12-17"
+    }
+   ],
+   "upd": "2026-12-17"
+  },
+  {
+   "slug": "zenmetsu-end-shi-ni",
+   "title": "Zenmetsu End o Shi ni Monogurui de Kaihi Shita. Party ga Yanda.",
+   "folder": "komik4",
+   "komikup_slug": "zenmetsu-end-o-shi-ni-monogurui-de-kaihi-shita-party-ga-yanda",
+   "mangaupdates": {
+    "series_id": 22655030396,
+    "title": "Zenmetsu End o Shinimono-gurui de Kaihi Shita. Party ga Yanda.",
+    "matched_title": "Zenmetsu End o Shi ni Monogurui de Kaihi Shita. Party ga Yanda.",
+    "url": "https://www.mangaupdates.com/series/aeo7xbw/zenmetsu-end-o-shinimono-gurui-de-kaihi-shita-party-ga-yanda",
+    "type": "Manga",
+    "year": "2025"
+   },
+   "cover": "https://thumbnail.komiku.org/img/upload/zenmetsu_end_o_shi_ni_monogurui_de_kaihi_shita/img_6992e61f411af1.80506400.jpg",
+   "alt_title": "Partai yang Mati Karena Menghindari Kepunahan dengan Cara Gila",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Comedy",
+    "Fantasy",
+    "Harem",
+    "Romance",
+    "Tragedy"
+   ],
+   "synopsis": "Dalam dunia di mana bencana kepunahan mengancam umat manusia, sekelompok petualang menghadapi ancaman besar yang dapat menghapuskan semua kehidupan. Mereka membentuk sebuah partai dengan tujuan unik yaitu menghindari kepunahan dengan metode tidak konvensional yang dianggap gila oleh banyak orang. Namun, perjalanan mereka tidak mudah karena harus melawan musuh dan rintangan yang sangat berbahaya.\n\nSelain menghadapi bahaya eksternal, partai ini juga menghadapi konflik internal yang menguji ikatan dan tekad mereka. Setiap anggota partai punya alasan kuat untuk bertahan hidup dan berjuang demi masa depan, sehingga membuat perjalanan ini penuh dengan drama, strategi, dan pengorbanan. Dengan gaya cerita yang intens dan karakter yang mendalam, komik ini menyajikan petualangan penuh ketegangan sekaligus pesan tentang harapan dan keberanian.",
+   "total_chapters": 24,
+   "missing_chapters": [],
+   "latest": {
+    "n": 11.5,
+    "u": "?ch=11.5",
+    "d": "2026-12-17"
+   },
+   "last3": [
+    {
+     "n": 11.1,
+     "u": "?ch=11.1",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 11.2,
+     "u": "?ch=11.2",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 11.5,
+     "u": "?ch=11.5",
      "d": "2026-12-17"
     }
    ],
