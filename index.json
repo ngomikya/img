@@ -1,5 +1,5 @@
 {
- "total": 753,
+ "total": 754,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -38048,6 +38048,53 @@
     {
      "n": 9,
      "u": "?ch=9",
+     "d": "2026-12-17"
+    }
+   ],
+   "upd": "2026-12-17"
+  },
+  {
+   "slug": "how-get-main-character",
+   "title": "How to Get On the Main Character's Flower Path",
+   "folder": "komik",
+   "komikup_slug": "how-to-get-on-the-main-characters-flower-path",
+   "mangaupdates": {
+    "series_id": 521282657,
+    "title": "How to Ride the Hero's Coattails",
+    "matched_title": "How to Get On the Main Character's Flower Path",
+    "url": "https://www.mangaupdates.com/series/08mcw9t/how-to-ride-the-hero-s-coattails",
+    "type": "Manhwa",
+    "year": "2025"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/07/08/20260708143011_69246b0a7f5fe1b9_decbca4c.jpg",
+   "alt_title": "Cara Menapaki Jalan Bunga Tokoh Utama",
+   "genres": [
+    "Action",
+    "Fantasy",
+    "Romance"
+   ],
+   "synopsis": "Seorang pembaca mendadak terbangun di dalam novel favoritnya sebagai karakter sampingan yang terkenal cepat tamat. Di depan matanya muncul antarmuka “Jalan Bunga” yang menampilkan rute menuju akhir bahagia tokoh utama. Jika ia gagal menjaga alur itu, bendera nasib buruk akan jatuh padanya duluan. Dengan kepala dingin dan refleks gamer, ia mulai mengumpulkan petunjuk, menaikkan poin kepercayaan, dan menghindari skenario jebakan yang pernah ia baca.\nSaat politik istana dan persaingan akademi makin panas, ia sadar bahwa menjadi bagian dari jalan bunga bukan hanya soal merayu tokoh utama, melainkan mengubah pola pikir orang-orang di sekelilingnya. Di antara konspirasi keluarga bangsawan dan rahasia masa lalu, ia harus memilih: mengikuti skrip yang nyaman atau merombak cerita demi akhir yang benar-benar ia inginkan. Jalan bunga tampak indah, tapi setiap kelopak menyembunyikan duri yang bisa menusuk kapan saja.",
+   "total_chapters": 43,
+   "missing_chapters": [],
+   "latest": {
+    "n": 44,
+    "u": "?ch=44",
+    "d": "2026-12-17"
+   },
+   "last3": [
+    {
+     "n": 42,
+     "u": "?ch=42",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 43,
+     "u": "?ch=43",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 44,
+     "u": "?ch=44",
      "d": "2026-12-17"
     }
    ],
