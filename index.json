@@ -1,5 +1,5 @@
 {
- "total": 3063,
+ "total": 3064,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -147883,6 +147883,50 @@
     {
      "n": 8,
      "u": "?ch=8",
+     "d": "2026-12-17"
+    }
+   ],
+   "upd": "2026-12-17"
+  },
+  {
+   "slug": "dekkai-gyaru-chicchai-gyaru",
+   "title": "Dekkai Gyaru to Chicchai Gyaru ga Shitsuren Shita Ore no Shinkyo ni Iribitatteiru",
+   "folder": "komik4",
+   "komikup_slug": "dekkai-gyaru-to-chicchai-gyaru-ga-shitsuren-shita-ore-no-shinkyo-ni-iribitatteiru",
+   "mangaupdates": {
+    "series_id": 11545922368,
+    "title": "Dekkai Gyaru to Chicchai Gyaru ga Shitsuren Shita Ore no Shinkyo ni Iribitatteiru",
+    "matched_title": "Dekkai Gyaru to Chicchai Gyaru ga Shitsuren Shita Ore no Shinkyo ni Iribitatteiru",
+    "url": "https://www.mangaupdates.com/series/5ay56ps/dekkai-gyaru-to-chicchai-gyaru-ga-shitsuren-shita-ore-no-shinkyo-ni-iribitatteiru",
+    "type": "Manga",
+    "year": "2026"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/10/10/20261010233012_13e76b5bb01f7288_1d348cc0.jpg",
+   "alt_title": "Gyaru Tinggi dan Gyaru Mungil Tinggal di Rumah Baruku Setelah Aku Patah Hati",
+   "genres": [
+    "Comedy",
+    "Gyaru",
+    "Romance",
+    "School life",
+    "Shounen"
+   ],
+   "synopsis": "Setelah mengalami patah hati, seorang pemuda memutuskan pindah ke tempat tinggal baru untuk menenangkan diri dan memulai hidup dari awal. Namun, ketenangan yang ia harapkan langsung terganggu ketika dua gyaru dengan kepribadian bertolak belakang tiba-tiba ikut tinggal di rumah tersebut. Yang satu tinggi, percaya diri, dan mencolok, sementara yang lainnya mungil, ceria, serta tidak kalah berani.\n\nKehadiran mereka membuat kehidupan sehari-hari sang tokoh utama berubah menjadi penuh kekacauan, candaan, dan momen-momen canggung. Di tengah usaha untuk menyembuhkan luka lama, ia perlahan menyadari bahwa kedua gadis itu mungkin menyimpan perasaan masing-masing. Kisah ini menghadirkan romansa komedi tentang tinggal serumah, cinta segitiga, dan kesempatan untuk membuka hati kembali.",
+   "total_chapters": 2,
+   "missing_chapters": [],
+   "latest": {
+    "n": 2,
+    "u": "?ch=2",
+    "d": "2026-12-17"
+   },
+   "last3": [
+    {
+     "n": 1,
+     "u": "?ch=1",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 2,
+     "u": "?ch=2",
      "d": "2026-12-17"
     }
    ],
