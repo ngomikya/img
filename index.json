@@ -1,5 +1,5 @@
 {
- "total": 3047,
+ "total": 3048,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -147116,6 +147116,53 @@
     {
      "n": 18,
      "u": "?ch=18",
+     "d": "2026-12-17"
+    }
+   ],
+   "upd": "2026-12-17"
+  },
+  {
+   "slug": "maigo-ni-natteita-youjo",
+   "title": "Maigo ni Natteita Youjo o Tasuketara, Otonari ni Sumu Bishoujo Ryuugakusei ga Ie ni Asobi ni Kuru You ni Natta Ken ni Tsuite",
+   "folder": "komik4",
+   "komikup_slug": "maigo-ni-natteita-youjo-o-tasuketara-otonari-ni-sumu-bishoujo-ryuugakusei-ga-ie-ni-asobi-ni-kuru-you-ni-natta-ken-ni-tsuite",
+   "mangaupdates": {
+    "series_id": 36597966683,
+    "title": "Maigo ni Natteita Youjo o Tasuketara, Otonari ni Sumu Bishoujo Ryuugakusei ga Ie ni Asobi ni Kuru you ni natta Ken ni tsuite",
+    "matched_title": "Maigo ni Natteita Youjo o Tasuketara, Otonari ni Sumu Bishoujo Ryuugakusei ga Ie ni Asobi ni Kuru you ni natta Ken ni tsuite",
+    "url": "https://www.mangaupdates.com/series/gt9hftn/maigo-ni-natteita-youjo-o-tasuketara-otonari-ni-sumu-bishoujo-ryuugakusei-ga-ie-ni-asobi-ni-kuru-you-ni-natta-ken-ni-tsuite",
+    "type": "Manga",
+    "year": "2024"
+   },
+   "cover": "https://thumbnail.komiku.org/uploads/manga/maigo-ni-natteita-youjo-o-tasuketara-otonari-ni-sumu-bishoujo-ryuugakusei-ga-ie-ni-asobi-ni-kuru-you-ni-natta-ken-ni-tsuite/manga_thumbnail-A2-Maigo-ni-Natteita-Youjo-wo-Tasuketara.jpg",
+   "alt_title": "Membantu Bocah Perempuan yang Tersesat, Gadis Cantik Mahasiswa Pertukaran yang Tinggal di Sebelah Mulai Sering Berkunjung ke Rumah",
+   "genres": [
+    "Comedy",
+    "Romance",
+    "Slice of Life"
+   ],
+   "synopsis": "Kisah ini berpusat pada seorang pemuda yang secara tak sengaja bertemu dengan seorang bocah perempuan yang tersesat di sekitarnya. Ia memutuskan untuk membantunya hingga akhirnya mereka menjadi teman yang dekat. Bocah tersebut memiliki kepribadian yang ceria dan penuh rasa ingin tahu, membuat hari-hari sang pemuda menjadi lebih berwarna. Seiring waktu, hubungan mereka semakin erat dan membawa perubahan positif dalam kehidupan keduanya.\n\nSuatu hari, seorang gadis mahasiswa pertukaran yang tinggal di sebelah rumah datang dan mulai berkunjung secara rutin. Gadis tersebut dikenal karena kecantikan dan sikap ramahnya, membuat atmosfer di lingkungan sekitar menjadi lebih hidup. Kehadiran gadis ini semakin mempererat hubungan antara pemuda dan bocah perempuan tersebut, serta membuka peluang untuk cerita yang lebih menarik dan penuh kehangatan dalam kehidupan mereka sehari-hari.",
+   "total_chapters": 37,
+   "missing_chapters": [],
+   "latest": {
+    "n": 36,
+    "u": "?ch=36",
+    "d": "2026-12-17"
+   },
+   "last3": [
+    {
+     "n": 34,
+     "u": "?ch=34",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 35,
+     "u": "?ch=35",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 36,
+     "u": "?ch=36",
      "d": "2026-12-17"
     }
    ],
