@@ -1,5 +1,5 @@
 {
- "total": 731,
+ "total": 732,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -36976,6 +36976,54 @@
     {
      "n": 33,
      "u": "?ch=33",
+     "d": "2026-12-17"
+    }
+   ],
+   "upd": "2026-12-17"
+  },
+  {
+   "slug": "time-blind-beast",
+   "title": "Time of the Blind Beast",
+   "folder": "komik",
+   "komikup_slug": "time-of-the-blind-beast",
+   "mangaupdates": {
+    "series_id": 24483946158,
+    "title": "Time of the Blind Beast",
+    "matched_title": "Time of the Blind Beast",
+    "url": "https://www.mangaupdates.com/series/b8x3xri/time-of-the-blind-beast",
+    "type": "Manhwa",
+    "year": "2025"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/06/03/20260603004507_23558388a8ad232d_60d96dae.jpg",
+   "alt_title": "Masa Sang Monster Buta",
+   "genres": [
+    "Drama",
+    "Fantasy",
+    "Josei",
+    "Romance"
+   ],
+   "synopsis": "Di sebuah kota yang jam menaranya berdetak tak wajar, hari-hari sering terulang seperti rekaman yang macet. Nara, magang pembuat jam, menyadari kakaknya menghilang di sela lipatan waktu yang ganjil. Jejak terakhirnya adalah cetak biru beraksara braille yang menyiratkan keberadaan Monster Buta, makhluk kuno yang memakan memori untuk menjaga keseimbangan waktu. Saat penduduk mulai lupa nama mereka sendiri, Nara menelusuri lorong-lorong bawah kota dan arsip terlarang yang dijaga Ordo Penjaga Waktu.\nBersama Jati, penyelam arsip yang skeptis, dan Rhea, polisi muda yang berani, Nara memecahkan pola detik yang tersembunyi di balik gemerincing roda gigi. Mereka menemukan bahwa Monster Buta bukan hanya ancaman, melainkan cermin trauma kolektif kota. Untuk menghentikan siklus, Nara harus menuntun sang monster menuju fajar baru dengan taruhan berat: merelakan sebagian masa lalunya. Keputusan itu akan menentukan apakah kota bebas bergerak maju, atau selamanya terjebak dalam putaran yang sama.",
+   "total_chapters": 78,
+   "missing_chapters": [],
+   "latest": {
+    "n": 77,
+    "u": "?ch=77",
+    "d": "2026-12-17"
+   },
+   "last3": [
+    {
+     "n": 75.2,
+     "u": "?ch=75.2",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 76,
+     "u": "?ch=76",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 77,
+     "u": "?ch=77",
      "d": "2026-12-17"
     }
    ],
