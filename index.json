@@ -1,5 +1,5 @@
 {
- "total": 765,
+ "total": 766,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -38629,6 +38629,54 @@
     {
      "n": 206,
      "u": "?ch=206",
+     "d": "2026-12-17"
+    }
+   ],
+   "upd": "2026-12-17"
+  },
+  {
+   "slug": "zero-chronicles-nine-dreams",
+   "title": "The Zero Chronicles of the Nine Dreams",
+   "folder": "komik",
+   "komikup_slug": "the-zero-chronicles-of-the-nine-dreams",
+   "mangaupdates": {
+    "series_id": 62565250097,
+    "title": "The Nine Cloud Dream: Zero",
+    "matched_title": "The Zero Chronicles of the Nine Dreams",
+    "url": "https://www.mangaupdates.com/series/sqpqfxt/the-nine-cloud-dream-zero",
+    "type": "Manhwa",
+    "year": "2025"
+   },
+   "cover": "https://thumbnail.komiku.org/img/upload/the_zero_chronicles_of_the_nine_dreams/img_68625c618f1182.14072238.jpg",
+   "alt_title": "Kronik Kosong dari Sembilan Mimpi",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Comedy",
+    "Fantasy"
+   ],
+   "synopsis": "The Zero Chronicles of the Nine Dreams mengisahkan petualangan seorang pemuda yang terperangkap dalam dunia antara mimpi dan kenyataan. Dengan kemampuan unik untuk memasuki dan mempengaruhi mimpi orang lain, ia harus menyusuri berbagai lapisan mimpi yang penuh bahaya dan teka-teki demi menemukan jalan pulang. \n\nSepanjang perjalanan, ia bertemu dengan berbagai karakter yang memiliki mimpi berbeda, yang semuanya terhubung dengan nasib dunia nyata. Ketegangan semakin meningkat ketika ancaman dari entitas gelap yang menguasai mimpi mulai mengancam keselamatan kedua dunia tersebut, memaksa sang tokoh utama untuk menghadapi ketakutan terdalamnya dan bersatu dengan para sekutu baru demi menyelamatkan mimpi dan kenyataan.",
+   "total_chapters": 65,
+   "missing_chapters": [],
+   "latest": {
+    "n": 65,
+    "u": "?ch=65",
+    "d": "2026-12-17"
+   },
+   "last3": [
+    {
+     "n": 63,
+     "u": "?ch=63",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 64,
+     "u": "?ch=64",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 65,
+     "u": "?ch=65",
      "d": "2026-12-17"
     }
    ],
