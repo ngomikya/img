@@ -1,5 +1,5 @@
 {
- "total": 706,
+ "total": 707,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -35761,6 +35761,52 @@
     {
      "n": 16,
      "u": "?ch=16",
+     "d": "2026-12-17"
+    }
+   ],
+   "upd": "2026-12-17"
+  },
+  {
+   "slug": "isekai-yakkyoku",
+   "title": "Isekai Yakkyoku",
+   "folder": "komik",
+   "komikup_slug": "isekai-yakkyoku",
+   "mangaupdates": {
+    "series_id": 39675567989,
+    "title": "Isekai Yakkyoku",
+    "matched_title": "Isekai Yakkyoku",
+    "url": "https://www.mangaupdates.com/series/i85t46t/isekai-yakkyoku",
+    "type": "Manga",
+    "year": "2016"
+   },
+   "cover": "https://thumbnail.komiku.org/uploads/manga/isekai-yakkyoku/manga_thumbnail-Komik-Isekai-Yakkyoku.jpeg",
+   "alt_title": "Apotek Dunia Lain",
+   "genres": [
+    "Fantasy",
+    "Isekai"
+   ],
+   "synopsis": "Seorang ilmuwan muda yang ahli dalam farmasi tiba-tiba terbangun di dunia paralel dengan kemampuan medis yang masih sangat terbatas. Dengan pengetahuan modernnya, ia bertekad untuk mengubah sistem kesehatan dunia baru ini dan membantu banyak orang melalui apotek yang ia dirikan. Perjalanan ini membawanya bertemu dengan berbagai karakter unik serta menghadapi tantangan politik dan sosial di dunia isekai tersebut.\n\nTidak hanya fokus pada pengobatan, ia juga mengembangkan berbagai obat inovatif yang menjadi kunci dalam menghadapi penyakit dan konflik. Melalui dedikasi dan kecerdasannya, kisah ini mengajarkan tentang pentingnya ilmu pengetahuan, kemanusiaan, dan bagaimana satu individu mampu membawa perubahan besar meski berada di tempat yang asing.",
+   "total_chapters": 80,
+   "missing_chapters": [],
+   "latest": {
+    "n": 71,
+    "u": "?ch=71",
+    "d": "2026-12-17"
+   },
+   "last3": [
+    {
+     "n": 69,
+     "u": "?ch=69",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 70,
+     "u": "?ch=70",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 71,
+     "u": "?ch=71",
      "d": "2026-12-17"
     }
    ],
