@@ -1,5 +1,5 @@
 {
- "total": 4996,
+ "total": 4997,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -241413,6 +241413,54 @@
     {
      "n": 7,
      "u": "?ch=7",
+     "d": "2026-12-18"
+    }
+   ],
+   "upd": "2026-12-18"
+  },
+  {
+   "slug": "senchi-kara-kaette-kita",
+   "title": "Senchi Kara Kaette kita Takashi-kun. Futsuu ni Koukou Seikatsu wo Okuritai",
+   "folder": "komik5",
+   "komikup_slug": "senchi-kara-kaette-kita-takashi-kun-futsuu-ni-koukou-seikatsu-wo-okuritai",
+   "mangaupdates": {
+    "series_id": 72078455818,
+    "title": "Senchi Kara Kaette kita Takashi-kun. Futsuu ni Koukou Seikatsu wo Okuritai",
+    "matched_title": "Senchi Kara Kaette kita Takashi-kun. Futsuu ni Koukou Seikatsu wo Okuritai",
+    "url": "https://www.mangaupdates.com/series/x41ngga/senchi-kara-kaette-kita-takashi-kun-futsuu-ni-koukou-seikatsu-wo-okuritai",
+    "type": "Manga",
+    "year": "2024"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/04/28/20260428121513_d520f54313aff07d_694da4b6.webp",
+   "alt_title": "Takashi-kun yang Pulang dari Medan Perang, Ingin Menjalani Kehidupan SMA yang Normal",
+   "genres": [
+    "Action",
+    "Comedy",
+    "Harem",
+    "Romance"
+   ],
+   "synopsis": "Takashi akhirnya kembali dari medan perang yang keras dan asing, lalu mencoba mengatur ulang hidupnya sebagai siswa SMA biasa. Masalahnya, refleks tempur, insting waspada, dan kebiasaan taktisnya kebawa sampai ke kelas. Dari cara duduk yang selalu menghadap pintu sampai spontan membaca rute evakuasi saat upacara sekolah, semua bikin teman-temannya kaget dan salah paham. Rumor cepat menyebar, sementara Takashi cuma ingin nilai stabil, makan siang bareng teman, dan pulang tepat waktu.\n\nDi tengah usahanya low profile, lingkar sosial Takashi malah makin ramai. Teman masa kecil yang peka perubahan, ketua kelas yang disiplin, dan murid pindahan yang terasa terlalu tahu menambah dinamika sehari-hari. Festival sekolah, latihan klub, hingga kerja kelompok berubah jadi misi ala operasi khusus yang berakhir kocak. Perlahan, Takashi belajar menaruh senjatanya secara simbolis, menjaga kedamaian kecil di sekolah tanpa harus menonjol, sambil menerima bahwa normal itu bukan berarti sendirian.",
+   "total_chapters": 21,
+   "missing_chapters": [],
+   "latest": {
+    "n": 21,
+    "u": "?ch=21",
+    "d": "2026-12-18"
+   },
+   "last3": [
+    {
+     "n": 19,
+     "u": "?ch=19",
+     "d": "2026-12-18"
+    },
+    {
+     "n": 20,
+     "u": "?ch=20",
+     "d": "2026-12-18"
+    },
+    {
+     "n": 21,
+     "u": "?ch=21",
      "d": "2026-12-18"
     }
    ],
