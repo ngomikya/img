@@ -1,5 +1,5 @@
 {
- "total": 4589,
+ "total": 4590,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -221648,6 +221648,54 @@
     {
      "n": 129,
      "u": "?ch=129",
+     "d": "2026-12-18"
+    }
+   ],
+   "upd": "2026-12-18"
+  },
+  {
+   "slug": "love-doggabi",
+   "title": "My Love Doggabi",
+   "folder": "komik5",
+   "komikup_slug": "my-love-doggabi",
+   "mangaupdates": {
+    "series_id": 52902887130,
+    "title": "My Love Doggabi",
+    "matched_title": "My Love Doggabi",
+    "url": "https://www.mangaupdates.com/series/oax0gyi/my-love-doggabi",
+    "type": "Manhwa",
+    "year": "2018"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/11/17/20261117193056_6c0d9d9c53aed8ac_10d9c8ff.webp",
+   "alt_title": "Cintaku, Si Dokkaebi",
+   "genres": [
+    "Drama",
+    "Fantasy",
+    "Romance",
+    "Shoujo"
+   ],
+   "synopsis": "Kehidupan seorang gadis muda berubah ketika ia bertemu dengan Doggabi, makhluk supranatural dari cerita rakyat Korea yang dikenal memiliki kekuatan misterius. Pertemuan itu membawa hubungan mereka ke arah yang tidak terduga, terutama karena Doggabi berusaha memahami perasaan manusia sementara sang gadis perlahan menyadari bahwa sosok di hadapannya tidak seseram yang dibayangkan.\n\nDi tengah perbedaan dunia manusia dan dunia gaib, keduanya menghadapi rahasia masa lalu, konflik emosional, serta ancaman yang dapat memisahkan mereka. Perasaan yang tumbuh di antara mereka membuat sang gadis harus memilih antara menjalani kehidupan normal atau mempertahankan cinta yang sejak awal tampak mustahil.",
+   "total_chapters": 80,
+   "missing_chapters": [],
+   "latest": {
+    "n": 80,
+    "u": "?ch=80",
+    "d": "2026-12-18"
+   },
+   "last3": [
+    {
+     "n": 78,
+     "u": "?ch=78",
+     "d": "2026-12-18"
+    },
+    {
+     "n": 79,
+     "u": "?ch=79",
+     "d": "2026-12-18"
+    },
+    {
+     "n": 80,
+     "u": "?ch=80",
      "d": "2026-12-18"
     }
    ],
