@@ -1,5 +1,5 @@
 {
- "total": 4975,
+ "total": 4976,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -240156,6 +240156,55 @@
     {
      "n": 23,
      "u": "?ch=23",
+     "d": "2026-12-18"
+    }
+   ],
+   "upd": "2026-12-18"
+  },
+  {
+   "slug": "mr-kim-strikes-rich",
+   "title": "Mr. Kim Strikes It Rich with Auto-Hunting",
+   "folder": "komik5",
+   "komikup_slug": "mr-kim-strikes-it-rich-with-auto-hunting",
+   "mangaupdates": {
+    "series_id": 46448855819,
+    "title": "Mr. Kim Strikes It Rich With Auto-Hunting",
+    "matched_title": "Mr. Kim Strikes It Rich With Auto-Hunting",
+    "url": "https://www.mangaupdates.com/series/lc6g6iz/mr-kim-strikes-it-rich-with-auto-hunting",
+    "type": "Manhwa",
+    "year": "2026"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/09/16/20260916064510_0d054bcc8346110b_22858a40.webp",
+   "alt_title": "Pak Kim Mendadak Kaya Berkat Berburu Otomatis",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Comedy",
+    "Fantasy",
+    "Shounen"
+   ],
+   "synopsis": "Pak Kim hanyalah orang biasa yang hidupnya berjalan monoton dan penuh tekanan finansial. Semuanya berubah ketika ia mendapatkan kemampuan berburu otomatis, sebuah kekuatan misterius yang memungkinkannya melawan monster dan mengumpulkan hadiah tanpa harus mengendalikan setiap gerakan secara langsung. Dari sinilah perjalanan tidak biasa untuk mengubah nasibnya dimulai.\n\nDengan memanfaatkan kemampuan tersebut, Pak Kim perlahan mengumpulkan kekayaan, meningkatkan kekuatan, dan menarik perhatian banyak pihak. Namun, dunia berburu monster tidak sesederhana mencari uang. Di balik keuntungan besar, terdapat ancaman berbahaya, rahasia tentang kemampuan otomatisnya, serta persaingan dengan para pemburu lain yang ingin merebut keunggulan miliknya.",
+   "total_chapters": 26,
+   "missing_chapters": [],
+   "latest": {
+    "n": 26,
+    "u": "?ch=26",
+    "d": "2026-12-18"
+   },
+   "last3": [
+    {
+     "n": 24,
+     "u": "?ch=24",
+     "d": "2026-12-18"
+    },
+    {
+     "n": 25,
+     "u": "?ch=25",
+     "d": "2026-12-18"
+    },
+    {
+     "n": 26,
+     "u": "?ch=26",
      "d": "2026-12-18"
     }
    ],
