@@ -1,5 +1,5 @@
 {
- "total": 5002,
+ "total": 5003,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -241698,6 +241698,55 @@
     {
      "n": 22.5,
      "u": "?ch=22.5",
+     "d": "2026-12-18"
+    }
+   ],
+   "upd": "2026-12-18"
+  },
+  {
+   "slug": "kamiina-botan-yoeru-sugata",
+   "title": "Kamiina Botan, Yoeru Sugata wa Yuri no Hana",
+   "folder": "komik6",
+   "komikup_slug": "kamiina-botan-yoeru-sugata-wa-yuri-no-hana",
+   "mangaupdates": {
+    "series_id": 16405196258,
+    "title": "Kamiina Botan, Yoeru Sugata wa Yuri no Hana",
+    "matched_title": "Kamiina Botan, Yoeru Sugata wa Yuri no Hana",
+    "url": "https://www.mangaupdates.com/series/7jb8ag2/kamiina-botan-yoeru-sugata-wa-yuri-no-hana",
+    "type": "Manga",
+    "year": "2019"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/08/28/20260828001508_f601fcd7fbde416d_ae44fc42.webp",
+   "alt_title": "Kamiina Botan, Sosoknya di Malam Hari Bagaikan Bunga Lili",
+   "genres": [
+    "Cooking",
+    "School life",
+    "Seinen",
+    "Slice of Life",
+    "Yuri"
+   ],
+   "synopsis": "Kamiina Botan adalah siswi pindahan yang pendiam di sebuah akademi putri bergengsi. Siang hari ia terlihat rapi dan tak tersentuh, tapi setelah lampu asrama diredupkan, sosoknya selalu muncul di taman lili yang konon berhantu. Rumor beredar bahwa ada arwah penunggu yang menuntun gadis kesepian menemukan dirinya. Hinatsu, anggota klub jurnal sekolah yang suka memburu cerita, memutuskan mengikuti jejak langkah Botan di malam hari dan menemukan rahasia yang tidak pernah ia duga.\nKedekatan mereka tumbuh di antara kelopak lili dan bisik-bisik larut malam. Perlahan, Hinatsu menyadari bahwa Botan menyimpan keterikatan dengan legenda lama sekolah tentang bunga lili yang melindungi hati para gadis. Saat festival musim semi mendekat dan taman lili akan dibuka untuk umum, rahasia itu mengancam pecah. Botan harus memilih antara menanggalkan beban masa lalu atau tetap menjadi sosok malam yang menjaga jarak. Di sisi lain, Hinatsu bertaruh pada kejujuran dan keberanian, berharap cinta yang mereka rawat tidak lenyap saat fajar.",
+   "total_chapters": 6,
+   "missing_chapters": [],
+   "latest": {
+    "n": 6,
+    "u": "?ch=6",
+    "d": "2026-12-18"
+   },
+   "last3": [
+    {
+     "n": 4,
+     "u": "?ch=4",
+     "d": "2026-12-18"
+    },
+    {
+     "n": 5,
+     "u": "?ch=5",
+     "d": "2026-12-18"
+    },
+    {
+     "n": 6,
+     "u": "?ch=6",
      "d": "2026-12-18"
     }
    ],
