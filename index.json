@@ -1,5 +1,5 @@
 {
- "total": 4993,
+ "total": 4994,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -241269,6 +241269,54 @@
     {
      "n": 11,
      "u": "?ch=11",
+     "d": "2026-12-18"
+    }
+   ],
+   "upd": "2026-12-18"
+  },
+  {
+   "slug": "high-martial-arts-genius",
+   "title": "High Martial Arts: Genius Is Only the Threshold to Meeting Me!",
+   "folder": "komik5",
+   "komikup_slug": "high-martial-arts-genius-is-only-the-threshold-to-meeting-me",
+   "mangaupdates": {
+    "series_id": 32616734110,
+    "title": "High Martial Arts: Genius Is Only the Threshold to Meeting Me!",
+    "matched_title": "High Martial Arts: Genius Is Only the Threshold to Meeting Me!",
+    "url": "https://www.mangaupdates.com/series/ezf5t3y/high-martial-arts-genius-is-only-the-threshold-to-meeting-me",
+    "type": "Manhua",
+    "year": "2025"
+   },
+   "cover": "https://thumbnail.komiku.to/img/upload/high_martial_arts__genius_is_only_the_threshold_to_meeting_me/img_695cbd3b45e461.32697142.webp",
+   "alt_title": "Seni Bela Diri Tinggi: Jenius Hanya Batas Awal untuk Bertemu Denganku",
+   "genres": [
+    "Action",
+    "Adult",
+    "Fantasy",
+    "Magic"
+   ],
+   "synopsis": "Komik ini mengisahkan perjalanan seorang pemuda jenius yang menguasai seni bela diri tingkat tinggi. Dalam usahanya untuk menjadi yang terkuat, ia menghadapi berbagai tantangan dan rival yang tidak hanya menguji kemampuan fisik tapi juga strategi serta tekadnya. Kehebatan sang tokoh utama terus berkembang seiring dengan penguasaan teknik-teknik baru dan pelajaran hidup yang ia dapatkan dari setiap pertempuran.\n\nNamun tidak hanya aksi dan pertarungan yang menjadi fokus cerita, hubungan antar karakter juga memberikan warna tersendiri. Di tengah dunia yang penuh intrik dan persaingan ini, sang protagonis berusaha menjaga integritas dan menemukan makna sejati dari kekuatan yang dimilikinya. Komik ini menawarkan perpaduan antara aksi keren dan kisah emosional yang menggugah pembaca agar terus mengikuti petualangan sang jenius bela diri.",
+   "total_chapters": 47,
+   "missing_chapters": [],
+   "latest": {
+    "n": 47,
+    "u": "?ch=47",
+    "d": "2026-12-18"
+   },
+   "last3": [
+    {
+     "n": 45,
+     "u": "?ch=45",
+     "d": "2026-12-18"
+    },
+    {
+     "n": 46,
+     "u": "?ch=46",
+     "d": "2026-12-18"
+    },
+    {
+     "n": 47,
+     "u": "?ch=47",
      "d": "2026-12-18"
     }
    ],
