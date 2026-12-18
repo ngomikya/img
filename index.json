@@ -1,5 +1,5 @@
 {
- "total": 4983,
+ "total": 4984,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -240596,6 +240596,55 @@
     {
      "n": 39,
      "u": "?ch=39",
+     "d": "2026-12-18"
+    }
+   ],
+   "upd": "2026-12-18"
+  },
+  {
+   "slug": "nanase-san-no-koi",
+   "title": "Nanase-san no Koi ga Ijou",
+   "folder": "komik5",
+   "komikup_slug": "nanase-san-no-koi-ga-ijou",
+   "mangaupdates": {
+    "series_id": 15955498154,
+    "title": "Nanase-san no Koi ga Ijou",
+    "matched_title": "Nanase-san no Koi ga Ijou",
+    "url": "https://www.mangaupdates.com/series/7bvhp62/nanase-san-no-koi-ga-ijou",
+    "type": "Manga",
+    "year": "2021"
+   },
+   "cover": "https://thumbnail.komiku.org/img/upload/nanase-san_no_koi_ga_ijou/img_68930196282a53.06455752.jpg",
+   "alt_title": "Cinta Aneh Nanase-san",
+   "genres": [
+    "Comedy",
+    "Ecchi",
+    "Psychological",
+    "Romance",
+    "Seinen"
+   ],
+   "synopsis": "Nanase-san adalah seorang gadis dengan perasaan yang unik dan cara yang berbeda dalam mengekspresikan cintanya. Dalam kesehariannya, dia sering membuat situasi cinta yang aneh dan lucu, namun penuh kehangatan. Hal ini menjadi pusat perhatian teman-teman sekelasnya, yang mencoba memahami dan mendukungnya dalam menjalani perasaan tersebut.\n\nPerjalanan Nanase-san dalam menghadapi kebingungan cinta serta tantangan dalam menjalin hubungan mengajarkan nilai kejujuran dan keberanian untuk menjadi diri sendiri. Komik ini memadukan humor dan emosi yang membuat pembaca dapat merasakan keindahan jatuh cinta dengan cara yang berbeda dari biasanya.",
+   "total_chapters": 12,
+   "missing_chapters": [],
+   "latest": {
+    "n": 12,
+    "u": "?ch=12",
+    "d": "2026-12-18"
+   },
+   "last3": [
+    {
+     "n": 10,
+     "u": "?ch=10",
+     "d": "2026-12-18"
+    },
+    {
+     "n": 11,
+     "u": "?ch=11",
+     "d": "2026-12-18"
+    },
+    {
+     "n": 12,
+     "u": "?ch=12",
      "d": "2026-12-18"
     }
    ],
