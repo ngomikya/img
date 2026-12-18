@@ -1,5 +1,5 @@
 {
- "total": 4587,
+ "total": 4588,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -221442,6 +221442,53 @@
     }
    ],
    "upd": "2026-12-17"
+  },
+  {
+   "slug": "thought-end-only-return",
+   "title": "Thought It Was ‘The End’, Only to Return to a Changed Genre",
+   "folder": "komik5",
+   "komikup_slug": "thought-it-was-the-end-only-to-return-to-a-changed-genre",
+   "mangaupdates": {
+    "series_id": 49077723851,
+    "title": "A Wholesome Love Story Turns Dark",
+    "matched_title": "Thought It Was 'the End', Only to Return to a Changed Genre",
+    "url": "https://www.mangaupdates.com/series/mjnly2z/a-wholesome-love-story-turns-dark",
+    "type": "Manhwa",
+    "year": "2026"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/11/17/20261117193034_e8de5e632991e595_00aa5bd9.jpg",
+   "alt_title": "Kupikir Ini Akhirnya, Ternyata Aku Kembali ke Genre yang Berubah",
+   "genres": [
+    "Fantasy",
+    "Romance",
+    "Shoujo"
+   ],
+   "synopsis": "Setelah melewati perjalanan panjang yang terasa seperti akhir dari segalanya, sang tokoh utama mendapati dirinya kembali ke masa lalu dalam dunia yang tidak lagi sama. Hubungan, aturan, dan situasi yang dulu ia kenal berubah drastis, seolah-olah kisah hidupnya telah berpindah ke genre yang benar-benar baru. Dengan ingatan dari kehidupan sebelumnya, ia berusaha memahami alasan perubahan tersebut sekaligus mencari cara untuk bertahan.\n\nDi tengah kekacauan itu, ia harus menghadapi kejadian-kejadian tak terduga, karakter yang bersikap di luar dugaan, serta takdir yang terus memaksanya mengambil keputusan baru. Perjalanan ini memadukan drama, komedi, romansa, dan ketegangan dengan cara yang segar, sambil mengeksplorasi tema kesempatan kedua, perubahan diri, dan keberanian untuk menulis ulang akhir cerita.",
+   "total_chapters": 40,
+   "missing_chapters": [],
+   "latest": {
+    "n": 40,
+    "u": "?ch=40",
+    "d": "2026-12-18"
+   },
+   "last3": [
+    {
+     "n": 38,
+     "u": "?ch=38",
+     "d": "2026-12-18"
+    },
+    {
+     "n": 39,
+     "u": "?ch=39",
+     "d": "2026-12-18"
+    },
+    {
+     "n": 40,
+     "u": "?ch=40",
+     "d": "2026-12-18"
+    }
+   ],
+   "upd": "2026-12-18"
   }
  ]
 }
