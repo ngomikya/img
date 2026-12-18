@@ -1,5 +1,5 @@
 {
- "total": 4994,
+ "total": 4995,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -241317,6 +241317,54 @@
     {
      "n": 47,
      "u": "?ch=47",
+     "d": "2026-12-18"
+    }
+   ],
+   "upd": "2026-12-18"
+  },
+  {
+   "slug": "koneko-ga-matterunode-kaerimasu",
+   "title": "Koneko ga Matterunode Kaerimasu",
+   "folder": "komik5",
+   "komikup_slug": "koneko-ga-matterunode-kaerimasu",
+   "mangaupdates": {
+    "series_id": 76743762992,
+    "title": "Koneko ♂ ga Matterunode Kaerimasu.",
+    "matched_title": "Koneko ♂ ga Matterunode Kaerimasu.",
+    "url": "https://www.mangaupdates.com/series/z9796i8/koneko-ga-matterunode-kaerimasu",
+    "type": "Manga",
+    "year": "2020"
+   },
+   "cover": "https://thumbnail.komiku.org/uploads/manga/koneko-ga-matterunode-kaerimasu/manga_thumbnail-Manga-Koneko-ga-Matterunode-Kaerimasu.jpg",
+   "alt_title": "Kucing Sedang Menunggu Jadi Alasan Pulang",
+   "genres": [
+    "Comedy",
+    "Shoujo",
+    "Slice of Life",
+    "Supernatural"
+   ],
+   "synopsis": "Cerita mengikuti kehidupan seorang tokoh utama yang tiba di rumah dan menemukan seekor anak kucing yang setia menunggunya. Anak kucing ini menjadi sumber kebahagiaan dan kenyamanan di tengah kesibukan hariannya yang melelahkan. Hubungan antara manusia dan hewan peliharaan ini menggambarkan kehangatan dan rasa tanggung jawab yang tumbuh secara perlahan.\n\nSeiring berjalannya waktu, protagonis mulai menyadari betapa pentingnya kehadiran si anak kucing dalam hidupnya. Momen kebersamaan mereka membawa perubahan positif dalam cara pandangnya terhadap kehidupan dan membantu mengurangi rasa kesepian yang selama ini dirasakan. Komik ini menyampaikan pesan tentang arti sebuah keluarga dalam bentuk yang sederhana namun menyentuh hati.",
+   "total_chapters": 28,
+   "missing_chapters": [],
+   "latest": {
+    "n": 18.5,
+    "u": "?ch=18.5",
+    "d": "2026-12-18"
+   },
+   "last3": [
+    {
+     "n": 16,
+     "u": "?ch=16",
+     "d": "2026-12-18"
+    },
+    {
+     "n": 17,
+     "u": "?ch=17",
+     "d": "2026-12-18"
+    },
+    {
+     "n": 18.5,
+     "u": "?ch=18.5",
      "d": "2026-12-18"
     }
    ],
