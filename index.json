@@ -1,5 +1,5 @@
 {
- "total": 4968,
+ "total": 4969,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -239815,6 +239815,53 @@
     {
      "n": 8,
      "u": "?ch=8",
+     "d": "2026-12-18"
+    }
+   ],
+   "upd": "2026-12-18"
+  },
+  {
+   "slug": "mushoku-tensei-isekai-ittara",
+   "title": "Mushoku Tensei: Isekai Ittara Honki Dasu",
+   "folder": "komik5",
+   "komikup_slug": "mushoku-tensei-isekai-ittara-honki-dasu",
+   "mangaupdates": {
+    "series_id": 50070478101,
+    "title": "Mushoku Tensei: Isekai Ittara Honki Dasu",
+    "matched_title": "Mushoku Tensei: Isekai Ittara Honki Dasu",
+    "url": "https://www.mangaupdates.com/series/n02o45x/mushoku-tensei-isekai-ittara-honki-dasu",
+    "type": "Manga",
+    "year": "2014"
+   },
+   "cover": "https://thumbnail.komiku.org/uploads/manga/mushoku-tensei-isekai-ittara-honki-dasu/manga_thumbnail-Komik-Mushoku-Tensei-Isekai-Ittara-Honki-Dasu.jpg",
+   "alt_title": "Reinkarnasi Pemalas: Saat Dunia Baru Memanggil",
+   "genres": [
+    "Fantasy",
+    "Isekai",
+    "Seinen"
+   ],
+   "synopsis": "Seorang pria yang hidupnya penuh penyesalan dan kesendirian tiba-tiba mendapatkan kesempatan kedua setelah kematiannya dengan terlahir kembali di dunia fantasi. Di dunia baru ini, ia bertekad untuk menjalani hidupnya dengan sungguh-sungguh tanpa menyesal lagi. Ia mulai belajar sihir, bertemu dengan berbagai karakter unik, dan menghadapi tantangan yang membentuknya menjadi sosok yang lebih kuat dan bijaksana.\n\nPerjalanan sang protagonis tidak hanya penuh petualangan dan pertarungan, tetapi juga momen-momen introspektif yang kuat. Ia berusaha mengatasi trauma masa lalunya dan membangun hubungan yang tulus dengan orang-orang di sekitarnya, menunjukkan bagaimana kesempatan kedua dapat mengubah seseorang secara dramatis. Komik ini menyuguhkan cerita yang menginspirasi tentang semangat baru, pertumbuhan diri, dan pentingnya keberanian untuk berubah.",
+   "total_chapters": 129,
+   "missing_chapters": [],
+   "latest": {
+    "n": 124,
+    "u": "?ch=124",
+    "d": "2026-12-18"
+   },
+   "last3": [
+    {
+     "n": 122,
+     "u": "?ch=122",
+     "d": "2026-12-18"
+    },
+    {
+     "n": 123,
+     "u": "?ch=123",
+     "d": "2026-12-18"
+    },
+    {
+     "n": 124,
+     "u": "?ch=124",
      "d": "2026-12-18"
     }
    ],
