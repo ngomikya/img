@@ -1,5 +1,5 @@
 {
- "total": 4594,
+ "total": 4595,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -221892,6 +221892,52 @@
     {
      "n": 28,
      "u": "?ch=28",
+     "d": "2026-12-18"
+    }
+   ],
+   "upd": "2026-12-18"
+  },
+  {
+   "slug": "return-greatest-lancer",
+   "title": "Return of The Greatest Lancer",
+   "folder": "komik5",
+   "komikup_slug": "return-of-the-greatest-lancer",
+   "mangaupdates": {
+    "series_id": 37845185027,
+    "title": "The Legendary Spearman Returns",
+    "matched_title": "Return of the Greatest Lancer",
+    "url": "https://www.mangaupdates.com/series/hdw1nnn/the-legendary-spearman-returns",
+    "type": "Manhwa",
+    "year": "2021"
+   },
+   "cover": "https://thumbnail.komiku.org/uploads/manga/return-of-the-greatest-lancer/manga_thumbnail-Manhwa-Return-of-The-Greatest-Lancer.jpg",
+   "alt_title": "Kembalinya Ksatria Terhebat",
+   "genres": [
+    "Action",
+    "Fantasy"
+   ],
+   "synopsis": "Return of The Greatest Lancer mengisahkan tentang seorang ksatria legendaris yang bangkit kembali di dunia modern setelah bertahun-tahun hilang. Ia mendapati dunia yang dipenuhi dengan konflik dan kekacauan yang membutuhkan kehadirannya untuk mengembalikan kedamaian dan keadilan. Dengan kemampuan dan pengalaman yang dimiliki, ia memulai perjalanan untuk menghadapi berbagai musuh yang mengancam umat manusia.\n\nSelama perjalanannya, ksatria tersebut bertemu dengan teman dan sekutu baru yang membantunya dalam pertarungan melawan kekuatan jahat. Mereka menghadapi tantangan besar sekaligus mengungkap misteri di balik kemunculan kembali sang ksatria yang membawa harapan bagi dunia yang hampir tenggelam dalam kegelapan. Kisah ini penuh dengan aksi, strategi, dan nilai persahabatan yang kuat.",
+   "total_chapters": 224,
+   "missing_chapters": [],
+   "latest": {
+    "n": 223,
+    "u": "?ch=223",
+    "d": "2026-12-18"
+   },
+   "last3": [
+    {
+     "n": 221,
+     "u": "?ch=221",
+     "d": "2026-12-18"
+    },
+    {
+     "n": 222,
+     "u": "?ch=222",
+     "d": "2026-12-18"
+    },
+    {
+     "n": 223,
+     "u": "?ch=223",
      "d": "2026-12-18"
     }
    ],
