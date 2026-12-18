@@ -78018,7 +78018,9 @@
     "matched_title": "Creepy Cat",
     "url": "https://www.mangaupdates.com/series/ix0tt2n/creepy-cat-neko-to-watashi-no-kimyou-na-seikatsu",
     "type": "Thai",
-    "year": "2019"
+    "year": "2019",
+    "status": "4 Volumes (Complete)",
+    "completed": true
    },
    "cover": "https://thumbnail.komiku.to/uploads/manga/creepy-cat/manga_thumbnail-CreepyCat-1.jpg",
    "alt_title": "Kucing Menyeramkan",
@@ -78052,7 +78054,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "completed"
   },
   {
    "slug": "70-meter-girl",
@@ -78065,7 +78068,9 @@
     "matched_title": "70 Meter Girl",
     "url": "https://www.mangaupdates.com/series/wv3g6mn/shoujo-70m",
     "type": "Manga",
-    "year": "2022"
+    "year": "2022",
+    "status": "4 Volumes Digital (Complete)",
+    "completed": false
    },
    "cover": "https://thumbnail.komiku.org/uploads/manga/70-meter-girl/manga_thumbnail-Manga-70-Meter-Girl.jpg",
    "alt_title": "Gadis 70 Meter",
@@ -78098,7 +78103,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "ongoing"
   },
   {
    "slug": "cretaceous-period",
@@ -78111,7 +78117,9 @@
     "matched_title": "Cretaceous Period",
     "url": "https://www.mangaupdates.com/series/uipolhr/cretaceous-period",
     "type": "Manhua",
-    "year": ""
+    "year": "",
+    "status": "",
+    "completed": false
    },
    "cover": "https://thumbnail.komiku.org/uploads/manga/cretaceous-period/manga_thumbnail-Cretaceous-Period-1.png",
    "alt_title": "Periode Kapur",
@@ -78149,7 +78157,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "ongoing"
   },
   {
    "slug": "bad-prosecutor-sword-showdown",
@@ -78162,7 +78171,9 @@
     "matched_title": "Bad Prosecutor - Sword Showdown",
     "url": "https://www.mangaupdates.com/series/75uipiv/the-true-swordsmanship",
     "type": "Manhwa",
-    "year": "2022"
+    "year": "2022",
+    "status": "42 Chapters (Complete?)",
+    "completed": false
    },
    "cover": "https://thumbnail.komiku.org/uploads/manga/bad-prosecutor-sword-showdown/manga_thumbnail-Manhwa-Bad-Prosecutor-Sword-Showdown.jpg",
    "alt_title": "Jaksa Nakal – Duel Pedang",
@@ -78197,7 +78208,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "ongoing"
   },
   {
    "slug": "cunni-cursed-lesbian-play",
@@ -78210,7 +78222,9 @@
     "matched_title": "Cunni ~The Cursed Lesbian Play~",
     "url": "https://www.mangaupdates.com/series/525kw8s/cunni-noroi-no-les-play",
     "type": "Manga",
-    "year": "2018"
+    "year": "2018",
+    "status": "Oneshot (Complete)",
+    "completed": true
    },
    "cover": "https://thumbnail.komiku.org/uploads/manga/cunni-the-cursed-lesbian-play/manga_thumbnail-Cunni-The-Cursed-Lesbian-Play-1.jpg",
    "alt_title": "Cunni Permainan Seks Terlarang",
@@ -78235,7 +78249,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "completed"
   },
   {
    "slug": "dai-dark",
@@ -78248,7 +78263,9 @@
     "matched_title": "Dai Dark",
     "url": "https://www.mangaupdates.com/series/jcd8fdn/dai-dark",
     "type": "Manga",
-    "year": "2019"
+    "year": "2019",
+    "status": "9 Volumes (Ongoing)",
+    "completed": false
    },
    "cover": "https://thumbnail.komiku.org/uploads/manga/dai-dark/manga_thumbnail-Dai-Dark-1.jpg",
    "alt_title": "Dai Dark: Petualangan Kegelapan Besar",
@@ -78289,7 +78306,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "ongoing"
   },
   {
    "slug": "yodaka-meguru",
@@ -78302,7 +78320,9 @@
     "matched_title": "Yodaka, Meguru",
     "url": "https://www.mangaupdates.com/series/9o2ftzu/yotaka-mawaru",
     "type": "Manga",
-    "year": "2020"
+    "year": "2020",
+    "status": "1 Volume (Complete)",
+    "completed": true
    },
    "cover": "https://thumbnail.komiku.org/uploads/manga/yodaka-meguru/manga_thumbnail-Manga-Yodaka-Meguru.jpg",
    "alt_title": "Yodaka, Perjalanan Melintasi Waktu",
@@ -78338,7 +78358,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "completed"
   },
   {
    "slug": "hokenshitsu-wa-futarikiri",
@@ -78351,7 +78372,9 @@
     "matched_title": "Hokenshitsu wa Futarikiri",
     "url": "https://www.mangaupdates.com/series/qfn050p/hokenshitsu-wa-futarikiri",
     "type": "Manga",
-    "year": "2022"
+    "year": "2022",
+    "status": "2 Volumes (Complete)",
+    "completed": true
    },
    "cover": "https://thumbnail.komiku.org/uploads/manga/hokenshitsu-wa-futarikiri/manga_thumbnail-Manga-Hokenshitsu-wa-Futarikiri.jpg",
    "alt_title": "Ruang Perawatan Khusus untuk Berdua",
@@ -78385,7 +78408,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "completed"
   },
   {
    "slug": "dai-shin",
@@ -78398,7 +78422,9 @@
     "matched_title": "Dai Shin You",
     "url": "https://www.mangaupdates.com/series/4i3kqtg/daishinyuu",
     "type": "Manga",
-    "year": "2019"
+    "year": "2019",
+    "status": "8  Volumes (Ongoing)",
+    "completed": false
    },
    "cover": "https://thumbnail.komiku.org/uploads/manga/dai-shin-you/manga_thumbnail-Dai-Shin-You-1.jpg",
    "alt_title": "Dai Shin You",
@@ -78422,7 +78448,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "ongoing"
   },
   {
    "slug": "lycoris-recoil",
@@ -78435,7 +78462,9 @@
     "matched_title": "Lycoris Recoil",
     "url": "https://www.mangaupdates.com/series/1lxmli2/lycoris-recoil",
     "type": "Manga",
-    "year": "2022"
+    "year": "2022",
+    "status": "9 Volumes (Ongoing)",
+    "completed": false
    },
    "cover": "https://thumbnail.komiku.to/uploads/manga/lycoris-recoil/manga_thumbnail-Manga-Lycoris-Recoil.jpg",
    "alt_title": "Lycoris Recoil",
@@ -78466,7 +78495,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "ongoing"
   },
   {
    "slug": "daidai-wa-hantoumei-ni",
@@ -78479,7 +78509,9 @@
     "matched_title": "Daidai wa, Hantoumei ni Nidone Suru",
     "url": "https://www.mangaupdates.com/series/zlqufc0/daidai-wa-hantoumei-ni-nidonesuru",
     "type": "Manga",
-    "year": "2013"
+    "year": "2013",
+    "status": "2 Volumes (Complete)",
+    "completed": true
    },
    "cover": "https://thumbnail.komiku.org/uploads/manga/daidai-wa-hantoumei-ni-nidone-suru/manga_thumbnail-Daidai-wa-Hantoumei-ni-Nidone-Suru-1.jpg",
    "alt_title": "Daidai Berenang Lagi Dalam Ketidakterlihatannya",
@@ -78507,7 +78539,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "completed"
   },
   {
    "slug": "damage-danshi",
@@ -78520,7 +78553,9 @@
     "matched_title": "Damage Danshi",
     "url": "https://www.mangaupdates.com/series/ee6tmte/damage-danshi",
     "type": "Manga",
-    "year": "2015"
+    "year": "2015",
+    "status": "Oneshot (Complete)",
+    "completed": true
    },
    "cover": "https://thumbnail.komiku.org/uploads/manga/damage-danshi/manga_thumbnail-Damage-Danshi-1.jpg",
    "alt_title": "Cowok Yang Mudah Terluka",
@@ -78545,7 +78580,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "completed"
   },
   {
    "slug": "danchigai",
@@ -78558,7 +78594,9 @@
     "matched_title": "Danchigai",
     "url": "https://www.mangaupdates.com/series/pd0ogax/danchigai",
     "type": "Manga",
-    "year": "2011"
+    "year": "2011",
+    "status": "11 Volumes (Complete)",
+    "completed": true
    },
    "cover": "https://thumbnail.komiku.org/uploads/manga/danchigai/manga_thumbnail-Danchigai-1.jpg",
    "alt_title": "Kakak Beradik Beda Usia",
@@ -78593,7 +78631,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "completed"
   },
   {
    "slug": "danshi-koukousei-ga-mahou",
@@ -78606,7 +78645,9 @@
     "matched_title": "Danshi Koukousei ga Mahou Shoujo ni Naru Hanashi",
     "url": "https://www.mangaupdates.com/series/0q7lc1e/danshi-koukousei-ga-mahou-shoujo-ni-naru-hanashi",
     "type": "Manga",
-    "year": "2020"
+    "year": "2020",
+    "status": "2 chapters ([Cancelled](https://magcomi.com/article/entry/2021/04/15/120000))",
+    "completed": false
    },
    "cover": "https://thumbnail.komiku.org/uploads/manga/danshi-koukousei-ga-mahou-shoujo-ni-naru-hanashi/manga_thumbnail-Danshi-Koukousei-ga-Mahou-Shoujo-ni-Naru-Hanashi-1.jpg",
    "alt_title": "Cerita Tentang Siswa SMA yang Menjadi Gadis Penyihir",
@@ -78640,7 +78681,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "ongoing"
   },
   {
    "slug": "reborn-tyrannical-slag-pampering",
@@ -78653,7 +78695,9 @@
     "matched_title": "Reborn Tyrannical Slag: Pampering the Iceberg President",
     "url": "https://www.mangaupdates.com/series/f3faq7i/revenge-after-respawn-spoil-the-iceberg-president",
     "type": "Manhua",
-    "year": "2022"
+    "year": "2022",
+    "status": "100 Chapters (Completed)",
+    "completed": true
    },
    "cover": "https://thumbnail.komiku.org/uploads/manga/reborn-tyrannical-slag-pampering-the-iceberg-president/manga_thumbnail-Manhua-Reborn-Tyrannical-Slag-Pampering-the-Iceberg-President.jpg",
    "alt_title": "Membelai Presiden Es yang Tiran",
@@ -78683,7 +78727,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "completed"
   },
   {
    "slug": "daten-no-kugami-slashdog",
@@ -78696,7 +78741,9 @@
     "matched_title": "Daten no Kugami - Slashdog",
     "url": "https://www.mangaupdates.com/series/q6zo0vn/daten-no-kugami-slashdog",
     "type": "Manga",
-    "year": "2019"
+    "year": "2019",
+    "status": "2 Volumes (Complete)",
+    "completed": true
    },
    "cover": "https://thumbnail.komiku.to/wp-content/uploads/2022/10/Daten-no-Kugami-%E2%80%93-SLASHDOG-%E2%80%93-1.png",
    "alt_title": "Data Cermin – SLASHDOG –",
@@ -78728,7 +78775,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "completed"
   },
   {
    "slug": "will-bury-gods",
@@ -78741,7 +78789,9 @@
     "matched_title": "I Will Bury the Gods",
     "url": "https://www.mangaupdates.com/series/40p5zbx/burial-of-the-gods",
     "type": "Manhua",
-    "year": "2022"
+    "year": "2022",
+    "status": "108 Chapters (Complete)",
+    "completed": false
    },
    "cover": "https://thumbnail.komiku.to/uploads/manga/i-will-bury-the-gods/manga_thumbnail-Manhua-I-Will-Bury-The-Gods.jpg",
    "alt_title": "Aku Akan Mengubur Para Dewa",
@@ -78776,7 +78826,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "ongoing"
   },
   {
    "slug": "dawn-empire",
@@ -78789,7 +78840,9 @@
     "matched_title": "Dawn Empire",
     "url": "https://www.mangaupdates.com/series/lpgarmu/dawn-empire",
     "type": "Manhua",
-    "year": "2021"
+    "year": "2021",
+    "status": "36 Chapters (ongoing)",
+    "completed": false
    },
    "cover": "https://thumbnail.komiku.org/uploads/manga/dawn-empire/manga_thumbnail-Dawn-Empire-1.jpg",
    "alt_title": "Kekaisaran Fajar",
@@ -78814,7 +78867,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "ongoing"
   },
   {
    "slug": "dead-company",
@@ -78827,7 +78881,9 @@
     "matched_title": "Dead Company",
     "url": "https://www.mangaupdates.com/series/9itx9hz/dead-company",
     "type": "Manga",
-    "year": "2019"
+    "year": "2019",
+    "status": "3 Volumes (Complete)",
+    "completed": true
    },
    "cover": "https://thumbnail.komiku.org/uploads/manga/dead-company/manga_thumbnail-Dead-Company-1.jpg",
    "alt_title": "Mati Berbisnis",
@@ -78854,7 +78910,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "completed"
   },
   {
    "slug": "dead-mount-death-play",
@@ -78867,7 +78924,9 @@
     "matched_title": "Dead Mount Death Play",
     "url": "https://www.mangaupdates.com/series/1hwb6om/dead-mount-death-play",
     "type": "Manga",
-    "year": "2017"
+    "year": "2017",
+    "status": "18 Volumes | 158 Chapters (Ongoing)",
+    "completed": false
    },
    "cover": "https://thumbnail.komiku.org/uploads/manga/dead-mount-death-play/manga_thumbnail-Dead-Mount-Death-Play-1.jpg",
    "alt_title": "Permainan Kematian dari Mayat Hidup",
@@ -78903,7 +78962,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "ongoing"
   },
   {
    "slug": "dead-tube",
@@ -78916,7 +78976,9 @@
     "matched_title": "Dead Tube",
     "url": "https://www.mangaupdates.com/series/z0i82u3/dead-tube",
     "type": "Manga",
-    "year": "2014"
+    "year": "2014",
+    "status": "29 Volumes (Ongoing)",
+    "completed": false
    },
    "cover": "https://thumbnail.komiku.org/uploads/manga/dead-tube/manga_thumbnail-DEAD-Tube-1.jpg",
    "alt_title": "DEAD Tube: Permainan Maut",
@@ -78957,7 +79019,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "ongoing"
   },
   {
    "slug": "dekoboko-majo-no-oyako",
@@ -78970,7 +79033,9 @@
     "matched_title": "Dekoboko Majo no Oyako Jijou",
     "url": "https://www.mangaupdates.com/series/uhpydig/dekoboko-majo-no-oyako-jijou",
     "type": "Manga",
-    "year": "2019"
+    "year": "2019",
+    "status": "7 Volumes (Ongoing)  \n60 Chapters (48 Chapters + 12 Bangaihen; Ongoing)",
+    "completed": false
    },
    "cover": "https://thumbnail.komiku.to/uploads/manga/dekoboko-majo-no-oyako-jijou/manga_thumbnail-Dekoboko-Majo-no-Oyako-Jijou-1.jpg",
    "alt_title": "Kisah Orang Tua dan Anak Penyihir Ceroboh",
@@ -79006,7 +79071,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "ongoing"
   },
   {
    "slug": "delivering-apocalyptic-world",
@@ -79019,7 +79085,9 @@
     "matched_title": "Delivering in Apocalyptic World",
     "url": "https://www.mangaupdates.com/series/qxohu28/wo-zai-moshi-song-waimai",
     "type": "Manhua",
-    "year": "2020"
+    "year": "2020",
+    "status": "28 Chapters + Prologue (Complete)",
+    "completed": true
    },
    "cover": "https://thumbnail.komiku.org/uploads/manga/delivering-in-apocalyptic-world/manga_thumbnail-Delivering-in-Apocalyptic-World-1.jpg",
    "alt_title": "Mengirimkan di Dunia Apokaliptik",
@@ -79042,7 +79110,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "completed"
   },
   {
    "slug": "hajimari-no-joshi-kouishitsu",
@@ -79055,7 +79124,9 @@
     "matched_title": "Hajimari no Joshi Kouishitsu",
     "url": "https://www.mangaupdates.com/series/6q5p09e/hajimari-no-joshi-kouishitsu",
     "type": "Manga",
-    "year": "2020"
+    "year": "2020",
+    "status": "Oneshot",
+    "completed": true
    },
    "cover": "https://thumbnail.komiku.org/uploads/manga/hajimari-no-joshi-kouishitsu/manga_thumbnail-Manga-Hajimari-no-Joshi-Kouishitsu.jpg",
    "alt_title": "Awal dari Ruang Kelas Perempuan",
@@ -79081,7 +79152,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "completed"
   },
   {
    "slug": "maou-yuri",
@@ -79094,7 +79166,9 @@
     "matched_title": "Maou to Yuri",
     "url": "https://www.mangaupdates.com/series/pcf6ese/maou-to-yuri",
     "type": "Manga",
-    "year": "2021"
+    "year": "2021",
+    "status": "2 Volumes (Complete)",
+    "completed": true
    },
    "cover": "https://thumbnail.komiku.org/uploads/manga/maou-to-yuri/manga_thumbnail-Manga-Maou-to-Yuri.jpg",
    "alt_title": "Raja Iblis dan Yuri",
@@ -79130,7 +79204,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "completed"
   },
   {
    "slug": "demonic-awakening",
@@ -79143,7 +79218,9 @@
     "matched_title": "Demonic Awakening",
     "url": "https://www.mangaupdates.com/series/jvjdxev/demonic-awakening",
     "type": "Manhua",
-    "year": "2020"
+    "year": "2020",
+    "status": "19 Chapters (Ongoing)",
+    "completed": false
    },
    "cover": "https://thumbnail.komiku.org/uploads/manga/demonic-awakening/manga_thumbnail-Demonic-Awakening-1.jpg",
    "alt_title": "Kebangkitan Iblis",
@@ -79170,7 +79247,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "ongoing"
   },
   {
    "slug": "demonic-companions",
@@ -79183,7 +79261,9 @@
     "matched_title": "Demonic Companions",
     "url": "https://www.mangaupdates.com/series/ap4dmzh/demonic-companions",
     "type": "Manhua",
-    "year": "2015"
+    "year": "2015",
+    "status": "",
+    "completed": false
    },
    "cover": "https://thumbnail.komiku.org/uploads/manga/demonic-companions/manga_thumbnail-Demonic-Companions-1.jpg",
    "alt_title": "Teman Setan",
@@ -79219,7 +79299,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "ongoing"
   },
   {
    "slug": "elf-deck-senjou-gurashi",
@@ -79232,7 +79313,9 @@
     "matched_title": "Elf Deck To Senjou Gurashi",
     "url": "https://www.mangaupdates.com/series/t7gscfd/elf-deck-to-senjou-gurashi",
     "type": "Manga",
-    "year": "2019"
+    "year": "2019",
+    "status": "3 Volumes (Complete)",
+    "completed": true
    },
    "cover": "https://thumbnail.komiku.to/uploads/manga/elf-deck-to-senjou-gurashi/manga_thumbnail-Manga-Elf-Deck-To-Senjou-Gurashi.jpg",
    "alt_title": "Elf Deck Untuk Bertahan di Medan Perang",
@@ -79273,7 +79356,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "completed"
   },
   {
    "slug": "useless-ponko",
@@ -79286,7 +79370,9 @@
     "matched_title": "Useless Ponko",
     "url": "https://www.mangaupdates.com/series/cjr8xt7/ponkotsu-ponko",
     "type": "Manga",
-    "year": "2019"
+    "year": "2019",
+    "status": "10 Volumes (Complete)",
+    "completed": true
    },
    "cover": "https://thumbnail.komiku.to/uploads/manga/useless-ponko/manga_thumbnail-Manga-Useless-Ponko.jpg",
    "alt_title": "Ponko yang Tidak Berguna",
@@ -79322,7 +79408,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "completed"
   },
   {
    "slug": "dentist-san-boobs-touching",
@@ -79335,7 +79422,9 @@
     "matched_title": "Dentist-San, Your Boobs Are Touching Me!",
     "url": "https://www.mangaupdates.com/series/limzi7l/haisha-san-atattemasu",
     "type": "Manga",
-    "year": "2019"
+    "year": "2019",
+    "status": "8 Volumes (Complete)",
+    "completed": true
    },
    "cover": "https://thumbnail.komiku.org/uploads/manga/dentist-san-your-boobs-are-touching-me/manga_thumbnail-Dentist-San-Your-Boobs-Are-Touching-Me-1.jpg",
    "alt_title": "Dentis-San, Payudaramu Bersentuhan Denganku",
@@ -79366,7 +79455,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "completed"
   },
   {
    "slug": "destined-pair-disagree",
@@ -79379,7 +79469,9 @@
     "matched_title": "Destined Pair? I Disagree!",
     "url": "https://www.mangaupdates.com/series/s850pb7/perfect-match-no-thanks",
     "type": "Manhua",
-    "year": "2020"
+    "year": "2020",
+    "status": "10 Chapters + Preview (Complete)",
+    "completed": false
    },
    "cover": "https://thumbnail.komiku.org/uploads/manga/destined-pair-i-disagree/manga_thumbnail-Destined-Pair-1.jpg",
    "alt_title": "Pasangan Takdir? Aku Tidak Setuju!",
@@ -79405,7 +79497,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "ongoing"
   },
   {
    "slug": "demi-chan-wa-kataritai",
@@ -79418,7 +79511,9 @@
     "matched_title": "Demi-chan wa Kataritai",
     "url": "https://www.mangaupdates.com/series/q32qea9/demi-chan-wa-kataritai",
     "type": "Manga",
-    "year": "2014"
+    "year": "2014",
+    "status": "11 Volumes (Complete)",
+    "completed": true
    },
    "cover": "https://thumbnail.komiku.to/uploads/manga/demi-chan-wa-kataritai/manga_thumbnail-Demi-chan-wa-Kataritai-1.jpg",
    "alt_title": "Cewek Setengah Monster Ingin Bicara",
@@ -79444,7 +79539,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "completed"
   },
   {
    "slug": "demons-harem",
@@ -79457,7 +79553,9 @@
     "matched_title": "Demons Harem",
     "url": "https://www.mangaupdates.com/series/xrmuvob/demons-harem",
     "type": "Manga",
-    "year": "2018"
+    "year": "2018",
+    "status": "Oneshot (Complete)",
+    "completed": true
    },
    "cover": "https://thumbnail.komiku.org/uploads/manga/demons-harem/manga_thumbnail-Demons-Harem-1.jpg",
    "alt_title": "Harem Setan",
@@ -79482,7 +79580,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "completed"
   },
   {
    "slug": "delinquent-high-school-girl",
@@ -79495,7 +79594,9 @@
     "matched_title": "Delinquent High School Girl and Class Rep",
     "url": "https://www.mangaupdates.com/series/38wcvez/delinquent-high-school-girl-and-class-rep",
     "type": "Manga",
-    "year": "2020"
+    "year": "2020",
+    "status": "Oneshot (Complete)",
+    "completed": true
    },
    "cover": "https://thumbnail.komiku.org/uploads/manga/delinquent-high-school-girl-and-class-rep/manga_thumbnail-Delinquent-High-School-Girl-and-Class-Rep-1.jpg",
    "alt_title": "Siswi Nakal SMA dan Wakil Kelas",
@@ -79519,7 +79620,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "completed"
   },
   {
    "slug": "destiny-lovers",
@@ -79532,7 +79634,9 @@
     "matched_title": "Destiny Lovers",
     "url": "https://www.mangaupdates.com/series/gnm5mii/destiny-lovers",
     "type": "Manga",
-    "year": "2020"
+    "year": "2020",
+    "status": "15 Volumes (Complete)",
+    "completed": false
    },
    "cover": "https://thumbnail.komiku.org/uploads/manga/destiny-lovers/manga_thumbnail-Destiny-Lovers-1.jpg",
    "alt_title": "Pencinta Takdir",
@@ -79569,7 +79673,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "ongoing"
   },
   {
    "slug": "devil-down-under",
@@ -79582,7 +79687,9 @@
     "matched_title": "Devil Down Under",
     "url": "https://www.mangaupdates.com/series/fqxwo35/devil-down-under",
     "type": "Manhwa",
-    "year": "2018"
+    "year": "2018",
+    "status": "38 Chapters (Complete)",
+    "completed": false
    },
    "cover": "https://thumbnail.komiku.org/uploads/manga/devil-down-under/manga_thumbnail-Devil-Down-Under-1.jpg",
    "alt_title": "Iblis dari Bawah Tanah Australia",
@@ -79617,7 +79724,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "ongoing"
   },
   {
    "slug": "dhm-dungeon-harem-master",
@@ -79630,7 +79738,9 @@
     "matched_title": "DHM - Dungeon + Harem + Master",
     "url": "https://www.mangaupdates.com/series/j0e0o36/dhm-dungeon-harem-master",
     "type": "Manga",
-    "year": "2019"
+    "year": "2019",
+    "status": "4 Volumes (Complete)",
+    "completed": true
    },
    "cover": "https://thumbnail.komiku.org/wp-content/uploads/2022/10/DHM-%E2%80%93-Dungeon-Harem-Master-2.jpg",
    "alt_title": "DHM - Penjaga Penjara dan Harem",
@@ -79667,7 +79777,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "completed"
   },
   {
    "slug": "die-please",
@@ -79680,7 +79791,9 @@
     "matched_title": "Die, Please!",
     "url": "https://www.mangaupdates.com/series/1u62yw1/die-please",
     "type": "Manhwa",
-    "year": "2020"
+    "year": "2020",
+    "status": "48 Chapters + Epilogue (Complete)",
+    "completed": true
    },
    "cover": "https://thumbnail.komiku.org/uploads/manga/die-please/manga_thumbnail-Die-Please-1.png",
    "alt_title": "Die, Tolong!",
@@ -79716,7 +79829,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "completed"
   },
   {
    "slug": "ie-ga-moete-jinsei",
@@ -79729,7 +79843,9 @@
     "matched_title": "Ie ga Moete Jinsei Dou Demo Yoku Natta kara, Nokotta Nakenashi no Kin de Dark Elf no Dorei o Katta",
     "url": "https://www.mangaupdates.com/series/0bvpnd8/ie-ga-moete-jinsei-dou-demo-yoku-natta-kara-nokotta-nakenashi-no-kane-de-dark-elf-no-dorei-o-katta",
     "type": "Manga",
-    "year": "2020"
+    "year": "2020",
+    "status": "5 Volumes (Ongoing)",
+    "completed": false
    },
    "cover": "https://thumbnail.komiku.org/uploads/manga/ie-ga-moete-jinsei-dou-demo-yoku-natta-kara-nokotta-nakenashi-no-kin-de-dark-elf-no-dorei-o-katta/manga_thumbnail-Manga-Ie-ga-Moete-Jinsei-Dou-Demo-Yoku-Natta-kara-Nokotta-Nakenashi-no-Kin-de-Dark-Elf-no-Dorei-o-Katta.jpg",
    "alt_title": "Karena Hidup Jadi Lebih Baik Setelah Rumah Saya Terbakar, Saya Membeli Budak Dark Elf dengan Uang yang Tersisa",
@@ -79764,7 +79880,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "ongoing"
   },
   {
    "slug": "detective-conan-police-academy",
@@ -79777,7 +79894,9 @@
     "matched_title": "Detective Conan: Police Academy Arc Wild Police Story",
     "url": "https://www.mangaupdates.com/series/45wkc79/meitantei-conan-keisatsu-gakkou-hen-wild-police-story",
     "type": "Manga",
-    "year": "2019"
+    "year": "2019",
+    "status": "2 Volumes (Complete)",
+    "completed": true
    },
    "cover": "https://thumbnail.komiku.org/uploads/manga/detective-conan-police-academy-arc-wild-police-story/manga_thumbnail-Detective-Conan-2.jpg",
    "alt_title": "Detektif Conan: Akademi Kepolisian Kisah Liar Polisi",
@@ -79814,7 +79933,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "completed"
   },
   {
    "slug": "devil-may-cry-visions",
@@ -79827,7 +79947,9 @@
     "matched_title": "Devil May Cry 5 -Visions of V-",
     "url": "https://www.mangaupdates.com/series/qhhdicj/devil-may-cry-5-visions-of-v",
     "type": "Manga",
-    "year": "2019"
+    "year": "2019",
+    "status": "5 Volumes (Complete)",
+    "completed": true
    },
    "cover": "https://thumbnail.komiku.to/uploads/manga/devil-may-cry-5-visions-of-v/manga_thumbnail-Devil-May-Cry-5-Visions-of-V-1.jpg",
    "alt_title": "Devil May Cry 5 -Visi-Visi Kegelapan-",
@@ -79858,7 +79980,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "completed"
   },
   {
    "slug": "do-hate-romantic-comedies",
@@ -79871,7 +79994,9 @@
     "matched_title": "Do You Hate Romantic Comedies?",
     "url": "https://www.mangaupdates.com/series/e0iwzds/love-comedy-wa-okirai-desu-ka",
     "type": "Manga",
-    "year": "2021"
+    "year": "2021",
+    "status": "Oneshot (Complete)",
+    "completed": true
    },
    "cover": "https://thumbnail.komiku.to/uploads/manga/do-you-hate-romantic-comedies/manga_thumbnail-Manga-Do-You-Hate-Romantic-Comedies.jpg",
    "alt_title": "Apakah Kamu Benci Komedi Romantis",
@@ -79897,7 +80022,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "completed"
   },
   {
    "slug": "divine-sandhill",
@@ -79910,7 +80036,9 @@
     "matched_title": "DIVINE (Sandhill)",
     "url": "https://www.mangaupdates.com/series/4ujesn7/divine-sandhill",
     "type": "Manhwa",
-    "year": "2018"
+    "year": "2018",
+    "status": "8 Chapters (Complete)",
+    "completed": true
    },
    "cover": "https://thumbnail.komiku.org/uploads/manga/divine-sandhill/manga_thumbnail-DIVINE-1.png",
    "alt_title": "Ilahi",
@@ -79945,7 +80073,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "completed"
   },
   {
    "slug": "dog-nigga",
@@ -79958,7 +80087,9 @@
     "matched_title": "Dog Nigga",
     "url": "https://www.mangaupdates.com/series/yncrfim/dog-ningen",
     "type": "OEL",
-    "year": "2020"
+    "year": "2020",
+    "status": "6 Volumes (Ongoing)",
+    "completed": false
    },
    "cover": "https://thumbnail.komiku.to/uploads/manga/dog-nigga/manga_thumbnail-Dog-Nigga-1.jpg",
    "alt_title": "Anjing Nigga",
@@ -79999,7 +80130,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "ongoing"
   },
   {
    "slug": "dogeza-de-tanondemita",
@@ -80012,7 +80144,9 @@
     "matched_title": "Dogeza de Tanondemita",
     "url": "https://www.mangaupdates.com/series/jqxppze/dogeza-de-tanondemita",
     "type": "Manga",
-    "year": "2017"
+    "year": "2017",
+    "status": "3 Volumes (Complete)",
+    "completed": false
    },
    "cover": "https://thumbnail.komiku.to/uploads/manga/dogeza-de-tanondemita/manga_thumbnail-Dogeza-de-Tanondemita-1.jpg",
    "alt_title": "Mencoba Memohon dengan Cara Dogeza",
@@ -80047,7 +80181,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "ongoing"
   },
   {
    "slug": "dokuzakura",
@@ -80060,7 +80195,9 @@
     "matched_title": "Dokuzakura",
     "url": "https://www.mangaupdates.com/series/ez2rhpx/dokuzakura",
     "type": "Manga",
-    "year": "2019"
+    "year": "2019",
+    "status": "5 Volumes (Complete)",
+    "completed": true
    },
    "cover": "https://thumbnail.komiku.org/uploads/manga/dokuzakura/manga_thumbnail-Dokuzakura-1.jpg",
    "alt_title": "Dokuzakura: Putri Semangka Api",
@@ -80097,7 +80234,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "completed"
   },
   {
    "slug": "dokyuusei-no-oshi-sakka",
@@ -80110,7 +80248,9 @@
     "matched_title": "Dokyuusei no Oshi Sakka ni Yuri Mousou ga Bareta Kekka",
     "url": "https://www.mangaupdates.com/series/rc371ge/doukyuusei-no-oshi-sakka-ni-yuri-mousou-ga-bareta-kekka",
     "type": "Manga",
-    "year": "2020"
+    "year": "2020",
+    "status": "4 Volumes (Complete)",
+    "completed": false
    },
    "cover": "https://thumbnail.komiku.to/uploads/manga/dokyuusei-no-oshi-sakka-ni-yuri-mousou-ga-bareta-kekka/manga_thumbnail-Dokyuusei-no-Oshi-Sakka-ni-Yuri-Mousou-ga-Bareta-Kekka-1.jpg",
    "alt_title": "Akibat Imajinasi Yuri yang Terungkap oleh Penulis Sekolah Dulu",
@@ -80144,7 +80284,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "ongoing"
   },
   {
    "slug": "donut",
@@ -80157,7 +80298,9 @@
     "matched_title": "Donut",
     "url": "https://www.mangaupdates.com/series/0xp5b3d/donut",
     "type": "Manga",
-    "year": "2020"
+    "year": "2020",
+    "status": "Oneshot (Complete)",
+    "completed": true
    },
    "cover": "https://thumbnail.komiku.to/uploads/manga/donut/manga_thumbnail-Donut-1.jpg",
    "alt_title": "Donat",
@@ -80179,7 +80322,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "completed"
   },
   {
    "slug": "douyara-boku-no-hanayome",
@@ -80192,7 +80336,9 @@
     "matched_title": "Douyara Boku no Hanayome wa Onna Kishidan na you de.",
     "url": "https://www.mangaupdates.com/series/jv2hld6/douyara-boku-no-hanayome-wa-onna-kishidan-na-you-de",
     "type": "Manga",
-    "year": "2019"
+    "year": "2019",
+    "status": "6 Volumes (Ongoing)",
+    "completed": false
    },
    "cover": "https://thumbnail.komiku.org/uploads/manga/douyara-boku-no-hanayome-wa-onna-kishidan-na-you-de/manga_thumbnail-Douyara-Boku-no-Hanayome-wa-Onna-Kishidan-na-you-de.-1.jpg",
    "alt_title": "Ternyata Istriku Adalah Ksatria Wanita",
@@ -80231,7 +80377,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "ongoing"
   },
   {
    "slug": "doujigun-kan",
@@ -80244,7 +80391,9 @@
     "matched_title": "Doujigun Kan",
     "url": "https://www.mangaupdates.com/series/db8ixhp/doujigun-kan",
     "type": "Manga",
-    "year": "2018"
+    "year": "2018",
+    "status": "4 Volumes (Complete)",
+    "completed": false
    },
    "cover": "https://thumbnail.komiku.to/uploads/manga/doujigun-kan/manga_thumbnail-Doujigun-Kan-1.jpg",
    "alt_title": "Pasukan Douji",
@@ -80279,7 +80428,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "ongoing"
   },
   {
    "slug": "dr-prisoner",
@@ -80292,7 +80442,9 @@
     "matched_title": "Dr. Prisoner",
     "url": "https://www.mangaupdates.com/series/iavs6nx/dr-prisoner",
     "type": "Manga",
-    "year": "2016"
+    "year": "2016",
+    "status": "4 Volumes (Complete)",
+    "completed": true
    },
    "cover": "https://thumbnail.komiku.org/uploads/manga/dr-prisoner/manga_thumbnail-Dr.-Prisoner-1.jpg",
    "alt_title": "Dokter Narapidana",
@@ -80326,7 +80478,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "completed"
   },
   {
    "slug": "dousei-seikatsu",
@@ -80339,7 +80492,9 @@
     "matched_title": "Dousei Seikatsu",
     "url": "https://www.mangaupdates.com/series/oufy9dy/dousei-seikatsu",
     "type": "Manga",
-    "year": "2017"
+    "year": "2017",
+    "status": "3 Volumes (Complete)",
+    "completed": false
    },
    "cover": "https://thumbnail.komiku.to/uploads/manga/dousei-seikatsu/manga_thumbnail-Dousei-Seikatsu-1.jpg",
    "alt_title": "Kehidupan Serumah",
@@ -80373,7 +80528,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "ongoing"
   },
   {
    "slug": "double-faceted-co-dependent",
@@ -80386,7 +80542,9 @@
     "matched_title": "Double Faceted Co-Dependent Couple",
     "url": "https://www.mangaupdates.com/series/opmsgwu/jiraikei-kyouizon-couple",
     "type": "Manga",
-    "year": "2020"
+    "year": "2020",
+    "status": null,
+    "completed": false
    },
    "cover": "https://thumbnail.komiku.org/uploads/manga/double-faceted-co-dependent-couple/manga_thumbnail-Double-Faceted-Co-Dependent-Couple-1.jpg",
    "alt_title": "Pasangan Bergantung Ganda",
@@ -80420,7 +80578,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "ongoing"
   },
   {
    "slug": "grandcross-story",
@@ -80433,7 +80592,9 @@
     "matched_title": "A Grandcross Story",
     "url": "https://www.mangaupdates.com/series/f0z18wy/woochi-the-wiz-streamer",
     "type": "Manhwa",
-    "year": "2022"
+    "year": "2022",
+    "status": "50 Chapters (Cancelled)",
+    "completed": false
    },
    "cover": "https://thumbnail.komiku.org/uploads/manga/a-grandcross-story/manga_thumbnail-A-Grandcross-Story-1.png",
    "alt_title": "Kisah A Grandcross",
@@ -80472,7 +80633,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "ongoing"
   },
   {
    "slug": "eclipse-walker",
@@ -80485,7 +80647,9 @@
     "matched_title": "Eclipse Walker",
     "url": "https://www.mangaupdates.com/series/29d9djs/eclipse-walker",
     "type": "Manhua",
-    "year": ""
+    "year": "",
+    "status": "35 Chapters (Hiatus)",
+    "completed": false
    },
    "cover": "https://thumbnail.komiku.org/uploads/manga/eclipse-walker/manga_thumbnail-Eclipse-Walker-1.jpg",
    "alt_title": "Penjelajah Gerhana",
@@ -80519,7 +80683,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "ongoing"
   },
   {
    "slug": "eclair-anata-ni-hibiku",
@@ -80532,7 +80697,9 @@
     "matched_title": "Eclair - Anata ni Hibiku Yuri Anthology",
     "url": "https://www.mangaupdates.com/series/ykyov9c/eclair-anata-ni-hibiku-yuri-anthology",
     "type": "Manga",
-    "year": "2016"
+    "year": "2016",
+    "status": "5 Volumes + 2 Specials (Ongoing)",
+    "completed": false
    },
    "cover": "https://thumbnail.komiku.org/wp-content/uploads/2022/10/Eclair-%E2%80%93-Anata-ni-Hibiku-Yuri-Anthology-1.jpg",
    "alt_title": "Eclair – Antologi Yuri yang Menggetarkan Hatimu",
@@ -80560,7 +80727,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "ongoing"
   },
   {
    "slug": "efforts-never-betray",
@@ -80573,7 +80741,9 @@
     "matched_title": "Efforts Never Betray",
     "url": "https://www.mangaupdates.com/series/z5zei8w/efforts-never-betray",
     "type": "Manhwa",
-    "year": "2020"
+    "year": "2020",
+    "status": "31 Chapters + Afterword (Complete)",
+    "completed": true
    },
    "cover": "https://thumbnail.komiku.org/uploads/manga/efforts-never-betray/manga_thumbnail-Efforts-Never-Betray-1.jpg",
    "alt_title": "Usaha Tidak Pernah Mengkhianati",
@@ -80610,7 +80780,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "completed"
   },
   {
    "slug": "eiyuu-no-musume-shite",
@@ -80623,7 +80794,9 @@
     "matched_title": "Eiyuu no Musume to shite Umarekawatta Eiyuu wa Futatabi Eiyuu o Mezasu",
     "url": "https://www.mangaupdates.com/series/erqx84y/eiyuu-no-musume-to-shite-umarekawatta-eiyuu-wa-futatabi-eiyuu-o-mezasu",
     "type": "Manga",
-    "year": "2018"
+    "year": "2018",
+    "status": "4 Volumes (Complete)",
+    "completed": true
    },
    "cover": "https://thumbnail.komiku.org/uploads/manga/eiyuu-no-musume-to-shite-umarekawatta-eiyuu-wa-futatabi-eiyuu-o-mezasu/manga_thumbnail-Eiyuu-no-Musume-1.jpg",
    "alt_title": "Putri Pahlawan yang Terlahir Kembali Berusaha Jadi Pahlawan Lagi",
@@ -80656,7 +80829,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "completed"
   },
   {
    "slug": "elf-boyfriend-boyish-girlfriend",
@@ -80669,7 +80843,9 @@
     "matched_title": "Elf Boyfriend & Boyish Girlfriend",
     "url": "https://www.mangaupdates.com/series/ykhuvbm/elf-boyfriend-boyish-girlfriend",
     "type": "Manga",
-    "year": "2018"
+    "year": "2018",
+    "status": "",
+    "completed": false
    },
    "cover": "https://thumbnail.komiku.org/uploads/manga/elf-boyfriend-boyish-girlfriend/manga_thumbnail-Elf-Boyfriend-Boyish-Girlfriend-1.jpg",
    "alt_title": "Pacar Elf dan Pacar Tomboy",
@@ -80704,7 +80880,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "ongoing"
   },
   {
    "slug": "elf-yome-hajimeru-isekai",
@@ -80717,7 +80894,9 @@
     "matched_title": "Elf Yome to Hajimeru Isekai Ryoushu Seikatsu",
     "url": "https://www.mangaupdates.com/series/43u9w8c/elf-yome-to-hajimeru-isekai-ryoushu-seikatsu",
     "type": "Manga",
-    "year": "2016"
+    "year": "2016",
+    "status": "4 Volumes (Complete)",
+    "completed": true
    },
    "cover": "https://thumbnail.komiku.org/uploads/manga/elf-yome-to-hajimeru-isekai-ryoushu-seikatsu/manga_thumbnail-Elf-Yome-to-Hajimeru-1.jpg",
    "alt_title": "Elf Mengawali Kehidupan Baru sebagai Petani di Dunia Lain",
@@ -80755,7 +80934,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "completed"
   },
   {
    "slug": "miki-no-houkago",
@@ -80768,7 +80948,9 @@
     "matched_title": "Miki no Houkago",
     "url": "https://www.mangaupdates.com/series/gve9kdk/miki-no-houkago",
     "type": "Manga",
-    "year": "2012"
+    "year": "2012",
+    "status": "1 Volume (Complete)",
+    "completed": true
    },
    "cover": "https://thumbnail.komiku.to/uploads/manga/miki-no-houkago/manga_thumbnail-Manga-Miki-no-Houkago.jpg",
    "alt_title": "Waktu Setelah Sekolah Miki",
@@ -80806,7 +80988,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "completed"
   },
   {
    "slug": "enami-kun-wa-ikiru",
@@ -80819,7 +81002,9 @@
     "matched_title": "Enami-kun wa Ikiru no ga tsurai",
     "url": "https://www.mangaupdates.com/series/6c7j7rx/enami-kun-wa-ikiru-no-ga-tsurai",
     "type": "Manga",
-    "year": "2017"
+    "year": "2017",
+    "status": "4 Volumes (Complete)",
+    "completed": true
    },
    "cover": "https://thumbnail.komiku.to/uploads/manga/enami-kun-wa-ikiru-no-ga-tsurai/manga_thumbnail-Enami-kun-wa-Ikiru-no-ga-tsurai-1.jpg",
    "alt_title": "Enami-kun Merasa Hidup Itu Berat",
@@ -80855,7 +81040,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "completed"
   },
   {
    "slug": "yoko-chan-positive-girl",
@@ -80868,7 +81054,9 @@
     "matched_title": "Yoko-Chan Is a Positive Girl",
     "url": "https://www.mangaupdates.com/series/lcc7ltt/yoko-chan-is-a-positive-girl",
     "type": "Manga",
-    "year": "2022"
+    "year": "2022",
+    "status": "Oneshot (Complete)",
+    "completed": true
    },
    "cover": "https://thumbnail.komiku.org/uploads/manga/yoko-chan-is-a-positive-girl/manga_thumbnail-Manga-Yoko-chan-is-a-Positive-Girl.jpg",
    "alt_title": "Yoko-chan, Gadis yang Penuh Semangat",
@@ -80895,7 +81083,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "completed"
   },
   {
    "slug": "egao-beta-na-naruse",
@@ -80908,7 +81097,9 @@
     "matched_title": "Egao Beta na Naruse-kun",
     "url": "https://www.mangaupdates.com/series/0xqn6re/egao-beta-na-naruse-kun",
     "type": "Manga",
-    "year": "2019"
+    "year": "2019",
+    "status": "Oneshot (Complete)",
+    "completed": true
    },
    "cover": "https://thumbnail.komiku.org/uploads/manga/egao-beta-na-naruse-kun/manga_thumbnail-Egao-Beta-na-Naruse-kun-1.jpg",
    "alt_title": "Senyuman Palsu Naruse-kun",
@@ -80932,7 +81123,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "completed"
   },
   {
    "slug": "contract-beast-chinese-pastoral",
@@ -80945,7 +81137,9 @@
     "matched_title": "My Contract Beast Is a Chinese Pastoral Hound",
     "url": "https://www.mangaupdates.com/series/jfncxs4/wo-de-qiyue-shou-shi-zhonghua-tianyuan-quan",
     "type": "Manhua",
-    "year": "2022"
+    "year": "2022",
+    "status": "20 Chapters (Complete)",
+    "completed": false
    },
    "cover": "https://thumbnail.komiku.org/uploads/manga/my-contract-beast-is-a-chinese-pastoral-hound/manga_thumbnail-Manhua-My-Contract-Beast-Is-a-Chinese-Pastoral-Hound.png",
    "alt_title": "Kontrakku dengan Anjing Pedesaan Cina",
@@ -80980,7 +81174,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "ongoing"
   },
   {
    "slug": "elf-droid",
@@ -80993,7 +81188,9 @@
     "matched_title": "Elf Droid",
     "url": "https://www.mangaupdates.com/series/47e6z3m/elf-droid",
     "type": "Manga",
-    "year": "2020"
+    "year": "2020",
+    "status": "",
+    "completed": false
    },
    "cover": "https://thumbnail.komiku.to/uploads/manga/elf-droid/manga_thumbnail-Elf-Droid-1.jpg",
    "alt_title": "Elf Droid",
@@ -81018,7 +81215,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "ongoing"
   },
   {
    "slug": "english-xx-sensei",
@@ -81031,7 +81229,9 @@
     "matched_title": "English XX Sensei",
     "url": "https://www.mangaupdates.com/series/w5x7rcg/eigo-chome-chome-sensei-kari",
     "type": "Manga",
-    "year": "2020"
+    "year": "2020",
+    "status": "2 Volumes (Complete)",
+    "completed": false
    },
    "cover": "https://thumbnail.komiku.org/uploads/manga/english-xx-sensei/manga_thumbnail-English-XX-Sensei-1.jpg",
    "alt_title": "XX Guru Bahasa Inggris",
@@ -81058,7 +81258,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "ongoing"
   },
   {
    "slug": "enzai-de-shokei-sareta",
@@ -81071,7 +81272,9 @@
     "matched_title": "Enzai de Shokei sareta Koushaku Reijou wa Konse de wa mofu Kami-sama to Odayaka ni Sugoshitai",
     "url": "https://www.mangaupdates.com/series/b4iw84a/enzai-de-shokei-sareta-koushaku-reijou-wa-konse-de-wa-mofu-kami-sama-to-odayaka-ni-sugoshitai",
     "type": "Manga",
-    "year": "2020"
+    "year": "2020",
+    "status": "6 Volumes (Complete)",
+    "completed": false
    },
    "cover": "https://thumbnail.komiku.org/uploads/manga/enzai-de-shokei-sareta-koushaku-reijou-wa-konse-de-wa-mofu-kami-sama-to-odayaka-ni-sugoshitai/manga_thumbnail-Enzai-de-Shokei-sareta-Koushaku-Reijou-wa-Konse-de-wa-mofu-Kami-sama-to-Odayaka-ni-Sugoshitai-1.png",
    "alt_title": "Putri Adipati yang Dijatuhi Hukuman Mati Ingin Hidup Damai dengan Dewa Lucu dan Lembut",
@@ -81097,7 +81300,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "ongoing"
   },
   {
    "slug": "ero-skill-de-isekai",
@@ -81110,7 +81314,9 @@
     "matched_title": "Ero Skill de Isekai Musou the Comic",
     "url": "https://www.mangaupdates.com/series/obut0xl/ero-skill-de-isekai-musou-the-comic",
     "type": "Manga",
-    "year": "2020"
+    "year": "2020",
+    "status": "5 Volumes | 37 Chapters (Ongoing)",
+    "completed": false
    },
    "cover": "https://thumbnail.komiku.org/uploads/manga/ero-skill-de-isekai-musou-the-comic/manga_thumbnail-Ero-Skill-de-Isekai-Musou-the-Comic-1.jpg",
    "alt_title": "Skill Dewasa untuk Menguasai Dunia Isekai Komik",
@@ -81151,7 +81357,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "ongoing"
   },
   {
    "slug": "erufu-ga-gendai-ni",
@@ -81164,7 +81371,9 @@
     "matched_title": "Erufu ga Gendai ni Itara",
     "url": "https://www.mangaupdates.com/series/43me7q1/elf-ga-gendai-ni-itara-anthology",
     "type": "Manga",
-    "year": "2021"
+    "year": "2021",
+    "status": "26 Chapters (Complete)",
+    "completed": false
    },
    "cover": "https://thumbnail.komiku.to/uploads/manga/erufu-ga-gendai-ni-itara/manga_thumbnail-Erufu-ga-Gendai-ni-Itara-1.png",
    "alt_title": "Jika Erufu Ada di Zaman Modern",
@@ -81198,7 +81407,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "ongoing"
   },
   {
    "slug": "eureka-seven",
@@ -81211,7 +81421,9 @@
     "matched_title": "Eureka Seven",
     "url": "https://www.mangaupdates.com/series/rvnv2tq/koukyou-shihen-eureka-seven",
     "type": "Manga",
-    "year": "2005"
+    "year": "2005",
+    "status": "6 Volumes (Complete)",
+    "completed": true
    },
    "cover": "https://thumbnail.komiku.to/uploads/manga/eureka-seven/manga_thumbnail-Eureka-Seven-1.jpg",
    "alt_title": "Eureka Seven",
@@ -81239,7 +81451,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "completed"
   },
   {
    "slug": "evil-heroes",
@@ -81252,7 +81465,9 @@
     "matched_title": "Evil Heroes",
     "url": "https://www.mangaupdates.com/series/2rb4b6b/evil-heroes",
     "type": "Manga",
-    "year": "2021"
+    "year": "2021",
+    "status": "4 Volumes (Complete)",
+    "completed": false
    },
    "cover": "https://thumbnail.komiku.to/uploads/manga/evil-heroes/manga_thumbnail-Evil-Heroes-1.png",
    "alt_title": "Pahlawan Jahat",
@@ -81287,7 +81502,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "ongoing"
   },
   {
    "slug": "invincible-after-hundred-years",
@@ -81300,7 +81516,9 @@
     "matched_title": "Invincible After a Hundred Years of Seclusion",
     "url": "https://www.mangaupdates.com/series/b68tn2x/i-stayed-at-home-for-a-century-when-i-emerged-i-was-invincible",
     "type": "Manhua",
-    "year": "2022"
+    "year": "2022",
+    "status": "Prologue + 329 Chapters (Ongoing)",
+    "completed": true
    },
    "cover": "https://thumbnail.komiku.org/uploads/manga/invincible-after-a-hundred-years-of-seclusion/manga_thumbnail-Manhua-Invincible-After-a-Hundred-Years-of-Seclusion.jpg",
    "alt_title": "Invincible Setelah Seratus Tahun Mengasingkan Diri",
@@ -81337,7 +81555,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "completed"
   },
   {
    "slug": "evolutionary-game",
@@ -81350,7 +81569,9 @@
     "matched_title": "Evolutionary Game",
     "url": "https://www.mangaupdates.com/series/comkj85/evolutionary-game",
     "type": "Manhua",
-    "year": "2020"
+    "year": "2020",
+    "status": "",
+    "completed": false
    },
    "cover": "https://thumbnail.komiku.org/uploads/manga/evolutionary-game/manga_thumbnail-Evolutionary-Game-1.jpg",
    "alt_title": "Permainan Evolusi",
@@ -81384,7 +81605,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "ongoing"
   },
   {
    "slug": "exorcist-kubiwa-no-akuma",
@@ -81397,7 +81619,9 @@
     "matched_title": "Exorcist to Kubiwa no Akuma",
     "url": "https://www.mangaupdates.com/series/y57apvd/exorcist-to-kubiwa-no-akuma",
     "type": "Manga",
-    "year": "2017"
+    "year": "2017",
+    "status": "2 Volumes (Complete)",
+    "completed": false
    },
    "cover": "https://thumbnail.komiku.org/uploads/manga/exorcist-to-kubiwa-no-akuma/manga_thumbnail-Exorcist-to-Kubiwa-no-Akuma-1.jpg",
    "alt_title": "Exorcist dan Iblis di Leher",
@@ -81433,7 +81657,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "ongoing"
   },
   {
    "slug": "days",
@@ -81446,7 +81671,9 @@
     "matched_title": "Days",
     "url": "https://www.mangaupdates.com/series/h4f9iz5/days",
     "type": "Manga",
-    "year": "2013"
+    "year": "2013",
+    "status": "42 Volumes (Complete)",
+    "completed": true
    },
    "cover": "https://thumbnail.komiku.org/uploads/manga/days/manga_thumbnail-Manga-Days.jpg",
    "alt_title": "Hari-Hari Sepak Bola",
@@ -81483,7 +81710,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "completed"
   },
   {
    "slug": "pride-blade",
@@ -81496,7 +81724,9 @@
     "matched_title": "Pride of the Blade",
     "url": "https://www.mangaupdates.com/series/0w9qtje/arrogant-with-the-great-sword",
     "type": "Manhwa",
-    "year": "2022"
+    "year": "2022",
+    "status": "61 Chapters (Ongoing)",
+    "completed": false
    },
    "cover": "https://thumbnail.komiku.org/uploads/manga/pride-of-the-blade/manga_thumbnail-Manhwa-Pride-Of-The-Blade.jpg",
    "alt_title": "Kebanggaan Pedang",
@@ -81533,7 +81763,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "ongoing"
   },
   {
    "slug": "eyeshield-21",
@@ -81546,7 +81777,9 @@
     "matched_title": "Eyeshield 21",
     "url": "https://www.mangaupdates.com/series/o0pbz8z/eyeshield-21",
     "type": "Manga",
-    "year": "2002"
+    "year": "2002",
+    "status": "37 Volumes (Complete)",
+    "completed": true
    },
    "cover": "https://thumbnail.komiku.org/uploads/manga/eyeshield-21/manga_thumbnail-Eyeshield-21-1.jpg",
    "alt_title": "Penjaga Mata 21",
@@ -81582,7 +81815,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "completed"
   },
   {
    "slug": "face-love-affection-time",
@@ -81595,7 +81829,9 @@
     "matched_title": "Face With Love, Affection, and Time",
     "url": "https://www.mangaupdates.com/series/jl8o5ug/face-with-love-affection-and-time",
     "type": "Manhua",
-    "year": "2020"
+    "year": "2020",
+    "status": "64 Chapters (hiatus) Cancelled?",
+    "completed": false
    },
    "cover": "https://thumbnail.komiku.org/uploads/manga/face-with-love-affection-and-time/manga_thumbnail-Face-With-Love-Affection-and-Time-1.jpg",
    "alt_title": "Wajah dengan Cinta, Kasih Sayang, dan Waktu",
@@ -81618,7 +81854,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "ongoing"
   },
   {
    "slug": "fainda-goshi-no-ano",
@@ -81631,7 +81868,9 @@
     "matched_title": "Fainda goshi no ano ko",
     "url": "https://www.mangaupdates.com/series/c4nw97s/finder-goshi-no-ano-ko",
     "type": "Manga",
-    "year": "2019"
+    "year": "2019",
+    "status": "2 Volumes (Complete)",
+    "completed": true
    },
    "cover": "https://thumbnail.komiku.org/uploads/manga/fainda-goshi-no-ano-ko/manga_thumbnail-Fainda-goshi-no-Ano-Ko-1.jpg",
    "alt_title": "Gadis yang Melakukan Fainda-goshi",
@@ -81664,7 +81903,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "completed"
   },
   {
    "slug": "class-maid",
@@ -81677,7 +81917,9 @@
     "matched_title": "Class Maid",
     "url": "https://www.mangaupdates.com/series/am9d1w9/class-maid",
     "type": "Manga",
-    "year": "2016"
+    "year": "2016",
+    "status": "150 Chapters (Complete)",
+    "completed": true
    },
    "cover": "https://thumbnail.komiku.org/uploads/manga/class-maid/manga_thumbnail-Manga-Class-Maid.jpg",
    "alt_title": "Pembantu Kelas",
@@ -81713,7 +81955,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "completed"
   },
   {
    "slug": "fairy-tail-gaiden-twin",
@@ -81726,7 +81969,9 @@
     "matched_title": "Fairy Tail Gaiden - Twin Dragons of Sabertooth",
     "url": "https://www.mangaupdates.com/series/sqo6v1e/fairy-tail-gaiden",
     "type": "Manga",
-    "year": "2015"
+    "year": "2015",
+    "status": "3 Volumes (Complete)",
+    "completed": true
    },
    "cover": "https://thumbnail.komiku.to/uploads/manga/fairy-tail-gaiden-twin-dragons-of-sabertooth/manga_thumbnail-Fairy-Tail-Gaiden-1.jpg",
    "alt_title": "Fairy Tail Gaiden – Naga Kembar Sabertooth",
@@ -81763,7 +82008,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "completed"
   },
   {
    "slug": "kanojo-ni-naritai-kimi",
@@ -81776,7 +82022,9 @@
     "matched_title": "Kanojo ni Naritai Kimi to Boku",
     "url": "https://www.mangaupdates.com/series/tp747q2/kanojo-ni-naritai-kimi-to-boku",
     "type": "Manga",
-    "year": "2018"
+    "year": "2018",
+    "status": "4 Volumes (Complete)",
+    "completed": true
    },
    "cover": "https://thumbnail.komiku.to/uploads/manga/kanojo-ni-naritai-kimi-to-boku/manga_thumbnail-Manga-Kanojo-ni-Naritai-Kimi-to-Boku.jpg",
    "alt_title": "Aku yang Ingin Menjadi Pacarmu",
@@ -81812,7 +82060,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "completed"
   },
   {
    "slug": "majo-taisen",
@@ -81825,7 +82074,9 @@
     "matched_title": "Majo Taisen",
     "url": "https://www.mangaupdates.com/series/5vhpb1x/majo-taisen-32-nin-no-isai-no-majo-wa-koroshiau",
     "type": "Manga",
-    "year": "2020"
+    "year": "2020",
+    "status": "16 Volumes (Ongoing)",
+    "completed": false
    },
    "cover": "https://thumbnail.komiku.org/uploads/manga/majo-taisen/manga_thumbnail-Majo-Taisen-1.jpg",
    "alt_title": "Pertarungan Penyihir",
@@ -81863,7 +82114,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "ongoing"
   },
   {
    "slug": "wife-dominate-three-realms",
@@ -81876,7 +82128,9 @@
     "matched_title": "My Wife and I Dominate the Three Realms",
     "url": "https://www.mangaupdates.com/series/n1g3npg/ace-the-three-realms-with-my-wife",
     "type": "Manhua",
-    "year": "2022"
+    "year": "2022",
+    "status": "139 Chapters (Completed)",
+    "completed": true
    },
    "cover": "https://thumbnail.komiku.to/uploads/manga/my-wife-and-i-dominate-the-three-realms/manga_thumbnail-A2-my-wife-and-i-dominate-the-three-realms.jpg",
    "alt_title": "Aku dan Istriku Menguasai Tiga Alam",
@@ -81920,7 +82174,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "completed"
   },
   {
    "slug": "brides-iberis",
@@ -81933,7 +82188,9 @@
     "matched_title": "Brides of Iberis",
     "url": "https://www.mangaupdates.com/series/0hgoc9l/iberis-no-hanayome",
     "type": "Manga",
-    "year": "2021"
+    "year": "2021",
+    "status": "2 Volumes (Complete)",
+    "completed": true
    },
    "cover": "https://thumbnail.komiku.org/uploads/manga/brides-of-iberis/manga_thumbnail-Brides-of-Iberis-1.jpg",
    "alt_title": "Pengantin Iberis",
@@ -81969,7 +82226,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "completed"
   },
   {
    "slug": "monochrome",
@@ -81982,7 +82240,9 @@
     "matched_title": "Monochrome",
     "url": "https://www.mangaupdates.com/series/fh79dzr/monochrome-crescendo",
     "type": "Manga",
-    "year": "2006"
+    "year": "2006",
+    "status": "2 Volumes (Complete)",
+    "completed": false
    },
    "cover": "https://thumbnail.komiku.org/uploads/manga/monochrome/manga_thumbnail-Monochrome-1.png",
    "alt_title": "Monokrom",
@@ -82017,7 +82277,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "ongoing"
   },
   {
    "slug": "female-knight-goblin",
@@ -82030,7 +82291,9 @@
     "matched_title": "Female Knight Goblin",
     "url": "https://www.mangaupdates.com/series/9me04uk/onna-kishi-goblin",
     "type": "Manga",
-    "year": "2020"
+    "year": "2020",
+    "status": "2 Volumes (Complete)",
+    "completed": true
    },
    "cover": "https://thumbnail.komiku.org/uploads/manga/female-knight-goblin/manga_thumbnail-Onna-Kishi-Goblin-1.jpg",
    "alt_title": "Kesatria Wanita Melawan Goblin",
@@ -82056,7 +82319,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "completed"
   },
   {
    "slug": "fight-club-kindergarten",
@@ -82069,7 +82333,9 @@
     "matched_title": "Fight Club Kindergarten",
     "url": "https://www.mangaupdates.com/series/prgvshn/fight-club-kindergarten",
     "type": "Manhwa",
-    "year": "2019"
+    "year": "2019",
+    "status": "100 Chapters (Complete)",
+    "completed": false
    },
    "cover": "https://thumbnail.komiku.org/uploads/manga/fight-club-kindergarten/manga_thumbnail-Fight-Club-Kindergarten-1.jpg",
    "alt_title": "Klub Pertarungan Taman Kanak-Kanak",
@@ -82103,7 +82369,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "ongoing"
   },
   {
    "slug": "final-girl",
@@ -82116,7 +82383,9 @@
     "matched_title": "Final Girl",
     "url": "https://www.mangaupdates.com/series/u3ywg1s/final-girl",
     "type": "Manga",
-    "year": "2019"
+    "year": "2019",
+    "status": "Oneshot (Complete)",
+    "completed": true
    },
    "cover": "https://thumbnail.komiku.org/uploads/manga/final-girl/manga_thumbnail-Final-Girl-1.jpg",
    "alt_title": "Gadis Terakhir",
@@ -82145,7 +82414,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "completed"
   },
   {
    "slug": "find-dark",
@@ -82158,7 +82428,9 @@
     "matched_title": "Find Me in the Dark",
     "url": "https://www.mangaupdates.com/series/8410eem/don-t-cry",
     "type": "Manhua",
-    "year": "2020"
+    "year": "2020",
+    "status": "115 Chapters + 8 Side Stories + Prologue + [Christmas Special](https://www.kuaikanmanhua.com/web/comic/457550/) (Complete)\n\n*Tapas did not translate the Prologue nor Christmas Special but INKR did.*",
+    "completed": true
    },
    "cover": "https://thumbnail.komiku.to/uploads/manga/find-me-in-the-dark/manga_thumbnail-Find-Me-in-the-Dark-1.png",
    "alt_title": "Temukan Aku dalam Kegelapan",
@@ -82189,7 +82461,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "completed"
   },
   {
    "slug": "flower-war",
@@ -82202,7 +82475,9 @@
     "matched_title": "Flower War",
     "url": "https://www.mangaupdates.com/series/od1bs0f/flower-war",
     "type": "Manhwa",
-    "year": "2020"
+    "year": "2020",
+    "status": "76 Chapters + Prologue (Complete) \n\nS1: 22 Chapters (Complete)  \nS2: 30 Chapters (Complete)  \nS3: 24 Chapters (Complete)",
+    "completed": true
    },
    "cover": "https://thumbnail.komiku.org/uploads/manga/flower-war/manga_thumbnail-Flower-War-1.jpg",
    "alt_title": "Perang Bunga",
@@ -82228,7 +82503,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "completed"
   },
   {
    "slug": "first-day-dating",
@@ -82241,7 +82517,9 @@
     "matched_title": "First Day Dating",
     "url": "https://www.mangaupdates.com/series/9gjfoxv/tsukiatte-ichinichime",
     "type": "Manga",
-    "year": "2021"
+    "year": "2021",
+    "status": "Oneshot (Complete)",
+    "completed": true
    },
    "cover": "https://thumbnail.komiku.org/uploads/manga/first-day-dating/manga_thumbnail-First-Day-Dating-1.jpg",
    "alt_title": "Kencan Pertama",
@@ -82264,7 +82542,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "completed"
   },
   {
    "slug": "flag-capture-first-move",
@@ -82277,7 +82556,9 @@
     "matched_title": "Flag Capture in the First Move",
     "url": "https://www.mangaupdates.com/series/k6pkuvf/flag-capture-in-the-first-move",
     "type": "Manga",
-    "year": "2019"
+    "year": "2019",
+    "status": "15 Chapters (Complete)",
+    "completed": true
    },
    "cover": "https://thumbnail.komiku.org/uploads/manga/flag-capture-in-the-first-move/manga_thumbnail-Flag-Capture-in-the-First-Move-1.jpg",
    "alt_title": "Penangkapan Bendera Dalam Langkah Pertama",
@@ -82310,7 +82591,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "completed"
   },
   {
    "slug": "fuguushoku-ningyou-tsukai-no",
@@ -82323,7 +82605,9 @@
     "matched_title": "Fuguushoku \"Ningyou Tsukai\" no Nariagari",
     "url": "https://www.mangaupdates.com/series/cll76yj/fuguushoku-ningyoutsukai-no-nariagari-bishoujo-ningyou-to-saikyou-made-saikousoku-de-nobori-tsumeru",
     "type": "Manga",
-    "year": "2022"
+    "year": "2022",
+    "status": "5 Volume | 31 Chapters (Complete)",
+    "completed": true
    },
    "cover": "https://thumbnail.komiku.org/uploads/manga/fuguushoku-ningyou-tsukai-no-nariagari/manga_thumbnail-Manga-Fuguushoku-Ningyou-Tsukai-no-Nariagari.jpg",
    "alt_title": "Kisah Kebangkitan Pengendali Boneka",
@@ -82357,7 +82641,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "completed"
   },
   {
    "slug": "fuin-maou-wa-mederaretai",
@@ -82370,7 +82655,9 @@
     "matched_title": "Fuin Maou wa Mederaretai",
     "url": "https://www.mangaupdates.com/series/lmplryg/fuin-maou-wa-mederaretai",
     "type": "Manga",
-    "year": "2020"
+    "year": "2020",
+    "status": "16 chapters (Completed)",
+    "completed": true
    },
    "cover": "https://thumbnail.komiku.to/uploads/manga/fuin-maou-wa-mederaretai/manga_thumbnail-Fuin-Maou-wa-Mederaretai-1.jpg",
    "alt_title": "Raja Iblis Terikat oleh Kasih Sayang",
@@ -82405,7 +82692,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "completed"
   },
   {
    "slug": "fukakai-na-boku-no",
@@ -82418,7 +82706,9 @@
     "matched_title": "Fukakai na Boku no Subete o",
     "url": "https://www.mangaupdates.com/series/wsc1lrl/fukakai-na-boku-no-subete-o",
     "type": "Manga",
-    "year": "2018"
+    "year": "2018",
+    "status": "5 Volumes (Complete)",
+    "completed": true
    },
    "cover": "https://thumbnail.komiku.to/uploads/manga/fukakai-na-boku-no-subete-o/manga_thumbnail-Fukakai-na-Boku-no-Subete-o-1.jpg",
    "alt_title": "Segala Keanehan Diriku",
@@ -82453,7 +82743,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "completed"
   },
   {
    "slug": "tajuu-jinkaku-kanojo",
@@ -82466,7 +82757,9 @@
     "matched_title": "Tajuu Jinkaku Kanojo",
     "url": "https://www.mangaupdates.com/series/kbg8rgb/tajuu-jinkaku-kanojo",
     "type": "Manga",
-    "year": "2022"
+    "year": "2022",
+    "status": "11 Chapters (Complete)",
+    "completed": true
    },
    "cover": "https://thumbnail.komiku.org/uploads/manga/tajuu-jinkaku-kanojo/manga_thumbnail-Manga-Tajuu-Jinkaku-Kanojo.jpg",
    "alt_title": "Pacar dengan Banyak Kepribadian",
@@ -82500,7 +82793,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "completed"
   },
   {
    "slug": "fukushuu-kyoushitsu",
@@ -82513,7 +82807,9 @@
     "matched_title": "Fukushuu Kyoushitsu",
     "url": "https://www.mangaupdates.com/series/4ypsmz9/fukushuu-kyoushitsu",
     "type": "Manga",
-    "year": "2013"
+    "year": "2013",
+    "status": "7 Volumes (Complete)",
+    "completed": true
    },
    "cover": "https://thumbnail.komiku.org/uploads/manga/fukushuu-kyoushitsu/manga_thumbnail-Fukushuu-Kyoushitsu-1.jpg",
    "alt_title": "Kelas Balas Dendam",
@@ -82550,7 +82846,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "completed"
   },
   {
    "slug": "fox-hunter-yuri",
@@ -82563,7 +82860,9 @@
     "matched_title": "Fox and Hunter Yuri",
     "url": "https://www.mangaupdates.com/series/wcfa0af/kitsune-to-ryoushi-no-yuri",
     "type": "Manga",
-    "year": "2020"
+    "year": "2020",
+    "status": "Oneshot (Complete)",
+    "completed": true
    },
    "cover": "https://thumbnail.komiku.org/uploads/manga/fox-and-hunter-yuri/manga_thumbnail-Fox-and-Hunter-Yuri-1.jpg",
    "alt_title": "Rubah dan Pemburu Yuri",
@@ -82586,7 +82885,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "completed"
   },
   {
    "slug": "forced-marriage-true-love",
@@ -82599,7 +82899,9 @@
     "matched_title": "Forced Marriage, True Love",
     "url": "https://www.mangaupdates.com/series/nrk2rtn/forced-marriage-true-love",
     "type": "Manhua",
-    "year": "2017"
+    "year": "2017",
+    "status": "125 Chapters (Ongoing)",
+    "completed": false
    },
    "cover": "https://thumbnail.komiku.org/uploads/manga/forced-marriage-true-love/manga_thumbnail-Forced-Marriage-True-Love-1.jpg",
    "alt_title": "Pernikahan Paksa, Cinta Sejati",
@@ -82624,7 +82926,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "ongoing"
   },
   {
    "slug": "heaven",
@@ -82637,7 +82940,9 @@
     "matched_title": "From Heaven",
     "url": "https://www.mangaupdates.com/series/69ei0h6/ishii-asuka-ten-kara-kita",
     "type": "Manga",
-    "year": "2020"
+    "year": "2020",
+    "status": "Oneshot (Complete)",
+    "completed": true
    },
    "cover": "https://thumbnail.komiku.to/uploads/manga/from-heaven/manga_thumbnail-From-Heaven-1.jpg",
    "alt_title": "Dari Surga",
@@ -82661,7 +82966,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "completed"
   },
   {
    "slug": "pulseless-girlfriend",
@@ -82674,7 +82980,9 @@
     "matched_title": "Pulseless Girlfriend",
     "url": "https://www.mangaupdates.com/series/b4cq181/pulseless-girlfriend",
     "type": "Manga",
-    "year": "2019"
+    "year": "2019",
+    "status": "14 Chapters (Hiatus?)",
+    "completed": true
    },
    "cover": "https://thumbnail.komiku.org/uploads/manga/pulseless-girlfriend/manga_thumbnail-Pulseless-Girlfriend-1.jpg",
    "alt_title": "Pacar Tanpa Nadi",
@@ -82709,7 +83017,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "completed"
   },
   {
    "slug": "furidashi-ni-ochiru",
@@ -82722,7 +83031,9 @@
     "matched_title": "Furidashi ni Ochiru!",
     "url": "https://www.mangaupdates.com/series/nckohxt/furidashi-ni-ochiru",
     "type": "Manga",
-    "year": "2017"
+    "year": "2017",
+    "status": "2 Volumes (Complete)",
+    "completed": true
    },
    "cover": "https://thumbnail.komiku.org/uploads/manga/furidashi-ni-ochiru/manga_thumbnail-Furidashi-ni-Ochiru-1.jpg",
    "alt_title": "Terperangkap dalam Rasa",
@@ -82757,7 +83068,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "completed"
   },
   {
    "slug": "futago-complex",
@@ -82770,7 +83082,9 @@
     "matched_title": "Futago Complex",
     "url": "https://www.mangaupdates.com/series/nfchzcc/futago-complex",
     "type": "Manga",
-    "year": "2019"
+    "year": "2019",
+    "status": "3 Volumes (Complete)",
+    "completed": true
    },
    "cover": "https://thumbnail.komiku.org/uploads/manga/futago-complex/manga_thumbnail-Futago-Complex-1.jpg",
    "alt_title": "Kompleks Kembar",
@@ -82796,7 +83110,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "completed"
   },
   {
    "slug": "futago-wazurai",
@@ -82809,7 +83124,9 @@
     "matched_title": "Futago Wazurai",
     "url": "https://www.mangaupdates.com/series/ficwyzy/futago-wazurai",
     "type": "Manga",
-    "year": "2020"
+    "year": "2020",
+    "status": "2 Volumes + Gaiden (Complete)",
+    "completed": true
    },
    "cover": "https://thumbnail.komiku.org/uploads/manga/futago-wazurai/manga_thumbnail-Futago-Wazurai-1.jpg",
    "alt_title": "Persaudaraan Si Kembar Penuh Cerita",
@@ -82834,7 +83151,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "completed"
   },
   {
    "slug": "am-hero",
@@ -82847,7 +83165,9 @@
     "matched_title": "I Am a Hero",
     "url": "https://www.mangaupdates.com/series/ndo3dqs/i-am-a-hero",
     "type": "Manga",
-    "year": "2009"
+    "year": "2009",
+    "status": "22 Volumes (Complete)",
+    "completed": true
    },
    "cover": "https://thumbnail.komiku.org/uploads/manga/i-am-a-hero/manga_thumbnail-Manga-I-Am-a-Hero.jpg",
    "alt_title": "Saya Adalah Pahlawan",
@@ -82886,7 +83206,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "completed"
   },
   {
    "slug": "futari-no-renai-shoka",
@@ -82899,7 +83220,9 @@
     "matched_title": "Futari no Renai Shoka",
     "url": "https://www.mangaupdates.com/series/um2pang/futari-no-renai-shoka",
     "type": "Manga",
-    "year": "2012"
+    "year": "2012",
+    "status": "2 Volumes (Complete)",
+    "completed": true
    },
    "cover": "https://thumbnail.komiku.to/uploads/manga/futari-no-renai-shoka/manga_thumbnail-Futari-no-Renai-Shoka-1.jpg",
    "alt_title": "Dua Hati dalam Cinta",
@@ -82925,7 +83248,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "completed"
   },
   {
    "slug": "umineko-no-naku-koro",
@@ -82938,7 +83262,9 @@
     "matched_title": "Umineko no Naku Koro ni Chiru Episode 5: End of the Golden Witch",
     "url": "https://www.mangaupdates.com/series/wqt4kzs/umineko-no-naku-koro-ni-chiru-episode-5-end-of-the-golden-witch",
     "type": "Manga",
-    "year": "2010"
+    "year": "2010",
+    "status": "6 Volumes (Complete)",
+    "completed": true
    },
    "cover": "https://thumbnail.komiku.to/uploads/manga/umineko-no-naku-koro-ni-chiru-episode-5-end-of-the-golden-witch/manga_thumbnail-Manga-Umineko-no-Naku-Koro-ni-Chiru-Episode-5-End-of-the-Golden-Witch.jpg",
    "alt_title": "Ketika Umineko Menangis Chirukan Episode 5: Akhir Penyihir Emas",
@@ -82973,7 +83299,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "completed"
   },
   {
    "slug": "futari-wa-konamilk",
@@ -82986,7 +83313,9 @@
     "matched_title": "Futari wa KonaMilk",
     "url": "https://www.mangaupdates.com/series/sxmwsv5/futari-wa-konamilk",
     "type": "Manga",
-    "year": "2020"
+    "year": "2020",
+    "status": "",
+    "completed": false
    },
    "cover": "https://thumbnail.komiku.org/uploads/manga/futari-wa-konamilk/manga_thumbnail-Futari-wa-1.png",
    "alt_title": "Dua Sahabat KonaMilk",
@@ -83010,7 +83339,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "ongoing"
   },
   {
    "slug": "fuzzy-core",
@@ -83023,7 +83353,9 @@
     "matched_title": "Fuzzy Core",
     "url": "https://www.mangaupdates.com/series/xaz0jhg/fuzzy-core",
     "type": "Manga",
-    "year": "2021"
+    "year": "2021",
+    "status": "Oneshot (Complete)",
+    "completed": true
    },
    "cover": "https://thumbnail.komiku.to/uploads/manga/fuzzy-core/manga_thumbnail-Fuzzy-Core-1.png",
    "alt_title": "Inti Lembut",
@@ -83046,7 +83378,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "completed"
   },
   {
    "slug": "memoir-legendary-scholar",
@@ -83059,7 +83392,9 @@
     "matched_title": "Memoir of the Legendary Scholar",
     "url": "https://www.mangaupdates.com/series/ygp8dnu/a-fierce-fight-per-month",
     "type": "Manhwa",
-    "year": "2022"
+    "year": "2022",
+    "status": "52 Chapters (Complete)",
+    "completed": false
    },
    "cover": "https://thumbnail.komiku.to/uploads/manga/memoir-of-the-legendary-scholar/manga_thumbnail-Manhwa-Memoir-Of-The-Legendary-Scholar.jpg",
    "alt_title": "Memoar Sang Sarjana Legendaris",
@@ -83092,7 +83427,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "ongoing"
   },
   {
    "slug": "fuuki-shoujo-manga",
@@ -83105,7 +83441,9 @@
     "matched_title": "Fuuki Shoujo Manga",
     "url": "https://www.mangaupdates.com/series/khbjaft/fuuki-shoujo-manga",
     "type": "Manga",
-    "year": "2022"
+    "year": "2022",
+    "status": "Oneshot (Complete)",
+    "completed": true
    },
    "cover": "https://thumbnail.komiku.to/uploads/manga/fuuki-shoujo-manga/manga_thumbnail-Fuuki-Shoujo-Manga-1.jpg",
    "alt_title": "Fuuki Gadis Manga",
@@ -83129,7 +83467,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "completed"
   },
   {
    "slug": "gachipin",
@@ -83142,7 +83481,9 @@
     "matched_title": "Gachipin",
     "url": "https://www.mangaupdates.com/series/ms792b8/gachipin",
     "type": "Manga",
-    "year": "2015"
+    "year": "2015",
+    "status": "Oneshot (Complete)",
+    "completed": true
    },
    "cover": "https://thumbnail.komiku.org/uploads/manga/gachipin/manga_thumbnail-Gachipin-1.jpg",
    "alt_title": "Petualangan Gachipin",
@@ -83168,7 +83509,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "completed"
   },
   {
    "slug": "gaishuu-isshoku",
@@ -83181,7 +83523,9 @@
     "matched_title": "Gaishuu Isshoku!",
     "url": "https://www.mangaupdates.com/series/7yody4s/gaishuu-isshoku",
     "type": "Manga",
-    "year": "2017"
+    "year": "2017",
+    "status": "6 Volumes (Ongoing)",
+    "completed": false
    },
    "cover": "https://thumbnail.komiku.org/uploads/manga/gaishuu-isshoku/manga_thumbnail-Gaishuu-Isshoku-1.jpg",
    "alt_title": "Pekerjaan Sampingan sebagai Penyihir Pengintai",
@@ -83217,7 +83561,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "ongoing"
   },
   {
    "slug": "gajuu-beast",
@@ -83230,7 +83575,9 @@
     "matched_title": "Gajuu: The Beast",
     "url": "https://www.mangaupdates.com/series/53jfsj4/gajuu",
     "type": "Manga",
-    "year": "2019"
+    "year": "2019",
+    "status": "6 Volumes (Complete)",
+    "completed": false
    },
    "cover": "https://thumbnail.komiku.org/uploads/manga/gajuu-the-beast/manga_thumbnail-Gajuu-1.jpg",
    "alt_title": "Gajuu: Sang Binatang",
@@ -83263,7 +83610,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "ongoing"
   },
   {
    "slug": "gakkou-gurashi",
@@ -83276,7 +83624,9 @@
     "matched_title": "Gakkou Gurashi!",
     "url": "https://www.mangaupdates.com/series/j51lrpa/gakkou-gurashi",
     "type": "Manga",
-    "year": "2012"
+    "year": "2012",
+    "status": "12 Volumes (Complete)",
+    "completed": true
    },
    "cover": "https://thumbnail.komiku.org/uploads/manga/gakkou-gurashi/manga_thumbnail-Gakkou-Gurashi-1.jpg",
    "alt_title": "Sekolah Kehidupan",
@@ -83315,7 +83665,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "completed"
   },
   {
    "slug": "gakkou-gurashi-otayori",
@@ -83328,7 +83679,9 @@
     "matched_title": "Gakkou-gurashi!: Otayori",
     "url": "https://www.mangaupdates.com/series/mrt9ymr/gakkou-gurashi-otayori",
     "type": "Manga",
-    "year": "2020"
+    "year": "2020",
+    "status": "1 Volume (Complete)",
+    "completed": true
    },
    "cover": "https://thumbnail.komiku.org/wp-content/uploads/2022/10/Gakkou-Gurashi-%E2%80%93-Otayori-1.jpg",
    "alt_title": "Sekolah Kehidupan",
@@ -83363,7 +83716,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "completed"
   },
   {
    "slug": "gal-nipa-chan-wa",
@@ -83376,7 +83730,9 @@
     "matched_title": "Gal niPA-chan wa Semararetai",
     "url": "https://www.mangaupdates.com/series/w2hks8t/gal-nipa-chan-wa-semararetai",
     "type": "Manga",
-    "year": "2022"
+    "year": "2022",
+    "status": "9 Volumes (Complete)",
+    "completed": false
    },
    "cover": "https://thumbnail.komiku.org/uploads/manga/gal-nipa-chan-wa-semararetai/manga_thumbnail-Gal-niPA-chan-wa-Semararetai-1.jpg",
    "alt_title": "Gal NiPA-chan Ingin Ditangkap",
@@ -83412,7 +83768,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "ongoing"
   },
   {
    "slug": "game-murder",
@@ -83425,7 +83782,9 @@
     "matched_title": "Game of Murder",
     "url": "https://www.mangaupdates.com/series/jij3g38/game-of-murder",
     "type": "Manga",
-    "year": "2018"
+    "year": "2018",
+    "status": "Oneshot (Complete)",
+    "completed": true
    },
    "cover": "https://thumbnail.komiku.org/uploads/manga/game-of-murder/manga_thumbnail-Game-of-Murder-1.jpg",
    "alt_title": "Permainan Pembunuhan",
@@ -83452,7 +83811,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "completed"
   },
   {
    "slug": "ganbare-douki-chan",
@@ -83465,7 +83825,9 @@
     "matched_title": "Ganbare Douki-chan",
     "url": "https://www.mangaupdates.com/series/ywuvtip/ganbare-douki-chan",
     "type": "Manga",
-    "year": "2021"
+    "year": "2021",
+    "status": "4 Volumes (Complete)",
+    "completed": false
    },
    "cover": "https://thumbnail.komiku.org/uploads/manga/ganbare-douki-chan/manga_thumbnail-Ganbare-Douki-chan-1.jpg",
    "alt_title": "Semangatlah Douki-chan",
@@ -83493,7 +83855,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "ongoing"
   },
   {
    "slug": "gang-noir",
@@ -83506,7 +83869,9 @@
     "matched_title": "Gang Noir",
     "url": "https://www.mangaupdates.com/series/cbqb50j/gang-noir",
     "type": "Manhwa",
-    "year": "2016"
+    "year": "2016",
+    "status": "53 Chapters + Prologue (Complete)",
+    "completed": false
    },
    "cover": "https://thumbnail.komiku.org/uploads/manga/gang-noir/manga_thumbnail-Gang-Noir-1.jpg",
    "alt_title": "Geng Kegelapan",
@@ -83539,7 +83904,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "ongoing"
   },
   {
    "slug": "gedou-tenisha-no-harem",
@@ -83552,7 +83918,9 @@
     "matched_title": "Gedou Tenisha no Harem Dungeon Seisakuki",
     "url": "https://www.mangaupdates.com/series/s2tcdol/gedou-ten-isha-no-harem-dungeon-seisakuki",
     "type": "Manga",
-    "year": "2021"
+    "year": "2021",
+    "status": "3 Volumes (Ongoing)",
+    "completed": false
    },
    "cover": "https://thumbnail.komiku.org/uploads/manga/gedou-tenisha-no-harem-dungeon-seisakuki/manga_thumbnail-Gedou-Tenisha-no-Harem-Dungeon-Seisakuki-1.jpg",
    "alt_title": "Catatan Pembuatan Penjara Harem Gedou Tenisha",
@@ -83589,7 +83957,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "ongoing"
   },
   {
    "slug": "tengoku-daimakyou",
@@ -83602,7 +83971,9 @@
     "matched_title": "Tengoku Daimakyou",
     "url": "https://www.mangaupdates.com/series/kzu76m6/tengoku-daimakyou",
     "type": "Manga",
-    "year": "2018"
+    "year": "2018",
+    "status": "13 Volumes (Ongoing)",
+    "completed": false
    },
    "cover": "https://thumbnail.komiku.to/uploads/manga/tengoku-daimakyou/manga_thumbnail-Manga-Tengoku-Daimakyou.jpg",
    "alt_title": "Mimpi Buruk Surga",
@@ -83639,7 +84010,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "ongoing"
   },
   {
    "slug": "gekkoh",
@@ -83652,7 +84024,9 @@
     "matched_title": "Gekkoh",
     "url": "https://www.mangaupdates.com/series/hrcjyjd/gekkoh",
     "type": "Manga",
-    "year": "2001"
+    "year": "2001",
+    "status": "7 Volumes (Complete)",
+    "completed": true
    },
    "cover": "https://thumbnail.komiku.org/uploads/manga/gekkoh/manga_thumbnail-Gekkoh-1.jpg",
    "alt_title": "Cahaya Bulan",
@@ -83689,7 +84063,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "completed"
   },
   {
    "slug": "gensou-gourmet",
@@ -83702,7 +84077,9 @@
     "matched_title": "Gensou Gourmet",
     "url": "https://www.mangaupdates.com/series/ci11y7e/gensou-gourmet",
     "type": "Manga",
-    "year": "2016"
+    "year": "2016",
+    "status": "7 Volumes (Complete)  \n48 Chapters (42 Chapters + 6 Bangaihen; Complete)",
+    "completed": true
    },
    "cover": "https://thumbnail.komiku.org/uploads/manga/gensou-gourmet/manga_thumbnail-Gensou-Gourmet-1.jpg",
    "alt_title": "Petualangan Kuliner Dunia Fiksi",
@@ -83737,7 +84114,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "completed"
   },
   {
    "slug": "genshin-impact-koma",
@@ -83750,7 +84128,9 @@
     "matched_title": "Genshin Impact 4-koma",
     "url": "https://www.mangaupdates.com/series/8ml62kg/genshin-impact-4-koma",
     "type": "Manhua",
-    "year": "2020"
+    "year": "2020",
+    "status": "16.5 chapters (Ongoing)",
+    "completed": true
    },
    "cover": "https://thumbnail.komiku.org/uploads/manga/genshin-impact-4-koma/manga_thumbnail-Genshin-Impact-4-koma-1.jpg",
    "alt_title": "Petualangan Seru di Dunia Teyvat",
@@ -83789,7 +84169,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "completed"
   },
   {
    "slug": "ghost-story-loop",
@@ -83802,7 +84183,9 @@
     "matched_title": "Ghost Story Loop",
     "url": "https://www.mangaupdates.com/series/cpreusv/kaidan-loop",
     "type": "Manga",
-    "year": "2019"
+    "year": "2019",
+    "status": "55 Chapters / 6 Volumes (Ongoing)",
+    "completed": false
    },
    "cover": "https://thumbnail.komiku.to/uploads/manga/ghost-story-loop/manga_thumbnail-Ghost-Story-Loop-1.jpg",
    "alt_title": "Kisah Hantu Tanpa Akhir",
@@ -83831,7 +84214,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "ongoing"
   },
   {
    "slug": "girls-frontline",
@@ -83844,7 +84228,9 @@
     "matched_title": "Girls' Frontline",
     "url": "https://www.mangaupdates.com/series/97kqwj3/girls-frontline",
     "type": "Manhua",
-    "year": "2018"
+    "year": "2018",
+    "status": "Ongoing",
+    "completed": false
    },
    "cover": "https://thumbnail.komiku.org/uploads/manga/girls-frontline/manga_thumbnail-Girls-Frontline-1.png",
    "alt_title": "Garis Depan Perempuan",
@@ -83878,7 +84264,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "ongoing"
   },
   {
    "slug": "girls-und-panzer-saga",
@@ -83891,7 +84278,9 @@
     "matched_title": "Girls und Panzer - Saga of Pravda",
     "url": "https://www.mangaupdates.com/series/i99rmel/girls-und-panzer-pravda-senki",
     "type": "Manga",
-    "year": "2018"
+    "year": "2018",
+    "status": "5 Volumes (Complete)",
+    "completed": false
    },
    "cover": "https://thumbnail.komiku.to/img/upload/girls_und_panzer_____saga_of_pravda/img_6894c99a6f9751.70342561.png",
    "alt_title": "Girls und Panzer Saga Pravda",
@@ -83925,7 +84314,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "ongoing"
   },
   {
    "slug": "gluttonous-elf",
@@ -83938,7 +84328,9 @@
     "matched_title": "Gluttonous Elf",
     "url": "https://www.mangaupdates.com/series/wrkwq0h/kuishinbo-elf",
     "type": "Manga",
-    "year": "2020"
+    "year": "2020",
+    "status": "1 Volume (Ongoing)",
+    "completed": false
    },
    "cover": "https://thumbnail.komiku.org/uploads/manga/gluttonous-elf/manga_thumbnail-Gluttonous-Elf-1.jpg",
    "alt_title": "Peri Rakus",
@@ -83973,7 +84365,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "ongoing"
   },
   {
    "slug": "gintama",
@@ -83986,7 +84379,9 @@
     "matched_title": "Gintama",
     "url": "https://www.mangaupdates.com/series/4wcv4hy/gintama",
     "type": "Manga",
-    "year": "2003"
+    "year": "2003",
+    "status": "77 Volumes (Complete)",
+    "completed": true
    },
    "cover": "https://thumbnail.komiku.org/uploads/manga/gintama/manga_thumbnail-Gintama-1.jpg",
    "alt_title": "Gintama",
@@ -84023,7 +84418,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "completed"
   },
   {
    "slug": "girls-who-behave-differently",
@@ -84036,7 +84432,9 @@
     "matched_title": "Girls Who Behave Differently When Dating",
     "url": "https://www.mangaupdates.com/series/bf517ou/girls-who-behave-differently-when-dating",
     "type": "Manga",
-    "year": null
+    "year": null,
+    "status": null,
+    "completed": false
    },
    "cover": "https://thumbnail.komiku.org/uploads/manga/girls-who-behave-differently-when-dating/manga_thumbnail-Girls-Who-Behave-Differently-When-Dating-1.jpg",
    "alt_title": "Gadis-Gadis yang Berbeda Sikap Saat Berkencan",
@@ -84060,7 +84458,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "ongoing"
   },
   {
    "slug": "gochuumon-wa-usagi-desu",
@@ -84073,7 +84472,9 @@
     "matched_title": "Gochuumon wa Usagi Desu ka?",
     "url": "https://www.mangaupdates.com/series/kn3r9wv/gochuumon-wa-usagi-desu-ka",
     "type": "Manga",
-    "year": "2011"
+    "year": "2011",
+    "status": "13 Volumes (Ongoing)",
+    "completed": false
    },
    "cover": "https://thumbnail.komiku.org/uploads/manga/gochuumon-wa-usagi-desu-ka/manga_thumbnail-Gochuumon-wa-Usagi-desu-ka-1.jpg",
    "alt_title": "Pesan Kopi dengan Kelinci",
@@ -84110,7 +84511,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "ongoing"
   },
   {
    "slug": "god-eater-spiral-fate",
@@ -84123,7 +84525,9 @@
     "matched_title": "God Eater - The Spiral Fate",
     "url": "https://www.mangaupdates.com/series/6gg180o/god-eater-the-spiral-fate",
     "type": "Manga",
-    "year": "2009"
+    "year": "2009",
+    "status": "2 Volumes (Complete)",
+    "completed": false
    },
    "cover": "https://thumbnail.komiku.org/uploads/manga/god-eater-the-spiral-fate/manga_thumbnail-GOD-EATER-1.jpg",
    "alt_title": "Pewaris Takdir Spiral GOD EATER",
@@ -84149,7 +84553,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "ongoing"
   },
   {
    "slug": "golden-kamuy",
@@ -84162,7 +84567,9 @@
     "matched_title": "Golden Kamuy",
     "url": "https://www.mangaupdates.com/series/2vusaic/golden-kamui",
     "type": "Manga",
-    "year": "2014"
+    "year": "2014",
+    "status": "31 Volumes (Complete)",
+    "completed": true
    },
    "cover": "https://thumbnail.komiku.to/uploads/manga/golden-kamuy/manga_thumbnail-Golden-Kamuy-1.jpg",
    "alt_title": "Emas Kamuy",
@@ -84201,7 +84608,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "completed"
   },
   {
    "slug": "good-night-world",
@@ -84214,7 +84622,9 @@
     "matched_title": "Good Night World",
     "url": "https://www.mangaupdates.com/series/r8onr2s/good-night-world",
     "type": "Manga",
-    "year": "2016"
+    "year": "2016",
+    "status": "5 Volumes (Complete)",
+    "completed": true
    },
    "cover": "https://thumbnail.komiku.to/uploads/manga/good-night-world/manga_thumbnail-Good-Night-World-1.jpg",
    "alt_title": "Selamat Malam Dunia",
@@ -84252,7 +84662,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "completed"
   },
   {
    "slug": "god-war-against-sky",
@@ -84265,7 +84676,9 @@
     "matched_title": "God of War Against the Sky",
     "url": "https://www.mangaupdates.com/series/ebfgrkg/heaven-defying-god-of-war",
     "type": "Manhua",
-    "year": "2020"
+    "year": "2020",
+    "status": "397 Chapters + Prologue (Complete)",
+    "completed": false
    },
    "cover": "https://thumbnail.komiku.org/uploads/manga/god-of-war-against-the-sky/manga_thumbnail-God-Of-War-Against-The-Sky-1.jpg",
    "alt_title": "Dewa Perang Melawan Langit",
@@ -84289,7 +84702,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "ongoing"
   },
   {
    "slug": "gokumane",
@@ -84302,7 +84716,9 @@
     "matched_title": "Gokumane!",
     "url": "https://www.mangaupdates.com/series/eet4lf0/gokumane",
     "type": "Manga",
-    "year": "2021"
+    "year": "2021",
+    "status": "Oneshot (Complete)",
+    "completed": true
    },
    "cover": "https://thumbnail.komiku.to/uploads/manga/gokumane/manga_thumbnail-Gokumane-1.jpg",
    "alt_title": "Gokumane!",
@@ -84324,7 +84740,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "completed"
   },
   {
    "slug": "gohoushi-maid-ga-cup",
@@ -84337,7 +84754,9 @@
     "matched_title": "Gohoushi Maid ga H Cup Nanoni Ecchi ja Nai",
     "url": "https://www.mangaupdates.com/series/qfuav9b/gohoushi-maid-ga-h-cup-nanoni-ecchi-ja-nai",
     "type": "Manga",
-    "year": "2020"
+    "year": "2020",
+    "status": "3 Chapters (Complete)",
+    "completed": true
    },
    "cover": "https://thumbnail.komiku.org/uploads/manga/gohoushi-maid-ga-h-cup-nanoni-ecchi-ja-nai/manga_thumbnail-1.jpg",
    "alt_title": "Pembantu Setia dengan Ukuran H Tapi Bukan Cerita Dewasa",
@@ -84371,7 +84790,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "completed"
   },
   {
    "slug": "goodbye-mr-bunny",
@@ -84384,7 +84804,9 @@
     "matched_title": "Goodbye Mr. Bunny",
     "url": "https://www.mangaupdates.com/series/adhzte0/odoru-keikan",
     "type": "Manga",
-    "year": "1987"
+    "year": "1987",
+    "status": "1 Volume (Complete)",
+    "completed": true
    },
    "cover": "https://thumbnail.komiku.to/uploads/manga/goodbye-mr-bunny/manga_thumbnail-Goodbye-Mr.-Bunny-1.jpg",
    "alt_title": "Selamat Tinggal Tuan Kelinci",
@@ -84408,7 +84830,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "completed"
   },
   {
    "slug": "gosam-mussang",
@@ -84421,7 +84844,9 @@
     "matched_title": "Gosam Mussang",
     "url": "https://www.mangaupdates.com/series/5gjl55e/gosam-mussang",
     "type": "Manhwa",
-    "year": "2019"
+    "year": "2019",
+    "status": "183 Chapters (Complete)",
+    "completed": false
    },
    "cover": "https://thumbnail.komiku.org/uploads/manga/gosam-mussang/manga_thumbnail-1-3.jpg",
    "alt_title": "Gosam Mussang",
@@ -84444,7 +84869,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "ongoing"
   },
   {
    "slug": "hyouka",
@@ -84457,7 +84883,9 @@
     "matched_title": "Hyouka",
     "url": "https://www.mangaupdates.com/series/flz2hth/hyouka",
     "type": "Manga",
-    "year": "2012"
+    "year": "2012",
+    "status": "17 Volumes (Ongoing)",
+    "completed": false
    },
    "cover": "https://thumbnail.komiku.org/uploads/manga/hyouka/manga_thumbnail-Manga-Hyouka.jpg",
    "alt_title": "Hyouka: Misteri yang Terungkap",
@@ -84491,7 +84919,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "ongoing"
   },
   {
    "slug": "graphite",
@@ -84504,7 +84933,9 @@
     "matched_title": "Graphite",
     "url": "https://www.mangaupdates.com/series/fomgl4i/graphite",
     "type": "Manga",
-    "year": ""
+    "year": "",
+    "status": "Oneshot (Complete)",
+    "completed": true
    },
    "cover": "https://thumbnail.komiku.org/uploads/manga/graphite/manga_thumbnail-1-6.jpg",
    "alt_title": "Grafit",
@@ -84527,7 +84958,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "completed"
   },
   {
    "slug": "grashros",
@@ -84540,7 +84972,9 @@
     "matched_title": "Grashros",
     "url": "https://www.mangaupdates.com/series/bkeqi84/grashros",
     "type": "Manga",
-    "year": "2017"
+    "year": "2017",
+    "status": "5 Volumes (Complete)",
+    "completed": true
    },
    "cover": "https://thumbnail.komiku.org/uploads/manga/grashros/manga_thumbnail-1-7.jpg",
    "alt_title": "Rumput Liar",
@@ -84575,7 +85009,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "completed"
   },
   {
    "slug": "grimore-reverse-tensei-kishin",
@@ -84588,7 +85023,9 @@
     "matched_title": "Grimore x Reverse - Tensei Kishin Roumantan",
     "url": "https://www.mangaupdates.com/series/qsi4duc/grimore-x-reverse-tensei-kishin-roumantan",
     "type": "Manga",
-    "year": "2015"
+    "year": "2015",
+    "status": "2 Volumes (Complete)",
+    "completed": false
    },
    "cover": "https://thumbnail.komiku.org/uploads/manga/grimore-x-reverse-tensei-kishin-roumantan/manga_thumbnail-1-8.jpg",
    "alt_title": "Grimore x Reverse – Legenda Kebangkitan Tuhan",
@@ -84626,7 +85063,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "ongoing"
   },
   {
    "slug": "guilty-children",
@@ -84639,7 +85077,9 @@
     "matched_title": "Guilty Children",
     "url": "https://www.mangaupdates.com/series/p0jbpuu/girudore",
     "type": "Manga",
-    "year": "2019"
+    "year": "2019",
+    "status": "3 Volumes (Complete)\n16 Chapters ",
+    "completed": true
    },
    "cover": "https://thumbnail.komiku.org/uploads/manga/guilty-children/manga_thumbnail-1-10.jpg",
    "alt_title": "Anak-Anak Bersalah",
@@ -84667,7 +85107,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "completed"
   },
   {
    "slug": "gunbured-sisters",
@@ -84680,7 +85121,9 @@
     "matched_title": "GUNBURED x SISTERS",
     "url": "https://www.mangaupdates.com/series/nxbtss5/ganbared-sisters",
     "type": "Manga",
-    "year": "2019"
+    "year": "2019",
+    "status": "4 Volumes (Complete)",
+    "completed": true
    },
    "cover": "https://thumbnail.komiku.org/uploads/manga/gunbured-x-sisters/manga_thumbnail-Gunbured-x-Sisters-1.jpg",
    "alt_title": "Gunbured x Saudari Kembar",
@@ -84717,7 +85160,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "completed"
   },
   {
    "slug": "gyakkou-shita-akuyaku-reijou",
@@ -84730,7 +85174,9 @@
     "matched_title": "Gyakkou Shita Akuyaku Reijou wa, Naze ka Maryoku wo Ushinattanode Shinsou no Reijou ni Narimasu",
     "url": "https://www.mangaupdates.com/series/u2ydp0a/gyakkou-shita-akuyaku-reijou-wa-naze-ka-maryoku-wo-ushinattanode-shinsou-no-reijou-ni-narimasu",
     "type": "Manga",
-    "year": "2021"
+    "year": "2021",
+    "status": "5 Volumes (Ongoing)",
+    "completed": false
    },
    "cover": "https://thumbnail.komiku.to/uploads/manga/gyakkou-shita-akuyaku-reijou-wa-naze-ka-maryoku-wo-ushinattanode-shinsou-no-reijou-ni-narimasu/manga_thumbnail-1-11.jpg",
    "alt_title": "Kenapa Akuyaku Reijou yang Terbalik Itu Kehilangan Kekuatannya dan Menjadi Reijou Sejati",
@@ -84765,7 +85211,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "ongoing"
   },
   {
    "slug": "super-devouring-system",
@@ -84778,7 +85225,9 @@
     "matched_title": "Super Devouring System",
     "url": "https://www.mangaupdates.com/series/0lzk2kk/ultimate-devouring-system",
     "type": "Manhua",
-    "year": "2022"
+    "year": "2022",
+    "status": "45 Chapters (Hiatus/Dropped)\n\nS1: 45 Chapters (Complete)  \nS2: TBA",
+    "completed": false
    },
    "cover": "https://thumbnail.komiku.org/uploads/manga/super-devouring-system/manga_thumbnail-Manhua-Super-Devouring-System.jpg",
    "alt_title": "Sistem Pemangsaan Super",
@@ -84808,7 +85257,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "ongoing"
   },
   {
    "slug": "gyaru-couple-no-nichijou",
@@ -84821,7 +85271,9 @@
     "matched_title": "Gyaru Couple no Nichijou. Hiru Yasumi Hen.",
     "url": "https://www.mangaupdates.com/series/q9raq4c/gyaru-couple-no-nichijou-hiru-yasumi-hen",
     "type": "Manga",
-    "year": "2020"
+    "year": "2020",
+    "status": "Oneshot (Complete)",
+    "completed": true
    },
    "cover": "https://thumbnail.komiku.to/uploads/manga/gyaru-couple-no-nichijou-hiru-yasumi-hen/manga_thumbnail-1-13.jpg",
    "alt_title": "Kehidupan Sehari-hari Pasangan Gyaru Saat Istirahat Siang",
@@ -84844,7 +85296,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "completed"
   },
   {
    "slug": "gyaru-ojou-sama-no",
@@ -84857,7 +85310,9 @@
     "matched_title": "Gyaru to Ojou-sama no Himitsu Tokkun.",
     "url": "https://www.mangaupdates.com/series/5sz1fuc/gyaru-to-ojou-sama-no-himitsu-tokkun",
     "type": "Manga",
-    "year": "2020"
+    "year": "2020",
+    "status": "Oneshot (Complete)",
+    "completed": true
    },
    "cover": "https://thumbnail.komiku.to/uploads/manga/gyaru-to-ojou-sama-no-himitsu-tokkun/manga_thumbnail-1-14.jpg",
    "alt_title": "Rahasia Pelatihan Keras Gadis Gyaru dan Putri Bangsawan",
@@ -84880,7 +85335,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "completed"
   },
   {
    "slug": "exterminator",
@@ -84893,7 +85349,9 @@
     "matched_title": "Exterminator",
     "url": "https://www.mangaupdates.com/series/31dxlkk/exterminator",
     "type": "Manga",
-    "year": "2017"
+    "year": "2017",
+    "status": "5 Volumes (Cancelled)",
+    "completed": true
    },
    "cover": "https://thumbnail.komiku.to/uploads/manga/exterminator/manga_thumbnail-Manga-Exterminator.jpg",
    "alt_title": "Pembasmi",
@@ -84931,7 +85389,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "completed"
   },
   {
    "slug": "got-lucky-pulled-10th",
@@ -84944,7 +85403,9 @@
     "matched_title": "I Got Lucky and Pulled a 10th Rank Summon",
     "url": "https://www.mangaupdates.com/series/75difrw/the-10-star-player-s-lucky-draw",
     "type": "Manhwa",
-    "year": "2022"
+    "year": "2022",
+    "status": "121 Chapters (Ongoing)\n\nS1: 42 Chapters (1\\~42)  \nS2: 40 Chapters (43\\~82)  \nS3: 39 Chapters (83\\~)",
+    "completed": false
    },
    "cover": "https://thumbnail.komiku.org/uploads/manga/i-got-lucky-and-pulled-a-10th-rank-summon/manga_thumbnail-Manhwa-I-Got-Lucky-And-Pulled-A-10th-Rank-Summon.jpg",
    "alt_title": "Aku Beruntung dan Mendapat Panggilan Peringkat Kesepuluh",
@@ -84978,7 +85439,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "ongoing"
   },
   {
    "slug": "gyaru-plain-girl-hand",
@@ -84991,7 +85453,9 @@
     "matched_title": "Gyaru, Plain Girl and Hand/Lip Cream",
     "url": "https://www.mangaupdates.com/series/tagfewl/gyaru-plain-girl-and-hand-lip-cream",
     "type": "Manga",
-    "year": "2021"
+    "year": "2021",
+    "status": "Oneshot (Complete)",
+    "completed": true
    },
    "cover": "https://thumbnail.komiku.to/uploads/manga/gyaru-plain-girl-and-hand-lip-cream/manga_thumbnail-1-15.jpg",
    "alt_title": "Gyaru, Gadis Biasa dan Krim Tangan/Lip Balm",
@@ -85015,7 +85479,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "completed"
   },
   {
    "slug": "hai-shinigami-fushi-no",
@@ -85028,7 +85493,9 @@
     "matched_title": "Hai Shinigami to Fushi no Neko",
     "url": "https://www.mangaupdates.com/series/k1gmpre/hai-shinigami-to-fushi-no-neko",
     "type": "Manga",
-    "year": "2022"
+    "year": "2022",
+    "status": "2 Volumes (Complete)",
+    "completed": true
    },
    "cover": "https://thumbnail.komiku.org/uploads/manga/hai-shinigami-to-fushi-no-neko/manga_thumbnail-1-3.png",
    "alt_title": "Hai Dewa Maut dan Kucing Abadi",
@@ -85053,7 +85520,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "completed"
   },
   {
    "slug": "haikei-hannibal",
@@ -85066,7 +85534,9 @@
     "matched_title": "Haikei, Hannibal",
     "url": "https://www.mangaupdates.com/series/6g8x5en/dear-sir-hannibal",
     "type": "Manga",
-    "year": "2016"
+    "year": "2016",
+    "status": "Oneshot (Complete)",
+    "completed": true
    },
    "cover": "https://thumbnail.komiku.org/uploads/manga/haikei-hannibal/manga_thumbnail-1-16.jpg",
    "alt_title": "Surat untuk Hannibal",
@@ -85092,7 +85562,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "completed"
   },
   {
    "slug": "hair-pulled-back-over",
@@ -85105,7 +85576,9 @@
     "matched_title": "Hair Pulled Back Over One Ear",
     "url": "https://www.mangaupdates.com/series/we1fax6/hair-pulled-back-over-one-ear",
     "type": "Manga",
-    "year": "2020"
+    "year": "2020",
+    "status": "Oneshot (Complete)",
+    "completed": true
    },
    "cover": "https://thumbnail.komiku.org/uploads/manga/hair-pulled-back-over-one-ear/manga_thumbnail-1-17.jpg",
    "alt_title": "Rambut Disematkan di Belakang Satu Telinga",
@@ -85129,7 +85602,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "completed"
   },
   {
    "slug": "hajimari-no-niina",
@@ -85142,7 +85616,9 @@
     "matched_title": "Hajimari no Niina",
     "url": "https://www.mangaupdates.com/series/qtantqs/hajimari-no-niina",
     "type": "Manga",
-    "year": "2010"
+    "year": "2010",
+    "status": "4 Volumes (Complete)",
+    "completed": true
    },
    "cover": "https://thumbnail.komiku.org/uploads/manga/hajimari-no-niina/manga_thumbnail-1-18.jpg",
    "alt_title": "Awal Mula Niina",
@@ -85173,7 +85649,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "completed"
   },
   {
    "slug": "hajimete-kisu-shita-toki",
@@ -85186,7 +85663,9 @@
     "matched_title": "Hajimete Kisu Shita Toki no Onnanoko Futari no Hannou.",
     "url": "https://www.mangaupdates.com/series/wmunrqh/hajimete-kisu-shita-toki-no-onnanoko-futari-no-hannou",
     "type": "Manga",
-    "year": "2020"
+    "year": "2020",
+    "status": "Oneshot (Complete)",
+    "completed": true
    },
    "cover": "https://thumbnail.komiku.org/uploads/manga/hajimete-kisu-shita-toki-no-onnanoko-futari-no-hannou/manga_thumbnail-1-19.jpg",
    "alt_title": "Saat Pertama Kali Mencium Dua Gadis dengan Reaksi Berbeda",
@@ -85210,7 +85689,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "completed"
   },
   {
    "slug": "hajimete-no-suwa-san",
@@ -85223,7 +85703,9 @@
     "matched_title": "Hajimete no Suwa-san",
     "url": "https://www.mangaupdates.com/series/oyvtnyf/hajimete-no-suwa-san",
     "type": "Manga",
-    "year": "2020"
+    "year": "2020",
+    "status": "3 Volumes (Complete)",
+    "completed": true
    },
    "cover": "https://thumbnail.komiku.org/uploads/manga/hajimete-no-suwa-san/manga_thumbnail-1-20.jpg",
    "alt_title": "Pertama Kali dengan Suwa-san",
@@ -85258,7 +85740,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "completed"
   },
   {
    "slug": "hakarazumo-koi",
@@ -85271,7 +85754,9 @@
     "matched_title": "Hakarazumo Koi",
     "url": "https://www.mangaupdates.com/series/k8jg61s/hakarazumo-koi",
     "type": "Manga",
-    "year": "2021"
+    "year": "2021",
+    "status": "Oneshot (Complete)",
+    "completed": true
    },
    "cover": "https://thumbnail.komiku.org/uploads/manga/hakarazumo-koi/manga_thumbnail-1-21.jpg",
    "alt_title": "Hakarazumo Cinta",
@@ -85294,7 +85779,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "completed"
   },
   {
    "slug": "hakoniwa-no-soleil",
@@ -85307,7 +85793,9 @@
     "matched_title": "Hakoniwa no Soleil",
     "url": "https://www.mangaupdates.com/series/8ophhmt/hakoniwa-no-soleil",
     "type": "Manga",
-    "year": "2016"
+    "year": "2016",
+    "status": "4 Volumes (Complete)",
+    "completed": true
    },
    "cover": "https://thumbnail.komiku.org/uploads/manga/hakoniwa-no-soleil/manga_thumbnail-1-22.jpg",
    "alt_title": "Taman Matahari Kecil",
@@ -85343,7 +85831,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "completed"
   },
   {
    "slug": "hakurai-no-kishi",
@@ -85356,7 +85845,9 @@
     "matched_title": "Hakurai no Kishi",
     "url": "https://www.mangaupdates.com/series/89nmrv6/hakurai-no-kishi",
     "type": "Manga",
-    "year": "2019"
+    "year": "2019",
+    "status": "5 Volumes (Complete)",
+    "completed": false
    },
    "cover": "https://thumbnail.komiku.org/uploads/manga/hakurai-no-kishi/manga_thumbnail-1-24.jpg",
    "alt_title": "Ksatria Hakurai",
@@ -85381,7 +85872,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "ongoing"
   },
   {
    "slug": "hakumei-mikochi",
@@ -85394,7 +85886,9 @@
     "matched_title": "Hakumei to Mikochi",
     "url": "https://www.mangaupdates.com/series/zg8r2qt/hakumei-to-mikochi",
     "type": "Manga",
-    "year": "2011"
+    "year": "2011",
+    "status": "14 Volumes (Ongoing)",
+    "completed": false
    },
    "cover": "https://thumbnail.komiku.org/uploads/manga/hakumei-to-mikochi/manga_thumbnail-1-23.jpg",
    "alt_title": "Hakumei dan Mikochi",
@@ -85428,7 +85922,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "ongoing"
   },
   {
    "slug": "tsureneko-maruru-hachi",
@@ -85441,7 +85936,9 @@
     "matched_title": "Tsure-neko Maruru to Hachi",
     "url": "https://www.mangaupdates.com/series/b46o1zk/tsureneko-maruru-to-hachi",
     "type": "Manga",
-    "year": "2021"
+    "year": "2021",
+    "status": "6 Volumes (Hiatus)",
+    "completed": false
    },
    "cover": "https://thumbnail.komiku.to/uploads/manga/tsureneko-maruru-to-hachi/manga_thumbnail-Manga-Tsureneko-Maruru-to-Hachi.jpg",
    "alt_title": "Tsureneko: Maruru dan Hachi",
@@ -85469,7 +85966,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "ongoing"
   },
   {
    "slug": "halal-food-little-brother",
@@ -85482,7 +85980,9 @@
     "matched_title": "Halal Food with Me and My Little Brother",
     "url": "https://www.mangaupdates.com/series/3szbzip/boku-to-otouto-no-halal-gohan",
     "type": "Manga",
-    "year": "2019"
+    "year": "2019",
+    "status": "1 Volume (Complete)",
+    "completed": false
    },
    "cover": "https://thumbnail.komiku.org/uploads/manga/halal-food-with-me-and-my-little-brother/manga_thumbnail-1-25.jpg",
    "alt_title": "Makanan Halal Bersama Aku dan Adik Kecilku",
@@ -85516,7 +86016,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "ongoing"
   },
   {
    "slug": "half-succubus-wo-hirotta",
@@ -85529,7 +86030,9 @@
     "matched_title": "Half Succubus wo Hirotta",
     "url": "https://www.mangaupdates.com/series/1oxg27g/half-succubus-wo-hirotta",
     "type": "Manga",
-    "year": "2022"
+    "year": "2022",
+    "status": "2 Volume (Ongoing)  \n349 Chapters + Extras (Ongoing)",
+    "completed": false
    },
    "cover": "https://thumbnail.komiku.org/uploads/manga/half-succubus-wo-hirotta/manga_thumbnail-1-26.jpg",
    "alt_title": "Setengah Succubus yang Aku Temukan",
@@ -85563,7 +86066,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "ongoing"
   },
   {
    "slug": "ginka-gluna",
@@ -85576,7 +86080,9 @@
     "matched_title": "Ginka to Gluna",
     "url": "https://www.mangaupdates.com/series/p8h75cr/ginka-to-gluna",
     "type": "Manga",
-    "year": "2022"
+    "year": "2022",
+    "status": "4 Volumes (Complete)",
+    "completed": true
    },
    "cover": "https://thumbnail.komiku.to/uploads/manga/ginka-to-gluna/manga_thumbnail-Manga-Ginka-to-Gluna.jpg",
    "alt_title": "Ginka dan Gluna",
@@ -85614,7 +86120,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "completed"
   },
   {
    "slug": "hamefura-arte",
@@ -85627,7 +86134,9 @@
     "matched_title": "Hamefura x Arte",
     "url": "https://www.mangaupdates.com/series/7myvx89/hamefura-x-arte",
     "type": "Manga",
-    "year": "2020"
+    "year": "2020",
+    "status": "6 Chapters (Complete)",
+    "completed": true
    },
    "cover": "https://thumbnail.komiku.org/uploads/manga/hamefura-x-arte/manga_thumbnail-1-27.jpg",
    "alt_title": "Hamefura x Arte",
@@ -85664,7 +86173,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "completed"
   },
   {
    "slug": "hametsu-no-kanojo",
@@ -85677,7 +86187,9 @@
     "matched_title": "Hametsu no Kanojo",
     "url": "https://www.mangaupdates.com/series/8mmlh06/hametsu-no-kanojo",
     "type": "Manga",
-    "year": "2021"
+    "year": "2021",
+    "status": "3 Volumes (Complete)",
+    "completed": false
    },
    "cover": "https://thumbnail.komiku.org/uploads/manga/hametsu-no-kanojo/manga_thumbnail-1-28.jpg",
    "alt_title": "Pacar yang Segera Hancur",
@@ -85708,7 +86220,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "ongoing"
   },
   {
    "slug": "hana-alice-satsujin-jiken",
@@ -85721,7 +86234,9 @@
     "matched_title": "Hana to Alice Satsujin Jiken",
     "url": "https://www.mangaupdates.com/series/cpvf73d/hana-to-alice-satsujin-jiken",
     "type": "Manga",
-    "year": "2015"
+    "year": "2015",
+    "status": "1 Volume (Complete)",
+    "completed": true
    },
    "cover": "https://thumbnail.komiku.to/uploads/manga/hana-to-alice-satsujin-jiken/manga_thumbnail-1-29.jpg",
    "alt_title": "Hana dan Alice: Kasus Pembunuhan",
@@ -85757,7 +86272,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "completed"
   },
   {
    "slug": "hamster",
@@ -85770,7 +86286,9 @@
     "matched_title": "Hamster",
     "url": "https://www.mangaupdates.com/series/2w157cr/hamster",
     "type": "Manhua",
-    "year": "2020"
+    "year": "2020",
+    "status": "",
+    "completed": false
    },
    "cover": "https://thumbnail.komiku.org/uploads/manga/hamster/manga_thumbnail-1-30.jpg",
    "alt_title": "Hamster",
@@ -85803,7 +86321,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "ongoing"
   },
   {
    "slug": "lone-sss-class-summoner",
@@ -85816,7 +86335,9 @@
     "matched_title": "The Lone SSS-Class Summoner",
     "url": "https://www.mangaupdates.com/series/r8v9ptw/the-ultimate-summoner",
     "type": "Manhua",
-    "year": "2022"
+    "year": "2022",
+    "status": "214 Chapters (Ongoing)",
+    "completed": false
    },
    "cover": "https://thumbnail.komiku.org/uploads/manga/the-lone-sss-class-summoner/manga_thumbnail-1.png",
    "alt_title": "Pemanggil Tunggal Kelas SSS",
@@ -85852,7 +86373,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "ongoing"
   },
   {
    "slug": "hankou-dekinai-ibara-chan",
@@ -85865,7 +86387,9 @@
     "matched_title": "Hankou dekinai! Ibara-chan",
     "url": "https://www.mangaupdates.com/series/o01j2ii/hankou-dekinai-ibara-chan",
     "type": "Manga",
-    "year": "2020"
+    "year": "2020",
+    "status": "Oneshot (Complete)  \n3 Volume (Complete)",
+    "completed": false
    },
    "cover": "https://thumbnail.komiku.org/uploads/manga/hankou-dekinai-ibara-chan/manga_thumbnail-1-1.jpg",
    "alt_title": "Ibara-chan yang Tidak Bisa Berbohong",
@@ -85893,7 +86417,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "ongoing"
   },
   {
    "slug": "hantsu-trash",
@@ -85906,7 +86431,9 @@
     "matched_title": "Hantsu x Trash",
     "url": "https://www.mangaupdates.com/series/ifqbtsv/hantsu-x-trash",
     "type": "Manga",
-    "year": "2012"
+    "year": "2012",
+    "status": "18 Volumes (Complete)",
+    "completed": true
    },
    "cover": "https://thumbnail.komiku.org/uploads/manga/hantsu-x-trash/manga_thumbnail-1-2.jpg",
    "alt_title": "Hantsu x Sampah",
@@ -85945,7 +86472,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "completed"
   },
   {
    "slug": "happiness",
@@ -85958,7 +86486,9 @@
     "matched_title": "Happiness",
     "url": "https://www.mangaupdates.com/series/0rpkjdm/happiness",
     "type": "Manga",
-    "year": "1998"
+    "year": "1998",
+    "status": "1 Volume (Complete)",
+    "completed": false
    },
    "cover": "https://thumbnail.komiku.org/uploads/manga/happiness/manga_thumbnail-1-3.jpg",
    "alt_title": "Kebahagiaan",
@@ -85996,7 +86526,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "ongoing"
   },
   {
    "slug": "hard-boiled-cop-dolphin",
@@ -86009,7 +86540,9 @@
     "matched_title": "Hard-Boiled Cop and Dolphin",
     "url": "https://www.mangaupdates.com/series/f1dlpgm/shakunetsu-no-niraikanai",
     "type": "Manga",
-    "year": "2020"
+    "year": "2020",
+    "status": "5 Volumes (Complete)",
+    "completed": true
    },
    "cover": "https://thumbnail.komiku.org/uploads/manga/hard-boiled-cop-and-dolphin/manga_thumbnail-1-4.jpg",
    "alt_title": "Polisi Keras dan Lumba-Lumba",
@@ -86043,7 +86576,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "completed"
   },
   {
    "slug": "happy-moment",
@@ -86056,7 +86590,9 @@
     "matched_title": "Happy Moment",
     "url": "https://www.mangaupdates.com/series/n8lndpg/happy-moment",
     "type": "Manga",
-    "year": "2017"
+    "year": "2017",
+    "status": "2 Chapters (Complete)",
+    "completed": false
    },
    "cover": "https://thumbnail.komiku.org/uploads/manga/happy-moment/manga_thumbnail-1-5.jpg",
    "alt_title": "Momen Bahagia",
@@ -86081,7 +86617,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "ongoing"
   },
   {
    "slug": "harem-manga-no-shujinkou",
@@ -86094,7 +86631,9 @@
     "matched_title": "Harem Manga no Shujinkou da ga Gei na Node Mainichi ga Tsurai",
     "url": "https://www.mangaupdates.com/series/3os2x87/harem-manga-no-shujinkou-da-ga-gei-na-node-mainichi-ga-tsurai",
     "type": "Manga",
-    "year": "2015"
+    "year": "2015",
+    "status": "Oneshot (Complete)",
+    "completed": true
    },
    "cover": "https://thumbnail.komiku.org/uploads/manga/harem-manga-no-shujinkou-da-ga-gei-na-node-mainichi-ga-tsurai/manga_thumbnail-1-7.jpg",
    "alt_title": "Aku Protagonis Harem Tapi Gay Jadi Setiap Hari Berat",
@@ -86120,7 +86659,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "completed"
   },
   {
    "slug": "haru-returns",
@@ -86133,7 +86673,9 @@
     "matched_title": "Haru Returns",
     "url": "https://www.mangaupdates.com/series/80j5zev/haru-returns",
     "type": "Manga",
-    "year": "2019"
+    "year": "2019",
+    "status": "Oneshot (Complete)",
+    "completed": true
    },
    "cover": "https://thumbnail.komiku.org/uploads/manga/haru-returns/manga_thumbnail-1-2.png",
    "alt_title": "Kembalinya Haru",
@@ -86158,7 +86700,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "completed"
   },
   {
    "slug": "hard-carry-supporter",
@@ -86171,7 +86714,9 @@
     "matched_title": "Hard Carry Supporter",
     "url": "https://www.mangaupdates.com/series/7qxsl80/star-player-supporter",
     "type": "Manhwa",
-    "year": "2023"
+    "year": "2023",
+    "status": "85 Chapters (Complete - Axed)\n\nS1: 50 Chapters (1-50)   \nS2: 35 Chapters (51-85)",
+    "completed": true
    },
    "cover": "https://thumbnail.komiku.org/uploads/manga/hard-carry-supporter/manga_thumbnail-1-8.jpg",
    "alt_title": "Pendukung Pemegang Peran Utama",
@@ -86206,7 +86751,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "completed"
   },
   {
    "slug": "hayaku-shitai-futari",
@@ -86219,7 +86765,9 @@
     "matched_title": "Hayaku Shitai Futari",
     "url": "https://www.mangaupdates.com/series/umes627/hayaku-shitai-futari",
     "type": "Manga",
-    "year": "2020"
+    "year": "2020",
+    "status": "9 Volumes (Complete)",
+    "completed": true
    },
    "cover": "https://thumbnail.komiku.org/uploads/manga/hayaku-shitai-futari/manga_thumbnail-1-10.jpg",
    "alt_title": "Dua Orang yang Ingin Cepat Dewasa",
@@ -86254,7 +86802,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "completed"
   },
   {
    "slug": "hazure-akamadoushi-ha-kenjyatime",
@@ -86267,7 +86816,9 @@
     "matched_title": "Hazure Akamadoushi ha Kenjyatime ni Musou suru",
     "url": "https://www.mangaupdates.com/series/2uko48u/hazure-akamadoushi-wa-kenja-time-ni-musou-suru",
     "type": "Manga",
-    "year": "2020"
+    "year": "2020",
+    "status": "5 Volumes (Complete)",
+    "completed": true
    },
    "cover": "https://thumbnail.komiku.org/uploads/manga/hazure-akamadoushi-ha-kenjyatime-ni-musou-suru/manga_thumbnail-1-13.jpg",
    "alt_title": "Pahlawan Terbuang Akamadoushi Berkuasa Saat Waktu Kebijaksanaan",
@@ -86307,7 +86858,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "completed"
   },
   {
    "slug": "head-over-heels",
@@ -86320,7 +86872,9 @@
     "matched_title": "Head Over Heels",
     "url": "https://www.mangaupdates.com/series/9nhucmu/amai-himitsu-wa-koi-no-hajimari",
     "type": "Manga",
-    "year": "2011"
+    "year": "2011",
+    "status": "1 Volume (Complete)",
+    "completed": false
    },
    "cover": "https://thumbnail.komiku.org/uploads/manga/head-over-heels/manga_thumbnail-1-17.jpg",
    "alt_title": "Kepikiran Kamu Terus",
@@ -86355,7 +86909,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "ongoing"
   },
   {
    "slug": "hell-58",
@@ -86368,7 +86923,9 @@
     "matched_title": "Hell 58",
     "url": "https://www.mangaupdates.com/series/mtqrrgk/hell-58",
     "type": "Manhwa",
-    "year": "2018"
+    "year": "2018",
+    "status": "220 Chapters (Complete )",
+    "completed": false
    },
    "cover": "https://thumbnail.komiku.org/uploads/manga/hell-58/manga_thumbnail-1-18.jpg",
    "alt_title": "Neraka 58",
@@ -86403,7 +86960,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "ongoing"
   },
   {
    "slug": "henkoi",
@@ -86416,7 +86974,9 @@
     "matched_title": "Henkoi!",
     "url": "https://www.mangaupdates.com/series/0frr62r/henkoi",
     "type": "Manga",
-    "year": "2007"
+    "year": "2007",
+    "status": "1 Volume (Complete)",
+    "completed": true
    },
    "cover": "https://thumbnail.komiku.org/uploads/manga/henkoi/manga_thumbnail-1-19.jpg",
    "alt_title": "Henkoi! Cinta Sejati di Masa SMA",
@@ -86453,7 +87013,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "completed"
   },
   {
    "slug": "hentai",
@@ -86466,7 +87027,9 @@
     "matched_title": "HENTAI",
     "url": "https://www.mangaupdates.com/series/4skasmd/hentai",
     "type": "Manga",
-    "year": "2017"
+    "year": "2017",
+    "status": "2 Volumes (Complete)",
+    "completed": true
    },
    "cover": "https://thumbnail.komiku.org/uploads/manga/hentai/manga_thumbnail-1-20.jpg",
    "alt_title": "Petualangan Cinta Terlarang",
@@ -86498,7 +87061,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "completed"
   },
   {
    "slug": "hentai-elf-majime-orc",
@@ -86511,7 +87075,9 @@
     "matched_title": "Hentai Elf to Majime Orc",
     "url": "https://www.mangaupdates.com/series/xwzkqjw/hentai-elf-to-majime-orc",
     "type": "Manga",
-    "year": "2016"
+    "year": "2016",
+    "status": "1 Volume (Complete)  \n5 Doujinshi Volumes (Complete)",
+    "completed": true
    },
    "cover": "https://thumbnail.komiku.org/uploads/manga/hentai-elf-to-majime-orc/manga_thumbnail-1-21.jpg",
    "alt_title": "Elf Hentai dan Orc Serius",
@@ -86547,7 +87113,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "completed"
   },
   {
    "slug": "hikaru-no-go",
@@ -86560,7 +87127,9 @@
     "matched_title": "Hikaru no Go",
     "url": "https://www.mangaupdates.com/series/t0nv1v8/hikaru-no-go",
     "type": "Manga",
-    "year": "1998"
+    "year": "1998",
+    "status": "23 Volumes (Complete)  \n20 Volumes (Kanzenban, 2009)  \n12 Volumes (Bunkoban, 2012)  \n12 Volumes (Combini-ban, 2010)",
+    "completed": true
    },
    "cover": "https://thumbnail.komiku.org/uploads/manga/hikaru-no-go/manga_thumbnail-1-22.jpg",
    "alt_title": "Hikaru dan Permainan Go",
@@ -86597,7 +87166,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "completed"
   },
   {
    "slug": "hero-san-former-general",
@@ -86610,7 +87180,9 @@
     "matched_title": "Hero-san and Former General-san",
     "url": "https://www.mangaupdates.com/series/klm5yrq/hero-san-and-former-female-general-san",
     "type": "Manga",
-    "year": "2018"
+    "year": "2018",
+    "status": "5 Volumes (Complete)",
+    "completed": true
    },
    "cover": "https://thumbnail.komiku.org/uploads/manga/hero-san-and-former-general-san/manga_thumbnail-1-23.jpg",
    "alt_title": "Pahlawan dan Mantan Jenderal",
@@ -86643,7 +87215,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "completed"
   },
   {
    "slug": "hikaeme-ni-itte-mo",
@@ -86656,7 +87229,9 @@
     "matched_title": "Hikaeme ni Itte mo, Kore wa Ai",
     "url": "https://www.mangaupdates.com/series/6qty00e/hikaeme-ni-itte-mo-kore-wa-ai",
     "type": "Manga",
-    "year": "2021"
+    "year": "2021",
+    "status": "10 Volumes (Ongoing)",
+    "completed": false
    },
    "cover": "https://thumbnail.komiku.to/uploads/manga/hikaeme-ni-itte-mo-kore-wa-ai/manga_thumbnail-1-25.jpg",
    "alt_title": "Meski Pelan Tapi Ini Cinta",
@@ -86691,7 +87266,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "ongoing"
   },
   {
    "slug": "hime-kishi-wa-barbaroi-2",
@@ -86704,7 +87280,9 @@
     "matched_title": "Hime Kishi wa Barbaroi no Yome",
     "url": "https://www.mangaupdates.com/series/v9ix5tf/hime-kishi-wa-barbaroi-no-yome",
     "type": "Manga",
-    "year": "2021"
+    "year": "2021",
+    "status": "12 Volumes (Ongoing)",
+    "completed": false
    },
    "cover": "https://thumbnail.komiku.to/uploads/manga/hime-kishi-wa-barbaroi-no-yome/manga_thumbnail-1-26.jpg",
    "alt_title": "Kesatria Putri Menikah dengan Barbar",
@@ -86741,7 +87319,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "ongoing"
   },
   {
    "slug": "hey-cheat-code-management",
@@ -86754,7 +87333,9 @@
     "matched_title": "Hey, the Cheat Code Management Skill Which Was Thought to Be Useless Is Too Monstrous",
     "url": "https://www.mangaupdates.com/series/8ddzr7s/oi-hazure-skill-da-to-omowareteita-cheat-code-sousa-ga-bakemono-sugirun-da-ga",
     "type": "Manga",
-    "year": "2022"
+    "year": "2022",
+    "status": "7 Volumes (Ongoing)",
+    "completed": false
    },
    "cover": "https://thumbnail.komiku.to/uploads/manga/hey-the-cheat-code-management-skill-which-was-thought-to-be-useless-is-too-monstrous/manga_thumbnail-1-27.jpg",
    "alt_title": "Hey Kode Cheat Manajemen Skill yang Dulu Dianggap Tidak Berguna Ternyata Terlalu Dahsyat",
@@ -86792,7 +87373,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "ongoing"
   },
   {
    "slug": "higan-no-hibana-san",
@@ -86805,7 +87387,9 @@
     "matched_title": "Higan no Hibana-san",
     "url": "https://www.mangaupdates.com/series/sb0lfoh/higan-no-hibana-san",
     "type": "Manga",
-    "year": "2022"
+    "year": "2022",
+    "status": null,
+    "completed": false
    },
    "cover": "https://thumbnail.komiku.org/uploads/manga/higan-no-hibana-san/manga_thumbnail-1-28.jpg",
    "alt_title": "Hibana Musim Gugur",
@@ -86842,7 +87426,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "ongoing"
   },
   {
    "slug": "high-spec-lovers",
@@ -86855,7 +87440,9 @@
     "matched_title": "High Spec Lovers",
     "url": "https://www.mangaupdates.com/series/nifsr1m/high-spec-lovers",
     "type": "Manga",
-    "year": "2013"
+    "year": "2013",
+    "status": "Oneshot (Complete)",
+    "completed": true
    },
    "cover": "https://thumbnail.komiku.to/uploads/manga/high-spec-lovers/manga_thumbnail-1-29.jpg",
    "alt_title": "Pecinta Spesifikasi Tinggi",
@@ -86881,7 +87468,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "completed"
   },
   {
    "slug": "hiiragi-sensei-wa-kyoushi",
@@ -86894,7 +87482,9 @@
     "matched_title": "Hiiragi-sensei wa Kyoushi Shikkaku!?",
     "url": "https://www.mangaupdates.com/series/7qtriso/hiiragi-sensei-wa-kyoushi-shikkaku",
     "type": "Manga",
-    "year": "2020"
+    "year": "2020",
+    "status": "Oneshot (Complete)",
+    "completed": true
    },
    "cover": "https://thumbnail.komiku.org/uploads/manga/hiiragi-sensei-wa-kyoushi-shikkaku/manga_thumbnail-1-30.jpg",
    "alt_title": "Guru Hiiragi yang Gagal Menjadi Pengajar",
@@ -86925,7 +87515,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "completed"
   },
   {
    "slug": "himenospia",
@@ -86938,7 +87529,9 @@
     "matched_title": "Himenospia",
     "url": "https://www.mangaupdates.com/series/l23taf5/himenospia",
     "type": "Manga",
-    "year": "2017"
+    "year": "2017",
+    "status": "8 Volumes (Complete)",
+    "completed": true
    },
    "cover": "https://thumbnail.komiku.org/uploads/manga/himenospia/manga_thumbnail-1-33.jpg",
    "alt_title": "Himenospia",
@@ -86977,7 +87570,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "completed"
   },
   {
    "slug": "himitsu-no-reptiles",
@@ -86990,7 +87584,9 @@
     "matched_title": "Himitsu no Reptiles",
     "url": "https://www.mangaupdates.com/series/scxgprc/himitsu-no-reptiles",
     "type": "Manga",
-    "year": "2016"
+    "year": "2016",
+    "status": "14 Volumes (Complete)",
+    "completed": true
    },
    "cover": "https://thumbnail.komiku.to/uploads/manga/himitsu-no-reptiles/manga_thumbnail-1-35.jpg",
    "alt_title": "Rahasia Reptil",
@@ -87016,7 +87612,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "completed"
   },
   {
    "slug": "himegami-no-miko",
@@ -87029,7 +87626,9 @@
     "matched_title": "Himegami no Miko",
     "url": "https://www.mangaupdates.com/series/h19itum/himegami-no-miko",
     "type": "Manga",
-    "year": "2020"
+    "year": "2020",
+    "status": "3 Volumes (Complete)",
+    "completed": true
    },
    "cover": "https://thumbnail.komiku.org/uploads/manga/himegami-no-miko/manga_thumbnail-1-37.jpg",
    "alt_title": "Pendeta Wanita Dewi Hime",
@@ -87067,7 +87666,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "completed"
   },
   {
    "slug": "hinomoto-san-chi-no",
@@ -87080,7 +87680,9 @@
     "matched_title": "Hinomoto-san Chi no 3-shimai",
     "url": "https://www.mangaupdates.com/series/mf5el2g/hinomoto-san-chi-no-3-shimai",
     "type": "Manga",
-    "year": "2016"
+    "year": "2016",
+    "status": "3 Volumes (Complete)",
+    "completed": false
    },
    "cover": "https://thumbnail.komiku.to/uploads/manga/hinomoto-san-chi-no-3-shimai/manga_thumbnail-1-38.jpg",
    "alt_title": "Tiga Saudari dari Keluarga Hinomoto",
@@ -87117,7 +87719,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "ongoing"
   },
   {
    "slug": "hiota-no-kanojo-ga",
@@ -87130,7 +87733,9 @@
     "matched_title": "Hiota no Kanojo ga Ore no Motteru Eroge ni Kyoumi Shinshin Nanda ga......",
     "url": "https://www.mangaupdates.com/series/78tqgr9/hiota-no-kanojo-ga-ore-no-motteru-eroge-ni-kyoumi-shinshin-nanda-ga",
     "type": "Manga",
-    "year": "2016"
+    "year": "2016",
+    "status": "6 Volumes (Complete)",
+    "completed": true
    },
    "cover": "https://thumbnail.komiku.org/uploads/manga/hiota-no-kanojo-ga-ore-no-motteru-eroge-ni-kyoumi-shinshin-nanda-ga/manga_thumbnail-1-40.jpg",
    "alt_title": "Pacarku Tiba-tiba Jadi Penasaran Sama Game Dewasa yang Kumainkan",
@@ -87167,7 +87772,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "completed"
   },
   {
    "slug": "hinowa-ga-crush",
@@ -87180,7 +87786,9 @@
     "matched_title": "Hinowa ga CRUSH!",
     "url": "https://www.mangaupdates.com/series/pmauyoq/hinowa-ga-yuku",
     "type": "Manga",
-    "year": "2017"
+    "year": "2017",
+    "status": "8 Volumes (Complete)",
+    "completed": true
    },
    "cover": "https://thumbnail.komiku.org/uploads/manga/hinowa-ga-crush/manga_thumbnail-1-39.jpg",
    "alt_title": "Hinowa Menghancurkan",
@@ -87224,7 +87832,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "completed"
   },
   {
    "slug": "hitogata",
@@ -87237,7 +87846,9 @@
     "matched_title": "Hitogata",
     "url": "https://www.mangaupdates.com/series/d796nk9/hitogata",
     "type": "Manga",
-    "year": "2021"
+    "year": "2021",
+    "status": "4 Volumes (Complete)",
+    "completed": false
    },
    "cover": "https://thumbnail.komiku.org/uploads/manga/hitogata/manga_thumbnail-1-43.jpg",
    "alt_title": "Manusia Boneka",
@@ -87268,7 +87879,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "ongoing"
   },
   {
    "slug": "hokago-wa-kissaten-de",
@@ -87281,7 +87893,9 @@
     "matched_title": "Hokago wa Kissaten De",
     "url": "https://www.mangaupdates.com/series/torn2b0/hokago-wa-kissaten-de",
     "type": "Manga",
-    "year": "2017"
+    "year": "2017",
+    "status": "7 Volumes (Complete)  \n53 Chapters (Complete)",
+    "completed": true
    },
    "cover": "https://thumbnail.komiku.to/uploads/manga/hokago-wa-kissaten-de/manga_thumbnail-1-44.jpg",
    "alt_title": "Setelah Pulang Sekolah di Kedai Kopi",
@@ -87316,7 +87930,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "completed"
   },
   {
    "slug": "hokuhokusei-ni-kumo-ike",
@@ -87329,7 +87944,9 @@
     "matched_title": "Hokuhokusei ni Kumo to Ike",
     "url": "https://www.mangaupdates.com/series/ois3ieb/hokuhokusei-ni-kumo-to-ike",
     "type": "Manga",
-    "year": "2016"
+    "year": "2016",
+    "status": "7 Volumes (Ongoing)",
+    "completed": false
    },
    "cover": "https://thumbnail.komiku.org/uploads/manga/hokuhokusei-ni-kumo-to-ike/manga_thumbnail-1-45.jpg",
    "alt_title": "Berjalan Bersama Awan di Bintang Utara",
@@ -87366,7 +87983,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "ongoing"
   },
   {
    "slug": "homeless",
@@ -87379,7 +87997,9 @@
     "matched_title": "Homeless",
     "url": "https://www.mangaupdates.com/series/33ehyvf/jibi-eopseo",
     "type": "Manhwa",
-    "year": "2018"
+    "year": "2018",
+    "status": "269 Chapters + Review (Complete)",
+    "completed": true
    },
    "cover": "https://thumbnail.komiku.org/uploads/manga/homeless/manga_thumbnail-1-46.jpg",
    "alt_title": "Tuna Wisma",
@@ -87413,7 +88033,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "completed"
   },
   {
    "slug": "eat-soft-rice-another",
@@ -87426,7 +88047,9 @@
     "matched_title": "I Eat Soft Rice in Another World",
     "url": "https://www.mangaupdates.com/series/xpnodiq/alluring-hunk-in-women-wonderland",
     "type": "Manhua",
-    "year": "2022"
+    "year": "2022",
+    "status": "179 Chapters (Complete)",
+    "completed": true
    },
    "cover": "https://thumbnail.komiku.org/uploads/manga/i-eat-soft-rice-in-another-world/manga_thumbnail-Manhua-I-Eat-Soft-Rice-in-Another-World.jpg",
    "alt_title": "Aku Makan Nasi Lembut di Dunia Lain",
@@ -87462,7 +88085,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "completed"
   },
   {
    "slug": "hongshi-loves",
@@ -87475,7 +88099,9 @@
     "matched_title": "Hongshi Loves Me!",
     "url": "https://www.mangaupdates.com/series/1b5w6ts/hongshi-loves-me",
     "type": "Manhwa",
-    "year": "2017"
+    "year": "2017",
+    "status": "342 Chapters (Complete)",
+    "completed": false
    },
    "cover": "https://thumbnail.komiku.org/uploads/manga/hongshi-loves-me/manga_thumbnail-1-48.jpg",
    "alt_title": "Hongshi Mencintaiku",
@@ -87511,7 +88137,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "ongoing"
   },
   {
    "slug": "honoo-no-majo-hime",
@@ -87524,7 +88151,9 @@
     "matched_title": "Honoo no Majo-hime to Sekiwan no Tomo",
     "url": "https://www.mangaupdates.com/series/h3kkzrh/honoo-no-majo-hime-to-sekiwan-no-tomo",
     "type": "Manga",
-    "year": "2021"
+    "year": "2021",
+    "status": "Oneshot (Complete)",
+    "completed": true
    },
    "cover": "https://thumbnail.komiku.to/uploads/manga/honoo-no-majo-hime-to-sekiwan-no-tomo/manga_thumbnail-1-3.png",
    "alt_title": "Putri Penyihir Api dan Sahabat dari Desa Batu",
@@ -87555,7 +88184,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "completed"
   },
   {
    "slug": "son-first-emperor-kills",
@@ -87568,7 +88198,9 @@
     "matched_title": "The Son of the First Emperor Kills Enemies and Becomes a God",
     "url": "https://www.mangaupdates.com/series/h178uob/daqin-shi-huang-zhizi-sha-di-shengji-cheng-shen",
     "type": "Manhua",
-    "year": "2022"
+    "year": "2022",
+    "status": "215 Chapters (Hiatus)",
+    "completed": false
    },
    "cover": "https://thumbnail.komiku.org/uploads/manga/the-son-of-the-first-emperor-kills-enemies-and-becomes-a-god/manga_thumbnail-Manhua-The-Son-Of-The-First-Emperor-Kills-Enemies-And-Becomes-A-God.jpg",
    "alt_title": "Anak Kaisar Pertama Membunuh Musuh dan Menjadi Dewa",
@@ -87605,7 +88237,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "ongoing"
   },
   {
    "slug": "hore-shou-no-half",
@@ -87618,7 +88251,9 @@
     "matched_title": "Hore Shou no Half Elf-san",
     "url": "https://www.mangaupdates.com/series/w1mvtr5/hore-shou-no-half-elf-san",
     "type": "Manga",
-    "year": "2019"
+    "year": "2019",
+    "status": "4 Volumes (Ongoing)",
+    "completed": false
    },
    "cover": "https://thumbnail.komiku.org/uploads/manga/hore-shou-no-half-elf-san/manga_thumbnail-1-50.jpg",
    "alt_title": "Setengah Elf Hore Shou",
@@ -87654,7 +88289,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "ongoing"
   },
   {
    "slug": "hoshino-tsubutte",
@@ -87667,7 +88303,9 @@
     "matched_title": "Hoshino, Me o Tsubutte.",
     "url": "https://www.mangaupdates.com/series/92rk33i/hoshino-me-o-tsubutte",
     "type": "Manga",
-    "year": "2016"
+    "year": "2016",
+    "status": "13 Volumes (Complete)",
+    "completed": true
    },
    "cover": "https://thumbnail.komiku.to/uploads/manga/hoshino-me-o-tsubutte/manga_thumbnail-1-52.jpg",
    "alt_title": "Hoshino, Tatap Mataku",
@@ -87704,7 +88342,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "completed"
   },
   {
    "slug": "houkago-no-goumon-shoujo",
@@ -87717,7 +88356,9 @@
     "matched_title": "Houkago no Goumon Shoujo",
     "url": "https://www.mangaupdates.com/series/xb99mig/houkago-no-goumon-shoujo",
     "type": "Manga",
-    "year": "2017"
+    "year": "2017",
+    "status": "12 Volumes (Complete)",
+    "completed": true
    },
    "cover": "https://thumbnail.komiku.org/uploads/manga/houkago-no-goumon-shoujo/manga_thumbnail-1-53.jpg",
    "alt_title": "Misteri Malam Setelah Sekolah",
@@ -87753,7 +88394,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "completed"
   },
   {
    "slug": "houkago-shounen-hanako-kun",
@@ -87766,7 +88408,9 @@
     "matched_title": "Houkago Shounen Hanako-kun",
     "url": "https://www.mangaupdates.com/series/8sb51nk/houkago-shounen-hanako-kun",
     "type": "Manga",
-    "year": "2018"
+    "year": "2018",
+    "status": "2 Volumes (Hiatus)",
+    "completed": false
    },
    "cover": "https://thumbnail.komiku.to/uploads/manga/houkago-shounen-hanako-kun/manga_thumbnail-1-54.jpg",
    "alt_title": "Petualangan Setelah Sekolah Hanako Si Anak Laki-Laki",
@@ -87801,7 +88445,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "ongoing"
   },
   {
    "slug": "how-hide-emperor-child",
@@ -87814,7 +88459,9 @@
     "matched_title": "How to Hide the Emperor's Child",
     "url": "https://www.mangaupdates.com/series/5hzci4v/how-to-hide-the-emperor-s-child",
     "type": "Manhwa",
-    "year": "2022"
+    "year": "2022",
+    "status": "129 Chapters + Prologue (Complete)\n\n**S1:** 49 Chapters (1\\~49)  \n**S2:** 31 Chapters (50\\~80)  \n**S3:** 18 Chapters (81\\~98)  \n**S4:** 15 Chapters (99\\~113)  \n\n**Side Story:** 16 Chapters (Complete)",
+    "completed": true
    },
    "cover": "https://thumbnail.komiku.org/uploads/manga/how-to-hide-the-emperors-child/manga_thumbnail-1-55.jpg",
    "alt_title": "Cara Menyembunyikan Anak Kaisar",
@@ -87850,7 +88497,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "completed"
   },
   {
    "slug": "how-open-triangular-riceball",
@@ -87863,7 +88511,9 @@
     "matched_title": "How to Open a Triangular Riceball",
     "url": "https://www.mangaupdates.com/series/8unl1yp/how-to-open-a-triangular-riceball",
     "type": "Manhwa",
-    "year": "2014"
+    "year": "2014",
+    "status": "89 Chapters (Complete)",
+    "completed": true
    },
    "cover": "https://thumbnail.komiku.org/uploads/manga/how-to-open-a-triangular-riceball/manga_thumbnail-1-56.jpg",
    "alt_title": "Cara Membuka Onigiri Segitiga",
@@ -87898,7 +88548,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "completed"
   },
   {
    "slug": "housewife-jk",
@@ -87911,7 +88562,9 @@
     "matched_title": "Housewife X JK",
     "url": "https://www.mangaupdates.com/series/54275rx/hitozuma-to-jk",
     "type": "Manga",
-    "year": "2020"
+    "year": "2020",
+    "status": "4 Volumes (Ongoing)",
+    "completed": false
    },
    "cover": "https://thumbnail.komiku.to/uploads/manga/housewife-x-jk/manga_thumbnail-1-59.jpg",
    "alt_title": "Istri Rumah Tangga dan Siswi SMA",
@@ -87942,7 +88595,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "ongoing"
   },
   {
    "slug": "houtu",
@@ -87955,7 +88609,9 @@
     "matched_title": "Houtu",
     "url": "https://www.mangaupdates.com/series/x0koeqz/xiu-tu",
     "type": "Manhua",
-    "year": "2019"
+    "year": "2019",
+    "status": "74 Chapters (Complete)",
+    "completed": false
    },
    "cover": "https://thumbnail.komiku.org/uploads/manga/houtu/manga_thumbnail-1-60.jpg",
    "alt_title": "Houtu: Sang Penguasa Bumi",
@@ -87988,7 +88644,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "ongoing"
   },
   {
    "slug": "how-indifference-fades",
@@ -88001,7 +88658,9 @@
     "matched_title": "How Our Indifference Fades",
     "url": "https://www.mangaupdates.com/series/zf2dz0v/tada-arifureteita",
     "type": "Manga",
-    "year": "2020"
+    "year": "2020",
+    "status": "Oneshot (Complete)",
+    "completed": true
    },
    "cover": "https://thumbnail.komiku.org/uploads/manga/how-our-indifference-fades/manga_thumbnail-1-61.jpg",
    "alt_title": "Bagaimana Ketidakpedulian Kita Memudar",
@@ -88024,7 +88683,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "completed"
   },
   {
    "slug": "how-legally-get-high",
@@ -88037,7 +88697,9 @@
     "matched_title": "How to Legally Get It on With a High School Girl",
     "url": "https://www.mangaupdates.com/series/kttanec/how-to-legally-get-it-on-with-a-high-school-girl",
     "type": "Manga",
-    "year": "2020"
+    "year": "2020",
+    "status": "Oneshot (Complete)",
+    "completed": true
    },
    "cover": "https://thumbnail.komiku.to/uploads/manga/how-to-legally-get-it-on-with-a-high-school-girl/manga_thumbnail-1-4.png",
    "alt_title": "Cara Legal untuk Berhubungan dengan Gadis SMA",
@@ -88062,7 +88724,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "completed"
   },
   {
    "slug": "ryuugoroshi-no-brunhild",
@@ -88075,7 +88738,9 @@
     "matched_title": "Ryuugoroshi no Brunhild",
     "url": "https://www.mangaupdates.com/series/xkvq895/ryuu-goroshi-no-brunhild",
     "type": "Manga",
-    "year": "2022"
+    "year": "2022",
+    "status": "4 Volumes 22 Chapters (Complete)\n\n- Volume 1: 5 Chapters (01-05)\n- Volume 2: 5 Chapters (06-10)\n- Volume 3: 6 Chapters (11-16)\n- Volume 4: 6 Chapters (17-22)",
+    "completed": true
    },
    "cover": "https://thumbnail.komiku.to/uploads/manga/ryuugoroshi-no-brunhild/manga_thumbnail-1-62.jpg",
    "alt_title": "Membunuh Dewa Brunhild",
@@ -88100,7 +88765,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "completed"
   },
   {
    "slug": "immortal-path-beast",
@@ -88113,7 +88779,9 @@
     "matched_title": "Immortal Path of the Beast",
     "url": "https://www.mangaupdates.com/series/fh0cfha/shou-yu-xian-tu",
     "type": "Manhua",
-    "year": "2022"
+    "year": "2022",
+    "status": "23 Chapters + Prologue (Cancelled)",
+    "completed": false
    },
    "cover": "https://thumbnail.komiku.to/uploads/manga/immortal-path-of-the-beast/manga_thumbnail-1-63.jpg",
    "alt_title": "Jalur Abadi Sang Binatang",
@@ -88149,7 +88817,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "ongoing"
   },
   {
    "slug": "ancient-godly-monarch",
@@ -88162,7 +88831,9 @@
     "matched_title": "Ancient Godly Monarch",
     "url": "https://www.mangaupdates.com/series/rgstysg/tai-gu-shen-wang",
     "type": "Manhua",
-    "year": "2022"
+    "year": "2022",
+    "status": "22 Chapters (Discontinued)",
+    "completed": false
    },
    "cover": "https://thumbnail.komiku.org/uploads/manga/ancient-godly-monarch/manga_thumbnail-1-7.png",
    "alt_title": "Penguasa Ilahi Kuno",
@@ -88199,7 +88870,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "ongoing"
   },
   {
    "slug": "am-immortal",
@@ -88212,7 +88884,9 @@
     "matched_title": "I Am Immortal",
     "url": "https://www.mangaupdates.com/series/284mzpf/i-am-immortal",
     "type": "Manhua",
-    "year": "2019"
+    "year": "2019",
+    "status": "858 Chapters (Ongoing)",
+    "completed": false
    },
    "cover": "https://thumbnail.komiku.org/uploads/manga/i-am-immortal/manga_thumbnail-1-65.jpg",
    "alt_title": "Aku yang Abadi",
@@ -88245,7 +88919,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "ongoing"
   },
   {
    "slug": "am-wife",
@@ -88258,7 +88933,9 @@
     "matched_title": "I Am My Wife",
     "url": "https://www.mangaupdates.com/series/efnhm6i/wo-shi-wo-qi",
     "type": "Manhua",
-    "year": "2016"
+    "year": "2016",
+    "status": "115 Web Chapters (Complete)",
+    "completed": false
    },
    "cover": "https://thumbnail.komiku.org/uploads/manga/i-am-my-wife/manga_thumbnail-1-66.jpg",
    "alt_title": "Aku Adalah Istriku",
@@ -88295,7 +88972,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "ongoing"
   },
   {
    "slug": "brought-home-succubus-who",
@@ -88308,7 +88986,9 @@
     "matched_title": "I Brought Home a Succubus Who Failed to Find a Job",
     "url": "https://www.mangaupdates.com/series/7osxtyc/i-brought-home-a-succubus-who-failed-to-find-a-job",
     "type": "Manga",
-    "year": "2019"
+    "year": "2019",
+    "status": "5 Volumes (Complete, digital)  \n1 Volume (Ongoing, print)",
+    "completed": false
    },
    "cover": "https://thumbnail.komiku.org/uploads/manga/i-brought-home-a-succubus-who-failed-to-find-a-job/manga_thumbnail-1-69.jpg",
    "alt_title": "Aku Membawa Pulang Succubus yang Gagal Cari Kerja",
@@ -88345,7 +89025,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "ongoing"
   },
   {
    "slug": "began-new-game",
@@ -88358,7 +89039,9 @@
     "matched_title": "I Began a New Game",
     "url": "https://www.mangaupdates.com/series/2nkw96k/atarashii-game-hajimemashita-comic",
     "type": "Manga",
-    "year": "2019"
+    "year": "2019",
+    "status": "2 Volumes (Ongoing)",
+    "completed": false
    },
    "cover": "https://thumbnail.komiku.org/uploads/manga/i-began-a-new-game/manga_thumbnail-1-70.jpg",
    "alt_title": "Saya Memulai Game Baru",
@@ -88389,7 +89072,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "ongoing"
   },
   {
    "slug": "midwood",
@@ -88402,7 +89086,9 @@
     "matched_title": "Midwood",
     "url": "https://www.mangaupdates.com/series/5keqgww/mid-ut",
     "type": "Manhwa",
-    "year": "2022"
+    "year": "2022",
+    "status": "212 Chapters (Complete)",
+    "completed": true
    },
    "cover": "https://thumbnail.komiku.org/uploads/manga/midwood/manga_thumbnail-1-9.png",
    "alt_title": "Midwood",
@@ -88438,7 +89124,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "completed"
   },
   {
    "slug": "chuunen-majutsushi-no-yuuyuu-2",
@@ -88451,7 +89138,9 @@
     "matched_title": "Chuunen Majutsushi no Yuuyuu Jiteki na Dungeon Kouryaku - Skill Orb o Tsukattara Saikyou Skill o Teniireta no de, Suki ni Ikiyou to Omoimasu",
     "url": "https://www.mangaupdates.com/series/49wvonf/chuunen-majutsushi-no-yuuyuujiteki-na-dungeon-kouryaku-skill-orb-o-tsukattara-saikyou-skill-o-te-ni-ireta-node-suki-ni-ikiyou-to-omoimasu-comic",
     "type": "Manga",
-    "year": "2022"
+    "year": "2022",
+    "status": "6 Volumes (Complete) ",
+    "completed": false
    },
    "cover": "https://thumbnail.komiku.to/uploads/manga/chuunen-majutsushi-no-yuuyuu-jiteki-na-dungeon-kouryaku-skill-orb-o-tsukattara-saikyou-skill-o-teniireta-no-de-suki-ni-ikiyou-to-omoimasu/manga_thumbnail-1-72.jpg",
    "alt_title": "Penyihir Paruh Baya Menyelami Dungeon yang Santai Menggunakan Skill Orb dan Mendapatkan Skill Terkuat, Jadi Aku Akan Menjelajahi Sesuka Hati",
@@ -88482,7 +89171,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "ongoing"
   },
   {
    "slug": "crazy-three-year-old",
@@ -88495,7 +89185,9 @@
     "matched_title": "Crazy, a Three-Year-Old Sect Master?!",
     "url": "https://www.mangaupdates.com/series/ycu4375/fengle-ba-san-sui-zhang-men-ren",
     "type": "Manhua",
-    "year": "2022"
+    "year": "2022",
+    "status": "16 Chapters (Hiatus)\n\nS1: 16 Chapters + S1 Ending Announcement (Complete)   \nS2: TBA",
+    "completed": true
    },
    "cover": "https://thumbnail.komiku.org/uploads/manga/crazy-a-three-year-old-sect-master/manga_thumbnail-1-73.jpg",
    "alt_title": "Gila, Sang Pemimpin Sekte Berusia Tiga Tahun",
@@ -88534,7 +89226,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "completed"
   },
   {
    "slug": "top",
@@ -88547,7 +89240,9 @@
     "matched_title": "Top 1%",
     "url": "https://www.mangaupdates.com/series/sm0vnn2/top-1",
     "type": "Manhwa",
-    "year": "2021"
+    "year": "2021",
+    "status": "66 Chapters (Complete)",
+    "completed": false
    },
    "cover": "https://thumbnail.komiku.to/uploads/manga/top-1/manga_thumbnail-1-75.jpg",
    "alt_title": "Top 1 Persen",
@@ -88584,7 +89279,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "ongoing"
   },
   {
    "slug": "high-school-detective-agency",
@@ -88597,7 +89293,9 @@
     "matched_title": "High School Detective Agency",
     "url": "https://www.mangaupdates.com/series/q8vzstq/high-school-detective-agency",
     "type": "Manhwa",
-    "year": "2022"
+    "year": "2022",
+    "status": null,
+    "completed": false
    },
    "cover": "https://thumbnail.komiku.org/uploads/manga/high-school-detective-agency/manga_thumbnail-1-11.png",
    "alt_title": "Agen Detektif Sekolah Menengah",
@@ -88623,7 +89321,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "ongoing"
   },
   {
    "slug": "cryptocurrency-revenge",
@@ -88636,7 +89335,9 @@
     "matched_title": "Cryptocurrency Revenge",
     "url": "https://www.mangaupdates.com/series/efp8pf3/coin-revenge",
     "type": "Manhwa",
-    "year": "2022"
+    "year": "2022",
+    "status": "71 Chapters (Complete)",
+    "completed": false
    },
    "cover": "https://thumbnail.komiku.org/uploads/manga/cryptocurrency-revenge/manga_thumbnail-1-76.jpg",
    "alt_title": "Balas Dendam Cryptocurrency",
@@ -88670,7 +89371,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "ongoing"
   },
   {
    "slug": "gal-assi",
@@ -88683,7 +89385,9 @@
     "matched_title": "Gal Assi",
     "url": "https://www.mangaupdates.com/series/gluhbev/gal-assi",
     "type": "Manga",
-    "year": "2022"
+    "year": "2022",
+    "status": "3 Volumes (Complete)",
+    "completed": true
    },
    "cover": "https://thumbnail.komiku.org/wp-content/uploads/2022/11/1-80.jpg",
    "alt_title": "Gal Assi",
@@ -88717,7 +89421,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "completed"
   },
   {
    "slug": "can-see-success-rate",
@@ -88730,7 +89435,9 @@
     "matched_title": "I Can See the Success Rate",
     "url": "https://www.mangaupdates.com/series/keg2gg8/odds-are-in-my-favor",
     "type": "Manhua",
-    "year": "2020"
+    "year": "2020",
+    "status": "346 Chapters (Complete)",
+    "completed": false
    },
    "cover": "https://thumbnail.komiku.org/uploads/manga/i-can-see-the-success-rate/manga_thumbnail-I-Can-See-The-Success-Rate1.jpg",
    "alt_title": "Aku Bisa Melihat Tingkat Keberhasilan",
@@ -88764,7 +89471,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "ongoing"
   },
   {
    "slug": "decided-offer-myself-motivate",
@@ -88777,7 +89485,9 @@
     "matched_title": "I Decided to Offer Myself to Motivate Senpai",
     "url": "https://www.mangaupdates.com/series/cxrv1uo/for-her-i-d-give-it-my-all",
     "type": "Manhua",
-    "year": "2019"
+    "year": "2019",
+    "status": "128 Chapters (Complete)",
+    "completed": true
    },
    "cover": "https://thumbnail.komiku.to/uploads/manga/i-decided-to-offer-myself-to-motivate-senpai/manga_thumbnail-I-Decided-to-Offer-Myself-to-Motivate-Senpai-1.jpg",
    "alt_title": "Aku Memutuskan Menawarkan Diriku untuk Memotivasi Senpai",
@@ -88812,7 +89522,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "completed"
   },
   {
    "slug": "shinsou-noise-jushin-tantei",
@@ -88825,7 +89536,9 @@
     "matched_title": "Shinsou Noise - Jushin Tantei no Jikenbo",
     "url": "https://www.mangaupdates.com/series/z6m8mkq/shinsou-noise-jushin-tantei-no-jikenbo",
     "type": "Manga",
-    "year": "2019"
+    "year": "2019",
+    "status": "1 Volumes (Ongoing)",
+    "completed": false
    },
    "cover": "https://thumbnail.komiku.to/uploads/manga/shinsou-noise-jushin-tantei-no-jikenbo/manga_thumbnail-Manga-Shinsou-Noise-Jushin-Tantei-no-Jikenbo.jpg",
    "alt_title": "Shinsou Noise – Kisah Detektif Roh Gaib",
@@ -88868,7 +89581,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "ongoing"
   },
   {
    "slug": "have-chaos-sutra",
@@ -88881,7 +89595,9 @@
     "matched_title": "I Have a Chaos Sutra",
     "url": "https://www.mangaupdates.com/series/xpvuzzm/peerless-scripture-of-chaos",
     "type": "Manhua",
-    "year": "2020"
+    "year": "2020",
+    "status": "78 Chapters + Prologue (Complete)",
+    "completed": false
    },
    "cover": "https://thumbnail.komiku.to/uploads/manga/i-have-a-chaos-sutra/manga_thumbnail-I-Have-a-Chaos-Sutra-1.jpg",
    "alt_title": "Aku Punya Sutra Kekacauan",
@@ -88916,7 +89632,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "ongoing"
   },
   {
    "slug": "have-become-heroes-rival",
@@ -88929,7 +89646,9 @@
     "matched_title": "I Have Become the Heroes’ Rival",
     "url": "https://www.mangaupdates.com/series/odnarb0/your-ultimate-love-rival",
     "type": "Manhwa",
-    "year": "2022"
+    "year": "2022",
+    "status": "105 Chapters + Prologue (Complete)\n\nS1: 42 Chapters (1-42)  \nS2: 51 Chapters (43-93)  \nSide Stories: 12 Chapters (94-105)",
+    "completed": true
    },
    "cover": "https://thumbnail.komiku.org/uploads/manga/i-have-become-the-heroes-rival/manga_thumbnail-I-Have-Become-the-Heroes-Rival-1.jpg",
    "alt_title": "Aku Menjadi Saingan Sang Pahlawan",
@@ -88966,7 +89685,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "completed"
   },
   {
    "slug": "killed-immortal",
@@ -88979,7 +89699,9 @@
     "matched_title": "I Killed the Immortal",
     "url": "https://www.mangaupdates.com/series/3fms60m/i-killed-the-immortal",
     "type": "Russian",
-    "year": "2021"
+    "year": "2021",
+    "status": "16 Chapters (Cancelled)",
+    "completed": false
    },
    "cover": "https://thumbnail.komiku.org/uploads/manga/i-killed-the-immortal/manga_thumbnail-I-Killed-the-Immortal-1.jpg",
    "alt_title": "Aku Membunuh yang Abadi",
@@ -89013,7 +89735,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "ongoing"
   },
   {
    "slug": "rely-ocd-become-king",
@@ -89026,7 +89749,9 @@
     "matched_title": "I Rely on OCD to Become the King",
     "url": "https://www.mangaupdates.com/series/dzge45w/wo-kao-qiangpo-zheng-shang-wangzhe",
     "type": "Manhua",
-    "year": "2022"
+    "year": "2022",
+    "status": "prologue+ 56 chapters (complete)",
+    "completed": true
    },
    "cover": "https://thumbnail.komiku.to/uploads/manga/i-rely-on-ocd-to-become-the-king/manga_thumbnail-I-Rely-on-OCD-To-Become-The-King-1.jpg",
    "alt_title": "Aku Andalkan OCD untuk Jadi Raja",
@@ -89062,7 +89787,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "completed"
   },
   {
    "slug": "company-grievance-squad",
@@ -89075,7 +89801,9 @@
     "matched_title": "Company Grievance Squad",
     "url": "https://www.mangaupdates.com/series/bfxpt74/company-grievance-squad",
     "type": "Manhwa",
-    "year": "2022"
+    "year": "2022",
+    "status": "58 Chapters + Afterword (Complete)",
+    "completed": false
    },
    "cover": "https://thumbnail.komiku.org/uploads/manga/company-grievance-squad/manga_thumbnail-Company-Grievance-Squad-1.jpg",
    "alt_title": "Tim Pengaduan Perusahaan",
@@ -89109,7 +89837,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "ongoing"
   },
   {
    "slug": "ghosts-nanting",
@@ -89122,7 +89851,9 @@
     "matched_title": "Ghosts in Nanting",
     "url": "https://www.mangaupdates.com/series/ld498yp/last-dynasty",
     "type": "Manhua",
-    "year": "2017"
+    "year": "2017",
+    "status": "100 Chapters (Complete)",
+    "completed": false
    },
    "cover": "https://thumbnail.komiku.org/uploads/manga/ghosts-in-nanting/manga_thumbnail-Ghosts-in-Nanting-1.jpg",
    "alt_title": "Hantu di Nanting",
@@ -89158,7 +89889,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "ongoing"
   },
   {
    "slug": "will-become-immortal",
@@ -89171,7 +89903,9 @@
     "matched_title": "I Will Become an Immortal",
     "url": "https://www.mangaupdates.com/series/un34ajo/a-record-of-a-mortal-s-journey-to-immortality",
     "type": "Manhua",
-    "year": "2019"
+    "year": "2019",
+    "status": "392 Chapters (Ongoing)",
+    "completed": false
    },
    "cover": "https://thumbnail.komiku.to/uploads/manga/i-will-become-an-immortal/manga_thumbnail-I-Will-Become-an-Immortal-1.jpg",
    "alt_title": "Aku Akan Menjadi Seorang Abadi",
@@ -89207,7 +89941,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "ongoing"
   },
   {
    "slug": "fired-court-wizard-so",
@@ -89220,7 +89955,9 @@
     "matched_title": "I Was Fired From a Court Wizard so I Am Going to Become a Rural Magical Teacher",
     "url": "https://www.mangaupdates.com/series/9a53pg1/kyuutei-mahou-shi-kubi-ni-nattande-inaka-ni-kaette-mahou-ka-no-sensei-ni-narimasu",
     "type": "Manga",
-    "year": "2020"
+    "year": "2020",
+    "status": "1 Volumes (Hiatus)",
+    "completed": false
    },
    "cover": "https://thumbnail.komiku.org/uploads/manga/i-was-fired-from-a-court-wizard-so-i-am-going-to-become-a-rural-magical-teacher/manga_thumbnail-I-was-Fired-From-a-Court-Wizard-so-I-am-Going-to-Become-a-Rural-Magical-Teacher-1.jpg",
    "alt_title": "Saya Dipecat dari Penyihir Istana Jadi Guru Sihir di Pedesaan",
@@ -89246,7 +89983,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "ongoing"
   },
   {
    "slug": "want-say-love",
@@ -89259,7 +89997,9 @@
     "matched_title": "I Want You to Say You Love Me",
     "url": "https://www.mangaupdates.com/series/h58p06e/i-want-you-to-say-you-love-me",
     "type": "Manga",
-    "year": "2017"
+    "year": "2017",
+    "status": "1 Volume (Complete)",
+    "completed": true
    },
    "cover": "https://thumbnail.komiku.org/uploads/manga/i-want-you-to-say-you-love-me/manga_thumbnail-I-Want-You-to-Say-You-Love-Me-1.jpg",
    "alt_title": "Aku Ingin Kau Mengatakan Cinta Padaku",
@@ -89295,7 +90035,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "completed"
   },
   {
    "slug": "want-see-naked-girl",
@@ -89308,7 +90049,9 @@
     "matched_title": "I Want to See a Naked Girl in Real Life",
     "url": "https://www.mangaupdates.com/series/qv3w8i1/i-want-to-see-a-naked-girl-in-real-life",
     "type": "Doujinshi",
-    "year": "2019"
+    "year": "2019",
+    "status": "",
+    "completed": false
    },
    "cover": "https://thumbnail.komiku.org/uploads/manga/i-want-to-see-a-naked-girl-in-real-life/manga_thumbnail-I-Want-To-See-a-Naked-Girl-in-Real-Life-1.jpg",
    "alt_title": "Aku Ingin Melihat Gadis Telanjang Secara Langsung",
@@ -89337,7 +90080,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "ongoing"
   },
   {
    "slug": "want-drink-tears",
@@ -89350,7 +90094,9 @@
     "matched_title": "I Want to Drink Your Tears",
     "url": "https://www.mangaupdates.com/series/66phxo0/kimi-no-namida-o-nomihoshitai",
     "type": "Manga",
-    "year": "2020"
+    "year": "2020",
+    "status": "2 Volumes (Completed)",
+    "completed": true
    },
    "cover": "https://thumbnail.komiku.org/uploads/manga/i-want-to-drink-your-tears/manga_thumbnail-I-Want-To-Drink-Your-Tears-1.jpg",
    "alt_title": "Aku Ingin Menyedot Air Matamu",
@@ -89386,7 +90132,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "completed"
   },
   {
    "slug": "no-doku-sugiru-shokuba",
@@ -89399,7 +90146,9 @@
     "matched_title": "Me no Doku Sugiru Shokuba no Futari",
     "url": "https://www.mangaupdates.com/series/mob814f/me-no-doku-sugiru-shokuba-no-futari",
     "type": "Manga",
-    "year": "2019"
+    "year": "2019",
+    "status": "3 Volumes (Complete)",
+    "completed": false
    },
    "cover": "https://thumbnail.komiku.to/uploads/manga/me-no-doku-sugiru-shokuba-no-futari/manga_thumbnail-Me-no-Doku-Sugiru-Shokuba-no-Futari-1.jpg",
    "alt_title": "Pasangan di Tempat Kerja yang Terlalu Beracun",
@@ -89433,7 +90182,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "ongoing"
   },
   {
    "slug": "insanely-competent-underlings",
@@ -89446,7 +90196,9 @@
     "matched_title": "My Insanely Competent Underlings",
     "url": "https://www.mangaupdates.com/series/1y5nute/my-insanely-strong-henchmen",
     "type": "Manhwa",
-    "year": "2022"
+    "year": "2022",
+    "status": "97 Chapters (Complete)\n\nS1: 34 Chapters (1\\~34)  \nS2: 38 Chapters (35\\~72)  \nS3: 25 Chapters (73\\~97)",
+    "completed": true
    },
    "cover": "https://thumbnail.komiku.org/uploads/manga/my-insanely-competent-underlings/manga_thumbnail-My-Insanely-Competent-Underlings-1.jpg",
    "alt_title": "Bawahan Super Kompetenku",
@@ -89480,7 +90232,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "completed"
   },
   {
    "slug": "oli-oli-soup",
@@ -89493,7 +90246,9 @@
     "matched_title": "Oli Oli Soup",
     "url": "https://www.mangaupdates.com/series/v3rno4s/oli-oli-soup",
     "type": "Manga",
-    "year": "2015"
+    "year": "2015",
+    "status": "4 Volumes (Complete)",
+    "completed": true
    },
    "cover": "https://thumbnail.komiku.org/uploads/manga/oli-oli-soup/manga_thumbnail-Oli-Oli-Soup-1.jpg",
    "alt_title": "Sup Oli Oli",
@@ -89526,7 +90281,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "completed"
   },
   {
    "slug": "karsearin-adventures-red-dragon",
@@ -89539,7 +90295,9 @@
     "matched_title": "Karsearin: Adventures of a Red Dragon",
     "url": "https://www.mangaupdates.com/series/2dvaqv6/karsearin-adventures-of-a-red-dragon",
     "type": "Manhwa",
-    "year": "2020"
+    "year": "2020",
+    "status": "165 Chapters (Complete)\n\nSeason 1: 66 Chapters (1-66)   \nSeason 2: 40 Chapters (67-106)  \nSeason 3: 59 Chapters (124-165)",
+    "completed": true
    },
    "cover": "https://thumbnail.komiku.org/uploads/manga/karsearin-adventures-of-a-red-dragon/manga_thumbnail-Karsearin-1.jpg",
    "alt_title": "Petualangan Karsearin Sang Naga Merah",
@@ -89576,7 +90334,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "completed"
   },
   {
    "slug": "universal-raider",
@@ -89589,7 +90348,9 @@
     "matched_title": "Universal Raider",
     "url": "https://www.mangaupdates.com/series/ig2qxpo/dungeon-breaker",
     "type": "Manhua",
-    "year": "2022"
+    "year": "2022",
+    "status": "100 Chapters (Completed)",
+    "completed": false
    },
    "cover": "https://thumbnail.komiku.org/uploads/manga/universal-raider/manga_thumbnail-Universal-Raider-1.jpg",
    "alt_title": "Penjarah Semesta",
@@ -89630,7 +90391,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "ongoing"
   },
   {
    "slug": "world-otome-games-kindergarten",
@@ -89643,7 +90405,9 @@
     "matched_title": "The World of Otome Games Kindergarten Is Tough for Mobs",
     "url": "https://www.mangaupdates.com/series/4yfbs3l/otomege-youchien-wa-mobu-ni-kibishii-youchien-desu",
     "type": "Manga",
-    "year": "2022"
+    "year": "2022",
+    "status": "2 Volumes (Complete)",
+    "completed": true
    },
    "cover": "https://thumbnail.komiku.to/uploads/manga/the-world-of-otome-games-kindergarten-is-tough-for-mobs/manga_thumbnail-The-World-of-Otome-Games-Kindergarten-is-Tough-for-Mobs-1.jpg",
    "alt_title": "Dunia Otome Game: Taman Kanak-kanak Sulit untuk Tokoh Muda",
@@ -89677,7 +90441,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "completed"
   },
   {
    "slug": "unexpectedly-recognize-godly",
@@ -89690,7 +90455,9 @@
     "matched_title": "I Unexpectedly Recognize the Godly Language of Ancient Times",
     "url": "https://www.mangaupdates.com/series/3lut110/wo-juran-rende-shanggu-shen-wen",
     "type": "Manhua",
-    "year": "2022"
+    "year": "2022",
+    "status": "31 Chapters (Complete)",
+    "completed": true
    },
    "cover": "https://thumbnail.komiku.org/uploads/manga/i-unexpectedly-recognize-the-godly-language-of-ancient-times/manga_thumbnail-I-Unexpectedly-Recognize-the-Godly-Language-of-Ancient-Times-1.jpg",
    "alt_title": "Aku Tidak Sengaja Mengenal Bahasa Suci Zaman Kuno",
@@ -89727,7 +90494,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "completed"
   },
   {
    "slug": "black-madougushi-guild-wo",
@@ -89740,7 +90508,9 @@
     "matched_title": "Black Madougushi Guild wo Tsuihousareta Watashi, Oukyuu Majutsushi to shite Hirowareru",
     "url": "https://www.mangaupdates.com/series/j10e5h8/black-madougushi-guild-o-tsuihou-sareta-watashi-oukyuu-majutsushi-to-shite-hirowareru-white-na-kyuutei-de-shiawase-na-shin-seikatsu-o-hajimemasu",
     "type": "Manga",
-    "year": "2022"
+    "year": "2022",
+    "status": "5 Volumes (Ongoing)",
+    "completed": false
    },
    "cover": "https://thumbnail.komiku.org/uploads/manga/black-madougushi-guild-wo-tsuihousareta-watashi-oukyuu-majutsushi-to-shite-hirowareru/manga_thumbnail-Black-Madougushi-Guild-wo-Tsuihousareta-Watashi-Oukyuu-Majutsushi-to-shite-Hirowareru-1.jpg",
    "alt_title": "Aku yang Diusir dari Guild Pemburu Hitam dan Diangkat Sebagai Penyihir Desa",
@@ -89773,7 +90543,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "ongoing"
   },
   {
    "slug": "regressed-ruined-family",
@@ -89786,7 +90557,9 @@
     "matched_title": "I Regressed to My Ruined Family",
     "url": "https://www.mangaupdates.com/series/jhhxu7r/the-fallen-house-of-ardan",
     "type": "Manhwa",
-    "year": "2022"
+    "year": "2022",
+    "status": "89 Chapters (Cancelled)\n\nS1: 48 Chapters (1\\~48)  \nS2: 34 Chapters (49\\~89)",
+    "completed": true
    },
    "cover": "https://thumbnail.komiku.org/uploads/manga/i-regressed-to-my-ruined-family/manga_thumbnail-I-Regressed-to-My-Ruined-Family-1.png",
    "alt_title": "Aku Kembali ke Keluarga yang Hancur",
@@ -89820,7 +90593,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "completed"
   },
   {
    "slug": "yandere-pet-cat-overly",
@@ -89833,7 +90607,9 @@
     "matched_title": "The Yandere Pet Cat Is Overly Domineering",
     "url": "https://www.mangaupdates.com/series/8ghn57f/the-yandere-pet-cat-is-overly-domineering",
     "type": "Manga",
-    "year": "2022"
+    "year": "2022",
+    "status": "2 Volumes (Ongoing)",
+    "completed": false
    },
    "cover": "https://thumbnail.komiku.org/uploads/manga/the-yandere-pet-cat-is-overly-domineering/manga_thumbnail-The-Yandere-Pet-Cat-is-Overly-Domineering-1.jpg",
    "alt_title": "Kucing Peliharaan Yandere yang Terlalu Mendominasi",
@@ -89865,7 +90641,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "ongoing"
   },
   {
    "slug": "queen-edith",
@@ -89878,7 +90655,9 @@
     "matched_title": "I, Queen Edith",
     "url": "https://www.mangaupdates.com/series/2iq8k8k/adorable-empress-edith",
     "type": "Manhua",
-    "year": "2021"
+    "year": "2021",
+    "status": "406 Chapters (Ongoing)",
+    "completed": false
    },
    "cover": "https://thumbnail.komiku.to/uploads/manga/i-queen-edith/manga_thumbnail-I-Queen-Edith-1.jpg",
    "alt_title": "Aku Ratu Edith",
@@ -89916,7 +90695,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "ongoing"
   },
   {
    "slug": "god-emperor-descends-have",
@@ -89929,7 +90709,9 @@
     "matched_title": "God Emperor Descends: I Have Billions of Attribute Points",
     "url": "https://www.mangaupdates.com/series/u37fgky/shen-di-jianglin-wo-you-yi-wan-shuxing-dian",
     "type": "Manhua",
-    "year": "2022"
+    "year": "2022",
+    "status": "100 Chapters (Complete)",
+    "completed": false
    },
    "cover": "https://thumbnail.komiku.org/uploads/manga/god-emperor-descends-i-have-billions-of-attribute-points/manga_thumbnail-Here-Comes-the-Godly-Emperor-1.jpg",
    "alt_title": "Kaisar Dewa Turun: Aku Memiliki Miliaran Poin Atribut",
@@ -89965,7 +90747,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "ongoing"
   },
   {
    "slug": "ichi-ichi-urusai-osananajimi",
@@ -89978,7 +90761,9 @@
     "matched_title": "Ichi Ichi Urusai Osananajimi",
     "url": "https://www.mangaupdates.com/series/w0nrb5m/ichi-ichi-urusai-osananajimi",
     "type": "Manga",
-    "year": "2020"
+    "year": "2020",
+    "status": "Oneshot (Complete)",
+    "completed": true
    },
    "cover": "https://thumbnail.komiku.org/uploads/manga/ichi-ichi-urusai-osananajimi/manga_thumbnail-Ichi-Ichi-Urusai-Osananajimi-1.jpg",
    "alt_title": "Teman Masa Kecil yang Sering Bikin Kesal",
@@ -90000,7 +90785,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "completed"
   },
   {
    "slug": "ichigo-100-east-side",
@@ -90013,7 +90799,9 @@
     "matched_title": "Ichigo 100% East Side Story",
     "url": "https://www.mangaupdates.com/series/x44kzw1/ichigo-100-east-side-story",
     "type": "Manga",
-    "year": "2017"
+    "year": "2017",
+    "status": "4 Chapters (Complete)",
+    "completed": true
    },
    "cover": "https://thumbnail.komiku.org/uploads/manga/ichigo-100-east-side-story/manga_thumbnail-Ichigo-1.jpg",
    "alt_title": "Ichigo Seratus Persen Cerita Sisi Timur",
@@ -90052,7 +90840,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "completed"
   },
   {
    "slug": "ichigo-aji",
@@ -90065,7 +90854,9 @@
     "matched_title": "Ichigo Aji",
     "url": "https://www.mangaupdates.com/series/avov9l9/ichigo-aji",
     "type": "Manga",
-    "year": ""
+    "year": "",
+    "status": "Oneshot (Complete)",
+    "completed": true
    },
    "cover": "https://thumbnail.komiku.org/uploads/manga/ichigo-aji/manga_thumbnail-Ichigo-Aji-1.jpg",
    "alt_title": "Rasa Ichigo",
@@ -90089,7 +90880,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "completed"
   },
   {
    "slug": "idol-otaku-no-risou",
@@ -90102,7 +90894,9 @@
     "matched_title": "Idol to Otaku no Risou no Kankei",
     "url": "https://www.mangaupdates.com/series/eavtqp6/the-ideal-relationship-between-idols-and-otaku",
     "type": "Manga",
-    "year": "2019"
+    "year": "2019",
+    "status": "16 Volumes (Complete)  \n100 Chapters + 1 Epilogue Extra (Complete)",
+    "completed": true
    },
    "cover": "https://thumbnail.komiku.to/uploads/manga/idol-to-otaku-no-risou-no-kankei/manga_thumbnail-Idol-to-Otaku-no-Risou-no-Kankei-1.jpg",
    "alt_title": "Hubungan Ideal Antara Idola dan Otaku",
@@ -90126,7 +90920,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "completed"
   },
   {
    "slug": "idolish7-wish-upon-shooting",
@@ -90139,7 +90934,9 @@
     "matched_title": "IDOLiSH7: Wish Upon a Shooting Star",
     "url": "https://www.mangaupdates.com/series/wiy24ta/idolish7-wish-upon-a-shooting-star",
     "type": "Manga",
-    "year": "2017"
+    "year": "2017",
+    "status": "2 Volumes (Complete)",
+    "completed": true
    },
    "cover": "https://thumbnail.komiku.org/uploads/manga/idolish7-wish-upon-a-shooting-star/manga_thumbnail-IDOLiSH7-1.jpg",
    "alt_title": "IDOLiSH7: Harapan di Bawah Bintang Jatuh",
@@ -90174,7 +90971,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "completed"
   },
   {
    "slug": "drama-writer-who-reads",
@@ -90187,7 +90985,9 @@
     "matched_title": "Drama Writer Who Reads Spoilers",
     "url": "https://www.mangaupdates.com/series/4w2ekyl/drama-writer-who-reads-spoilers",
     "type": "Manhwa",
-    "year": "2022"
+    "year": "2022",
+    "status": "90 Chapters (Complete)\n\nS1: 40 Chapters (1\\~40)   \nS2: 50 Chapters (41\\~90)  ",
+    "completed": false
    },
    "cover": "https://thumbnail.komiku.org/uploads/manga/drama-writer-who-reads-spoilers/manga_thumbnail-Drama-Writer-Who-Reads-Spoilers-1.jpg",
    "alt_title": "Penulis Drama yang Membaca Spoiler",
@@ -90221,7 +91021,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "ongoing"
   },
   {
    "slug": "ultimate-devouring-system",
@@ -90234,7 +91035,9 @@
     "matched_title": "Ultimate Devouring System",
     "url": "https://www.mangaupdates.com/series/0lzk2kk/ultimate-devouring-system",
     "type": "Manhua",
-    "year": "2022"
+    "year": "2022",
+    "status": "45 Chapters (Hiatus/Dropped)\n\nS1: 45 Chapters (Complete)  \nS2: TBA",
+    "completed": false
    },
    "cover": "https://thumbnail.komiku.to/uploads/manga/ultimate-devouring-system/manga_thumbnail-Ultimate-Devouring-System-1.jpg",
    "alt_title": "Sistem Pemangsa Ultima",
@@ -90272,7 +91075,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "ongoing"
   },
   {
    "slug": "closed-room-mafia",
@@ -90285,7 +91089,9 @@
     "matched_title": "Closed Room Mafia",
     "url": "https://www.mangaupdates.com/series/cvvd1zy/mafia-in-closed-room",
     "type": "Manhwa",
-    "year": "2022"
+    "year": "2022",
+    "status": "56 Chapters (Complete)",
+    "completed": false
    },
    "cover": "https://thumbnail.komiku.org/uploads/manga/closed-room-mafia/manga_thumbnail-Closed-Room-Mafia-1.png",
    "alt_title": "Kamar Tertutup Mafia",
@@ -90320,7 +91126,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "ongoing"
   },
   {
    "slug": "demonic-sect-imposter",
@@ -90333,7 +91140,9 @@
     "matched_title": "Demonic Sect Imposter",
     "url": "https://www.mangaupdates.com/series/yc9bzoy/it-s-hard-to-mix-in-with-the-demons",
     "type": "Manhua",
-    "year": "2021"
+    "year": "2021",
+    "status": "48 Chapters (Hiatus/Axed?)",
+    "completed": false
    },
    "cover": "https://thumbnail.komiku.org/uploads/manga/demonic-sect-imposter/manga_thumbnail-Demonic-Sect-Imposter-1.jpg",
    "alt_title": "Penipu Sekte Setan",
@@ -90369,7 +91178,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "ongoing"
   },
   {
    "slug": "ore-dake-fuguu-skill",
@@ -90382,7 +91192,9 @@
     "matched_title": "Ore dake Fuguu Skill no Isekai Shoukan Hangyakuki",
     "url": "https://www.mangaupdates.com/series/7cdy9a5/ore-dake-fuguu-skill-no-isekai-shoukan-hangyakuki",
     "type": "Manga",
-    "year": "2022"
+    "year": "2022",
+    "status": "20 Volumes | 182 Chapters (Ongoing)",
+    "completed": false
    },
    "cover": "https://thumbnail.komiku.org/uploads/manga/ore-dake-fuguu-skill-no-isekai-shoukan-hangyakuki/manga_thumbnail-Ore-dake-Fuguu-Skill-no-Isekai-Shoukan-Hangyakuki-1.jpg",
    "alt_title": "Kisah Pemberontakan Panggilan Dunia Lain dengan Skill Pemalas yang Hanya Kumiliki",
@@ -90417,7 +91229,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "ongoing"
   },
   {
    "slug": "even-ten-thousand-deaths",
@@ -90430,7 +91243,9 @@
     "matched_title": "Even Ten Thousand Deaths Will Not Stop Lu Qianqiu",
     "url": "https://www.mangaupdates.com/series/h8yn6ce/never-give-up-mr-lu",
     "type": "Manhua",
-    "year": "2022"
+    "year": "2022",
+    "status": "26 Chapters (Complete)",
+    "completed": false
    },
    "cover": "https://thumbnail.komiku.org/wp-content/uploads/2022/11/%E4%B8%87%E6%AD%BB%E4%B8%8D%E8%BE%9E%E9%99%86%E5%8D%83%E7%A7%8B-1.png",
    "alt_title": "Meski Mati Sepuluh Ribu Kali, Lu Qianqiu Takkan Menyerah",
@@ -90466,7 +91281,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "ongoing"
   },
   {
    "slug": "immortal-eldritch-wife",
@@ -90479,7 +91295,9 @@
     "matched_title": "Immortal Me and Eldritch Wife",
     "url": "https://www.mangaupdates.com/series/pgct17r/bulao-busi-de-wo-qule-ge-xieshen-laopo",
     "type": "Manhua",
-    "year": "2022"
+    "year": "2022",
+    "status": "81 Chapters (Complete)",
+    "completed": false
    },
    "cover": "https://thumbnail.komiku.org/uploads/manga/immortal-me-and-eldritch-wife/manga_thumbnail-Immortal-Me-And-Eldritch-Wife-1.jpg",
    "alt_title": "Aku Abadi dan Istriku Eldritch",
@@ -90517,7 +91335,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "ongoing"
   },
   {
    "slug": "more-kill-more-powerful",
@@ -90530,7 +91349,9 @@
     "matched_title": "More Kill More Powerful",
     "url": "https://www.mangaupdates.com/series/zr2q2z6/more-kill-more-powerful",
     "type": "Manhua",
-    "year": "2022"
+    "year": "2022",
+    "status": "48 Chapters (Ongoing)",
+    "completed": false
    },
    "cover": "https://thumbnail.komiku.org/uploads/manga/more-kill-more-powerful/manga_thumbnail-More-Kill-More-Powerful-1.png",
    "alt_title": "Bunuh Lebih Banyak agar Lebih Kuat",
@@ -90567,7 +91388,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "ongoing"
   },
   {
    "slug": "am-really-not-matchless",
@@ -90580,7 +91402,9 @@
     "matched_title": "I Am Really Not an Matchless Genius",
     "url": "https://www.mangaupdates.com/series/pr7piu9/fantasy-i-am-not-a-master",
     "type": "Manhua",
-    "year": "2022"
+    "year": "2022",
+    "status": "73 Chapters (Complete)",
+    "completed": true
    },
    "cover": "https://thumbnail.komiku.org/img/upload/i_am_really_not_an_matchless_genius/img_689e20ef9809a9.26881358.jpg",
    "alt_title": "Aku Sebenarnya Bukan Jenius Tanpa Banding",
@@ -90615,7 +91439,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "completed"
   },
   {
    "slug": "zeikin-de-katta-hon",
@@ -90628,7 +91453,9 @@
     "matched_title": "Zeikin de Katta Hon",
     "url": "https://www.mangaupdates.com/series/conzjzf/zeikin-de-katta-hon",
     "type": "Manga",
-    "year": "2021"
+    "year": "2021",
+    "status": "21 Volumes (Ongoing)",
+    "completed": false
    },
    "cover": "https://thumbnail.komiku.org/uploads/manga/zeikin-de-katta-hon/manga_thumbnail-Zeikin-de-Katta-Hon-1.jpg",
    "alt_title": "Buku yang Dibeli dengan Pajak",
@@ -90663,7 +91490,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "ongoing"
   },
   {
    "slug": "meiou-sama-ga-tooru",
@@ -90676,7 +91504,9 @@
     "matched_title": "Meiou-sama ga Tooru no desu yo!",
     "url": "https://www.mangaupdates.com/series/0x7f3c5/meiou-sama-ga-tooru-no-desu-yo",
     "type": "Manga",
-    "year": "2022"
+    "year": "2022",
+    "status": "4 Volumes (Complete)",
+    "completed": true
    },
    "cover": "https://thumbnail.komiku.to/wp-content/uploads/2022/11/%E5%86%A5%E7%8E%8B%E6%A7%98%E3%81%8C%E9%80%9A%E3%82%8B%E3%81%AE%E3%81%A7%E3%81%99%E3%82%88%EF%BC%81-1.png",
    "alt_title": "Tuan Kematian Sedang Berkunjung",
@@ -90716,7 +91546,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "completed"
   },
   {
    "slug": "endless-devourer",
@@ -90729,7 +91560,9 @@
     "matched_title": "Endless Devourer",
     "url": "https://www.mangaupdates.com/series/ronovz4/infinite-devouring-from-zero-to-hero",
     "type": "Manhua",
-    "year": "2022"
+    "year": "2022",
+    "status": "250 Chapters (Completed)",
+    "completed": true
    },
    "cover": "https://thumbnail.komiku.org/uploads/manga/endless-devourer/manga_thumbnail-Endless-devourer-1.jpg",
    "alt_title": "Pemakan Abadi",
@@ -90764,7 +91597,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "completed"
   },
   {
    "slug": "spirit-circle",
@@ -90777,7 +91611,9 @@
     "matched_title": "Spirit Circle",
     "url": "https://www.mangaupdates.com/series/6drpq1e/spirit-circle",
     "type": "Manga",
-    "year": "2012"
+    "year": "2012",
+    "status": "6 Volumes (Complete)",
+    "completed": true
    },
    "cover": "https://thumbnail.komiku.to/uploads/manga/spirit-circle/manga_thumbnail-Spirit-Circle-1.jpg",
    "alt_title": "Lingkaran Roh",
@@ -90815,7 +91651,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "completed"
   },
   {
    "slug": "human-immortal-too-serious",
@@ -90828,7 +91665,9 @@
     "matched_title": "This Human Immortal Is Too Serious",
     "url": "https://www.mangaupdates.com/series/h858v5t/this-divine-human-is-way-too-serious",
     "type": "Manhua",
-    "year": "2022"
+    "year": "2022",
+    "status": "90 Chapters (Complete)",
+    "completed": false
    },
    "cover": "https://thumbnail.komiku.org/wp-content/uploads/2022/12/%E8%BF%99%E4%B8%AA%E4%BA%BA%E4%BB%99%E5%A4%AA%E8%BF%87%E6%AD%A3%E7%BB%8F-1.png",
    "alt_title": "Manusia Abadi Ini Terlalu Serius",
@@ -90862,7 +91701,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "ongoing"
   },
   {
    "slug": "utsuro-naru-regalia",
@@ -90875,7 +91715,9 @@
     "matched_title": "Utsuro Naru Regalia",
     "url": "https://www.mangaupdates.com/series/3mgnr3p/utsuro-naru-regalia",
     "type": "Manga",
-    "year": "2022"
+    "year": "2022",
+    "status": "4 Volumes (Ongoing)",
+    "completed": false
    },
    "cover": "https://thumbnail.komiku.to/wp-content/uploads/2022/12/%E8%99%9A%E3%82%8D%E3%81%AA%E3%82%8B%E3%83%AC%E3%82%AC%E3%83%AA%E3%82%A2-1.png",
    "alt_title": "Regalia yang Kosong",
@@ -90909,7 +91751,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "ongoing"
   },
   {
    "slug": "after-school-special",
@@ -90922,7 +91765,9 @@
     "matched_title": "After School Special Supplementary Class",
     "url": "https://www.mangaupdates.com/series/ar904qy/after-school-special-supplementary-class",
     "type": "Manhwa",
-    "year": "2022"
+    "year": "2022",
+    "status": "S1 50 Chapters (Complete)",
+    "completed": false
    },
    "cover": "https://thumbnail.komiku.org/wp-content/uploads/2022/12/%EB%B0%A9%EA%B3%BC-%ED%9B%84-%ED%8A%B9%EB%B3%84%EB%B3%B4%EC%B6%A9%EB%B0%98-1.png",
    "alt_title": "Kelas Tambahan Setelah Sekolah",
@@ -90958,7 +91803,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "ongoing"
   },
   {
    "slug": "now-will-father-mage",
@@ -90971,7 +91817,9 @@
     "matched_title": "From Now On, I Will Be the Father of the Mage",
     "url": "https://www.mangaupdates.com/series/5c15io9/i-m-really-not-targeting-the-mages",
     "type": "Manhua",
-    "year": "2022"
+    "year": "2022",
+    "status": "148 Chapters (Complete)",
+    "completed": false
    },
    "cover": "https://thumbnail.komiku.org/wp-content/uploads/2022/12/%E6%88%91%E5%B0%B1%E6%98%AF%E6%B3%95%E5%B8%88%E7%9A%84%E7%88%B9-%E6%88%91%E7%9C%9F%E6%B2%A1%E9%92%88%E5%AF%B9%E6%B3%95%E7%88%B7-1.png",
    "alt_title": "Mulai Sekarang Aku Akan Menjadi Ayah Penyihir",
@@ -91006,7 +91854,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "ongoing"
   },
   {
    "slug": "ijimeru-yabai-yatsu",
@@ -91019,7 +91868,9 @@
     "matched_title": "Ijimeru Yabai Yatsu",
     "url": "https://www.mangaupdates.com/series/atnakrj/ijimeru-yabai-yatsu",
     "type": "Manga",
-    "year": "2018"
+    "year": "2018",
+    "status": "19 Volumes (Complete)",
+    "completed": false
    },
    "cover": "https://thumbnail.komiku.org/uploads/manga/ijimeru-yabai-yatsu/manga_thumbnail-Ijimeru-Yabai-Yatsu-1.jpg",
    "alt_title": "Orang yang Mengintimidasi Itu Berbahaya",
@@ -91046,7 +91897,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "ongoing"
   },
   {
    "slug": "ikemen-hakoiri-musume",
@@ -91059,7 +91911,9 @@
     "matched_title": "Ikemen to Hakoiri Musume",
     "url": "https://www.mangaupdates.com/series/u1z28od/handsome-girl-and-sheltered-girl",
     "type": "Manga",
-    "year": "2019"
+    "year": "2019",
+    "status": "2 Volumes (Complete)",
+    "completed": true
    },
    "cover": "https://thumbnail.komiku.org/uploads/manga/ikemen-to-hakoiri-musume/manga_thumbnail-Ikemen-to-Hakoiri-Musume-1.jpg",
    "alt_title": "Cowok Tampan dan Anak Perempuan dalam Sangkar",
@@ -91094,7 +91948,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "completed"
   },
   {
    "slug": "ikusa-koi",
@@ -91107,7 +91962,9 @@
     "matched_title": "Ikusa x Koi",
     "url": "https://www.mangaupdates.com/series/86kpog2/val-x-love",
     "type": "Manga",
-    "year": "2015"
+    "year": "2015",
+    "status": "16 Volumes (Complete)",
+    "completed": true
    },
    "cover": "https://thumbnail.komiku.org/uploads/manga/ikusa-x-koi/manga_thumbnail-Ikusa-x-Koi-1.jpg",
    "alt_title": "Perang dan Cinta",
@@ -91145,7 +92002,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "completed"
   },
   {
    "slug": "ima-wa-mada-osananajimi",
@@ -91158,7 +92016,9 @@
     "matched_title": "Ima wa Mada \"Osananajimi no Imouto\" Desu kedo.",
     "url": "https://www.mangaupdates.com/series/4ubnz1m/ima-wa-mada-osananajimi-no-imouto-desu-kedo",
     "type": "Manga",
-    "year": "2020"
+    "year": "2020",
+    "status": "2 Volumes (Complete)",
+    "completed": false
    },
    "cover": "https://thumbnail.komiku.to/uploads/manga/ima-wa-mada-osananajimi-no-imouto-desu-kedo/manga_thumbnail-Ima-wa-Mada-1.jpg",
    "alt_title": "Aku Masih Adik Perempuannya Sahabat Masa Kecil",
@@ -91195,7 +92055,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "ongoing"
   },
   {
    "slug": "have-billion-achievements",
@@ -91208,7 +92069,9 @@
     "matched_title": "I Have a Billion Achievements!",
     "url": "https://www.mangaupdates.com/series/y4x9z9z/wo-de-chengjiu-you-yi-dian-duo",
     "type": "Manhua",
-    "year": "2022"
+    "year": "2022",
+    "status": "21 Chapters (Cancelled)",
+    "completed": true
    },
    "cover": "https://thumbnail.komiku.org/uploads/manga/i-have-a-billion-achievements/manga_thumbnail-I-Have-a-Billion-Achievements-1.jpg",
    "alt_title": "Aku Memiliki Satu Miliar Prestasi",
@@ -91243,7 +92106,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "completed"
   },
   {
    "slug": "dr-player",
@@ -91256,7 +92120,9 @@
     "matched_title": "Dr. Player",
     "url": "https://www.mangaupdates.com/series/w0jraos/doctor-player",
     "type": "Manhwa",
-    "year": "2022"
+    "year": "2022",
+    "status": "65 Chapters (Complete/Axed)\n\nS1: 65 Chapters (1\\~65)",
+    "completed": false
    },
    "cover": "https://thumbnail.komiku.org/uploads/manga/dr-player/manga_thumbnail-Dr.-Player-1.jpg",
    "alt_title": "Dokter Pemain",
@@ -91290,7 +92156,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "ongoing"
   },
   {
    "slug": "story-cursed-armor",
@@ -91303,7 +92170,9 @@
     "matched_title": "The Story of a Cursed Armor",
     "url": "https://www.mangaupdates.com/series/7w61hec/zhou-kai",
     "type": "Manhua",
-    "year": "2022"
+    "year": "2022",
+    "status": "35 Chapters (Complete)",
+    "completed": true
    },
    "cover": "https://thumbnail.komiku.to/uploads/manga/the-story-of-a-cursed-armor/manga_thumbnail-Zhou-Kai-1.png",
    "alt_title": "Kisah Dari Zirah Terlarang",
@@ -91341,7 +92210,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "completed"
   },
   {
    "slug": "archer-sword-god-descendants",
@@ -91354,7 +92224,9 @@
     "matched_title": "Archer Sword God: Descendants of the Archer",
     "url": "https://www.mangaupdates.com/series/zgnlci1/bowblade-swordsman-descendants-of-the-bowblade",
     "type": "Manhwa",
-    "year": "2022"
+    "year": "2022",
+    "status": "126 Chapters (Complete)",
+    "completed": true
    },
    "cover": "https://thumbnail.komiku.org/uploads/manga/archer-sword-god-descendants-of-the-archer/manga_thumbnail-A2-Archer-Sword-God.jpg",
    "alt_title": "Archer Tuhan Pedang : Keturunan Penguasa Busur",
@@ -91391,7 +92263,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "completed"
   },
   {
    "slug": "red-dragon-hero-no",
@@ -91404,7 +92277,9 @@
     "matched_title": "The Red Dragon Hero Is No Good Guy",
     "url": "https://www.mangaupdates.com/series/swz5kx8/fake-savior-begin-with-conquering-villainess",
     "type": "Manhua",
-    "year": "2022"
+    "year": "2022",
+    "status": "64 Chapters (Hiatus)",
+    "completed": false
    },
    "cover": "https://thumbnail.komiku.to/uploads/manga/the-red-dragon-hero-is-no-good-guy/manga_thumbnail-The-Red-Dragon-Hero-Is-No-Good-Guy-1.jpg",
    "alt_title": "Pahlawan Naga Merah Bukan Orang Baik",
@@ -91435,7 +92310,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "ongoing"
   },
   {
    "slug": "sword-intent-transformation",
@@ -91448,7 +92324,9 @@
     "matched_title": "Sword Intent Transformation",
     "url": "https://www.mangaupdates.com/series/18fahgt/jianyi-huaxing",
     "type": "Manhua",
-    "year": "2022"
+    "year": "2022",
+    "status": "3 Chapters (Dropped)",
+    "completed": false
    },
    "cover": "https://thumbnail.komiku.org/uploads/manga/sword-intent-transformation/manga_thumbnail-Sword-Intent-1.jpg",
    "alt_title": "Transformasi Niat Pedang",
@@ -91481,7 +92359,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "ongoing"
   },
   {
    "slug": "pure-love-operation",
@@ -91494,7 +92373,9 @@
     "matched_title": "Pure Love Operation",
     "url": "https://www.mangaupdates.com/series/qh1t9b1/operation-true-love",
     "type": "Manhwa",
-    "year": "2022"
+    "year": "2022",
+    "status": "152 Chapters + Prologue  \n\n**S1:** 89 Chapters + Review (1\\~89)  \n**S2:** 63 Chapters (90~)",
+    "completed": false
    },
    "cover": "https://thumbnail.komiku.org/uploads/manga/pure-love-operation/manga_thumbnail-Pure-Love-Operation-1.jpg",
    "alt_title": "Operasi Cinta Murni",
@@ -91529,7 +92410,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "ongoing"
   },
   {
    "slug": "saguri-chan-tankentai",
@@ -91542,7 +92424,9 @@
     "matched_title": "Saguri-chan Tankentai",
     "url": "https://www.mangaupdates.com/series/9cps22u/saguri-chan-tankentai",
     "type": "Manga",
-    "year": "2017"
+    "year": "2017",
+    "status": "4 Volumes (Complete)",
+    "completed": true
    },
    "cover": "https://thumbnail.komiku.org/uploads/manga/saguri-chan-tankentai/manga_thumbnail-Saguri-chan-Tankentai-1.jpg",
    "alt_title": "Tim Penyelidik Saguri-chan",
@@ -91577,7 +92461,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "completed"
   },
   {
    "slug": "when-enemy-tempts",
@@ -91590,7 +92475,9 @@
     "matched_title": "When My Enemy Tempts Me",
     "url": "https://www.mangaupdates.com/series/92e4wqx/when-my-enemy-tempts-me",
     "type": "Manhwa",
-    "year": "2022"
+    "year": "2022",
+    "status": "63 Chapters (Complete)",
+    "completed": false
    },
    "cover": "https://thumbnail.komiku.org/uploads/manga/when-my-enemy-tempts-me/manga_thumbnail-When-My-Enemy-Tempts-Me-1.png",
    "alt_title": "Ketika Musuhku Menggoda Aku",
@@ -91624,7 +92511,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "ongoing"
   },
   {
    "slug": "accidentally-joined-demon-cult",
@@ -91637,7 +92525,9 @@
     "matched_title": "Accidentally Joined the Demon Cult",
     "url": "https://www.mangaupdates.com/series/83qrdr3/bu-xiaoxin-jiarule-mo-men",
     "type": "Manhua",
-    "year": "2022"
+    "year": "2022",
+    "status": "9 Chapters",
+    "completed": false
    },
    "cover": "https://thumbnail.komiku.org/uploads/manga/accidentally-joined-the-demon-cult/manga_thumbnail-Accidentally-Joined-The-Demon-Cult-1.png",
    "alt_title": "Secara Tidak Sengaja Bergabung Dengan Kultus Iblis",
@@ -91673,7 +92563,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "ongoing"
   },
   {
    "slug": "shin-gunjou-senki",
@@ -91686,7 +92577,9 @@
     "matched_title": "Shin Gunjou Senki",
     "url": "https://www.mangaupdates.com/series/f28zpec/shin-gunjou-senki",
     "type": "Manga",
-    "year": "2021"
+    "year": "2021",
+    "status": "5 Volumes (Complete)",
+    "completed": false
    },
    "cover": "https://thumbnail.komiku.to/uploads/manga/shin-gunjou-senki/manga_thumbnail-Shin-Gunjou-Senki-1.jpg",
    "alt_title": "Catatan Perang Baru di Laut",
@@ -91722,7 +92615,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "ongoing"
   },
   {
    "slug": "tyrant-daddys-petite-bag",
@@ -91735,7 +92629,9 @@
     "matched_title": "Tyrant Daddy’s Petite Bag",
     "url": "https://www.mangaupdates.com/series/9x3lzzm/baojun-diedie-de-tuan-chong-xiao-jiao-bao",
     "type": "Manhua",
-    "year": "2022"
+    "year": "2022",
+    "status": "25 Chapters + Prologue + Character Introduction (Complete)",
+    "completed": false
    },
    "cover": "https://thumbnail.komiku.to/uploads/manga/tyrant-daddys-petite-bag/manga_thumbnail-Tyrant-Daddys-Petite-Bag-1.png",
    "alt_title": "Ayah Tirani dan Tas Kecilnya",
@@ -91771,7 +92667,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "ongoing"
   },
   {
    "slug": "matei-kyoushi-juuzoku-shoujo",
@@ -91784,7 +92681,9 @@
     "matched_title": "Matei Kyoushi to Juuzoku Shoujo no Haitoku Keiyaku",
     "url": "https://www.mangaupdates.com/series/n0kw4oc/matei-kyoushi-to-juuzoku-shoujo-no-haitoku-keiyaku",
     "type": "Manga",
-    "year": "2022"
+    "year": "2022",
+    "status": "2 Volumes (Complete)",
+    "completed": true
    },
    "cover": "https://thumbnail.komiku.to/uploads/manga/matei-kyoushi-to-juuzoku-shoujo-no-haitoku-keiyaku/manga_thumbnail-abc-1.png",
    "alt_title": "Guru Pembunuh dan Kontrak Nafsu dengan Gadis Suku",
@@ -91824,7 +92723,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "completed"
   },
   {
    "slug": "became-mad-emperor",
@@ -91837,7 +92737,9 @@
     "matched_title": "I Became the Mad Emperor",
     "url": "https://www.mangaupdates.com/series/qrzvkly/i-became-the-crazy-emperor",
     "type": "Manhwa",
-    "year": "2022"
+    "year": "2022",
+    "status": "76 Chapters (Complete)",
+    "completed": true
    },
    "cover": "https://thumbnail.komiku.org/uploads/manga/i-became-the-mad-emperor/manga_thumbnail-zxc-1.png",
    "alt_title": "Aku Menjadi Kaisar Gila",
@@ -91870,7 +92772,8 @@
      "d": "2026-12-17"
     }
    ],
-   "upd": "2026-12-17"
+   "upd": "2026-12-17",
+   "status": "completed"
   },
   {
    "slug": "god-autopsy",
