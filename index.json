@@ -1,5 +1,5 @@
 {
- "total": 4971,
+ "total": 4972,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -239963,6 +239963,54 @@
     {
      "n": 55,
      "u": "?ch=55",
+     "d": "2026-12-18"
+    }
+   ],
+   "upd": "2026-12-18"
+  },
+  {
+   "slug": "secret-family",
+   "title": "Secret Family",
+   "folder": "komik5",
+   "komikup_slug": "secret-family",
+   "mangaupdates": {
+    "series_id": 74726212447,
+    "title": "Secret Family",
+    "matched_title": "Secret Family",
+    "url": "https://www.mangaupdates.com/series/ybu22jj/secret-family",
+    "type": "Manga",
+    "year": "2017"
+   },
+   "cover": "https://thumbnail.komiku.org/img/upload/secret_family/img_689acebbadab03.52688142.png",
+   "alt_title": "Rahasia Keluarga",
+   "genres": [
+    "Action",
+    "Drama",
+    "Martial Arts",
+    "School life"
+   ],
+   "synopsis": "Rahasia Keluarga menceritakan tentang keluarga yang tampak sempurna dari luar namun menyimpan banyak rahasia yang memengaruhi hubungan antar anggota keluarga. Tokoh utama berusaha mengungkap kebenaran di balik perilaku misterius orang tua dan saudara-saudaranya, menghadapi konflik internal yang mendalam dan dilema emosional.\n\nSeiring cerita berkembang, mereka menemukan bahwa setiap anggota keluarga membawa beban dan rahasia masing-masing yang saling terkait. Perjalanan ini membuka pintu untuk pemahaman lebih dalam tentang arti keluarga sebenarnya dan cara menerima kekurangan satu sama lain demi menjaga ikatan yang ada.",
+   "total_chapters": 47,
+   "missing_chapters": [],
+   "latest": {
+    "n": 48,
+    "u": "?ch=48",
+    "d": "2026-12-18"
+   },
+   "last3": [
+    {
+     "n": 46,
+     "u": "?ch=46",
+     "d": "2026-12-18"
+    },
+    {
+     "n": 47,
+     "u": "?ch=47",
+     "d": "2026-12-18"
+    },
+    {
+     "n": 48,
+     "u": "?ch=48",
      "d": "2026-12-18"
     }
    ],
