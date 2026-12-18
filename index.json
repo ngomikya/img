@@ -1,5 +1,5 @@
 {
- "total": 4977,
+ "total": 4978,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -240253,6 +240253,54 @@
     {
      "n": 11,
      "u": "?ch=11",
+     "d": "2026-12-18"
+    }
+   ],
+   "upd": "2026-12-18"
+  },
+  {
+   "slug": "reborn-demonic-cult-battlefield",
+   "title": "Reborn on the Demonic Cult Battlefield",
+   "folder": "komik5",
+   "komikup_slug": "reborn-on-the-demonic-cult-battlefield",
+   "mangaupdates": {
+    "series_id": 7168221933,
+    "title": "Demonic Frontline: The 13th Flying Dragon Company",
+    "matched_title": "Reborn on the Demonic Cult Battlefield",
+    "url": "https://www.mangaupdates.com/series/3ajrvfx/demonic-frontline-the-13th-flying-dragon-company",
+    "type": "Manhwa",
+    "year": "2025"
+   },
+   "cover": "https://thumbnail.komiku.org/img/upload/reborn_on_the_demonic_cult_battlefield/img_68c1488888beb6.35037932.jpg",
+   "alt_title": "Reinkarnasi di Medan Perang Kultus Setan",
+   "genres": [
+    "Action",
+    "Fantasy",
+    "Martial Arts",
+    "Shounen"
+   ],
+   "synopsis": "Cerita ini mengikuti perjalanan seorang pendekar yang mengalami kematian tragis dan terbangun kembali di dunia yang penuh dengan konflik antar kultus setan. Dengan memanfaatkan ingatan dan keterampilan dari kehidupan sebelumnya, ia bertekad mengubah nasibnya serta melindungi orang-orang yang dianggapnya berharga. Dalam perjuangannya, ia menghadapi berbagai musuh kuat dan teka-teki berbahaya yang menguji tekad serta kemampuannya.\n\nDi tengah medan perang yang kejam, sang tokoh utama mulai memahami lebih dalam tentang kekuatan mistis serta rahasia kelam dari dunia kultus. Seiring waktu, ia membangun aliansi, membalas dendam atas pengkhianatan, dan mencari kebenaran sesungguhnya di balik konflik yang mengancam kedamaian dunia tersebut.",
+   "total_chapters": 50,
+   "missing_chapters": [],
+   "latest": {
+    "n": 50,
+    "u": "?ch=50",
+    "d": "2026-12-18"
+   },
+   "last3": [
+    {
+     "n": 48,
+     "u": "?ch=48",
+     "d": "2026-12-18"
+    },
+    {
+     "n": 49,
+     "u": "?ch=49",
+     "d": "2026-12-18"
+    },
+    {
+     "n": 50,
+     "u": "?ch=50",
      "d": "2026-12-18"
     }
    ],
