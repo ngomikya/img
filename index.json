@@ -1,5 +1,5 @@
 {
- "total": 4982,
+ "total": 4983,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -240548,6 +240548,54 @@
     {
      "n": 11,
      "u": "?ch=11",
+     "d": "2026-12-18"
+    }
+   ],
+   "upd": "2026-12-18"
+  },
+  {
+   "slug": "one-drop-blood-forever",
+   "title": "One Drop of Blood Forever",
+   "folder": "komik5",
+   "komikup_slug": "one-drop-of-blood-forever",
+   "mangaupdates": {
+    "series_id": 26517860307,
+    "title": "One Drop of Blood Forever",
+    "matched_title": "One Drop of Blood Forever",
+    "url": "https://www.mangaupdates.com/series/c6k1ryr/one-drop-of-blood-forever",
+    "type": "Manhua",
+    "year": "2025"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/03/13/20260313050336_d42700fca2ac024f_5b86a24a.webp",
+   "alt_title": "Satu Tetes Darah Selamanya",
+   "genres": [
+    "Action",
+    "Drama",
+    "Fantasy",
+    "Shounen"
+   ],
+   "synopsis": "Di tengah malam Jakarta yang lembap, Naya, seorang koas kedokteran, menghadapi pasien misterius yang pulih dari luka fatal dalam hitungan menit. Lelaki itu bernama Ardan, sosok abadi yang menawarkan pertukaran berbahaya untuk menyelamatkan adik Naya yang kritis. Hanya satu tetes darah Naya yang dibutuhkan untuk mengikat hidup mereka, menghadiahinya daya tahan tak wajar dan potongan ingatan dari berabad-abad lalu, tetapi juga menautkan rasa sakit dan risiko kematian. Kesepakatan diterima, dan Naya mulai merasakan dunia yang lebih sunyi sekaligus lebih bising, di mana detak jantung orang lain dapat memantul di dalam kepalanya sendiri.\nSaat ikatan menguat, mereka diburu oleh Katedral Merah, sindikat yang memperdagangkan keabadian seperti komoditas. Jejak investigasi membawa keduanya menyusuri arsip Kota Tua, catatan pelaut yang terlupakan, hingga sebuah pulau upacara yang menyimpan rahasia tetes pertama. Naya menemukan bahwa garis keluarganya sejak lama menjaga kebenaran yang disamarkan oleh mitos dan kapital. Untuk memutus siklus, mereka harus memilih antara menyebarkan penawar yang bisa mengguncang tatanan dunia atau mengorbankan diri agar rahasia tidak pernah digunakan lagi.",
+   "total_chapters": 39,
+   "missing_chapters": [],
+   "latest": {
+    "n": 39,
+    "u": "?ch=39",
+    "d": "2026-12-18"
+   },
+   "last3": [
+    {
+     "n": 37,
+     "u": "?ch=37",
+     "d": "2026-12-18"
+    },
+    {
+     "n": 38,
+     "u": "?ch=38",
+     "d": "2026-12-18"
+    },
+    {
+     "n": 39,
+     "u": "?ch=39",
      "d": "2026-12-18"
     }
    ],
