@@ -1,5 +1,5 @@
 {
- "total": 4998,
+ "total": 4999,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -241507,6 +241507,53 @@
     {
      "n": 8,
      "u": "?ch=8",
+     "d": "2026-12-18"
+    }
+   ],
+   "upd": "2026-12-18"
+  },
+  {
+   "slug": "insanely-talented-player",
+   "title": "Insanely-Talented Player",
+   "folder": "komik5",
+   "komikup_slug": "insanely-talented-player",
+   "mangaupdates": {
+    "series_id": 10748997940,
+    "title": "Supremely Talented Player",
+    "matched_title": "Insanely-Talented Player",
+    "url": "https://www.mangaupdates.com/series/4xrobw4/supremely-talented-player",
+    "type": "Manhwa",
+    "year": "2023"
+   },
+   "cover": "https://thumbnail.komiku.org/uploads/manga/insanely-talented-player/manga_thumbnail-Head-Insanely-Talented-Player.jpg",
+   "alt_title": "Pemain Sangat Bertalenta",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy"
+   ],
+   "synopsis": "Cerita ini mengikuti perjalanan seorang pemain video game muda yang memiliki bakat luar biasa dalam meraih kemenangan di berbagai kompetisi dengan strategi brilian dan kecepatan refleks tinggi. Ia menghadapi berbagai tantangan dari rival sekaligus memanfaatkan kemampuan uniknya untuk terus berkembang dan membuktikan dirinya sebagai yang terbaik di dunia game.\n\nSelain pertarungan dalam dunia maya, kisah ini juga menyajikan perjalanan emosional sang tokoh utama, dari masa kecil penuh kesulitan hingga tumbuh dewasa dan mendapatkan pengakuan. Perjuangannya tidak hanya soal kemenangan, tapi juga tentang persahabatan, kepercayaan diri, dan belajar menerima kekalahan sebagai bagian dari proses menjadi pemain terbaik.",
+   "total_chapters": 113,
+   "missing_chapters": [],
+   "latest": {
+    "n": 113,
+    "u": "?ch=113",
+    "d": "2026-12-18"
+   },
+   "last3": [
+    {
+     "n": 111,
+     "u": "?ch=111",
+     "d": "2026-12-18"
+    },
+    {
+     "n": 112,
+     "u": "?ch=112",
+     "d": "2026-12-18"
+    },
+    {
+     "n": 113,
+     "u": "?ch=113",
      "d": "2026-12-18"
     }
    ],
