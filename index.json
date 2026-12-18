@@ -1,5 +1,5 @@
 {
- "total": 5000,
+ "total": 5001,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -241602,6 +241602,55 @@
     {
      "n": 15.2,
      "u": "?ch=15.2",
+     "d": "2026-12-18"
+    }
+   ],
+   "upd": "2026-12-18"
+  },
+  {
+   "slug": "kimi-wa-yotsuba-no",
+   "title": "Kimi wa Yotsuba no Clover",
+   "folder": "komik6",
+   "komikup_slug": "kimi-wa-yotsuba-no-clover",
+   "mangaupdates": {
+    "series_id": 7489437489,
+    "title": "Kimi wa Yotsuba no Clover",
+    "matched_title": "Kimi wa Yotsuba no Clover",
+    "url": "https://www.mangaupdates.com/series/3fv0my9/kimi-wa-yotsuba-no-clover",
+    "type": "Manga",
+    "year": "2024"
+   },
+   "cover": "https://thumbnail.komiku.org/uploads/manga/kimi-wa-yotsuba-no-clover/manga_thumbnail-A2-Kimi-wa-Yotsuba-no-Clover.jpg",
+   "alt_title": "Kamu Adalah Semanggi Empat Daun",
+   "genres": [
+    "Drama",
+    "Romance",
+    "School life",
+    "Shounen",
+    "Slice of Life"
+   ],
+   "synopsis": "Kimi wa Yotsuba no Clover mengikuti kisah seorang remaja yang penuh harapan dan semangat dalam mengejar mimpinya. Dalam perjalanan hidupnya, ia bertemu dengan berbagai karakter unik yang memberi warna dan tantangan dalam mencapai tujuan mereka bersama.\n\nCerita ini menggambarkan dinamika persahabatan, perjuangan pribadi, dan pencarian jati diri yang realistis namun penuh inspirasi. Setiap bab membawa pembaca lebih dekat pada pemahaman bahwa kebahagiaan dan keberhasilan seringkali ditemukan dalam kebersamaan dan ketulusan hati.",
+   "total_chapters": 108,
+   "missing_chapters": [],
+   "latest": {
+    "n": 106.5,
+    "u": "?ch=106.5",
+    "d": "2026-12-18"
+   },
+   "last3": [
+    {
+     "n": 105,
+     "u": "?ch=105",
+     "d": "2026-12-18"
+    },
+    {
+     "n": 106,
+     "u": "?ch=106",
+     "d": "2026-12-18"
+    },
+    {
+     "n": 106.5,
+     "u": "?ch=106.5",
      "d": "2026-12-18"
     }
    ],
