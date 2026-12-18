@@ -1,5 +1,5 @@
 {
- "total": 4986,
+ "total": 4987,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -240742,6 +240742,55 @@
     {
      "n": 62,
      "u": "?ch=62",
+     "d": "2026-12-18"
+    }
+   ],
+   "upd": "2026-12-18"
+  },
+  {
+   "slug": "new-gate",
+   "title": "The New Gate",
+   "folder": "komik5",
+   "komikup_slug": "the-new-gate",
+   "mangaupdates": {
+    "series_id": 18024418525,
+    "title": "The New Gate",
+    "matched_title": "The New Gate",
+    "url": "https://www.mangaupdates.com/series/8a39ucd/the-new-gate",
+    "type": "Manga",
+    "year": "2014"
+   },
+   "cover": "https://thumbnail.komiku.to/uploads/manga/the-new-gate/manga_thumbnail-Komik-The-New-Gate.jpg",
+   "alt_title": "Gerbang Baru",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Comedy",
+    "Isekai",
+    "Shounen"
+   ],
+   "synopsis": "The New Gate mengikuti kisah Shin, seorang pemain yang terperangkap dalam sebuah game realitas virtual bernama The New Gate selama enam tahun. Setelah berhasil mengalahkan boss terakhir, ia berharap untuk bebas, tetapi justru terlempar ke masa depan dunia yang telah berubah secara drastis. Dengan kemampuan dan pengalaman yang dimilikinya, Shin memulai perjalanan barunya untuk memahami dunia ini dan melindungi orang-orang yang dia temui.\n\nDalam petualangannya, Shin bertemu dengan berbagai karakter unik dan menghadapi ancaman baru yang tidak ada di permainan sebelumnya. Dia berusaha mengungkap misteri di balik perubahan dunia tersebut sambil menjaga keseimbangan antara masa lalu dan masa depan. Cerita ini menggabungkan unsur fantasi dan aksi dengan kisah pertumbuhan seorang pahlawan di era yang asing baginya.",
+   "total_chapters": 129,
+   "missing_chapters": [],
+   "latest": {
+    "n": 129,
+    "u": "?ch=129",
+    "d": "2026-12-18"
+   },
+   "last3": [
+    {
+     "n": 127,
+     "u": "?ch=127",
+     "d": "2026-12-18"
+    },
+    {
+     "n": 128,
+     "u": "?ch=128",
+     "d": "2026-12-18"
+    },
+    {
+     "n": 129,
+     "u": "?ch=129",
      "d": "2026-12-18"
     }
    ],
