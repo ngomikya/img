@@ -1,5 +1,5 @@
 {
- "total": 4980,
+ "total": 4981,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -240452,6 +240452,54 @@
     {
      "n": 40,
      "u": "?ch=40",
+     "d": "2026-12-18"
+    }
+   ],
+   "upd": "2026-12-18"
+  },
+  {
+   "slug": "super-keyboard-man",
+   "title": "Super Keyboard Man",
+   "folder": "komik5",
+   "komikup_slug": "super-keyboard-man",
+   "mangaupdates": {
+    "series_id": 48231053323,
+    "title": "Super Keyboard Man",
+    "matched_title": "Super Keyboard Man",
+    "url": "https://www.mangaupdates.com/series/m5niux7/super-keyboard-man",
+    "type": "Manhua",
+    "year": "2019"
+   },
+   "cover": "https://thumbnail.komiku.org/uploads/manga/super-keyboard-man/manga_thumbnail-Manhua-Super-Keyboard-Man.jpg",
+   "alt_title": "Super Keyboard Man",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy",
+    "Harem"
+   ],
+   "synopsis": "Super Keyboard Man bercerita tentang seorang programmer muda bernama Arga yang menemukan sebuah papan ketik ajaib yang memberinya kekuatan luar biasa untuk memecahkan masalah teknologi di sekitarnya. Dengan bantuan papan ketik tersebut, Arga berusaha membuat dunia digital menjadi tempat yang lebih aman dan menyenangkan bagi semua orang.\n\nNamun, kekuatan itu tidak datang tanpa risiko. Arga harus menghadapi berbagai tantangan dari pihak-pihak yang ingin memanfaatkan kekuatan papan ketiknya untuk tujuan jahat, sambil belajar tentang arti tanggung jawab dan persahabatan sejati dalam perjalanan superhero teknologi ini.",
+   "total_chapters": 124,
+   "missing_chapters": [],
+   "latest": {
+    "n": 125,
+    "u": "?ch=125",
+    "d": "2026-12-18"
+   },
+   "last3": [
+    {
+     "n": 123,
+     "u": "?ch=123",
+     "d": "2026-12-18"
+    },
+    {
+     "n": 124,
+     "u": "?ch=124",
+     "d": "2026-12-18"
+    },
+    {
+     "n": 125,
+     "u": "?ch=125",
      "d": "2026-12-18"
     }
    ],
