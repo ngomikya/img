@@ -1,5 +1,5 @@
 {
- "total": 4987,
+ "total": 4988,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -240791,6 +240791,58 @@
     {
      "n": 129,
      "u": "?ch=129",
+     "d": "2026-12-18"
+    }
+   ],
+   "upd": "2026-12-18"
+  },
+  {
+   "slug": "homunculus",
+   "title": "Homunculus",
+   "folder": "komik5",
+   "komikup_slug": "homunculus",
+   "mangaupdates": {
+    "series_id": 16187629177,
+    "title": "Homunculus",
+    "matched_title": "Homunculus",
+    "url": "https://www.mangaupdates.com/series/7fpp2m1/homunculus",
+    "type": "Manga",
+    "year": "2003"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/10/02/20261002211537_b82fb684abbcb50e_720f5fb2.webp",
+   "alt_title": "Homunkulus",
+   "genres": [
+    "Adult",
+    "Drama",
+    "Ecchi",
+    "Gore",
+    "Horror",
+    "Mystery",
+    "Psychological",
+    "Tragedy"
+   ],
+   "synopsis": "Susumu Nakoshi adalah pria tunawisma yang tinggal di dalam mobil di antara kawasan hotel mewah dan lingkungan kumuh Tokyo. Suatu hari, ia menerima tawaran Manabu Ito, mahasiswa kedokteran yang membutuhkan uang untuk eksperimen trepanasi, yaitu membuat lubang kecil pada tengkorak manusia. Setelah menjalani prosedur itu, Nakoshi mulai melihat sosok-sosok aneh yang disebut homunkulus setiap kali menutup salah satu matanya.\n\nSosok-sosok tersebut bukan sekadar halusinasi, melainkan gambaran menyimpang dari kondisi batin orang-orang di sekitarnya. Nakoshi kemudian berusaha memahami makna di balik penampakan itu, sekaligus menghadapi trauma, ingatan, dan sisi dirinya sendiri yang selama ini ia tekan. Semakin jauh ia menyelidiki homunkulus, semakin kabur batas antara kenyataan dan persepsi pribadinya.",
+   "total_chapters": 13,
+   "missing_chapters": [],
+   "latest": {
+    "n": 13,
+    "u": "?ch=13",
+    "d": "2026-12-18"
+   },
+   "last3": [
+    {
+     "n": 11,
+     "u": "?ch=11",
+     "d": "2026-12-18"
+    },
+    {
+     "n": 12,
+     "u": "?ch=12",
+     "d": "2026-12-18"
+    },
+    {
+     "n": 13,
+     "u": "?ch=13",
      "d": "2026-12-18"
     }
    ],
