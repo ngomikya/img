@@ -1,5 +1,5 @@
 {
- "total": 4992,
+ "total": 4993,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -241220,6 +241220,55 @@
     {
      "n": 83,
      "u": "?ch=83",
+     "d": "2026-12-18"
+    }
+   ],
+   "upd": "2026-12-18"
+  },
+  {
+   "slug": "nonderi-kubo-wa-genjitsu",
+   "title": "Nonderi Kubo wa Genjitsu no Koi ga Shiritai",
+   "folder": "komik5",
+   "komikup_slug": "nonderi-kubo-wa-genjitsu-no-koi-ga-shiritai",
+   "mangaupdates": {
+    "series_id": 33403580184,
+    "title": "Nonderi Kubo Wa Genjitsu No Koi Ga Shiritai",
+    "matched_title": "Nonderi Kubo Wa Genjitsu No Koi Ga Shiritai",
+    "url": "https://www.mangaupdates.com/series/fcfmnfc/nonderi-kubo-wa-genjitsu-no-koi-ga-shiritai",
+    "type": "Manga",
+    "year": "2025"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/05/13/20260513171642_66fe8a5a9dab4d95_c4f885e2.jpg",
+   "alt_title": "Kubo yang Santai Ingin Tahu Cinta yang Nyata",
+   "genres": [
+    "Comedy",
+    "Harem",
+    "Romance",
+    "School life",
+    "Slice of Life"
+   ],
+   "synopsis": "Kubo adalah siswi yang terkenal kalem dan santai. Ia doyan mengamati romansa di sekitar, tapi belum pernah benar-benar jatuh cinta. Saat merasa semua di medsos terlihat terlalu rapi, Kubo memutuskan melakukan riset pribadi tentang cinta yang nyata. Ia mulai mencatat momen kecil, menantang dirinya untuk lebih jujur, dan mendekat pada Sakuma, teman sekelas yang lugas namun kikuk, sebagai partner observasi.\nSeiring berjalannya hari, obrolan ringan, salah paham di chat, dan kegiatan sekolah yang padat pelan-pelan membuka lapisan perasaan mereka. Kubo menyadari bahwa cinta tidak melulu soal gesture besar, melainkan keberanian untuk hadir dan konsisten. Ketika hujan turun di malam festival, keduanya harus memilih antara tetap bermain aman atau mengakui yang sebenarnya mereka rasakan.",
+   "total_chapters": 11,
+   "missing_chapters": [],
+   "latest": {
+    "n": 11,
+    "u": "?ch=11",
+    "d": "2026-12-18"
+   },
+   "last3": [
+    {
+     "n": 9,
+     "u": "?ch=9",
+     "d": "2026-12-18"
+    },
+    {
+     "n": 10,
+     "u": "?ch=10",
+     "d": "2026-12-18"
+    },
+    {
+     "n": 11,
+     "u": "?ch=11",
      "d": "2026-12-18"
     }
    ],
