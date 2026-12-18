@@ -1,5 +1,5 @@
 {
- "total": 5005,
+ "total": 5006,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -241843,6 +241843,56 @@
     {
      "n": 50,
      "u": "?ch=50",
+     "d": "2026-12-18"
+    }
+   ],
+   "upd": "2026-12-18"
+  },
+  {
+   "slug": "kuma-kuma-kuma-bear",
+   "title": "Kuma Kuma Kuma Bear",
+   "folder": "komik6",
+   "komikup_slug": "kuma-kuma-kuma-bear",
+   "mangaupdates": {
+    "series_id": 68153321072,
+    "title": "Kuma Kuma Kuma Bear",
+    "matched_title": "Kuma Kuma Kuma Bear",
+    "url": "https://www.mangaupdates.com/series/vb4q73k/kuma-kuma-kuma-bear",
+    "type": "Manga",
+    "year": "2018"
+   },
+   "cover": "https://thumbnail.komiku.org/uploads/manga/kuma-kuma-kuma-bear/manga_thumbnail-Komik-Kuma-Kuma-Kuma-Bear.jpeg",
+   "alt_title": "Kuma Kuma Kuma Beruang",
+   "genres": [
+    "Adventure",
+    "Comedy",
+    "Fantasy",
+    "Isekai",
+    "Romance",
+    "Shoujo Ai"
+   ],
+   "synopsis": "Yuna adalah seorang gadis yang sangat suka bermain game hingga suatu hari ia mendapatkan sebuah set baju beruang yang membuatnya berpindah ke dunia lain. Di dunia baru ini, Yuna menggunakan kekuatan dari baju beruangnya yang luar biasa untuk bertahan hidup dan menjelajahi berbagai petualangan yang menunggu. Dengan kepribadian ceria dan kemampuan uniknya, ia mulai membangun kehidupan serta hubungan baru yang penuh warna. \n\nSelama perjalanannya, Yuna bertemu dengan berbagai karakter menarik yang membantunya memahami makna persahabatan dan keberanian. Kisah ini menyajikan perpaduan aksi, fantasi, dan komedi yang menyenangkan, membuat pembaca terpikat mengikuti setiap langkah Yuna dalam menghadapi tantangan di dunia fantasi ini.",
+   "total_chapters": 117,
+   "missing_chapters": [],
+   "latest": {
+    "n": 117,
+    "u": "?ch=117",
+    "d": "2026-12-18"
+   },
+   "last3": [
+    {
+     "n": 115,
+     "u": "?ch=115",
+     "d": "2026-12-18"
+    },
+    {
+     "n": 116,
+     "u": "?ch=116",
+     "d": "2026-12-18"
+    },
+    {
+     "n": 117,
+     "u": "?ch=117",
      "d": "2026-12-18"
     }
    ],
