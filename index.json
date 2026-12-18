@@ -1,5 +1,5 @@
 {
- "total": 4976,
+ "total": 4977,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -240205,6 +240205,54 @@
     {
      "n": 26,
      "u": "?ch=26",
+     "d": "2026-12-18"
+    }
+   ],
+   "upd": "2026-12-18"
+  },
+  {
+   "slug": "kamen-rider-kuuga",
+   "title": "Kamen Rider Kuuga",
+   "folder": "komik5",
+   "komikup_slug": "kamen-rider-kuuga",
+   "mangaupdates": {
+    "series_id": 31792400049,
+    "title": "Kamen Rider Kuuga",
+    "matched_title": "Kamen Rider Kuuga",
+    "url": "https://www.mangaupdates.com/series/elsdgvl/kamen-rider-kuuga",
+    "type": "Manga",
+    "year": "2014"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/08/13/20260813003015_c008d9e97779bf78_50c3dbbb.webp",
+   "alt_title": "Ksatria Topeng Kuuga",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Drama",
+    "Super Power"
+   ],
+   "synopsis": "Ketika sebuah penggalian arkeologi tanpa sengaja membangunkan suku Grongi yang mematikan, pengelana ceria Yusuke Godai menemukan sabuk kuno Arcle dan mewarisi kekuatan Kuuga. Bersama detektif Ichijo dan peneliti Sakurako, Yusuke merangkai bukti forensik dengan naskah Linto kuno untuk memetakan pola teror Grongi. Setiap kasus membawa korban nyata, memaksa Kuuga beradaptasi melalui bentuk Mighty, Dragon, Pegasus, dan Titan demi melindungi warga.\nNamun setiap kemenangan memiliki harga. Tekanan publik, eskalasi permainan mematikan Grongi, dan rahasia peradaban Linto mengguncang mental Yusuke. Di tengah kolaborasi intens dengan kepolisian dan riset ilmiah, Kuuga mendekati inti konflik dan menghadapi pemimpin Grongi dalam pertarungan yang menuntut pengorbanan. Yusuke harus memilih tetap menjadi cahaya bagi orang lain meski harus berjalan sendirian.",
+   "total_chapters": 11,
+   "missing_chapters": [],
+   "latest": {
+    "n": 11,
+    "u": "?ch=11",
+    "d": "2026-12-18"
+   },
+   "last3": [
+    {
+     "n": 9,
+     "u": "?ch=9",
+     "d": "2026-12-18"
+    },
+    {
+     "n": 10,
+     "u": "?ch=10",
+     "d": "2026-12-18"
+    },
+    {
+     "n": 11,
+     "u": "?ch=11",
      "d": "2026-12-18"
     }
    ],
