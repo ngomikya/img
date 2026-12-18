@@ -1,5 +1,5 @@
 {
- "total": 6217,
+ "total": 6218,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -320037,6 +320037,53 @@
    ],
    "upd": "2026-12-18",
    "status": "ongoing"
+  },
+  {
+   "slug": "solo-max-level-newbie",
+   "title": "Solo Max-Level Newbie",
+   "folder": "komik7",
+   "komikup_slug": "131241-solo-max-level-newbie",
+   "mangaupdates": {
+    "series_id": 66833512843,
+    "title": "I'm the Max-Level Newbie",
+    "matched_title": "Solo Max-Level Newbie",
+    "url": "https://www.mangaupdates.com/series/upay4jv/i-m-the-max-level-newbie",
+    "type": "Manhwa",
+    "year": "2021",
+    "status": "289 Chapters + Prologue (Ongoing)",
+    "completed": false
+   },
+   "status": "ongoing",
+   "cover": "https://thumbnail.komiku.to/uploads/manga/131241-solo-max-level-newbie/manga_thumbnail-Manhwa-Solo-Max-Level-Newbie.jpg?resize=450,235&quality=60",
+   "alt_title": null,
+   "genres": [],
+   "synopsis": null,
+   "total_chapters": 290,
+   "missing_chapters": [],
+   "latest": {
+    "n": 290,
+    "u": "?ch=290",
+    "d": "2026-12-18"
+   },
+   "last3": [
+    {
+     "n": 288,
+     "u": "?ch=288",
+     "d": "2026-12-18"
+    },
+    {
+     "n": 289,
+     "u": "?ch=289",
+     "d": "2026-12-18"
+    },
+    {
+     "n": 290,
+     "u": "?ch=290",
+     "d": "2026-12-18"
+    }
+   ],
+   "upd": "2026-12-18",
+   "source": "ryukomik"
   }
  ]
 }
