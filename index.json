@@ -1,5 +1,5 @@
 {
- "total": 4981,
+ "total": 4982,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -240500,6 +240500,54 @@
     {
      "n": 125,
      "u": "?ch=125",
+     "d": "2026-12-18"
+    }
+   ],
+   "upd": "2026-12-18"
+  },
+  {
+   "slug": "majo-no-ending-note",
+   "title": "Majo no Ending Note",
+   "folder": "komik5",
+   "komikup_slug": "majo-no-ending-note",
+   "mangaupdates": {
+    "series_id": 41586686758,
+    "title": "Majo no Ending Note",
+    "matched_title": "Majo no Ending Note",
+    "url": "https://www.mangaupdates.com/series/j3rn0va/majo-no-ending-note",
+    "type": "Manga",
+    "year": "2026"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/06/22/20260622224506_60ec3919b8a89b47_f7272831.webp",
+   "alt_title": "Catatan Akhir Sang Penyihir",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Comedy",
+    "Drama"
+   ],
+   "synopsis": "-",
+   "total_chapters": 11,
+   "missing_chapters": [],
+   "latest": {
+    "n": 11,
+    "u": "?ch=11",
+    "d": "2026-12-18"
+   },
+   "last3": [
+    {
+     "n": 9,
+     "u": "?ch=9",
+     "d": "2026-12-18"
+    },
+    {
+     "n": 10,
+     "u": "?ch=10",
+     "d": "2026-12-18"
+    },
+    {
+     "n": 11,
+     "u": "?ch=11",
      "d": "2026-12-18"
     }
    ],
