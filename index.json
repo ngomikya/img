@@ -1,5 +1,5 @@
 {
- "total": 4972,
+ "total": 4973,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -240011,6 +240011,55 @@
     {
      "n": 48,
      "u": "?ch=48",
+     "d": "2026-12-18"
+    }
+   ],
+   "upd": "2026-12-18"
+  },
+  {
+   "slug": "sensen-senki",
+   "title": "Sensen Senki",
+   "folder": "komik5",
+   "komikup_slug": "sensen-senki",
+   "mangaupdates": {
+    "series_id": 36002960522,
+    "title": "Sensen Senki",
+    "matched_title": "Sensen Senki",
+    "url": "https://www.mangaupdates.com/series/gjf8e4q/sensen-senki",
+    "type": "Manga",
+    "year": "2026"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/10/17/20261017123013_e7f3418d090465af_e0d0c840.webp",
+   "alt_title": "Kronik Perang di Garis Depan",
+   "genres": [
+    "Action",
+    "Fantasy",
+    "Sci-fi",
+    "Shounen",
+    "Supernatural"
+   ],
+   "synopsis": "Belum ada isi.\n\nBelum ada isi.",
+   "total_chapters": 7,
+   "missing_chapters": [],
+   "latest": {
+    "n": 7,
+    "u": "?ch=7",
+    "d": "2026-12-18"
+   },
+   "last3": [
+    {
+     "n": 5,
+     "u": "?ch=5",
+     "d": "2026-12-18"
+    },
+    {
+     "n": 6,
+     "u": "?ch=6",
+     "d": "2026-12-18"
+    },
+    {
+     "n": 7,
+     "u": "?ch=7",
      "d": "2026-12-18"
     }
    ],
