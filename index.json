@@ -1,5 +1,5 @@
 {
- "total": 4984,
+ "total": 4985,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -240645,6 +240645,55 @@
     {
      "n": 12,
      "u": "?ch=12",
+     "d": "2026-12-18"
+    }
+   ],
+   "upd": "2026-12-18"
+  },
+  {
+   "slug": "player-fallen-family",
+   "title": "The Player Of The Fallen Family",
+   "folder": "komik5",
+   "komikup_slug": "the-player-of-the-fallen-family",
+   "mangaupdates": {
+    "series_id": 59826953873,
+    "title": "The Player of the Fallen Family",
+    "matched_title": "The Player of the Fallen Family",
+    "url": "https://www.mangaupdates.com/series/rhff91t/the-player-of-the-fallen-family",
+    "type": "Manhwa",
+    "year": "2025"
+   },
+   "cover": "https://thumbnail.komiku.org/img/upload/the_player_of_the_fallen_family/img_6921641454ddf9.95125912.webp",
+   "alt_title": "Pemain Dari Keluarga yang Jatuh",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy",
+    "Magic",
+    "Swormanship"
+   ],
+   "synopsis": "Cerita ini mengikuti seorang pemuda yang berada di puncak kejayaannya dalam sebuah keluarga bangsawan yang tiba-tiba mengalami kehancuran akibat pengkhianatan dan intrik politik. Dengan tekad kuat, dia berusaha untuk mengembalikan kehormatan keluarganya sekaligus menghadapi berbagai musuh yang menghalangi jalannya.\n\nDalam perjalanannya, ia menemukan kekuatan tersembunyi dan sekutu yang tak terduga yang membantunya menghadapi tantangan luar biasa. Perjuangan untuk membangun kembali nama besar keluarganya mengajarkan arti kesetiaan, keberanian, dan strategi dalam dunia yang penuh bahaya ini.",
+   "total_chapters": 45,
+   "missing_chapters": [],
+   "latest": {
+    "n": 44,
+    "u": "?ch=44",
+    "d": "2026-12-18"
+   },
+   "last3": [
+    {
+     "n": 42,
+     "u": "?ch=42",
+     "d": "2026-12-18"
+    },
+    {
+     "n": 43,
+     "u": "?ch=43",
+     "d": "2026-12-18"
+    },
+    {
+     "n": 44,
+     "u": "?ch=44",
      "d": "2026-12-18"
     }
    ],
