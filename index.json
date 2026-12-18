@@ -1,5 +1,5 @@
 {
- "total": 4988,
+ "total": 4989,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -240843,6 +240843,54 @@
     {
      "n": 13,
      "u": "?ch=13",
+     "d": "2026-12-18"
+    }
+   ],
+   "upd": "2026-12-18"
+  },
+  {
+   "slug": "gyaru-gamer-homeraretai",
+   "title": "Gyaru Gamer Homeraretai",
+   "folder": "komik5",
+   "komikup_slug": "gyaru-gamer-homeraretai",
+   "mangaupdates": {
+    "series_id": 35168277397,
+    "title": "Gyaru Gamer Homeraretai",
+    "matched_title": "Gyaru Gamer Homeraretai",
+    "url": "https://www.mangaupdates.com/series/g5ma8id/gyaru-gamer-homeraretai",
+    "type": "Manga",
+    "year": "2020"
+   },
+   "cover": "https://thumbnail.komiku.org/uploads/manga/gyaru-gamer-homeraretai/manga_thumbnail-Gyaru-Gamer-Homeraretai-3.png",
+   "alt_title": "Gyaru Gamer Ingin Dipuji",
+   "genres": [
+    "Comedy",
+    "Ecchi",
+    "Romance",
+    "Seinen"
+   ],
+   "synopsis": "Komik ini mengisahkan tentang kehidupan sehari-hari seorang gadis gyaru yang sangat hobi bermain game. Meskipun penampilannya yang khas dan ceria, dia memiliki keahlian luar biasa di dunia game yang seringkali membuat teman-temannya terkejut. Kisahnya mengikuti perjuangan dan interaksinya dengan teman serta kompetitor yang berbeda-beda karakter, menunjukkan bagaimana dia berusaha mendapatkan pengakuan atas kemampuan gaming-nya.\n\nSelain keseruan dunia game, cerita ini juga menggambarkan sisi lain dari kehidupan sang gyaru yang ingin dihargai dan dipuji bukan hanya karena penampilannya, tetapi juga karena bakat dan kerja kerasnya dalam bermain game. Momen-momen lucu dan menghangatkan hati memperkuat pesan bahwa setiap orang berhak mendapatkan apresiasi sesuai dengan kelebihan mereka.",
+   "total_chapters": 42,
+   "missing_chapters": [],
+   "latest": {
+    "n": 39,
+    "u": "?ch=39",
+    "d": "2026-12-18"
+   },
+   "last3": [
+    {
+     "n": 37,
+     "u": "?ch=37",
+     "d": "2026-12-18"
+    },
+    {
+     "n": 38,
+     "u": "?ch=38",
+     "d": "2026-12-18"
+    },
+    {
+     "n": 39,
+     "u": "?ch=39",
      "d": "2026-12-18"
     }
    ],
