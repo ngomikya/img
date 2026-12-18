@@ -1,5 +1,5 @@
 {
- "total": 5001,
+ "total": 5002,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -241651,6 +241651,53 @@
     {
      "n": 106.5,
      "u": "?ch=106.5",
+     "d": "2026-12-18"
+    }
+   ],
+   "upd": "2026-12-18"
+  },
+  {
+   "slug": "isekai-saikyou-nihon-de",
+   "title": "Isekai Saikyou, Nihon de JK to Konkatsu suru",
+   "folder": "komik6",
+   "komikup_slug": "isekai-saikyou-nihon-de-jk-to-konkatsu-suru",
+   "mangaupdates": {
+    "series_id": 51989792520,
+    "title": "Isekai Saikyou, Nihon de JK to Konkatsu suru",
+    "matched_title": "Isekai Saikyou, Nihon de JK to Konkatsu suru",
+    "url": "https://www.mangaupdates.com/series/nvtdonc/isekai-saikyou-nihon-de-jk-to-konkatsu-suru",
+    "type": "Manga",
+    "year": "2023"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/06/22/20260622224545_a0d65ada7d9ec8eb_dad4e327.webp",
+   "alt_title": "Terkuat di Isekai, Mencari Jodoh di Jepang Bersama JK",
+   "genres": [
+    "Comedy",
+    "Romance",
+    "Slice of Life"
+   ],
+   "synopsis": "Setelah menuntaskan misi besar di dunia lain, seorang pria terkuat kembali ke Jepang modern dengan tekad mencari hidup yang lebih normal. Ia mencoba jalur konkatsu agar bisa menemukan pasangan yang nyambung dengan realita aneh yang pernah ia jalani. Melalui sebuah layanan perjodohan yang mensyaratkan usia 18 tahun ke atas, ia dipertemukan dengan seorang JK berusia 18 yang cerdas, realistis, dan punya pandangan hidup mandiri. Mereka sepakat memulai dari pertemanan, menguji kecocokan lewat rutinitas harian, sambil menjaga batas yang sehat dan komunikasi yang jujur.\nDi balik suasana slice-of-life yang ringan, rahasia tentang masa lalu sang pria di dunia lain terus mengintai. Masalah kecil berubah besar saat sisa-sisa kekuatan dan musuh dari sana mulai merembes ke Tokyo, memaksa keduanya untuk kolaborasi penuh strategi. Sambil menghadapi tekanan sosial, tuntutan keluarga, dan stereotip publik, mereka tumbuh sebagai individu dewasa yang belajar tentang kepercayaan, tanggung jawab, dan pilihan masa depan tanpa melompati batas yang telah disepakati.",
+   "total_chapters": 23,
+   "missing_chapters": [],
+   "latest": {
+    "n": 22.5,
+    "u": "?ch=22.5",
+    "d": "2026-12-18"
+   },
+   "last3": [
+    {
+     "n": 21,
+     "u": "?ch=21",
+     "d": "2026-12-18"
+    },
+    {
+     "n": 22,
+     "u": "?ch=22",
+     "d": "2026-12-18"
+    },
+    {
+     "n": 22.5,
+     "u": "?ch=22.5",
      "d": "2026-12-18"
     }
    ],
