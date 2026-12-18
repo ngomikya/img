@@ -1,5 +1,5 @@
 {
- "total": 5003,
+ "total": 5004,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -241747,6 +241747,54 @@
     {
      "n": 6,
      "u": "?ch=6",
+     "d": "2026-12-18"
+    }
+   ],
+   "upd": "2026-12-18"
+  },
+  {
+   "slug": "demon-life-starting-baby",
+   "title": "Demon Life Starting From A Baby",
+   "folder": "komik6",
+   "komikup_slug": "demon-life-starting-from-a-baby",
+   "mangaupdates": {
+    "series_id": 6816891287,
+    "title": "Starting My New Life as a Demon Kid",
+    "matched_title": "Demon Life Starting from a Baby",
+    "url": "https://www.mangaupdates.com/series/34qlmzb/starting-my-new-life-as-a-demon-kid",
+    "type": "Manhwa",
+    "year": "2026"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/09/12/20260912004513_d6c4ac863516bdef_1aeac15d.jpg",
+   "alt_title": "Kehidupan Iblis Dimulai Sejak Bayi",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Demon",
+    "Fantasy"
+   ],
+   "synopsis": "Terlahir kembali di dunia yang dipenuhi sihir, monster, dan konflik antarras, seorang bayi memulai hidup barunya sebagai keturunan iblis. Meski tubuhnya masih kecil dan belum mampu memahami seluruh kekuatan yang dimilikinya, ia perlahan menunjukkan kemampuan luar biasa yang membuat banyak pihak mulai memperhatikannya.\n\nDi tengah ancaman para pemburu iblis, perebutan kekuasaan, dan rahasia tentang asal-usulnya, ia harus belajar bertahan sejak usia dini. Dengan kecerdikan, pertumbuhan kekuatan yang cepat, serta bantuan dari orang-orang di sekitarnya, sang bayi berusaha menentukan nasibnya sendiri sebelum dunia memaksanya menjadi sosok yang ditakuti.",
+   "total_chapters": 15,
+   "missing_chapters": [],
+   "latest": {
+    "n": 15,
+    "u": "?ch=15",
+    "d": "2026-12-18"
+   },
+   "last3": [
+    {
+     "n": 13,
+     "u": "?ch=13",
+     "d": "2026-12-18"
+    },
+    {
+     "n": 14,
+     "u": "?ch=14",
+     "d": "2026-12-18"
+    },
+    {
+     "n": 15,
+     "u": "?ch=15",
      "d": "2026-12-18"
     }
    ],
