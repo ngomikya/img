@@ -1,5 +1,5 @@
 {
- "total": 4591,
+ "total": 4592,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -221743,6 +221743,57 @@
     {
      "n": 33,
      "u": "?ch=33",
+     "d": "2026-12-18"
+    }
+   ],
+   "upd": "2026-12-18"
+  },
+  {
+   "slug": "haeon-owner",
+   "title": "Haeon's Owner",
+   "folder": "komik5",
+   "komikup_slug": "haeons-owner",
+   "mangaupdates": {
+    "series_id": 74302596504,
+    "title": "Haeon's Owner",
+    "matched_title": "Haeon's Owner",
+    "url": "https://www.mangaupdates.com/series/y4tuie0/haeon-s-owner",
+    "type": "Manhwa",
+    "year": "2024"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/11/17/20261117193009_ac987888821bc0b7_86728682.webp",
+   "alt_title": "Pemilik Haeon",
+   "genres": [
+    "Bodyswap",
+    "Comedy",
+    "Drama",
+    "Romance",
+    "School",
+    "Shounen Ai",
+    "Supernatural"
+   ],
+   "synopsis": "Belum ada isi.",
+   "total_chapters": 28,
+   "missing_chapters": [],
+   "latest": {
+    "n": 31,
+    "u": "?ch=31",
+    "d": "2026-12-18"
+   },
+   "last3": [
+    {
+     "n": 29,
+     "u": "?ch=29",
+     "d": "2026-12-18"
+    },
+    {
+     "n": 30,
+     "u": "?ch=30",
+     "d": "2026-12-18"
+    },
+    {
+     "n": 31,
+     "u": "?ch=31",
      "d": "2026-12-18"
     }
    ],
