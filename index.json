@@ -1,5 +1,5 @@
 {
- "total": 5004,
+ "total": 5005,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -241795,6 +241795,54 @@
     {
      "n": 15,
      "u": "?ch=15",
+     "d": "2026-12-18"
+    }
+   ],
+   "upd": "2026-12-18"
+  },
+  {
+   "slug": "world-saving-skill",
+   "title": "World-Saving Is A Skill",
+   "folder": "komik6",
+   "komikup_slug": "world-saving-is-a-skill",
+   "mangaupdates": {
+    "series_id": 34254467305,
+    "title": "A Hero Who Knows His Stuff",
+    "matched_title": "World-Saving Is a Skill",
+    "url": "https://www.mangaupdates.com/series/fqi844p/a-hero-who-knows-his-stuff",
+    "type": "Manhwa",
+    "year": "2025"
+   },
+   "cover": "https://thumbnail.komiku.org/img/upload/world-saving_is_a_skill/img_695b3a2b6986d1.07808809.webp",
+   "alt_title": "Keahlian Menyelamatkan Dunia",
+   "genres": [
+    "Action",
+    "Drama",
+    "Fantasy",
+    "Seinen"
+   ],
+   "synopsis": "Dalam dunia yang penuh dengan ancaman dan bahaya, seorang pemuda bernama Kai menemukan dirinya memiliki kemampuan unik yang mampu mempengaruhi nasib dunia. Terlatih dengan berbagai keterampilan bertahan hidup dan strategi, Kai bertekad menggunakan kemampuannya untuk melindungi umat manusia dari kehancuran yang mengintai di balik bayang-bayang. Bersama teman-temannya, ia menghadapi berbagai tantangan yang menguji keberanian, kecerdasan, dan tekad mereka.\n\nSaat semakin dalam menelusuri rahasia di balik ancaman yang muncul, Kai menemukan bahwa menyelamatkan dunia tidak hanya tentang kekuatan fisik, tetapi juga tentang memahami nilai persahabatan dan keberanian dalam menghadapi ketidakpastian. Petualangan ini membawa Kai dan rekan-rekannya melalui berbagai konflik yang mengharuskan mereka untuk tumbuh dan berubah demi tujuan yang lebih besar daripada diri mereka sendiri.",
+   "total_chapters": 51,
+   "missing_chapters": [],
+   "latest": {
+    "n": 50,
+    "u": "?ch=50",
+    "d": "2026-12-18"
+   },
+   "last3": [
+    {
+     "n": 48,
+     "u": "?ch=48",
+     "d": "2026-12-18"
+    },
+    {
+     "n": 49,
+     "u": "?ch=49",
+     "d": "2026-12-18"
+    },
+    {
+     "n": 50,
+     "u": "?ch=50",
      "d": "2026-12-18"
     }
    ],
