@@ -1,5 +1,5 @@
 {
- "total": 4999,
+ "total": 5000,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -241554,6 +241554,54 @@
     {
      "n": 113,
      "u": "?ch=113",
+     "d": "2026-12-18"
+    }
+   ],
+   "upd": "2026-12-18"
+  },
+  {
+   "slug": "kukuku-weakest-four-heavenly",
+   "title": "“Kukuku… He is the weakest of the Four Heavenly Monarchs.” I was dismissed from my job but somehow I became the master of a hero and a holy maiden.",
+   "folder": "komik5",
+   "komikup_slug": "kukuku-he-is-the-weakest-of-the-four-heavenly-monarchs-i-was-dismissed-from-my-job-but-somehow-i-became-the-master-of-a-hero-and-a-holy-maiden",
+   "mangaupdates": {
+    "series_id": 15050226043,
+    "title": "\"Kukuku... Yatsu wa Shitennou no Naka demo Saijaku\" to Kaikosareta Ore, Naze ka Yuusha to Seijo ni Shishou ni naru",
+    "matched_title": "\"Kukuku....... He Is the Weakest of the Four Heavenly Monarchs.\" I Was Dismissed From My Job, but Somehow I Became the Master of a Hero and a Holy Maiden",
+    "url": "https://www.mangaupdates.com/series/6wwikqj/kukuku-yatsu-wa-shitennou-no-naka-demo-saijaku-to-kaikosareta-ore-naze-ka-yuusha-to-seijo-ni-shishou-ni-naru",
+    "type": "Manga",
+    "year": "2021"
+   },
+   "cover": "https://thumbnail.komiku.org/img/upload/___kukuku____he_is_the_weakest_of_the_four_heavenly_monarchs_____i_was_dismissed_from_my_job_but_somehow_i_became_the_master_of_a_hero_and_a_holy_maiden_/img_689b6b6b0d9ed2.32984941.jpg",
+   "alt_title": "Kukuku... Dia Adalah Yang Terlemah dari Empat Penguasa Surgawi Saya Dipecat Tapi Entah Kenapa Jadi Guru Pahlawan dan Perawan Suci",
+   "genres": [
+    "Adventure",
+    "Comedy",
+    "Fantasy",
+    "Magic"
+   ],
+   "synopsis": "Setelah dipecat dari pekerjaannya, sang protagonis yang dianggap lemah dan tidak berguna tiba-tiba mendapati dirinya menjadi pelatih bagi seorang pahlawan dan seorang perawan suci yang kuat. Meskipun awalnya diremehkan, ia berusaha membuktikan bahwa kekuatan sejati tidak diukur dari penilaian orang lain. Perjalanan mereka dipenuhi dengan tantangan dan misi berbahaya yang harus mereka hadapi bersama.\n\nDalam prosesnya, mereka belajar satu sama lain dan mengungkap rahasia di balik kekuasaan Empat Penguasa Surgawi. Dengan tekad dan kebijaksanaan, sang protagonis yang dulu dianggap paling lemah mulai menunjukkan potensinya yang sesungguhnya dan membangun hubungan yang kuat dengan murid-muridnya, membuka jalan bagi perubahan besar di dunia mereka.",
+   "total_chapters": 30,
+   "missing_chapters": [],
+   "latest": {
+    "n": 15.2,
+    "u": "?ch=15.2",
+    "d": "2026-12-18"
+   },
+   "last3": [
+    {
+     "n": 14.2,
+     "u": "?ch=14.2",
+     "d": "2026-12-18"
+    },
+    {
+     "n": 15.1,
+     "u": "?ch=15.1",
+     "d": "2026-12-18"
+    },
+    {
+     "n": 15.2,
+     "u": "?ch=15.2",
      "d": "2026-12-18"
     }
    ],
