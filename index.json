@@ -1,5 +1,5 @@
 {
- "total": 5006,
+ "total": 5007,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -241893,6 +241893,55 @@
     {
      "n": 117,
      "u": "?ch=117",
+     "d": "2026-12-18"
+    }
+   ],
+   "upd": "2026-12-18"
+  },
+  {
+   "slug": "received-request-villain-boss",
+   "title": "I Received a Request from the Villain Boss",
+   "folder": "komik6",
+   "komikup_slug": "i-received-a-request-from-the-villain-boss",
+   "mangaupdates": {
+    "series_id": 46420415374,
+    "title": "I Received a Request from the Villain Boss",
+    "matched_title": "I Received a Request from the Villain Boss",
+    "url": "https://www.mangaupdates.com/series/lbpilqm/i-received-a-request-from-the-villain-boss",
+    "type": "Manhwa",
+    "year": "2026"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/06/22/20260622224538_b3a7235e7806a24d_95cc831d.jpg",
+   "alt_title": "Aku Menerima Permintaan dari Bos Penjahat",
+   "genres": [
+    "Comedy",
+    "Drama",
+    "Fantasy",
+    "Romance",
+    "Shoujo"
+   ],
+   "synopsis": "Seorang editor novel yang kelelahan tiba-tiba terbangun di dunia cerita yang biasa ia sunting. Alih-alih pahlawan, orang pertama yang menemuinya justru sang bos penjahat karismatik. Ia mengajukan satu permintaan: bantu aku membongkar dalang sebenarnya, dan sebagai gantinya, aku pastikan kamu selamat dari semua bendera kematian. Berbekal pengetahuan timeline asli, sang tokoh utama terpaksa menandatangani kontrak dan menjadi konsultan dadakan untuk musuh terbesar cerita.\nSeiring mereka menelusuri jejak konspirasi, batas antara baik dan jahat makin kabur. Dinamika love-hate tumbuh di tengah siasat politik, duel licik antar bangsawan, dan ancaman sindikat bayangan. Setiap langkah membuka plot twist baru yang mengubah nasib banyak orang, termasuk identitas sang bos penjahat. Pada akhirnya, mereka harus memilih: mempertahankan alur yang ditakdirkan, atau menulis ulang akhir yang lebih adil, meski berisiko menghancurkan keseimbangan dunia.",
+   "total_chapters": 40,
+   "missing_chapters": [],
+   "latest": {
+    "n": 40,
+    "u": "?ch=40",
+    "d": "2026-12-18"
+   },
+   "last3": [
+    {
+     "n": 38,
+     "u": "?ch=38",
+     "d": "2026-12-18"
+    },
+    {
+     "n": 39,
+     "u": "?ch=39",
+     "d": "2026-12-18"
+    },
+    {
+     "n": 40,
+     "u": "?ch=40",
      "d": "2026-12-18"
     }
    ],
