@@ -1,5 +1,5 @@
 {
- "total": 4991,
+ "total": 4992,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -241169,6 +241169,57 @@
     {
      "n": 2,
      "u": "?ch=2",
+     "d": "2026-12-18"
+    }
+   ],
+   "upd": "2026-12-18"
+  },
+  {
+   "slug": "otome-game-sekai-wa",
+   "title": "Otome Game Sekai wa Mob ni Kibishii Sekai Desu",
+   "folder": "komik5",
+   "komikup_slug": "otome-game-sekai-wa-mob-ni-kibishii-sekai-desu",
+   "mangaupdates": {
+    "series_id": 72703153987,
+    "title": "Otomege Sekai wa Mob ni Kibishii Sekai desu",
+    "matched_title": "Otome Game Sekai wa Mob ni Kibishii Sekai desu",
+    "url": "https://www.mangaupdates.com/series/xedkwn7/otomege-sekai-wa-mob-ni-kibishii-sekai-desu",
+    "type": "Manga",
+    "year": "2018"
+   },
+   "cover": "https://thumbnail.komiku.org/uploads/manga/otome-game-sekai-wa-mob-ni-kibishii-sekai-desu/manga_thumbnail-Komik-Otome-Game-Sekai-wa-Mob-ni-Kibishii-Sekai-Desu.jpg",
+   "alt_title": "Dunia Otome Game yang Kejam bagi Tokoh Biasa",
+   "genres": [
+    "Adventure",
+    "Comedy",
+    "Fantasy",
+    "Harem",
+    "Isekai",
+    "Mecha",
+    "Romance"
+   ],
+   "synopsis": "Cerita ini mengisahkan seorang pria biasa yang terjebak di dunia otome game sebagai karakter latar yang biasanya dipandang sebelah mata. Ia harus menghadapi berbagai tantangan dan kesulitan yang datang akibat statusnya yang tidak penting dalam cerita utama. Namun, dengan kecerdasan dan tekadnya, ia berusaha mengubah nasib dan mencari cara untuk bertahan hidup di dunia yang keras tersebut.\n\nSelama perjalanannya, ia menghadapi dinamika sosial yang rumit dan konflik dengan karakter utama yang biasanya dominan dalam cerita otome game. Melalui perjuangan dan pengalamannya, ia membuktikan bahwa keberanian dan ketekunan dapat mengubah sebuah dunia yang tampaknya tidak adil menjadi tempat yang lebih baik bagi dirinya dan orang lain di sekitarnya.",
+   "total_chapters": 90,
+   "missing_chapters": [],
+   "latest": {
+    "n": 83,
+    "u": "?ch=83",
+    "d": "2026-12-18"
+   },
+   "last3": [
+    {
+     "n": 81,
+     "u": "?ch=81",
+     "d": "2026-12-18"
+    },
+    {
+     "n": 82,
+     "u": "?ch=82",
+     "d": "2026-12-18"
+    },
+    {
+     "n": 83,
+     "u": "?ch=83",
      "d": "2026-12-18"
     }
    ],
