@@ -1,5 +1,5 @@
 {
- "total": 4592,
+ "total": 4593,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -221794,6 +221794,55 @@
     {
      "n": 31,
      "u": "?ch=31",
+     "d": "2026-12-18"
+    }
+   ],
+   "upd": "2026-12-18"
+  },
+  {
+   "slug": "hito-no-kokoro-ga",
+   "title": "Hito no Kokoro ga Yomeru Kanojo no Hanashi",
+   "folder": "komik5",
+   "komikup_slug": "hito-no-kokoro-ga-yomeru-kanojo-no-hanashi",
+   "mangaupdates": {
+    "series_id": 38924495293,
+    "title": "Hito no Kokoro ga Yomeru Kanojo no Hanashi",
+    "matched_title": "Hito no Kokoro ga Yomeru Kanojo no Hanashi",
+    "url": "https://www.mangaupdates.com/series/hvqn0sd/hito-no-kokoro-ga-yomeru-kanojo-no-hanashi",
+    "type": "Manga",
+    "year": "2026"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/08/23/20260823180018_ad74bcd86f9d0763_d129a978.webp",
+   "alt_title": "Kisah Pacar yang Bisa Membaca Hati Orang",
+   "genres": [
+    "Comedy",
+    "Ecchi",
+    "Romance",
+    "Slice of Life",
+    "Supernatural"
+   ],
+   "synopsis": "Seorang cowok biasa tiba-tiba jadian dengan cewek yang bisa membaca isi hati orang. Awalnya terasa praktis karena tidak ada rahasia, tetapi cepat berubah rumit saat pikiran spontan yang belum sempat disaring ikut terdengar. Mereka belajar berkomunikasi dengan cara baru, menetapkan batas, dan menemukan cara agar kejujuran tidak berubah menjadi luka.\nDi tengah keseharian sekolah, momen hangout, dan drama pertemanan, keduanya menghadapi kecemasan sosial, gosip, dan rahasia yang seharusnya tidak diungkap. Dengan humor tipis, kehangatan, dan banyak momen awkward tapi manis, hubungan mereka tumbuh dari serba terbaca menjadi saling percaya, membuktikan bahwa memahami hati orang lain tetap butuh empati, bukan sekadar kemampuan spesial.",
+   "total_chapters": 10,
+   "missing_chapters": [],
+   "latest": {
+    "n": 10,
+    "u": "?ch=10",
+    "d": "2026-12-18"
+   },
+   "last3": [
+    {
+     "n": 8,
+     "u": "?ch=8",
+     "d": "2026-12-18"
+    },
+    {
+     "n": 9,
+     "u": "?ch=9",
+     "d": "2026-12-18"
+    },
+    {
+     "n": 10,
+     "u": "?ch=10",
      "d": "2026-12-18"
     }
    ],
