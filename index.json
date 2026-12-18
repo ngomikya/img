@@ -1,5 +1,5 @@
 {
- "total": 4969,
+ "total": 4970,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -239862,6 +239862,55 @@
     {
      "n": 124,
      "u": "?ch=124",
+     "d": "2026-12-18"
+    }
+   ],
+   "upd": "2026-12-18"
+  },
+  {
+   "slug": "tenchi-mikoto-clueless-about",
+   "title": "Tenchi Mikoto Is Clueless About Fallen Angels",
+   "folder": "komik5",
+   "komikup_slug": "tenchi-mikoto-is-clueless-about-fallen-angels",
+   "mangaupdates": {
+    "series_id": 70249726076,
+    "title": "Tenchi Mikoto wa Datenshi o Shiranai",
+    "matched_title": "Tenchi Mikoto Is Clueless About Fallen Angels",
+    "url": "https://www.mangaupdates.com/series/w9svfjw/tenchi-mikoto-wa-datenshi-o-shiranai",
+    "type": "Manga",
+    "year": "2026"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/10/06/20261006153032_ee9666193c55cae1_c36afad8.jpg",
+   "alt_title": "Tenchi Mikoto Tidak Paham tentang Para Malaikat Jatuh",
+   "genres": [
+    "Comedy",
+    "Romance",
+    "School life",
+    "Seinen",
+    "Supernatural"
+   ],
+   "synopsis": "Tenchi Mikoto adalah sosok yang sama sekali tidak menyadari keberadaan para malaikat jatuh di sekitarnya. Ketika makhluk-makhluk supernatural itu mulai memasuki kehidupannya, berbagai kejadian aneh pun muncul dan mengacaukan rutinitas sehari-harinya.\n\nDi tengah situasi yang semakin tidak masuk akal, Tenchi tetap menanggapi semuanya dengan kepolosan dan kebingungan. Sikapnya yang terlalu lugu membuat hubungan dengan para malaikat jatuh berkembang menjadi rangkaian momen komedi, salah paham, dan kejadian tak terduga.",
+   "total_chapters": 8,
+   "missing_chapters": [],
+   "latest": {
+    "n": 7,
+    "u": "?ch=7",
+    "d": "2026-12-18"
+   },
+   "last3": [
+    {
+     "n": 6,
+     "u": "?ch=6",
+     "d": "2026-12-18"
+    },
+    {
+     "n": 6.2,
+     "u": "?ch=6.2",
+     "d": "2026-12-18"
+    },
+    {
+     "n": 7,
+     "u": "?ch=7",
      "d": "2026-12-18"
     }
    ],
