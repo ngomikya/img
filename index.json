@@ -1,5 +1,5 @@
 {
- "total": 4590,
+ "total": 4591,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -221696,6 +221696,53 @@
     {
      "n": 80,
      "u": "?ch=80",
+     "d": "2026-12-18"
+    }
+   ],
+   "upd": "2026-12-18"
+  },
+  {
+   "slug": "welcome-cafe-dark-guild",
+   "title": "Welcome to the Cafe of the Dark Guild's Successor",
+   "folder": "komik5",
+   "komikup_slug": "welcome-to-the-cafe-of-the-dark-guilds-successor",
+   "mangaupdates": {
+    "series_id": 2063126304,
+    "title": "Welcome to the Cafe of the Dark Guild's Successor",
+    "matched_title": "Welcome to the Cafe of the Dark Guild's Successor",
+    "url": "https://www.mangaupdates.com/series/0y4byg0/welcome-to-the-cafe-of-the-dark-guild-s-successor",
+    "type": "Manhwa",
+    "year": "2026"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/11/17/20261117193049_7367d07fcc8a8790_3a8de2e0.webp",
+   "alt_title": "Selamat Datang di Kafe Pewaris Guild Kegelapan",
+   "genres": [
+    "Fantasy",
+    "Romance",
+    "Shoujo"
+   ],
+   "synopsis": "Setelah mewarisi sebuah kafe misterius, seorang pemuda mendapati bahwa tempat itu bukan sekadar kedai biasa. Kafe tersebut dahulu dikelola oleh guild kegelapan yang terkenal, dan kini menjadi titik pertemuan bagi para petualang, penyihir, makhluk malam, serta pelanggan dengan rahasia masing-masing. Tanpa pengalaman mengelola bisnis maupun memahami dunia kelam yang mengitarinya, sang pewaris harus belajar bertahan sambil melayani tamu-tamu unik.\n\nDi balik aroma kopi dan hidangan hangat, berbagai masalah mulai bermunculan. Konflik antaranggota guild, misi berbahaya, kutukan lama, dan hubungan tak terduga perlahan menyeret sang pemilik kafe ke dalam petualangan yang lebih besar. Dengan memanfaatkan keramahan, kecerdikan, dan bantuan para pegawainya, ia berusaha mengubah kafe warisan tersebut menjadi tempat aman bagi siapa pun, bahkan bagi mereka yang hidup di sisi gelap dunia.",
+   "total_chapters": 3,
+   "missing_chapters": [],
+   "latest": {
+    "n": 33,
+    "u": "?ch=33",
+    "d": "2026-12-18"
+   },
+   "last3": [
+    {
+     "n": 31,
+     "u": "?ch=31",
+     "d": "2026-12-18"
+    },
+    {
+     "n": 32,
+     "u": "?ch=32",
+     "d": "2026-12-18"
+    },
+    {
+     "n": 33,
+     "u": "?ch=33",
      "d": "2026-12-18"
     }
    ],
