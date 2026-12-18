@@ -1,5 +1,5 @@
 {
- "total": 4974,
+ "total": 4975,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -240110,6 +240110,52 @@
     {
      "n": 25,
      "u": "?ch=25",
+     "d": "2026-12-18"
+    }
+   ],
+   "upd": "2026-12-18"
+  },
+  {
+   "slug": "infinite-titles",
+   "title": "Infinite Titles",
+   "folder": "komik5",
+   "komikup_slug": "infinite-titles",
+   "mangaupdates": {
+    "series_id": 46902041643,
+    "title": "Mugen Shougou no Level 1 Hunter",
+    "matched_title": "Infinite Titles",
+    "url": "https://www.mangaupdates.com/series/ljo9iy3/mugen-shougou-no-level-1-hunter",
+    "type": "Manga",
+    "year": "2026"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/10/26/20261026223058_e5a505c5e759e2aa_c9d5c921.webp",
+   "alt_title": "Judul Tak Terbatas",
+   "genres": [
+    "Action",
+    "Fantasy"
+   ],
+   "synopsis": "Belum ada isi.\n\nBelum ada isi.",
+   "total_chapters": 23,
+   "missing_chapters": [],
+   "latest": {
+    "n": 23,
+    "u": "?ch=23",
+    "d": "2026-12-18"
+   },
+   "last3": [
+    {
+     "n": 21,
+     "u": "?ch=21",
+     "d": "2026-12-18"
+    },
+    {
+     "n": 22,
+     "u": "?ch=22",
+     "d": "2026-12-18"
+    },
+    {
+     "n": 23,
+     "u": "?ch=23",
      "d": "2026-12-18"
     }
    ],
