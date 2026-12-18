@@ -1,5 +1,5 @@
 {
- "total": 4990,
+ "total": 4991,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -241127,6 +241127,48 @@
     {
      "n": 238,
      "u": "?ch=238",
+     "d": "2026-12-18"
+    }
+   ],
+   "upd": "2026-12-18"
+  },
+  {
+   "slug": "enigmatica",
+   "title": "Enigmatica",
+   "folder": "komik5",
+   "komikup_slug": "enigmatica",
+   "mangaupdates": {
+    "series_id": 25260308259,
+    "title": "Enigmatica",
+    "matched_title": "Enigmatica",
+    "url": "https://www.mangaupdates.com/series/blrc2lf/enigmatica",
+    "type": "Manga",
+    "year": "2026"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/05/13/20260513163022_98985fcccff11c35_4362bd67.webp",
+   "alt_title": "Enigmatika",
+   "genres": [
+    "Historical",
+    "Psychological",
+    "Seinen"
+   ],
+   "synopsis": "Di Kota Prisma, sebuah aplikasi misterius bernama Enigmatica tiba-tiba muncul di ponsel orang terpilih dan men-drop teka-teki terenkripsi yang terasa terlalu spesifik untuk jadi kebetulan. Aruna, mahasiswa kriptografi yang low-key obsesif, berkolaborasi dengan Damar, content creator urban-legend, dan Sachi, barista dengan memori fotografis. Malam demi malam mereka memecahkan puzzle yang mengarahkan ke lokasi nyata, dari terowongan stasiun hingga atap gedung, lalu menemukan bahwa setiap solusi mencegah insiden kecil yang nyaris tak diberitakan. Semakin cepat mereka memecahkan, semakin jelas pola tersembunyi yang mengikat kota, warganya, dan sejarah yang sengaja dikubur.\nNamun Enigmatica tidak sekadar memberi misi. Aplikasi itu seperti mengenali mereka, mengaduk masa lalu Aruna dan kepergian ayahnya yang misterius. Muncul figur anonim bernama Kurator yang menantang mereka di ruang chat terenkripsi, sambil mengungkap bahwa Enigmatica pernah dirancang sebagai sistem peringatan warga sebelum diretas untuk agenda yang lebih gelap. Tim ini dipaksa memilih: meretas balik dan mereset jaringan, berisiko memadamkan data yang bisa menyelamatkan orang, atau membiarkan algoritme yang tidak akuntabel terus mengatur ritme kota. Di tengah kejar-kejaran real time dan clue yang makin meta, persahabatan, kepercayaan, dan batas moral mereka diuji habis-habisan.",
+   "total_chapters": 2,
+   "missing_chapters": [],
+   "latest": {
+    "n": 2,
+    "u": "?ch=2",
+    "d": "2026-12-18"
+   },
+   "last3": [
+    {
+     "n": 1,
+     "u": "?ch=1",
+     "d": "2026-12-18"
+    },
+    {
+     "n": 2,
+     "u": "?ch=2",
      "d": "2026-12-18"
     }
    ],
