@@ -1,5 +1,5 @@
 {
- "total": 4979,
+ "total": 4980,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -240404,6 +240404,54 @@
     {
      "n": 76,
      "u": "?ch=76",
+     "d": "2026-12-18"
+    }
+   ],
+   "upd": "2026-12-18"
+  },
+  {
+   "slug": "boku-no-kawaii-musume",
+   "title": "Boku no Kawaii Musume wa Futago no Kenja",
+   "folder": "komik5",
+   "komikup_slug": "boku-no-kawaii-musume-wa-futago-no-kenja",
+   "mangaupdates": {
+    "series_id": 53503948042,
+    "title": "Boku no Kawaii Musume wa Futago no Kenja: Tokugi ga Debuff no Teihen Kuro Madoushi, Sodateta Futago no Musume ga S-Rank no Dai Kenja ni Natteshimau",
+    "matched_title": "Boku no Kawaii Musume wa Futago no Kenja",
+    "url": "https://www.mangaupdates.com/series/okuvaiy/boku-no-kawaii-musume-wa-futago-no-kenja-tokugi-ga-debuff-no-teihen-kuro-madoushi-sodateta-futago-no-musume-ga-s-rank-no-dai-kenja-ni-natteshimau",
+    "type": "Manga",
+    "year": "2020"
+   },
+   "cover": "https://thumbnail.komiku.org/uploads/manga/boku-no-kawaii-musume-wa-futago-no-kenja/manga_thumbnail-Manga-Boku-no-Kawaii-Musume-wa-Futago-no-Kenja.jpg",
+   "alt_title": "Anak Perempuan Imut Saya Adalah Kembar Bijaksana",
+   "genres": [
+    "Comedy",
+    "Fantasy",
+    "Harem",
+    "Slice of Life"
+   ],
+   "synopsis": "Cerita ini mengikuti kehidupan seorang pria yang tiba-tiba menemukan dirinya menjadi ayah dari sepasang anak perempuan kembar yang luar biasa pintar dan bijaksana. Kedua anak ini tidak hanya menggemaskan tetapi juga memiliki kemampuan berpikir yang di luar umur mereka, membuat kehidupan sehari-hari mereka penuh kejutan dan tantangan yang unik. Dengan kehadiran si kembar, sang ayah belajar berbagai hal baru tentang tanggung jawab dan cinta keluarga.\n\nSeiring berjalannya waktu, hubungan antara ayah dan anak semakin kuat, dan mereka bersama-sama menghadapi berbagai masalah yang datang dalam kehidupan mereka. Kelebihan dan kebijaksanaan si kembar menciptakan dinamika yang menghangatkan hati sekaligus memberi pelajaran tentang pentingnya keluarga dan pemahaman satu sama lain dalam menjalani hari-hari yang penuh warna.",
+   "total_chapters": 42,
+   "missing_chapters": [],
+   "latest": {
+    "n": 40,
+    "u": "?ch=40",
+    "d": "2026-12-18"
+   },
+   "last3": [
+    {
+     "n": 38,
+     "u": "?ch=38",
+     "d": "2026-12-18"
+    },
+    {
+     "n": 39,
+     "u": "?ch=39",
+     "d": "2026-12-18"
+    },
+    {
+     "n": 40,
+     "u": "?ch=40",
      "d": "2026-12-18"
     }
    ],
