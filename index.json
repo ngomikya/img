@@ -1,5 +1,5 @@
 {
- "total": 4970,
+ "total": 4971,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -239911,6 +239911,58 @@
     {
      "n": 7,
      "u": "?ch=7",
+     "d": "2026-12-18"
+    }
+   ],
+   "upd": "2026-12-18"
+  },
+  {
+   "slug": "nihonkoku-shoukan",
+   "title": "Nihonkoku Shoukan",
+   "folder": "komik5",
+   "komikup_slug": "nihonkoku-shoukan",
+   "mangaupdates": {
+    "series_id": 34209316432,
+    "title": "Japan Summon",
+    "matched_title": "Nihonkoku Shoukan",
+    "url": "https://www.mangaupdates.com/series/fprcdhs/japan-summon",
+    "type": "Manga",
+    "year": "2018"
+   },
+   "cover": "https://thumbnail.komiku.org/uploads/manga/nihonkoku-shoukan/manga_thumbnail-Manga-Nihonkoku-Shoukan.jpg",
+   "alt_title": "Pemanggilan ke Negeri Jepang",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Drama",
+    "Fantasy",
+    "Isekai",
+    "Mystery",
+    "Psychological",
+    "Supernatural"
+   ],
+   "synopsis": "Cerita ini mengikuti perjalanan seorang pemuda biasa yang tiba-tiba dipanggil ke Jepang pada masa lalu untuk membantu mengubah nasib negeri tersebut. Di tengah perjuangannya, ia harus menyesuaikan diri dengan budaya dan tradisi yang sangat berbeda sambil mengatasi berbagai tantangan politik dan sosial.\n\nSelama perjalanannya, sang tokoh utama bertemu dengan berbagai karakter penting yang membantunya memahami kompleksitas keadaan Jepang pada masa itu. Bersama-sama, mereka berusaha membangun masa depan yang lebih baik dengan mengatasi konflik dan memperkuat persatuan bangsa.",
+   "total_chapters": 55,
+   "missing_chapters": [],
+   "latest": {
+    "n": 55,
+    "u": "?ch=55",
+    "d": "2026-12-18"
+   },
+   "last3": [
+    {
+     "n": 53,
+     "u": "?ch=53",
+     "d": "2026-12-18"
+    },
+    {
+     "n": 54,
+     "u": "?ch=54",
+     "d": "2026-12-18"
+    },
+    {
+     "n": 55,
+     "u": "?ch=55",
      "d": "2026-12-18"
     }
    ],
