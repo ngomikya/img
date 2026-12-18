@@ -1,5 +1,5 @@
 {
- "total": 4586,
+ "total": 4587,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -221391,6 +221391,53 @@
     {
      "n": 125.3,
      "u": "?ch=125.3",
+     "d": "2026-12-17"
+    }
+   ],
+   "upd": "2026-12-17"
+  },
+  {
+   "slug": "about-perfect-revenge",
+   "title": "About Perfect Revenge",
+   "folder": "komik5",
+   "komikup_slug": "about-perfect-revenge",
+   "mangaupdates": {
+    "series_id": 14744432679,
+    "title": "Regarding the Perfect Revenge",
+    "matched_title": "About Perfect Revenge",
+    "url": "https://www.mangaupdates.com/series/6rugd2f/regarding-the-perfect-revenge",
+    "type": "Manhwa",
+    "year": "2026"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/06/04/20260604224522_498556c800339f12_4db19ee3.jpg",
+   "alt_title": "Tentang Balas Dendam Sempurna",
+   "genres": [
+    "Fantasy",
+    "Josei",
+    "Romance"
+   ],
+   "synopsis": "Tiga tahun lalu, Nara dijebak dalam skandal penggelapan oleh orang yang ia percaya di startup tempatnya bekerja. Reputasi hancur, karier kandas, dan ia menghilang tanpa jejak. Kini ia kembali dengan identitas baru sebagai konsultan krisis, membawa rencana yang disusun rapih untuk merobohkan satu per satu orang di balik kejatuhannya. Dengan langkah presisi, Nara menyusup ke lingkaran elit, memutar balik narasi publik, dan menanam jebakan hukum yang sulit dilacak.\n\nNamun di balik jaringan kebohongan itu, Nara menemukan dalang yang lebih besar dari dugaannya dan seorang arsiparis misterius bernama Rei yang menawarkan bantuan dengan motif yang tidak jelas. Saat permainan psikologis makin intens, dampak rencana Nara mulai mengancam orang-orang yang tidak bersalah. Nara dipaksa memilih antara kebenaran yang pahit atau kehancuran total musuhnya. Balas dendam yang sempurna ternyata menuntut harga yang tidak pernah ia perhitungkan.",
+   "total_chapters": 38,
+   "missing_chapters": [],
+   "latest": {
+    "n": 37.2,
+    "u": "?ch=37.2",
+    "d": "2026-12-17"
+   },
+   "last3": [
+    {
+     "n": 36,
+     "u": "?ch=36",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 37,
+     "u": "?ch=37",
+     "d": "2026-12-17"
+    },
+    {
+     "n": 37.2,
+     "u": "?ch=37.2",
      "d": "2026-12-17"
     }
    ],
