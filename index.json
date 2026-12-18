@@ -1,5 +1,5 @@
 {
- "total": 4997,
+ "total": 4998,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -241461,6 +241461,52 @@
     {
      "n": 21,
      "u": "?ch=21",
+     "d": "2026-12-18"
+    }
+   ],
+   "upd": "2026-12-18"
+  },
+  {
+   "slug": "ore-wa-gimai-ni",
+   "title": "Ore wa Gimai ni Uso wo Tsuku ~Chi no Tsunaganai Imouto wo Ore ga Hikitoru Koto ni Shita~",
+   "folder": "komik5",
+   "komikup_slug": "ore-wa-gimai-ni-uso-wo-tsuku-chi-no-tsunaganai-imouto-wo-ore-ga-hikitoru-koto-ni-shita",
+   "mangaupdates": {
+    "series_id": 9554745666,
+    "title": "Ore wa Gimai ni Uso o Tsuku: Chi no Tsunaganai Imouto o Ore ga Hikitoru koto ni shita",
+    "matched_title": "Ore wa Gimai ni Uso wo Tsuku ~Chi no Tsunaganai Imouto wo Ore ga Hikitoru Koto ni Shita~",
+    "url": "https://www.mangaupdates.com/series/4e0ncxu/ore-wa-gimai-ni-uso-o-tsuku-chi-no-tsunaganai-imouto-o-ore-ga-hikitoru-koto-ni-shita",
+    "type": "Manga",
+    "year": "2026"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/08/07/20260807130014_86302580e9acf321_47f2bbef.jpg",
+   "alt_title": "Aku Berbohong pada Adik Tiri ~Aku Memutuskan Mengasuh Adik yang Tak Sedarah~",
+   "genres": [
+    "Romance",
+    "Slice of Life"
+   ],
+   "synopsis": "Setelah kondisi keluarga berubah drastis, seorang siswa SMA tiba-tiba harus menjadi wali bagi adik tiri yang tidak sedarah. Demi membuat transisi itu terasa aman, ia memilih jalan pintas: menyusun kebohongan-kebohongan kecil tentang dirinya, mulai dari kemampuan masak sampai kestabilan keuangan. Niatnya sederhana, agar adik tirinya tidak merasa takut tinggal di rumah baru.\nNamun, kebohongan yang awalnya terasa sepele mulai menumpuk dan mengundang momen kocak sekaligus deg-degan. Di tengah rutinitas sekolah, kerja paruh waktu, dan interaksi tetangga, keduanya perlahan belajar menegosiasikan batasan, kepercayaan, dan arti menjadi keluarga. Adik tirinya yang cerdas cepat menangkap ada yang tidak klop, dan justru menantang sang kakak untuk berani jujur pada dirinya sendiri.",
+   "total_chapters": 11,
+   "missing_chapters": [],
+   "latest": {
+    "n": 8,
+    "u": "?ch=8",
+    "d": "2026-12-18"
+   },
+   "last3": [
+    {
+     "n": 6,
+     "u": "?ch=6",
+     "d": "2026-12-18"
+    },
+    {
+     "n": 7,
+     "u": "?ch=7",
+     "d": "2026-12-18"
+    },
+    {
+     "n": 8,
+     "u": "?ch=8",
      "d": "2026-12-18"
     }
    ],
