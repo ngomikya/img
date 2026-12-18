@@ -1,5 +1,5 @@
 {
- "total": 4973,
+ "total": 4974,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -240060,6 +240060,56 @@
     {
      "n": 7,
      "u": "?ch=7",
+     "d": "2026-12-18"
+    }
+   ],
+   "upd": "2026-12-18"
+  },
+  {
+   "slug": "ikenie-ni-natta-ore",
+   "title": "Ikenie ni Natta Ore ga Nazeka Jashin wo Horoboshite Shimatta Ken",
+   "folder": "komik5",
+   "komikup_slug": "ikenie-ni-natta-ore-ga-nazeka-jashin-wo-horoboshite-shimatta-ken",
+   "mangaupdates": {
+    "series_id": 31600858143,
+    "title": "Ikenie ni Natta Ore ga, Naze ka Jashin wo Horoboshite Shimatta Ken",
+    "matched_title": "Ikenie ni Natta Ore ga Nazeka Jashin wo Horoboshite Shimatta Ken",
+    "url": "https://www.mangaupdates.com/series/eimc273/ikenie-ni-natta-ore-ga-naze-ka-jashin-wo-horoboshite-shimatta-ken",
+    "type": "Manga",
+    "year": "2022"
+   },
+   "cover": "https://thumbnail.komiku.org/uploads/manga/ikenie-ni-natta-ore-ga-nazeka-jashin-wo-horoboshite-shimatta-ken/manga_thumbnail-Ikenie-ni-Cover.jpg",
+   "alt_title": "Aku yang Dijadikan Korban Justru Menghancurkan Dewa Jahat Entah Kenapa",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy",
+    "Harem",
+    "Romance",
+    "Shounen"
+   ],
+   "synopsis": "Cerita ini mengisahkan seorang pria yang dijadikan korban untuk ritual pengorbanan, namun secara tak terduga ia berhasil mengalahkan dewa jahat yang seharusnya dihormati oleh orang-orang di sekitarnya. Kejadian tersebut mengubah nasibnya dan membuatnya menjadi sosok yang kuat serta misterius di mata masyarakat.\n\nMeski awalnya dianggap lemah dan tak berdaya, protagonis mulai menggali kekuatan tersembunyinya sambil menghadapi berbagai ancaman dan konspirasi yang berhubungan dengan dewa jahat tersebut. Perjalanannya penuh dengan konflik batin dan perjuangan keras untuk menjaga keseimbangan dunia yang mulai kacau.",
+   "total_chapters": 26,
+   "missing_chapters": [],
+   "latest": {
+    "n": 25,
+    "u": "?ch=25",
+    "d": "2026-12-18"
+   },
+   "last3": [
+    {
+     "n": 23,
+     "u": "?ch=23",
+     "d": "2026-12-18"
+    },
+    {
+     "n": 24,
+     "u": "?ch=24",
+     "d": "2026-12-18"
+    },
+    {
+     "n": 25,
+     "u": "?ch=25",
      "d": "2026-12-18"
     }
    ],
