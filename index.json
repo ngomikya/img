@@ -1,5 +1,5 @@
 {
- "total": 4593,
+ "total": 4594,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -221843,6 +221843,55 @@
     {
      "n": 10,
      "u": "?ch=10",
+     "d": "2026-12-18"
+    }
+   ],
+   "upd": "2026-12-18"
+  },
+  {
+   "slug": "sekai-saikyou-no-shinjuu",
+   "title": "Sekai Saikyou no Shinjuu Tsukai",
+   "folder": "komik5",
+   "komikup_slug": "sekai-saikyou-no-shinjuu-tsukai",
+   "mangaupdates": {
+    "series_id": 23836877967,
+    "title": "Sekai Saikyou no Shinjuu Tsukai",
+    "matched_title": "Sekai Saikyou no Shinjuu Tsukai",
+    "url": "https://www.mangaupdates.com/series/ay7v0r3/sekai-saikyou-no-shinjuu-tsukai",
+    "type": "Manga",
+    "year": "2020"
+   },
+   "cover": "https://thumbnail.komiku.org/uploads/manga/sekai-saikyou-no-shinjuu-tsukai/manga_thumbnail-Manga-Sekai-Saikyou-no-Shinjuu-Tsukai.jpg",
+   "alt_title": "Pengguna Binatang Peliharaan Terkuat di Dunia",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy",
+    "Harem",
+    "Supernatural"
+   ],
+   "synopsis": "Di sebuah dunia di mana pengguna binatang peliharaan memiliki kekuatan luar biasa, seorang pemuda yang sebelumnya dianggap lemah menemukan dirinya terlibat dalam pertarungan besar antar pengguna. Dia memiliki kemampuan unik mengendalikan makhluk kuat yang disebut Shinjuu, yang membuatnya cepat naik daun di antara para petarung terkuat. nnMenghadapi berbagai rintangan dan musuh yang kuat, sang protagonis berusaha membuktikan bahwa kekuatan sejati bukan hanya soal kemampuan bertarung, melainkan juga kepercayaan dan ikatan dengan binatang peliharaannya. Perjalanan ini membawanya ke berbagai medan pertempuran dan menguak rahasia dunia yang selama ini tersembunyi.",
+   "total_chapters": 52,
+   "missing_chapters": [],
+   "latest": {
+    "n": 28,
+    "u": "?ch=28",
+    "d": "2026-12-18"
+   },
+   "last3": [
+    {
+     "n": 26,
+     "u": "?ch=26",
+     "d": "2026-12-18"
+    },
+    {
+     "n": 27,
+     "u": "?ch=27",
+     "d": "2026-12-18"
+    },
+    {
+     "n": 28,
+     "u": "?ch=28",
      "d": "2026-12-18"
     }
    ],
