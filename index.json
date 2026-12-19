@@ -1,5 +1,5 @@
 {
- "total": 6231,
+ "total": 6232,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -320680,6 +320680,53 @@
     {
      "n": 5,
      "u": "?ch=5",
+     "d": "2026-12-19"
+    }
+   ],
+   "upd": "2026-12-19",
+   "source": "ryukomik"
+  },
+  {
+   "slug": "crows-aftermath",
+   "title": "Crows The Aftermath",
+   "folder": "komik7",
+   "komikup_slug": "crows-the-aftermath",
+   "mangaupdates": {
+    "series_id": 63735155382,
+    "title": "Sono Go no Crows",
+    "matched_title": "Crows: the Aftermath",
+    "url": "https://www.mangaupdates.com/series/ta29kmu/sono-go-no-crows",
+    "type": "Manga",
+    "year": "2001",
+    "status": "1 Volume (Complete)",
+    "completed": true
+   },
+   "status": "completed",
+   "cover": "https://thumbnail.komiku.to/uploads/manga/crows-the-aftermath/manga_thumbnail-Manga-Crows-The-Aftermath.jpg?resize=450,235&quality=60",
+   "alt_title": null,
+   "genres": [],
+   "synopsis": null,
+   "total_chapters": 6,
+   "missing_chapters": [],
+   "latest": {
+    "n": 6,
+    "u": "?ch=6",
+    "d": "2026-12-19"
+   },
+   "last3": [
+    {
+     "n": 4,
+     "u": "?ch=4",
+     "d": "2026-12-19"
+    },
+    {
+     "n": 5,
+     "u": "?ch=5",
+     "d": "2026-12-19"
+    },
+    {
+     "n": 6,
+     "u": "?ch=6",
      "d": "2026-12-19"
     }
    ],
