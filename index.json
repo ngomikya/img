@@ -1,5 +1,5 @@
 {
- "total": 6236,
+ "total": 6237,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -319526,6 +319526,54 @@
    ],
    "upd": "2026-12-19",
    "source": "ryukomik"
+  },
+  {
+   "slug": "datenshi-chan-wa-ganbarenai",
+   "title": "Datenshi-chan wa Ganbarenai",
+   "folder": "komik7",
+   "komikup_slug": "datenshi-chan-wa-ganbarenai",
+   "mangaupdates": {
+    "series_id": 4280316458,
+    "title": "Datenshi-chan wa Ganbarenai",
+    "matched_title": "Datenshi-chan wa Ganbarenai",
+    "url": "https://www.mangaupdates.com/series/1yse1be/datenshi-chan-wa-ganbarenai",
+    "type": "Manga",
+    "year": "2026"
+   },
+   "cover": "https://thumbnail.komiku.to/new/img/images/2026/12/17/20261217154545_053928dcb40f8ebf_3fbeb9a8.jpg",
+   "alt_title": "Malaikat Jatuh Tak Bisa Berusaha Keras",
+   "genres": [
+    "Comedy",
+    "Harem",
+    "Romance",
+    "Slice of Life"
+   ],
+   "synopsis": "Seorang malaikat jatuh bernama Datenshi-chan turun ke dunia manusia dengan harapan dapat menjalani kehidupan baru. Namun, alih-alih tampil sebagai sosok hebat dan misterius, ia justru kesulitan melakukan hal-hal sederhana. Rasa malas, sikap canggung, dan ketidakmampuannya untuk berusaha keras membuat setiap rencana berubah menjadi kekacauan kecil yang menghibur.\n\nDalam kesehariannya, Datenshi-chan berusaha beradaptasi dengan lingkungan sekitar sambil menghadapi berbagai masalah sepele yang terasa sangat berat baginya. Meski sering gagal dan mudah menyerah, tingkahnya yang polos serta hubungan yang terbentuk dengan orang-orang di sekitarnya membuat kehidupannya tetap hangat. Kisah ini menyajikan komedi ringan tentang perjuangan kecil, ekspektasi yang tidak sesuai kenyataan, dan menerima diri sendiri apa adanya.",
+   "total_chapters": 5,
+   "missing_chapters": [],
+   "latest": {
+    "n": 5,
+    "u": "?ch=5",
+    "d": "2026-12-19"
+   },
+   "last3": [
+    {
+     "n": 3,
+     "u": "?ch=3",
+     "d": "2026-12-19"
+    },
+    {
+     "n": 4,
+     "u": "?ch=4",
+     "d": "2026-12-19"
+    },
+    {
+     "n": 5,
+     "u": "?ch=5",
+     "d": "2026-12-19"
+    }
+   ],
+   "upd": "2026-12-19"
   }
  ]
 }
