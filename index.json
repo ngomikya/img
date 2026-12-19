@@ -1,5 +1,5 @@
 {
- "total": 6223,
+ "total": 6224,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -320314,6 +320314,53 @@
     {
      "n": 24,
      "u": "?ch=24",
+     "d": "2026-12-19"
+    }
+   ],
+   "upd": "2026-12-19",
+   "source": "ryukomik"
+  },
+  {
+   "slug": "ours",
+   "title": "Ours",
+   "folder": "komik7",
+   "komikup_slug": "ours",
+   "mangaupdates": {
+    "series_id": 13997411293,
+    "title": "Ours",
+    "matched_title": "Ours",
+    "url": "https://www.mangaupdates.com/series/6fhp3od/ours",
+    "type": "Manhwa",
+    "year": "2026",
+    "status": null,
+    "completed": false
+   },
+   "status": "ongoing",
+   "cover": "https://thumbnail.komiku.to/new/img/images/2026/10/27/20261027214509_80bf6b039ea4b7db_8382bec0.jpg?resize=450,235&quality=60",
+   "alt_title": null,
+   "genres": [],
+   "synopsis": null,
+   "total_chapters": 29,
+   "missing_chapters": [],
+   "latest": {
+    "n": 29,
+    "u": "?ch=29",
+    "d": "2026-12-19"
+   },
+   "last3": [
+    {
+     "n": 27,
+     "u": "?ch=27",
+     "d": "2026-12-19"
+    },
+    {
+     "n": 28,
+     "u": "?ch=28",
+     "d": "2026-12-19"
+    },
+    {
+     "n": 29,
+     "u": "?ch=29",
      "d": "2026-12-19"
     }
    ],
