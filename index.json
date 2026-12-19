@@ -1,5 +1,5 @@
 {
- "total": 6233,
+ "total": 6234,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -320774,6 +320774,53 @@
     {
      "n": 23,
      "u": "?ch=23",
+     "d": "2026-12-19"
+    }
+   ],
+   "upd": "2026-12-19",
+   "source": "ryukomik"
+  },
+  {
+   "slug": "amachin-wa-jishou",
+   "title": "Amachin wa Jishou ♂",
+   "folder": "komik7",
+   "komikup_slug": "amachin-wa-jishou-%e2%99%82",
+   "mangaupdates": {
+    "series_id": 23179669677,
+    "title": "Amachin wa Jishou ♂",
+    "matched_title": "Amachin wa Jishou ♂",
+    "url": "https://www.mangaupdates.com/series/anckrl9/amachin-wa-jishou",
+    "type": "Manga",
+    "year": "2017",
+    "status": "11 Volumes (Complete)",
+    "completed": true
+   },
+   "status": "completed",
+   "cover": "https://thumbnail.komiku.to/uploads/manga/amachin-wa-jishou-/manga_thumbnail-Amachin-wa-Jishou-1.jpg?resize=450,235&quality=60",
+   "alt_title": null,
+   "genres": [],
+   "synopsis": null,
+   "total_chapters": 19,
+   "missing_chapters": [],
+   "latest": {
+    "n": 19,
+    "u": "?ch=19",
+    "d": "2026-12-19"
+   },
+   "last3": [
+    {
+     "n": 17,
+     "u": "?ch=17",
+     "d": "2026-12-19"
+    },
+    {
+     "n": 18,
+     "u": "?ch=18",
+     "d": "2026-12-19"
+    },
+    {
+     "n": 19,
+     "u": "?ch=19",
      "d": "2026-12-19"
     }
    ],
