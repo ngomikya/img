@@ -1,5 +1,5 @@
 {
- "total": 6241,
+ "total": 6242,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -319758,6 +319758,52 @@
     {
      "n": 7,
      "u": "?ch=7",
+     "d": "2026-12-19"
+    }
+   ],
+   "upd": "2026-12-19"
+  },
+  {
+   "slug": "ore-dake-status-seichou",
+   "title": "Ore dake Status Seichou! Saiteihen kara Gyakuten Musou",
+   "folder": "komik7",
+   "komikup_slug": "ore-dake-status-seichou-saiteihen-kara-gyakuten-musou",
+   "mangaupdates": {
+    "series_id": 56831811883,
+    "title": "Ore dake Status Seichou! Saiteihen kara Gyakuten Musou",
+    "matched_title": "Ore dake Status Seichou! Saiteihen kara Gyakuten Musou",
+    "url": "https://www.mangaupdates.com/series/q3w6yp7/ore-dake-status-seichou-saiteihen-kara-gyakuten-musou",
+    "type": "Manga",
+    "year": "2026"
+   },
+   "cover": "https://thumbnail.komiku.to/new/img/images/2026/12/17/20261217200020_52089beea7579b38_8f8cf980.webp",
+   "alt_title": "Hanya Statusku yang Bertumbuh! Membalikkan Keadaan dari Titik Terendah",
+   "genres": [
+    "Fantasy",
+    "Shounen"
+   ],
+   "synopsis": "Di dunia yang dipenuhi petualang dan monster, kemampuan seseorang ditentukan oleh status serta statistik yang dimilikinya. Sang tokoh utama berada di posisi paling rendah dan terus diremehkan karena pertumbuhannya dianggap mustahil. Namun, sebuah perubahan misterius membuat hanya status miliknya yang dapat meningkat tanpa batas setiap kali ia menghadapi tantangan.\n\nBerbekal kemampuan unik tersebut, ia perlahan membangun kekuatan dari nol sambil mengungkap alasan di balik kondisi dirinya. Dari sosok yang selalu dipandang sebelah mata, ia mulai menantang musuh yang jauh lebih kuat, menemukan peluang baru, dan membalikkan nasib dengan gaya bertarung yang semakin cerdas. Perjalanannya menjadi kisah kebangkitan penuh aksi, strategi, serta pembuktian diri.",
+   "total_chapters": 4,
+   "missing_chapters": [],
+   "latest": {
+    "n": 4,
+    "u": "?ch=4",
+    "d": "2026-12-19"
+   },
+   "last3": [
+    {
+     "n": 2,
+     "u": "?ch=2",
+     "d": "2026-12-19"
+    },
+    {
+     "n": 3,
+     "u": "?ch=3",
+     "d": "2026-12-19"
+    },
+    {
+     "n": 4,
+     "u": "?ch=4",
      "d": "2026-12-19"
     }
    ],
