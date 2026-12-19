@@ -317670,7 +317670,9 @@
     "matched_title": "Sakamoto Holidays",
     "url": "https://www.mangaupdates.com/series/690nft2/sakamoto-holidays",
     "type": "Manga",
-    "year": "2024"
+    "year": "2024",
+    "status": "4 Volumes (Ongoing)",
+    "completed": false
    },
    "cover": "https://thumbnail.komiku.to/new/img/images/2026/12/17/20261217154552_7e6bcfb59fef4e58_c5804427.jpg",
    "alt_title": "Liburan Sakamoto",
@@ -317700,7 +317702,8 @@
      "d": "2026-12-19"
     }
    ],
-   "upd": "2026-12-19"
+   "upd": "2026-12-19",
+   "status": "ongoing"
   }
  ]
 }
