@@ -1,5 +1,5 @@
 {
- "total": 6229,
+ "total": 6230,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -320586,6 +320586,53 @@
     {
      "n": 30,
      "u": "?ch=30",
+     "d": "2026-12-19"
+    }
+   ],
+   "upd": "2026-12-19",
+   "source": "ryukomik"
+  },
+  {
+   "slug": "black-surge",
+   "title": "Black Surge",
+   "folder": "komik7",
+   "komikup_slug": "black-surge",
+   "mangaupdates": {
+    "series_id": 55183230943,
+    "title": "Black Surge",
+    "matched_title": "Black Surge",
+    "url": "https://www.mangaupdates.com/series/pcmo5i7/black-surge",
+    "type": "Manga",
+    "year": "2024",
+    "status": "60 Chapters (Complete)",
+    "completed": false
+   },
+   "status": "ongoing",
+   "cover": "https://thumbnail.komiku.to/uploads/manga/black-surge/manga_thumbnail-A2-Black-Surge.jpg?resize=450,235&quality=60",
+   "alt_title": null,
+   "genres": [],
+   "synopsis": null,
+   "total_chapters": 39,
+   "missing_chapters": [],
+   "latest": {
+    "n": 39,
+    "u": "?ch=39",
+    "d": "2026-12-19"
+   },
+   "last3": [
+    {
+     "n": 37,
+     "u": "?ch=37",
+     "d": "2026-12-19"
+    },
+    {
+     "n": 38,
+     "u": "?ch=38",
+     "d": "2026-12-19"
+    },
+    {
+     "n": 39,
+     "u": "?ch=39",
      "d": "2026-12-19"
     }
    ],
