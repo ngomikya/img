@@ -1,5 +1,5 @@
 {
- "total": 6224,
+ "total": 6225,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -320361,6 +320361,53 @@
     {
      "n": 29,
      "u": "?ch=29",
+     "d": "2026-12-19"
+    }
+   ],
+   "upd": "2026-12-19",
+   "source": "ryukomik"
+  },
+  {
+   "slug": "became-tyrant-defense-game",
+   "title": "I Became the Tyrant of a Defense Game",
+   "folder": "komik7",
+   "komikup_slug": "i-became-the-tyrant-of-a-defense-game",
+   "mangaupdates": {
+    "series_id": 39532348244,
+    "title": "I Became the Tyrant of a Defense Game",
+    "matched_title": "I Became the Tyrant of a Defense Game",
+    "url": "https://www.mangaupdates.com/series/i5sjf4k/i-became-the-tyrant-of-a-defense-game",
+    "type": "Manhwa",
+    "year": "2022",
+    "status": "195 Chapters (Hiatus)\n\nS1: 123 Chapters (001-123)  \nS2: 72 Chapters (124~195)  \nS3: TBA\n*(since 10-2026)*",
+    "completed": false
+   },
+   "status": "ongoing",
+   "cover": "https://thumbnail.komiku.to/uploads/manga/i-became-the-tyrant-of-a-defense-game/manga_thumbnail-Manhwa-I-Became-the-Tyrant-of-a-Defense-Game.jpg?resize=450,235&quality=60",
+   "alt_title": null,
+   "genres": [],
+   "synopsis": null,
+   "total_chapters": 195,
+   "missing_chapters": [],
+   "latest": {
+    "n": 195,
+    "u": "?ch=195",
+    "d": "2026-12-19"
+   },
+   "last3": [
+    {
+     "n": 193,
+     "u": "?ch=193",
+     "d": "2026-12-19"
+    },
+    {
+     "n": 194,
+     "u": "?ch=194",
+     "d": "2026-12-19"
+    },
+    {
+     "n": 195,
+     "u": "?ch=195",
      "d": "2026-12-19"
     }
    ],
