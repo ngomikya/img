@@ -1,5 +1,5 @@
 {
- "total": 6227,
+ "total": 6228,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -320492,6 +320492,53 @@
     {
      "n": 1,
      "u": "?ch=1",
+     "d": "2026-12-19"
+    }
+   ],
+   "upd": "2026-12-19",
+   "source": "ryukomik"
+  },
+  {
+   "slug": "surviving-apocalypse",
+   "title": "Surviving the Apocalypse",
+   "folder": "komik7",
+   "komikup_slug": "surviving-the-apocalypse",
+   "mangaupdates": {
+    "series_id": 76121091282,
+    "title": "Surviving the Apocalypse",
+    "matched_title": "Surviving the Apocalypse",
+    "url": "https://www.mangaupdates.com/series/yywj5xu/surviving-the-apocalypse",
+    "type": "Manhwa",
+    "year": "2024",
+    "status": "107 Chapters (Ongoing)\n\nSeason 1: 55 Chapters    \nSeason 2: 52 Chapters (Ongoing)",
+    "completed": false
+   },
+   "status": "ongoing",
+   "cover": "https://thumbnail.komiku.to/uploads/manga/surviving-the-apocalypse/manga_thumbnail-A2-Surviving-the-Apocalypse.jpg?resize=450,235&quality=60",
+   "alt_title": null,
+   "genres": [],
+   "synopsis": null,
+   "total_chapters": 47,
+   "missing_chapters": [],
+   "latest": {
+    "n": 47,
+    "u": "?ch=47",
+    "d": "2026-12-19"
+   },
+   "last3": [
+    {
+     "n": 45,
+     "u": "?ch=45",
+     "d": "2026-12-19"
+    },
+    {
+     "n": 46,
+     "u": "?ch=46",
+     "d": "2026-12-19"
+    },
+    {
+     "n": 47,
+     "u": "?ch=47",
      "d": "2026-12-19"
     }
    ],
