@@ -1,5 +1,5 @@
 {
- "total": 6228,
+ "total": 6229,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -320539,6 +320539,53 @@
     {
      "n": 47,
      "u": "?ch=47",
+     "d": "2026-12-19"
+    }
+   ],
+   "upd": "2026-12-19",
+   "source": "ryukomik"
+  },
+  {
+   "slug": "zombie-papa",
+   "title": "Zombie Papa",
+   "folder": "komik7",
+   "komikup_slug": "zombie-papa",
+   "mangaupdates": {
+    "series_id": 14149316731,
+    "title": "Zombie Papa",
+    "matched_title": "Zombie Papa",
+    "url": "https://www.mangaupdates.com/series/6i04ynv/zombie-papa",
+    "type": "Manhwa",
+    "year": "2025",
+    "status": "30 Chapters (Ongoing)\n\nS1: 30 Chapters (1~30)\n\nS2: TBA",
+    "completed": false
+   },
+   "status": "ongoing",
+   "cover": "https://thumbnail.komiku.to/img/upload/zombie_papa/img_688886b352a620.17254866.jpg?resize=450,235&quality=60",
+   "alt_title": null,
+   "genres": [],
+   "synopsis": null,
+   "total_chapters": 30,
+   "missing_chapters": [],
+   "latest": {
+    "n": 30,
+    "u": "?ch=30",
+    "d": "2026-12-19"
+   },
+   "last3": [
+    {
+     "n": 28,
+     "u": "?ch=28",
+     "d": "2026-12-19"
+    },
+    {
+     "n": 29,
+     "u": "?ch=29",
+     "d": "2026-12-19"
+    },
+    {
+     "n": 30,
+     "u": "?ch=30",
      "d": "2026-12-19"
     }
    ],
