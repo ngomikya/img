@@ -1,5 +1,5 @@
 {
- "total": 6245,
+ "total": 6246,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -317704,6 +317704,54 @@
    ],
    "upd": "2026-12-19",
    "status": "ongoing"
+  },
+  {
+   "slug": "akari-final-boss-girl",
+   "title": "Akari the Final Boss Girl ~I'm Going to the Modern Age to Find Someone Stronger Than Me~",
+   "folder": "komik7",
+   "komikup_slug": "akari-the-final-boss-girl-im-going-to-the-modern-age-to-find-someone-stronger-than-me",
+   "mangaupdates": {
+    "series_id": 58284396914,
+    "title": "Last Boss Shoujo Akari - Watashi Yori Tsuyoi Yatsu ni Ai ni Gendai ni Iku",
+    "matched_title": "Akari the Final Boss Girl ~I'm Going to the Modern Age to Find Someone Stronger Than Me~",
+    "url": "https://www.mangaupdates.com/series/qrx0whe/last-boss-shoujo-akari-watashi-yori-tsuyoi-yatsu-ni-ai-ni-gendai-ni-iku",
+    "type": "Manga",
+    "year": "2024"
+   },
+   "cover": "https://thumbnail.komiku.org/new/img/images/2026/06/24/20260624130006_b733945077c70b9c_6c0fad19.webp",
+   "alt_title": "Akari, Gadis Bos Terakhir: Aku Pergi ke Zaman Modern untuk Mencari Lawan yang Lebih Kuat",
+   "genres": [
+    "Action",
+    "Drama",
+    "Fantasy",
+    "Isekai"
+   ],
+   "synopsis": "Akari adalah gadis bos terakhir yang sudah menaklukkan semua pahlawan di dunianya. Bosan karena tak ada tantangan, ia membuka portal dan mendarat di dunia modern. Alih-alih kastil gelap dan pedang suci, ia bertemu gedung pencakar langit, smartphone, dan orang-orang yang tak paham aura bos terakhir. Dengan rasa penasaran level maksimal, Akari mulai menyisir kota untuk mencari siapa pun yang tampak kuat, dari petarung jalanan sampai atlet bela diri, sambil belajar aturan dunia yang mengandalkan hukum, trending, dan algoritma.\nDi tengah pencariannya, Akari menarik perhatian komunitas bawah tanah dan organisasi yang mengincar fenomena superhuman. Pertarungan intens bergulir berdampingan dengan komedi salah paham khas pendatang baru. Akari perlahan menyadari bahwa kekuatan di era modern tidak cuma soal mengalahkan lawan, tapi juga soal kendali diri, kerja sama, dan tujuan yang lebih besar. Saat rival misterius muncul dan turnamen rahasia dimulai, Akari dipaksa memilih antara ambisi menjadi yang terkuat atau ikatan baru yang ia bangun di dunia ini.",
+   "total_chapters": 107,
+   "missing_chapters": [],
+   "latest": {
+    "n": 108,
+    "u": "?ch=108",
+    "d": "2026-12-19"
+   },
+   "last3": [
+    {
+     "n": 106,
+     "u": "?ch=106",
+     "d": "2026-12-19"
+    },
+    {
+     "n": 107,
+     "u": "?ch=107",
+     "d": "2026-12-19"
+    },
+    {
+     "n": 108,
+     "u": "?ch=108",
+     "d": "2026-12-19"
+    }
+   ],
+   "upd": "2026-12-19"
   }
  ]
 }
