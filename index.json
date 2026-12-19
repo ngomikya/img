@@ -1,5 +1,5 @@
 {
- "total": 6237,
+ "total": 6238,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -319570,6 +319570,55 @@
     {
      "n": 5,
      "u": "?ch=5",
+     "d": "2026-12-19"
+    }
+   ],
+   "upd": "2026-12-19"
+  },
+  {
+   "slug": "oaite-wa-ippan-no",
+   "title": "“Oaite wa Ippan no Kata desu”",
+   "folder": "komik7",
+   "komikup_slug": "oaite-wa-ippan-no-kata-desu",
+   "mangaupdates": {
+    "series_id": 53075789389,
+    "title": "Oaite wa Ippan no Kata desu",
+    "matched_title": "Oaite wa Ippan no Kata desu",
+    "url": "https://www.mangaupdates.com/series/odryd71/oaite-wa-ippan-no-kata-desu",
+    "type": "Manga",
+    "year": "2026"
+   },
+   "cover": "https://thumbnail.komiku.to/new/img/images/2026/12/17/20261217154511_ca3b26296189349d_128036f3.jpg",
+   "alt_title": "Pasangannya Adalah Orang Biasa",
+   "genres": [
+    "Comedy",
+    "Romance",
+    "School life",
+    "Shounen",
+    "Slice of Life"
+   ],
+   "synopsis": "Belum ada isi.\n\nBelum ada isi.",
+   "total_chapters": 3,
+   "missing_chapters": [],
+   "latest": {
+    "n": 3,
+    "u": "?ch=3",
+    "d": "2026-12-19"
+   },
+   "last3": [
+    {
+     "n": 1,
+     "u": "?ch=1",
+     "d": "2026-12-19"
+    },
+    {
+     "n": 2,
+     "u": "?ch=2",
+     "d": "2026-12-19"
+    },
+    {
+     "n": 3,
+     "u": "?ch=3",
      "d": "2026-12-19"
     }
    ],
