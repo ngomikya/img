@@ -1,5 +1,5 @@
 {
- "total": 6234,
+ "total": 6235,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -320821,6 +320821,53 @@
     {
      "n": 19,
      "u": "?ch=19",
+     "d": "2026-12-19"
+    }
+   ],
+   "upd": "2026-12-19",
+   "source": "ryukomik"
+  },
+  {
+   "slug": "bonnou-saiyuuki",
+   "title": "Bonnou ☆ Saiyuuki",
+   "folder": "komik7",
+   "komikup_slug": "bonnou-%e2%98%86-saiyuuki",
+   "mangaupdates": {
+    "series_id": 36457756843,
+    "title": "Bonnou Saiyuuki",
+    "matched_title": "Bonnou Saiyuuki",
+    "url": "https://www.mangaupdates.com/series/gqy097v/bonnou-saiyuuki",
+    "type": "Manga",
+    "year": "2020",
+    "status": "13 Volumes (Completed)",
+    "completed": false
+   },
+   "status": "ongoing",
+   "cover": "https://komiku.org/wp-content/uploads/2022/10/Bonnou-☆-Saiyuuki-1.jpg?resize=450,235&quality=60",
+   "alt_title": null,
+   "genres": [],
+   "synopsis": null,
+   "total_chapters": 4,
+   "missing_chapters": [],
+   "latest": {
+    "n": 4,
+    "u": "?ch=4",
+    "d": "2026-12-19"
+   },
+   "last3": [
+    {
+     "n": 2,
+     "u": "?ch=2",
+     "d": "2026-12-19"
+    },
+    {
+     "n": 3,
+     "u": "?ch=3",
+     "d": "2026-12-19"
+    },
+    {
+     "n": 4,
+     "u": "?ch=4",
      "d": "2026-12-19"
     }
    ],
