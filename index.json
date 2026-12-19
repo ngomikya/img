@@ -1,5 +1,5 @@
 {
- "total": 6243,
+ "total": 6244,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -319830,6 +319830,53 @@
     "Romance"
    ],
    "synopsis": "Belum ada isi.\n\nBelum ada isi.",
+   "total_chapters": 5,
+   "missing_chapters": [],
+   "latest": {
+    "n": 5,
+    "u": "?ch=5",
+    "d": "2026-12-19"
+   },
+   "last3": [
+    {
+     "n": 3,
+     "u": "?ch=3",
+     "d": "2026-12-19"
+    },
+    {
+     "n": 4,
+     "u": "?ch=4",
+     "d": "2026-12-19"
+    },
+    {
+     "n": 5,
+     "u": "?ch=5",
+     "d": "2026-12-19"
+    }
+   ],
+   "upd": "2026-12-19"
+  },
+  {
+   "slug": "today-side-dish-mackerel",
+   "title": "Today's Side Dish Is Mackerel",
+   "folder": "komik7",
+   "komikup_slug": "todays-side-dish-is-mackerel",
+   "mangaupdates": {
+    "series_id": 64292877942,
+    "title": "Today's Side Dish Is Mackerel",
+    "matched_title": "Today's Side Dish Is Mackerel",
+    "url": "https://www.mangaupdates.com/series/tjabi46/today-s-side-dish-is-mackerel",
+    "type": "Manhwa",
+    "year": "2026"
+   },
+   "cover": "https://thumbnail.komiku.to/new/img/images/2026/12/17/20261217200009_36b19081a2eea788_49432e8f.webp",
+   "alt_title": "Lauk Hari Ini adalah Ikan Makarel",
+   "genres": [
+    "Romance",
+    "School",
+    "Shoujo"
+   ],
+   "synopsis": "Kisah ini mengikuti keseharian seorang tokoh utama yang mencoba menemukan makna dari rutinitas sederhana, termasuk menyiapkan hidangan ikan makarel sebagai lauk hariannya. Dari dapur kecil dan meja makan, berbagai percakapan, kenangan, serta kejadian tak terduga perlahan membuka sisi kehidupan yang jarang terlihat.\n\nDengan nuansa hangat dan dekat dengan keseharian, cerita berkembang melalui hubungan antartokoh, kebiasaan makan, dan momen-momen kecil yang terasa personal. Ikan makarel bukan sekadar hidangan, melainkan simbol kenyamanan, kenangan, dan cara sederhana untuk terhubung dengan orang lain.",
    "total_chapters": 5,
    "missing_chapters": [],
    "latest": {
