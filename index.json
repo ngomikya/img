@@ -1,5 +1,5 @@
 {
- "total": 6232,
+ "total": 6233,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -320727,6 +320727,53 @@
     {
      "n": 6,
      "u": "?ch=6",
+     "d": "2026-12-19"
+    }
+   ],
+   "upd": "2026-12-19",
+   "source": "ryukomik"
+  },
+  {
+   "slug": "tokyo-revengers-baji-keisuke",
+   "title": "Tokyo 卍 Revengers: Baji Keisuke Kara no Tegami",
+   "folder": "komik7",
+   "komikup_slug": "tokyo-%e5%8d%8d-revengers-baji-keisuke-kara-no-tegami",
+   "mangaupdates": {
+    "series_id": 71282307920,
+    "title": "Toukyou 卍 Revengers: Baji Keisuke kara no Tegami",
+    "matched_title": "Tokyo 卍 Revengers: Baji Keisuke kara no Tegami",
+    "url": "https://www.mangaupdates.com/series/wqvn8sw/toukyou-revengers-baji-keisuke-kara-no-tegami",
+    "type": "Manga",
+    "year": "2022",
+    "status": "6 Volumes (Complete)",
+    "completed": false
+   },
+   "status": "ongoing",
+   "cover": "https://thumbnail.komiku.to/uploads/manga/tokyo--revengers-baji-keisuke-kara-no-tegami/manga_thumbnail-Manga-Tokyo-Revengers-Baji-Keisuke-Kara-no-Tegami.jpg?resize=450,235&quality=60",
+   "alt_title": null,
+   "genres": [],
+   "synopsis": null,
+   "total_chapters": 23,
+   "missing_chapters": [],
+   "latest": {
+    "n": 23,
+    "u": "?ch=23",
+    "d": "2026-12-19"
+   },
+   "last3": [
+    {
+     "n": 21,
+     "u": "?ch=21",
+     "d": "2026-12-19"
+    },
+    {
+     "n": 22,
+     "u": "?ch=22",
+     "d": "2026-12-19"
+    },
+    {
+     "n": 23,
+     "u": "?ch=23",
      "d": "2026-12-19"
     }
    ],
