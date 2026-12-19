@@ -1,5 +1,5 @@
 {
- "total": 6219,
+ "total": 6220,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -320126,6 +320126,53 @@
     {
      "n": 431,
      "u": "?ch=431",
+     "d": "2026-12-19"
+    }
+   ],
+   "upd": "2026-12-19",
+   "source": "ryukomik"
+  },
+  {
+   "slug": "koujo-tensei-densetsu-no",
+   "title": "Koujo Tensei: Densetsu no Dai Madoushi (♂), Hime Kishi to Narite Densetsu no Reijou Kishidan o Tsukuri Musou Suru",
+   "folder": "komik7",
+   "komikup_slug": "koujo-tensei-densetsu-no-dai-madoushi-%e2%99%82-hime-kishi-to-narite-densetsu-no-reijou-kishidan-o-tsukuri-musou-suru",
+   "mangaupdates": {
+    "series_id": 59665318800,
+    "title": "Koujo Tensei: Densetsu no Dai Madoushi (♂), Hime Kishi to Narite Densetsu no Reijou Kishidan o Tsukuri Musou Suru",
+    "matched_title": "Koujo Tensei: Densetsu no Dai Madoushi (♂), Hime Kishi to Narite Densetsu no Reijou Kishidan o Tsukuri Musou Suru",
+    "url": "https://www.mangaupdates.com/series/rer6umo/koujo-tensei-densetsu-no-dai-madoushi-hime-kishi-to-narite-densetsu-no-reijou-kishidan-o-tsukuri-musou-suru",
+    "type": "Manga",
+    "year": "2025",
+    "status": "2 Volumes (Ongoing)",
+    "completed": false
+   },
+   "status": "ongoing",
+   "cover": "https://thumbnail.komiku.to/new/img/images/2026/03/19/20260319233013_01e9a7891fe5ba76_0f1eba2a.webp?resize=450,235&quality=60",
+   "alt_title": null,
+   "genres": [],
+   "synopsis": null,
+   "total_chapters": 6,
+   "missing_chapters": [],
+   "latest": {
+    "n": 6,
+    "u": "?ch=6",
+    "d": "2026-12-19"
+   },
+   "last3": [
+    {
+     "n": 4,
+     "u": "?ch=4",
+     "d": "2026-12-19"
+    },
+    {
+     "n": 5,
+     "u": "?ch=5",
+     "d": "2026-12-19"
+    },
+    {
+     "n": 6,
+     "u": "?ch=6",
      "d": "2026-12-19"
     }
    ],
