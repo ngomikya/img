@@ -1,5 +1,5 @@
 {
- "total": 6225,
+ "total": 6226,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -320408,6 +320408,53 @@
     {
      "n": 195,
      "u": "?ch=195",
+     "d": "2026-12-19"
+    }
+   ],
+   "upd": "2026-12-19",
+   "source": "ryukomik"
+  },
+  {
+   "slug": "killing-darling-baby",
+   "title": "Killing Darling Baby ♡",
+   "folder": "komik7",
+   "komikup_slug": "killing-darling-baby-%e2%99%a1",
+   "mangaupdates": {
+    "series_id": 49761680154,
+    "title": "Killing Darling Baby ♡",
+    "matched_title": "Killing Darling Baby ♡",
+    "url": "https://www.mangaupdates.com/series/muyti56/killing-darling-baby-3",
+    "type": "Manhwa",
+    "year": "2026",
+    "status": "***30*** Chapters (Completed)",
+    "completed": true
+   },
+   "status": "completed",
+   "cover": "https://thumbnail.komiku.to/new/img/images/2026/09/11/20260911141511_3bade199aada6341_e619efdf.webp?resize=450,235&quality=60",
+   "alt_title": null,
+   "genres": [],
+   "synopsis": null,
+   "total_chapters": 17,
+   "missing_chapters": [],
+   "latest": {
+    "n": 17,
+    "u": "?ch=17",
+    "d": "2026-12-19"
+   },
+   "last3": [
+    {
+     "n": 15,
+     "u": "?ch=15",
+     "d": "2026-12-19"
+    },
+    {
+     "n": 16,
+     "u": "?ch=16",
+     "d": "2026-12-19"
+    },
+    {
+     "n": 17,
+     "u": "?ch=17",
      "d": "2026-12-19"
     }
    ],
