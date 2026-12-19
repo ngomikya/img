@@ -1,5 +1,5 @@
 {
- "total": 6238,
+ "total": 6239,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -319619,6 +319619,54 @@
     {
      "n": 3,
      "u": "?ch=3",
+     "d": "2026-12-19"
+    }
+   ],
+   "upd": "2026-12-19"
+  },
+  {
+   "slug": "flawed-knight-returns-power",
+   "title": "The Flawed Knight Returns with the Power of the Phoenix",
+   "folder": "komik7",
+   "komikup_slug": "the-flawed-knight-returns-with-the-power-of-the-phoenix",
+   "mangaupdates": {
+    "series_id": 43333504354,
+    "title": "Ketsuraku Kishi, Fushichou no Chikara de Kikan Suru",
+    "matched_title": "The Flawed Knight Returns With the Power of the Phoenix",
+    "url": "https://www.mangaupdates.com/series/jwnndya/ketsuraku-kishi-fushichou-no-chikara-de-kikan-suru",
+    "type": "Manga",
+    "year": "2026"
+   },
+   "cover": "https://thumbnail.komiku.to/new/img/images/2026/12/18/20261218134510_2ef5bc6fd8dd9138_36feae11.webp",
+   "alt_title": "Ksatria Tak Sempurna Kembali dengan Kekuatan Phoenix",
+   "genres": [
+    "Action",
+    "Drama",
+    "Fantasy",
+    "Regression"
+   ],
+   "synopsis": "Seorang ksatria yang selama ini dianggap gagal dan tidak mampu memenuhi harapan orang-orang di sekitarnya harus menghadapi akhir yang tragis. Namun, takdir memberinya kesempatan kedua untuk kembali ke masa lalu, tepat sebelum berbagai kesalahan besar menghancurkan hidupnya. Bersamaan dengan itu, ia memperoleh kekuatan misterius dari Phoenix, makhluk legendaris yang menyimpan api kehidupan dan kehancuran.\n\nDengan pengetahuan dari kehidupan sebelumnya, sang ksatria bertekad mengubah nasibnya dan membuktikan bahwa kekurangan bukanlah akhir dari segalanya. Ia harus mengungkap konspirasi, menghadapi musuh yang pernah menjatuhkannya, serta mengendalikan kekuatan Phoenix yang sulit dipahami. Dalam perjalanan tersebut, ia mulai menyadari bahwa kesempatan kedua selalu datang dengan harga yang tidak ringan.",
+   "total_chapters": 15,
+   "missing_chapters": [],
+   "latest": {
+    "n": 15,
+    "u": "?ch=15",
+    "d": "2026-12-19"
+   },
+   "last3": [
+    {
+     "n": 13,
+     "u": "?ch=13",
+     "d": "2026-12-19"
+    },
+    {
+     "n": 14,
+     "u": "?ch=14",
+     "d": "2026-12-19"
+    },
+    {
+     "n": 15,
+     "u": "?ch=15",
      "d": "2026-12-19"
     }
    ],
