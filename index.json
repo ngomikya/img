@@ -1,5 +1,5 @@
 {
- "total": 6239,
+ "total": 6240,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -319667,6 +319667,49 @@
     {
      "n": 15,
      "u": "?ch=15",
+     "d": "2026-12-19"
+    }
+   ],
+   "upd": "2026-12-19"
+  },
+  {
+   "slug": "taihen-yoku-dekimashita",
+   "title": "Taihen Yoku Dekimashita",
+   "folder": "komik7",
+   "komikup_slug": "taihen-yoku-dekimashita",
+   "mangaupdates": {
+    "series_id": 39605863911,
+    "title": "Taihen Yoku Dekimashita",
+    "matched_title": "Taihen Yoku Dekimashita",
+    "url": "https://www.mangaupdates.com/series/i70b46f/taihen-yoku-dekimashita",
+    "type": "Manga",
+    "year": "2014"
+   },
+   "cover": "https://thumbnail.komiku.to/new/img/images/2026/12/18/20261218134521_f5918c0e5b07307f_0d8eb2c6.webp",
+   "alt_title": "Sangat Baik, Kamu Berhasil",
+   "genres": [
+    "Ecchi",
+    "Romance",
+    "Seinen",
+    "Slice of Life"
+   ],
+   "synopsis": "Seorang siswi SMA yang selama ini kesulitan berbaur mendapat kesempatan untuk memulai kembali kehidupannya di lingkungan baru. Ia berusaha membangun pertemanan, memahami perasaan orang lain, dan menemukan keberanian untuk menunjukkan dirinya yang sebenarnya.\n\nDalam prosesnya, ia bertemu dengan seseorang yang perlahan membuat hari-harinya terasa lebih berwarna. Hubungan mereka berkembang melalui berbagai kesalahpahaman, momen canggung, dan dukungan kecil yang berarti, hingga sang tokoh utama belajar bahwa menjadi diri sendiri juga merupakan sebuah pencapaian.",
+   "total_chapters": 2,
+   "missing_chapters": [],
+   "latest": {
+    "n": 2,
+    "u": "?ch=2",
+    "d": "2026-12-19"
+   },
+   "last3": [
+    {
+     "n": 1,
+     "u": "?ch=1",
+     "d": "2026-12-19"
+    },
+    {
+     "n": 2,
+     "u": "?ch=2",
      "d": "2026-12-19"
     }
    ],
