@@ -1,5 +1,5 @@
 {
- "total": 6222,
+ "total": 6223,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -320267,6 +320267,53 @@
     {
      "n": 31,
      "u": "?ch=31",
+     "d": "2026-12-19"
+    }
+   ],
+   "upd": "2026-12-19",
+   "source": "ryukomik"
+  },
+  {
+   "slug": "red-riding-hood",
+   "title": "Red Riding Hood",
+   "folder": "komik7",
+   "komikup_slug": "red-riding-hood",
+   "mangaupdates": {
+    "series_id": 29764929148,
+    "title": "Red Riding Hood",
+    "matched_title": "Red Riding Hood",
+    "url": "https://www.mangaupdates.com/series/do99qbg/red-riding-hood",
+    "type": "Manhwa",
+    "year": "2026",
+    "status": null,
+    "completed": false
+   },
+   "status": "ongoing",
+   "cover": "https://thumbnail.komiku.to/new/img/images/2026/10/27/20261027211507_4e177dec4c41768c_de5ef5d7.webp?resize=450,235&quality=60",
+   "alt_title": null,
+   "genres": [],
+   "synopsis": null,
+   "total_chapters": 24,
+   "missing_chapters": [],
+   "latest": {
+    "n": 24,
+    "u": "?ch=24",
+    "d": "2026-12-19"
+   },
+   "last3": [
+    {
+     "n": 22,
+     "u": "?ch=22",
+     "d": "2026-12-19"
+    },
+    {
+     "n": 23,
+     "u": "?ch=23",
+     "d": "2026-12-19"
+    },
+    {
+     "n": 24,
+     "u": "?ch=24",
      "d": "2026-12-19"
     }
    ],
