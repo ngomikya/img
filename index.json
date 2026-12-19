@@ -1,5 +1,5 @@
 {
- "total": 6244,
+ "total": 6245,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -317658,6 +317658,49 @@
    ],
    "upd": "2026-12-19",
    "status": "ongoing"
+  },
+  {
+   "slug": "sakamoto-holidays",
+   "title": "Sakamoto Holidays",
+   "folder": "komik7",
+   "komikup_slug": "sakamoto-holidays",
+   "mangaupdates": {
+    "series_id": 13605983174,
+    "title": "Sakamoto Holidays",
+    "matched_title": "Sakamoto Holidays",
+    "url": "https://www.mangaupdates.com/series/690nft2/sakamoto-holidays",
+    "type": "Manga",
+    "year": "2024"
+   },
+   "cover": "https://thumbnail.komiku.to/new/img/images/2026/12/17/20261217154552_7e6bcfb59fef4e58_c5804427.jpg",
+   "alt_title": "Liburan Sakamoto",
+   "genres": [
+    "Action",
+    "Comedy",
+    "Shounen",
+    "Slice of Life"
+   ],
+   "synopsis": "Sakamoto Holidays mengikuti keseharian Taro Sakamoto, mantan pembunuh bayaran legendaris yang kini menjalani hidup tenang bersama keluarganya. Meski ingin menikmati momen sederhana seperti berbelanja, bepergian, dan mengurus rumah, masa lalu serta kemampuan luar biasanya sering membuat situasi biasa berubah menjadi kacau dan penuh aksi.\n\nBersama orang-orang terdekatnya, Sakamoto menghadapi berbagai kejadian unik yang memadukan humor keluarga, kehidupan sehari-hari, dan pertarungan cepat. Komik ini menyoroti sisi santai Sakamoto sekaligus memperlihatkan bahwa menjadi suami dan ayah biasa ternyata tidak kalah menantang dari menghadapi para pembunuh profesional.",
+   "total_chapters": 2,
+   "missing_chapters": [],
+   "latest": {
+    "n": 2,
+    "u": "?ch=2",
+    "d": "2026-12-19"
+   },
+   "last3": [
+    {
+     "n": 1,
+     "u": "?ch=1",
+     "d": "2026-12-19"
+    },
+    {
+     "n": 2,
+     "u": "?ch=2",
+     "d": "2026-12-19"
+    }
+   ],
+   "upd": "2026-12-19"
   }
  ]
 }
