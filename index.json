@@ -1,5 +1,5 @@
 {
- "total": 6221,
+ "total": 6222,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -320220,6 +320220,53 @@
     {
      "n": 37,
      "u": "?ch=37",
+     "d": "2026-12-19"
+    }
+   ],
+   "upd": "2026-12-19",
+   "source": "ryukomik"
+  },
+  {
+   "slug": "nude",
+   "title": "The Nude",
+   "folder": "komik7",
+   "komikup_slug": "the-nude",
+   "mangaupdates": {
+    "series_id": 64156727159,
+    "title": "The Nude",
+    "matched_title": "The Nude",
+    "url": "https://www.mangaupdates.com/series/th19bhz/the-nude",
+    "type": "Manhwa",
+    "year": "2026",
+    "status": "***30*** Chapters (Ongoing)",
+    "completed": false
+   },
+   "status": "ongoing",
+   "cover": "https://thumbnail.komiku.to/new/img/images/2026/10/27/20261027210026_11a62e826c2404d9_3dff26ec.webp?resize=450,235&quality=60",
+   "alt_title": null,
+   "genres": [],
+   "synopsis": null,
+   "total_chapters": 31,
+   "missing_chapters": [],
+   "latest": {
+    "n": 31,
+    "u": "?ch=31",
+    "d": "2026-12-19"
+   },
+   "last3": [
+    {
+     "n": 29,
+     "u": "?ch=29",
+     "d": "2026-12-19"
+    },
+    {
+     "n": 30,
+     "u": "?ch=30",
+     "d": "2026-12-19"
+    },
+    {
+     "n": 31,
+     "u": "?ch=31",
      "d": "2026-12-19"
     }
    ],
