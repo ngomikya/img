@@ -1,5 +1,5 @@
 {
- "total": 6226,
+ "total": 6227,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -320455,6 +320455,43 @@
     {
      "n": 17,
      "u": "?ch=17",
+     "d": "2026-12-19"
+    }
+   ],
+   "upd": "2026-12-19",
+   "source": "ryukomik"
+  },
+  {
+   "slug": "liv",
+   "title": "Liv",
+   "folder": "komik7",
+   "komikup_slug": "liv",
+   "mangaupdates": {
+    "series_id": 10994191742,
+    "title": "Liv",
+    "matched_title": "Liv",
+    "url": "https://www.mangaupdates.com/series/51tnon2/liv",
+    "type": "Manga",
+    "year": "2017",
+    "status": "Oneshot (Complete)",
+    "completed": true
+   },
+   "status": "completed",
+   "cover": null,
+   "alt_title": null,
+   "genres": [],
+   "synopsis": null,
+   "total_chapters": 1,
+   "missing_chapters": [],
+   "latest": {
+    "n": 1,
+    "u": "?ch=1",
+    "d": "2026-12-19"
+   },
+   "last3": [
+    {
+     "n": 1,
+     "u": "?ch=1",
      "d": "2026-12-19"
     }
    ],
