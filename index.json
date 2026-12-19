@@ -1,5 +1,5 @@
 {
- "total": 6218,
+ "total": 6219,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -320083,6 +320083,53 @@
     }
    ],
    "upd": "2026-12-18",
+   "source": "ryukomik"
+  },
+  {
+   "slug": "eleceed",
+   "title": "Eleceed",
+   "folder": "komik7",
+   "komikup_slug": "eleceed",
+   "mangaupdates": {
+    "series_id": 10076623491,
+    "title": "Eleceed",
+    "matched_title": "Eleceed",
+    "url": "https://www.mangaupdates.com/series/4mnd0g3/eleceed",
+    "type": "Manhwa",
+    "year": "2018",
+    "status": "428 Chapters (Ongoing)",
+    "completed": false
+   },
+   "status": "ongoing",
+   "cover": "https://thumbnail.komiku.to/uploads/manga/eleceed/manga_thumbnail-Manhwa-Eleceed.jpg?resize=450,235&quality=60",
+   "alt_title": null,
+   "genres": [],
+   "synopsis": null,
+   "total_chapters": 431,
+   "missing_chapters": [],
+   "latest": {
+    "n": 431,
+    "u": "?ch=431",
+    "d": "2026-12-19"
+   },
+   "last3": [
+    {
+     "n": 429,
+     "u": "?ch=429",
+     "d": "2026-12-19"
+    },
+    {
+     "n": 430,
+     "u": "?ch=430",
+     "d": "2026-12-19"
+    },
+    {
+     "n": 431,
+     "u": "?ch=431",
+     "d": "2026-12-19"
+    }
+   ],
+   "upd": "2026-12-19",
    "source": "ryukomik"
   }
  ]
