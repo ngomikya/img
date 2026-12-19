@@ -1,5 +1,5 @@
 {
- "total": 6235,
+ "total": 6236,
  "series": [
   {
    "slug": "sword-devouring-swordmaster",
@@ -320868,6 +320868,53 @@
     {
      "n": 4,
      "u": "?ch=4",
+     "d": "2026-12-19"
+    }
+   ],
+   "upd": "2026-12-19",
+   "source": "ryukomik"
+  },
+  {
+   "slug": "genius-assassin-who-takes",
+   "title": "The Genius Assassin Who Takes it All",
+   "folder": "komik7",
+   "komikup_slug": "the-genius-assassin-who-takes-it-all",
+   "mangaupdates": {
+    "series_id": 13524990424,
+    "title": "The Genius Assassin Who Takes It All",
+    "matched_title": "The Genius Assassin Who Takes It All",
+    "url": "https://www.mangaupdates.com/series/67ofheg/the-genius-assassin-who-takes-it-all",
+    "type": "Manhwa",
+    "year": "2023",
+    "status": "70 Chapters (On hiatus)  \n\n**S1:** 70 Chapters (1-70)  \n**S2:** TBA  ",
+    "completed": false
+   },
+   "status": "ongoing",
+   "cover": "https://thumbnail.komiku.to/uploads/manga/the-genius-assassin-who-takes-it-all/manga_thumbnail-Head-The-Genius-Assassin-Who-Takes-it-All.jpg?resize=450,235&quality=60",
+   "alt_title": null,
+   "genres": [],
+   "synopsis": null,
+   "total_chapters": 70,
+   "missing_chapters": [],
+   "latest": {
+    "n": 70,
+    "u": "?ch=70",
+    "d": "2026-12-19"
+   },
+   "last3": [
+    {
+     "n": 68,
+     "u": "?ch=68",
+     "d": "2026-12-19"
+    },
+    {
+     "n": 69,
+     "u": "?ch=69",
+     "d": "2026-12-19"
+    },
+    {
+     "n": 70,
+     "u": "?ch=70",
      "d": "2026-12-19"
     }
    ],
