@@ -317716,7 +317716,9 @@
     "matched_title": "Akari the Final Boss Girl ~I'm Going to the Modern Age to Find Someone Stronger Than Me~",
     "url": "https://www.mangaupdates.com/series/qrx0whe/last-boss-shoujo-akari-watashi-yori-tsuyoi-yatsu-ni-ai-ni-gendai-ni-iku",
     "type": "Manga",
-    "year": "2024"
+    "year": "2024",
+    "status": "3 Volumes (Ongoing)",
+    "completed": false
    },
    "cover": "https://thumbnail.komiku.org/new/img/images/2026/06/24/20260624130006_b733945077c70b9c_6c0fad19.webp",
    "alt_title": "Akari, Gadis Bos Terakhir: Aku Pergi ke Zaman Modern untuk Mencari Lawan yang Lebih Kuat",
@@ -317751,7 +317753,8 @@
      "d": "2026-12-19"
     }
    ],
-   "upd": "2026-12-19"
+   "upd": "2026-12-19",
+   "status": "ongoing"
   }
  ]
 }
